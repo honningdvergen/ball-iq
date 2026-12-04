@@ -1,0 +1,91 @@
+{
+ "id": "Q524390",
+ "name": "Basile Boli",
+ "era": "everyone else",
+ "rank": 1226,
+ "category": "Basile Boli",
+ "categoriesOnRecord": [
+  "Basile Boli"
+ ],
+ "p18": [
+  "Basile Boli.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Basile Boli"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Basile Boli Le bar blanc, Abidjan, Ivory Coast.jpg",
+   "another player's last name",
+   "blanc"
+  ],
+  [
+   "MC Solaar, Basile Boli, Frederic Lafont, Le bar blanc, Abidjan, Ivory Coast.jpg",
+   "another player's last name",
+   "lafont"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Basile Boli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Basile_Boli.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Basile_Boli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 463,
+    "h": 699,
+    "original": true
+   },
+   "original": {
+    "w": 463,
+    "h": 699,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Basile_Boli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2005",
+   "object": "Basile Boli",
+   "desc": "Basile Boli",
+   "cats": [
+    "Basile Boli"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Basile Boli"
+    ]
+   ],
+   "photoKey": "basileboli",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "463 x 699: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:21:50.286Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "Q558944",
+ "name": "Yasuhiko Okudera",
+ "era": "everyone else",
+ "rank": 984,
+ "category": "Yasuhiko Okudera",
+ "categoriesOnRecord": [
+  "Yasuhiko Okudera"
+ ],
+ "p18": [
+  "Yasuhiko Okudera.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yasuhiko Okudera"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yasuhiko Okudera.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yasuhiko_Okudera.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Yasuhiko_Okudera.jpg/500px-Yasuhiko_Okudera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 503,
+    "original": false
+   },
+   "original": {
+    "w": 1056,
+    "h": 1063,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Yasuhiko_Okudera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "https://www.youtube.com/channel/UCGT8-m8F4ymUUS8eRrwqlBg",
+   "date": "2018-03-12",
+   "object": "Yasuhiko Okudera",
+   "desc": "Yasuhiko Okudera",
+   "cats": [
+    "Yasuhiko Okudera"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yasuhiko Okudera"
+    ]
+   ],
+   "photoKey": "yasuhikookudera",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1056 x 1063: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:08:55.933Z"
+}

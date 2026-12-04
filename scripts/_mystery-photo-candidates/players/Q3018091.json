@@ -1,0 +1,99 @@
+{
+ "id": "Q3018091",
+ "name": "Vozinha",
+ "era": "playing now",
+ "rank": 1035,
+ "category": "Josimar José Évora Dias",
+ "categoriesOnRecord": [
+  "Josimar José Évora Dias"
+ ],
+ "p18": [
+  "Vozinha Fifa World Cup 2026 Saudia Arabia vs Cabo Verde (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "file name: a joining word": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Josimar José Évora Dias"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Vozinha Fifa World Cup 2026 Saudia Arabia vs Cabo Verde (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Vozinha Fifa World Cup 2026 Saudia Arabia vs Cabo Verde.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Vozinha en Colo-Colo.jpg",
+   "description: another player's last name",
+   "sanchez"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vozinha Cape Verde Goalkeeper.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vozinha_Cape_Verde_Goalkeeper.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Vozinha_Cape_Verde_Goalkeeper.jpg/500px-Vozinha_Cape_Verde_Goalkeeper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 440,
+    "original": false
+   },
+   "original": {
+    "w": 819,
+    "h": 720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Vozinha_Cape_Verde_Goalkeeper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Nha Terra Nha Cretcheu",
+   "date": "2026-06-10",
+   "object": "Vozinha Cape Verde Goalkeeper",
+   "desc": "Vozinha, Goleiro Caboverdiano",
+   "cats": [
+    "Josimar José Évora Dias"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Josimar José Évora Dias"
+    ]
+   ],
+   "photoKey": "vozinhacapeverdegoalkeeper",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Josimar José Évora Dias\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "819 x 720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:09:53.980Z"
+}

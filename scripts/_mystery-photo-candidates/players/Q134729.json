@@ -1,0 +1,207 @@
+{
+ "id": "Q134729",
+ "name": "Joselu",
+ "era": "playing now",
+ "rank": 1548,
+ "category": "Joselu",
+ "categoriesOnRecord": [
+  "Joselu"
+ ],
+ "p18": [
+  "Joselu, 16 September 2024.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 10,
+  "under 400 px, or very wide": 8,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joselu"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "Esteghlal FC vs Al-Gharafa FC, 16 September 2024 - 07.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Esteghlal FC vs Al-Gharafa FC, 16 September 2024 - 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joselu et Ozil.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "José Luis Sanmartín Mato, Celta de Vigo 2009.jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Ronaldo Adebayor Joselu.jpg",
+   "another player's last name",
+   "ronaldo"
+  ]
+ ],
+ "doubts": [
+  [
+   "Joselu.png",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joselu, 16 September 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joselu,_16_September_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Joselu%2C_16_September_2024.jpg/500px-Joselu%2C_16_September_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 630,
+    "original": false
+   },
+   "original": {
+    "w": 573,
+    "h": 722,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Joselu%2C_16_September_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2024-09-16",
+   "object": "Joselu, 16 September 2024",
+   "desc": "Joselu con la maglia dell'Al-Gharafa",
+   "cats": [
+    "Esteghlal FC vs Al-Gharafa FC, 16 September 2024",
+    "Joselu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joselu"
+    ]
+   ],
+   "photoKey": "joselu16september2024",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "573 x 722: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Joselu espanyol 2022 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joselu_espanyol_2022_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Joselu_espanyol_2022_%28cropped%29.jpg/500px-Joselu_espanyol_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 723,
+    "original": false
+   },
+   "original": {
+    "w": 925,
+    "h": 1337,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Joselu_espanyol_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 14:59:34",
+   "object": "Joselu espanyol 2022 (cropped)",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Joselu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joselu"
+    ]
+   ],
+   "photoKey": "joseluespanyol2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joselu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "925 x 1337: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "But de Joselu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:But_de_Joselu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/But_de_Joselu.jpg/500px-But_de_Joselu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 685,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/But_de_Joselu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2011-05-21",
+   "object": "But de Joselu",
+   "desc": "Joselu marquant un but lors d'un match entre le Real Madrid et l' UD Almería .",
+   "cats": [
+    "Joselu",
+    "Players of Real Madrid CF 2010/2011",
+    "Real Madrid CF vs UD Almería, 21 May, 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joselu"
+    ]
+   ],
+   "photoKey": "butdejoselu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joselu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1024 x 685: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:34:58.808Z"
+}

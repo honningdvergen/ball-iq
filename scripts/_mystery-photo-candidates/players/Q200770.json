@@ -1,0 +1,321 @@
+{
+ "id": "Q200770",
+ "name": "Robert Green",
+ "era": "stopped in 2015 or later",
+ "rank": 1080,
+ "category": "Robert Green",
+ "categoriesOnRecord": [
+  "Robert Green"
+ ],
+ "p18": [
+  "Robert-Greenpp.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 6,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Robert Green"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "2012 Football League Championship play-off Final Nolan lifts the cup.jpg",
+   "another player's last name",
+   "nolan"
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 27.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea vs. Arsenal, 29 May 2019 31.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 22.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Chelsea won UEFA Europa League final at Olympic Stadium and President Ilham Aliyev watched the final match 24.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Peterborough United v West Ham March 2012.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Robert Green vs Stoke City.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Teams head out for England & USA World Cup match 2010-06-12.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "West Ham goalies warm up.jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "doubts": [
+  [
+   "Robert Green (5131054144).jpg",
+   "its text names another player",
+   "\"alex song\""
+  ],
+  [
+   "Robert Green full.jpg",
+   "description: another player's last name",
+   "west"
+  ],
+  [
+   "GreenActionNov2009.JPG",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Robert-Greenpp.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert-Greenpp.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Robert-Greenpp.jpg/500px-Robert-Greenpp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Robert-Greenpp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": null,
+   "object": "Robert-Greenpp",
+   "desc": "English goalkeeper Robert Green",
+   "cats": [
+    "Robert Green"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Robert Green"
+    ]
+   ],
+   "photoKey": "robertgreenpp",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Robert Green.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Green.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Robert_Green.png/500px-Robert_Green.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1685,
+    "original": false
+   },
+   "original": {
+    "w": 826,
+    "h": 2783,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Robert_Green.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "[2]",
+   "date": "2009-11-12",
+   "object": "Robert Green",
+   "desc": "This image has been extracted from another file",
+   "cats": [
+    "Robert Green"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Green"
+    ]
+   ],
+   "photoKey": "robertgreen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Green\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "826 x 2783: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Robert Green crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Green_crop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Robert_Green_crop.jpg/500px-Robert_Green_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 766,
+    "h": 1099,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Robert_Green_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "John Christian Fjellestad",
+   "date": "2012-05-26 21:09:57",
+   "object": "Robert Green crop",
+   "desc": "Robert Green, goalkeeper for England.",
+   "cats": [
+    "Norway vs England, 26 May 2012",
+    "Robert Green"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Green"
+    ]
+   ],
+   "photoKey": "robertgreen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Green\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "766 x 1099: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Robert Green Norway-England 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Green_Norway-England_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Robert_Green_Norway-England_2012.jpg/500px-Robert_Green_Norway-England_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 364,
+    "original": false
+   },
+   "original": {
+    "w": 2191,
+    "h": 1594,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Robert_Green_Norway-England_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "John Christian Fjellestad",
+   "date": "2012-05-26 21:09:57",
+   "object": "Robert Green Norway-England 2012",
+   "desc": "Robert Green, goalkeeper for England.",
+   "cats": [
+    "Norway vs England, 26 May 2012",
+    "Robert Green"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Green"
+    ]
+   ],
+   "photoKey": "robertgreennorwayengland2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Green\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2191 x 1594: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Token Green Shot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Token_Green_Shot.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Token_Green_Shot.jpg/500px-Token_Green_Shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Token_Green_Shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "wonker",
+   "date": "2006-10-31 14:33:31",
+   "object": "Token Green Shot",
+   "desc": "West Ham United footballer en:Robert Green",
+   "cats": [
+    "Robert Green"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Green"
+    ]
+   ],
+   "photoKey": "tokengreenshot",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Green\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:12:52.154Z"
+}

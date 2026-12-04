@@ -1,0 +1,56 @@
+{
+ "id": "Q221222",
+ "name": "Darron Gibson",
+ "era": "stopped in 2015 or later",
+ "rank": 1655,
+ "category": "Darron Gibson",
+ "categoriesOnRecord": [
+  "Darron Gibson"
+ ],
+ "p18": [
+  "Darron Gibson 2012 Sopot.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Darron Gibson"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Cox, Kelly, Gibson, Hunt 2012 Sopot.jpg",
+   "another player's last name",
+   "kelly"
+  ],
+  [
+   "Manchester U - West Brom - Oct 2010 - free kick.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Darron Gibson 2012 Sopot.jpg",
+   "description: another player's last name",
+   "ireland"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:39:48.790Z"
+}

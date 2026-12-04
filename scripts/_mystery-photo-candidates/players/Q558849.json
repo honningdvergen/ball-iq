@@ -1,0 +1,136 @@
+{
+ "id": "Q558849",
+ "name": "Naotake Hanyu",
+ "era": "everyone else",
+ "rank": 981,
+ "category": "Naotake Hanyu",
+ "categoriesOnRecord": [
+  "Naotake Hanyu"
+ ],
+ "p18": [
+  "Naotake Hanyu.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Naotake Hanyu"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Albirex Niigata - 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kawasaki Frontale vs FC Tokyo.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Naotake Hanyu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naotake_Hanyu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Naotake_Hanyu.jpg/500px-Naotake_Hanyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 953,
+    "original": false
+   },
+   "original": {
+    "w": 705,
+    "h": 1344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Naotake_Hanyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-05-22 15:58",
+   "object": "Naotake Hanyu",
+   "desc": "Naotake Hanyu cropped from DSC_4427",
+   "cats": [
+    "Naotake Hanyu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Naotake Hanyu"
+    ]
+   ],
+   "photoKey": "naotakehanyu",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "705 x 1344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Naotake Hanyu - mixed.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naotake_Hanyu_-_mixed.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Naotake_Hanyu_-_mixed.jpg/500px-Naotake_Hanyu_-_mixed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1242,
+    "original": false
+   },
+   "original": {
+    "w": 627,
+    "h": 1558,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Naotake_Hanyu_-_mixed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-04 15:31",
+   "object": "Naotake Hanyu - mixed",
+   "desc": "Naotake Hanyu - mixed, cropped from Kawasaki Frontale vs FC Tokyo",
+   "cats": [
+    "Kawasaki Frontale v FC Tokyo, 4 April 2010",
+    "Naotake Hanyu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Naotake Hanyu"
+    ]
+   ],
+   "photoKey": "naotakehanyumixed",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Naotake Hanyu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "627 x 1558: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:08:46.022Z"
+}

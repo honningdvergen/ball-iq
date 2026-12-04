@@ -1,0 +1,72 @@
+{
+ "id": "Q270367",
+ "name": "Luis Suárez",
+ "era": "everyone else",
+ "rank": 1217,
+ "category": "Luis Suárez Miramontes",
+ "categoriesOnRecord": [
+  "Luis Suárez Miramontes"
+ ],
+ "p18": [
+  "Luis Suárez Miramontes.JPG"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "art, by its name": 1,
+  "file name: a joining word": 1,
+  "not a picture": 1,
+  "file name: another player's last name": 1,
+  "licence or author": 9,
+  "art, by its text or categories": 3,
+  "a namesake": 2,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luis Suárez Miramontes"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Luis Del Sol y Luis Suárez (Selección de España) - El Gráfico 2230.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Wereldelftal. Gento, Bestanddeelnr 915-6598.jpg",
+   "another player's last name",
+   "gento"
+  ]
+ ],
+ "doubts": [
+  [
+   "Casa natal de Luis Suárez (2).JPG",
+   "a namesake",
+   "a namesake is in the game and the date does not settle it"
+  ],
+  [
+   "Football Club Internazionale 1963-64.jpg",
+   "its text names another player",
+   "\"jair da costa\""
+  ],
+  [
+   "Casaluissuarez.png",
+   "a namesake",
+   "a namesake is in the game and the date does not settle it"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:21:08.380Z"
+}

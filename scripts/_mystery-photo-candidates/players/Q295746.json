@@ -1,0 +1,79 @@
+{
+ "id": "Q295746",
+ "name": "Oleg Salenko",
+ "era": "everyone else",
+ "rank": 1533,
+ "category": "Oleg Salenko",
+ "categoriesOnRecord": [
+  "Oleg Salenko"
+ ],
+ "p18": [
+  "O.Salenko.JPG"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oleg Salenko"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oleg Salenko.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleg_Salenko.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Oleg_Salenko.jpg/500px-Oleg_Salenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Oleg_Salenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ілля Хохлов",
+   "date": "2014-09-28",
+   "object": "Oleg Salenko",
+   "desc": "Олег Саленко на Матчі пам'яті Белькевича, Баля і Гусіна",
+   "cats": [
+    "2014-09-28 Dynamo Kyiv memorial match for Byalkevich, Bal and Husin",
+    "Oleg Salenko"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleg Salenko"
+    ]
+   ],
+   "photoKey": "olegsalenko",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleg Salenko\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "598 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:33:46.689Z"
+}

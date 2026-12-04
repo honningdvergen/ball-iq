@@ -1,0 +1,233 @@
+{
+ "id": "Q487155",
+ "name": "Hugo Sánchez",
+ "era": "everyone else",
+ "rank": 1125,
+ "category": "Hugo Sánchez",
+ "categoriesOnRecord": [
+  "Hugo Sánchez"
+ ],
+ "p18": [
+  "Hugo Sánchez 1988 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "a scene, by its text": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hugo Sánchez"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Hugo sanchez e hijo en mexico 1986.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "La ciudad que no ha dejado de jugar - 95.jpg",
+   "description: another player's last name",
+   "ciss"
+  ],
+  [
+   "La ciudad que no ha dejado de jugar - 97.jpg",
+   "description: another player's last name",
+   "ciss"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hugo Sánchez 1988 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugo_S%C3%A1nchez_1988_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Hugo_S%C3%A1nchez_1988_%28cropped%29.jpg/500px-Hugo_S%C3%A1nchez_1988_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 737,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 985,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hugo_S%C3%A1nchez_1988_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1988-04-19",
+   "object": "Hugo Sánchez 1988 (cropped)",
+   "desc": "Hugo Sánchez en 1988",
+   "cats": [
+    "Hugo Sánchez",
+    "Portraits by Rob Bogaerts"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hugo Sánchez"
+    ]
+   ],
+   "photoKey": "hugosanchez1988",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1988, after he was 15",
+    "668 x 985: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Hugo Sánchez 1988.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugo_S%C3%A1nchez_1988.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hugo_S%C3%A1nchez_1988.jpg/500px-Hugo_S%C3%A1nchez_1988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 754,
+    "original": false
+   },
+   "original": {
+    "w": 849,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hugo_S%C3%A1nchez_1988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1988-04-19",
+   "object": "Hugo Sánchez 1988",
+   "desc": "Hugo Sánchez en 1988",
+   "cats": [
+    "Hugo Sánchez",
+    "Portraits by Rob Bogaerts"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hugo Sánchez"
+    ]
+   ],
+   "photoKey": "hugosanchez1988",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hugo Sánchez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1988, after he was 15",
+    "849 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Hugo Sánchez 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hugo_S%C3%A1nchez_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Hugo_S%C3%A1nchez_2017.jpg/500px-Hugo_S%C3%A1nchez_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 608,
+    "original": false
+   },
+   "original": {
+    "w": 671,
+    "h": 816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hugo_S%C3%A1nchez_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2017-07-28",
+   "object": "Hugo Sánchez 2017",
+   "desc": "Hugo Sánchez during an interview",
+   "cats": [
+    "Hugo Sánchez",
+    "July 2017 in Florida"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hugo Sánchez"
+    ]
+   ],
+   "photoKey": "hugosanchez2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hugo Sánchez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "671 x 816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Huguito.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Huguito.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Huguito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 488,
+    "h": 708,
+    "original": true
+   },
+   "original": {
+    "w": 488,
+    "h": 708,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Huguito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Wikilast",
+   "date": "2008-03-14",
+   "object": "Huguito",
+   "desc": "Hugo Sánchez durante su etapa como entrenador de la U.D. Almería.",
+   "cats": [
+    "Hugo Sánchez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hugo Sánchez"
+    ]
+   ],
+   "photoKey": "huguito",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hugo Sánchez\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "488 x 708: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:15:12.156Z"
+}

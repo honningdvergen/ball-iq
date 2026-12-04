@@ -1,0 +1,377 @@
+{
+ "id": "Q57183",
+ "name": "Matthias Sammer",
+ "era": "everyone else",
+ "rank": 1062,
+ "category": "Matthias Sammer",
+ "categoriesOnRecord": [
+  "Matthias Sammer"
+ ],
+ "p18": [
+  "Matthias Sammer 2722.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "file name: another player's last name": 1,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 1,
+  "description: another player's last name": 1,
+  "a scene, by its text": 2,
+  "under 400 px, or very wide": 1,
+  "licence or author": 1,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matthias Sammer"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Philipp Eger moderiert Heute im Stadion.jpg",
+   "another player's last name",
+   "philipp"
+  ]
+ ],
+ "doubts": [
+  [
+   "Bundesarchiv Bild 183-1986-1119-031, Leipzig, Mannschaftsfoto DDR-Nationalmannschaft.jpg",
+   "its text names another player",
+   "\"ulf kirsten\""
+  ],
+  [
+   "Bundesarchiv Bild 183-1988-0924-024, Dynamo Dresden - BFC Dynamo 2-1.jpg",
+   "description: another player's last name",
+   "hassler"
+  ],
+  [
+   "Bundesarchiv Bild 183-1988-1022-021, FC Carl Zeiss Jena - Dynamo Dresden 3-4.jpg",
+   "its text names another player",
+   "\"ulf kirsten\""
+  ],
+  [
+   "Bundesarchiv Bild 183-1989-0419-044, Uefa-Cup, Dynamo Dresden - VFB Stuttgart 1-1.jpg",
+   "its text names another player",
+   "\"jurgen klinsmann\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matthias Sammer 2722.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthias_Sammer_2722.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Matthias_Sammer_2722.jpg/500px-Matthias_Sammer_2722.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 452,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1084,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Matthias_Sammer_2722.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Harald Bischoff",
+   "date": "2013-06-02",
+   "object": "Matthias Sammer 2722",
+   "desc": "Matthias Sammer 2013",
+   "cats": [
+    "Matthias Sammer"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matthias Sammer"
+    ]
+   ],
+   "photoKey": "matthiassammer2722",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1200 x 1084: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Matthias Sammer 2724.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthias_Sammer_2724.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Matthias_Sammer_2724.jpg/500px-Matthias_Sammer_2724.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 466,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1399,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Matthias_Sammer_2724.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Harald Bischoff",
+   "date": "2013-06-02",
+   "object": "Matthias Sammer 2724",
+   "desc": "Matthias Sammer, 2013",
+   "cats": [
+    "Matthias Sammer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthias Sammer"
+    ]
+   ],
+   "photoKey": "matthiassammer2724",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthias Sammer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1500 x 1399: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Matthias Sammer 2725.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthias_Sammer_2725.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Matthias_Sammer_2725.jpg/500px-Matthias_Sammer_2725.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 503,
+    "original": false
+   },
+   "original": {
+    "w": 1496,
+    "h": 1504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Matthias_Sammer_2725.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Harald Bischoff",
+   "date": "2013-06-02",
+   "object": "Matthias Sammer 2725",
+   "desc": "Matthias Sammer bei der \"Triple-Feier\" im Münchner Rathaus 2013",
+   "cats": [
+    "Matthias Sammer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthias Sammer"
+    ]
+   ],
+   "photoKey": "matthiassammer2725",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthias Sammer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1496 x 1504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Bundesarchiv Bild 183-1990-0404-025, SG Dynamo Dresden, Matthias Sammer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0404-025,_SG_Dynamo_Dresden,_Matthias_Sammer.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bundesarchiv_Bild_183-1990-0404-025%2C_SG_Dynamo_Dresden%2C_Matthias_Sammer.jpg/500px-Bundesarchiv_Bild_183-1990-0404-025%2C_SG_Dynamo_Dresden%2C_Matthias_Sammer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 731,
+    "original": false
+   },
+   "original": {
+    "w": 536,
+    "h": 784,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Bundesarchiv_Bild_183-1990-0404-025%2C_SG_Dynamo_Dresden%2C_Matthias_Sammer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Matthias Hiekel",
+   "date": "4 April 1990 date QS:P571,+1990-04-04T00",
+   "object": "SG Dynamo Dresden, Matthias Sammer",
+   "desc": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . ADN-Hiekel-4.4.90 - Dresden: Matthias Sammer dementiert AFP Fußballspieler Matthias Sammer (SG Dynamo Dresden) dementierte eine Meldung der Nachrichtenagentur AFP, wonach er am Rande von Vertragsverhandlungen mit dem Bundesliga-Verein VfB Stuttgart über Stasi-\"Gepflogenheiten\" informiert haben soll.",
+   "cats": [
+    "1990 events in Dresden",
+    "April 1990 in Dresden",
+    "Black and white photographs of people",
+    "Matthias Sammer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthias Sammer"
+    ]
+   ],
+   "photoKey": "bundesarchivbild18319900404025sgdynamodresdenmatthiassammer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthias Sammer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1990, after he was 15",
+    "536 x 784: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "BVB Walk of Fame Stern 79-100.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BVB_Walk_of_Fame_Stern_79-100.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/BVB_Walk_of_Fame_Stern_79-100.jpg/500px-BVB_Walk_of_Fame_Stern_79-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/BVB_Walk_of_Fame_Stern_79-100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "BVBFan2003",
+   "date": "2025-11-30",
+   "object": "BVB Walk of Fame Stern 79-100",
+   "desc": "BVB Walk of Fame Stern 79 von 100 von Matthias Sammer",
+   "cats": [
+    "BVB Walk of Fame",
+    "Matthias Sammer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthias Sammer"
+    ]
+   ],
+   "photoKey": "bvbwalkoffamestern79100",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthias Sammer\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Matthias Sammer 2727.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthias_Sammer_2727.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Matthias_Sammer_2727.jpg/500px-Matthias_Sammer_2727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 480,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1441,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Matthias_Sammer_2727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Harald Bischoff",
+   "date": "2013-06-02",
+   "object": "Matthias Sammer 2727",
+   "desc": "Matthias Sammer, 2013",
+   "cats": [
+    "Matthias Sammer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthias Sammer"
+    ]
+   ],
+   "photoKey": "matthiassammer2727",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthias Sammer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1500 x 1441: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Matthias Sammer 2726.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthias_Sammer_2726.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Matthias_Sammer_2726.jpg/500px-Matthias_Sammer_2726.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 436,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1309,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Matthias_Sammer_2726.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Harald Bischoff",
+   "date": "2014-05-18",
+   "object": "Matthias Sammer 2726",
+   "desc": "Matthias Sammer bei der Siegesfeier des FC-Bayern im Münchner Rathaus",
+   "cats": [
+    "Matthias Sammer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthias Sammer"
+    ]
+   ],
+   "photoKey": "matthiassammer2726",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthias Sammer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1500 x 1309: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:11:50.113Z"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "Q32556",
+ "name": "Antonio Candreva",
+ "era": "stopped in 2015 or later",
+ "rank": 1305,
+ "category": "Antonio Candreva",
+ "categoriesOnRecord": [
+  "Antonio Candreva"
+ ],
+ "p18": [
+  "20150616 - Portugal - Italie - Genève - Antonio Candreva.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Candreva"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "20150616 - Portugal - Italie - Genève - Tiago Mendes devant Antonio Candreva.jpg",
+   "another player's whole name",
+   "tiago mendes"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20150616 - Portugal - Italie - Genève - Antonio Candreva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 702,
+    "original": false
+   },
+   "original": {
+    "w": 677,
+    "h": 950,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 19:24:57",
+   "object": "20150616 - Portugal - Italie - Genève - Antonio Candreva",
+   "desc": "20150616 - Portugal - Italie - Genève - Antonio Candreva",
+   "cats": [
+    "Antonio Candreva",
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Antonio Candreva"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegeneveantoniocandreva",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "677 x 950: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Antonio candreva.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_candreva.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Antonio_candreva.JPG/500px-Antonio_candreva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 764,
+    "h": 1054,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Antonio_candreva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vegetable",
+   "date": "2015-03-22",
+   "object": "Antonio candreva",
+   "desc": "Antonio Candreva durante la partita Lazio-Verona della stagione 2014-15",
+   "cats": [
+    "Antonio Candreva",
+    "Società Sportiva Lazio team jerseys (Macron)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Candreva"
+    ]
+   ],
+   "photoKey": "antoniocandreva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Candreva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "764 x 1054: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "20150616 - Portugal - Italie - Genève - Antonio Candreva 1 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva_1_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva_1_%28cropped%29.jpg/500px-20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 829,
+    "original": false
+   },
+   "original": {
+    "w": 1148,
+    "h": 1903,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/20150616_-_Portugal_-_Italie_-_Gen%C3%A8ve_-_Antonio_Candreva_1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2015-06-16 20:49:41",
+   "object": "20150616 - Portugal - Italie - Genève - Antonio Candreva 1 (cropped)",
+   "desc": "20150616 - Portugal - Italie - Genève - Antonio Candreva",
+   "cats": [
+    "Antonio Candreva",
+    "Friendly association football match Italy vs Portugal (2015)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Candreva"
+    ]
+   ],
+   "photoKey": "20150616portugalitaliegeneveantoniocandreva1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Candreva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1148 x 1903: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:22:58.360Z"
+}

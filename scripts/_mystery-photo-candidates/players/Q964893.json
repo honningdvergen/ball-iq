@@ -1,0 +1,86 @@
+{
+ "id": "Q964893",
+ "name": "Mitsuru Nagata",
+ "era": "stopped in 2015 or later",
+ "rank": 996,
+ "category": "Mitsuru Nagata (footballer)",
+ "categoriesOnRecord": [
+  "Mitsuru Nagata (footballer)"
+ ],
+ "p18": [
+  "Mitsuru Nagata Albirex Niigata.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mitsuru Nagata (footballer)"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Albirex Niigata - 2.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mitsuru Nagata Albirex Niigata.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mitsuru_Nagata_Albirex_Niigata.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mitsuru_Nagata_Albirex_Niigata.jpg/500px-Mitsuru_Nagata_Albirex_Niigata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 960,
+    "original": false
+   },
+   "original": {
+    "w": 794,
+    "h": 1525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Mitsuru_Nagata_Albirex_Niigata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-05-22 15:27",
+   "object": "Mitsuru Nagata Albirex Niigata",
+   "desc": "Mitsuru Nagata Albirex Niigata cropped from DSC_4389",
+   "cats": [
+    "FC Tokyo vs Albirex Niigata, 22 May 2010",
+    "Mitsuru Nagata (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mitsuru Nagata (footballer)"
+    ]
+   ],
+   "photoKey": "mitsurunagataalbirexniigata",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "794 x 1525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:09:11.950Z"
+}

@@ -1,0 +1,80 @@
+{
+ "id": "Q153463",
+ "name": "Allan Simonsen",
+ "era": "everyone else",
+ "rank": 1352,
+ "category": "Allan Simonsen",
+ "categoriesOnRecord": [
+  "Allan Simonsen"
+ ],
+ "p18": [
+  "Allan Simonsen (1976).jpg"
+ ],
+ "removed": {
+  "art, by its text or categories": 1,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Allan Simonsen"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Allan Simonsen 20121027.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Allan_Simonsen_20121027.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Allan_Simonsen_20121027.JPG/500px-Allan_Simonsen_20121027.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 570,
+    "original": false
+   },
+   "original": {
+    "w": 622,
+    "h": 709,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Allan_Simonsen_20121027.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Lars Schmidt",
+   "date": "2012-10-27",
+   "object": "Allan Simonsen 20121027",
+   "desc": "Den tidligere fodboldspiller Allan Simonsen . Her på Viborg Stadion.",
+   "cats": [
+    "Allan Simonsen",
+    "Viborg FF - FC Fredericia, 27 October 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Allan Simonsen"
+    ]
+   ],
+   "photoKey": "allansimonsen20121027",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Allan Simonsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "622 x 709: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:26:20.393Z"
+}

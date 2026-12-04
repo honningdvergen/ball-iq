@@ -1,0 +1,293 @@
+{
+ "id": "Q485196",
+ "name": "Lassana Diarra",
+ "era": "stopped in 2015 or later",
+ "rank": 1430,
+ "category": "Lassana Diarra",
+ "categoriesOnRecord": [
+  "Lassana Diarra"
+ ],
+ "p18": [
+  "Lassana Diarra 2014.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 43
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lassana Diarra"
+   ],
+   "files": 60,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 60,
+ "someoneElse": [
+  [
+   "Aranzubia vs Cristiano (3868246597).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lass Messi.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Lass, Ozil, Benzema and Ronaldo line up.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Messi a la carrera.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Mourinho Boateng Diarra Traore Yankee Stadium.jpg",
+   "another player's last name",
+   "mourinho"
+  ],
+  [
+   "Ozil and Diarra, August 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ozil, di Maria and Diarra.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lassana Diarra 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lassana_Diarra_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Lassana_Diarra_2014.jpg/500px-Lassana_Diarra_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 541,
+    "h": 756,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Lassana_Diarra_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2014-05-17 15:18:27",
+   "object": "Lassana Diarra 2014",
+   "desc": "Lassana Diarra 2014",
+   "cats": [
+    "Lassana Diarra"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lassana Diarra"
+    ]
+   ],
+   "photoKey": "lassanadiarra2014",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "541 x 756: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Lassana Diarra PSG.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lassana_Diarra_PSG.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Lassana_Diarra_PSG.jpg/500px-Lassana_Diarra_PSG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 865,
+    "original": false
+   },
+   "original": {
+    "w": 1610,
+    "h": 2785,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Lassana_Diarra_PSG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2018-02-03 18:38:16",
+   "object": "Lassana Diarra PSG",
+   "desc": "Lassana Diarra PSG",
+   "cats": [
+    "Lassana Diarra"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lassana Diarra"
+    ]
+   ],
+   "photoKey": "lassanadiarrapsg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lassana Diarra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1610 x 2785: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Lassana Diarra 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lassana_Diarra_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Lassana_Diarra_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 473,
+    "h": 753,
+    "original": true
+   },
+   "original": {
+    "w": 473,
+    "h": 753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Lassana_Diarra_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Садовников Дмитрий",
+   "date": "2012-10-04",
+   "object": "Lassana Diarra 2012",
+   "desc": "Lassana Diarra with FC Anzhi Makhachkala.",
+   "cats": [
+    "Lassana Diarra"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lassana Diarra"
+    ]
+   ],
+   "photoKey": "lassanadiarra2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lassana Diarra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "473 x 753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Lassana Diarra, Champions League 2011 against Dinamo Zagreb at Santiago Bernabeu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lassana_Diarra,_Champions_League_2011_against_Dinamo_Zagreb_at_Santiago_Bernabeu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Lassana_Diarra%2C_Champions_League_2011_against_Dinamo_Zagreb_at_Santiago_Bernabeu.jpg/500px-Lassana_Diarra%2C_Champions_League_2011_against_Dinamo_Zagreb_at_Santiago_Bernabeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 823,
+    "original": false
+   },
+   "original": {
+    "w": 1215,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Lassana_Diarra%2C_Champions_League_2011_against_Dinamo_Zagreb_at_Santiago_Bernabeu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Addesolen",
+   "date": null,
+   "object": "Lassana Diarra, Champions League 2011 against Dinamo Zagreb at Santiago Bernabeu",
+   "desc": "Lassana Diarra, Champions League 2011 against Dinamo Zagreb at Santiago Bernabeu",
+   "cats": [
+    "2011-2012 UEFA Champions League",
+    "2011 portrait photographs of men",
+    "Bwin",
+    "Lassana Diarra"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lassana Diarra"
+    ]
+   ],
+   "photoKey": "lassanadiarrachampionsleague2011againstdinamozagrebatsantiagobernabeu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lassana Diarra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1215 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Lassana Diarra 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lassana_Diarra_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Lassana_Diarra_2013.jpg/500px-Lassana_Diarra_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 478,
+    "original": false
+   },
+   "original": {
+    "w": 520,
+    "h": 497,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lassana_Diarra_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Рыбакова Елена",
+   "date": "2013-12-07",
+   "object": "Lassana Diarra 2013",
+   "desc": "Lassana Diarra with FC Lokomotiv Moscow in 2013.",
+   "cats": [
+    "Lassana Diarra"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lassana Diarra"
+    ]
+   ],
+   "photoKey": "lassanadiarra2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lassana Diarra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "520 x 497: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:28:06.603Z"
+}

@@ -1,0 +1,239 @@
+{
+ "id": "Q230865",
+ "name": "Homare Sawa",
+ "era": "stopped in 2015 or later",
+ "rank": 1215,
+ "category": "Homare Sawa",
+ "categoriesOnRecord": [
+  "Homare Sawa"
+ ],
+ "p18": [
+  "Homare Sawa in 2011.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Homare Sawa"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Australia vs Japan 2015-06-27 Australia vs Japan 2015-06-27 FIFA Women's World Cup Canada 2015 - Edmonton (19037047478).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Australia vs Japan 2015-06-27 FIFA Women's World Cup Canada 2015 - Edmonton (18602153934).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kaihori save USA vs Japan 2015 WWC Final 2015-07-05 (19326801519) (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ogimi scores vs USA, 2012 Olympic gold medal match.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Homare Sawa in 2011.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Homare_Sawa_in_2011.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Homare_Sawa_in_2011.JPG/500px-Homare_Sawa_in_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 581,
+    "original": false
+   },
+   "original": {
+    "w": 688,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Homare_Sawa_in_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "The original uploader was Thewomensgame at English Wikipedia .",
+   "date": "16 July 2011 (original upload date)",
+   "object": "Homare Sawa in 2011",
+   "desc": "Homare Sawa captaining Japan in the 2011 FIFA Women's World Cup",
+   "cats": [
+    "Homare Sawa",
+    "Japan and Sweden Semi-finals match at the FIFA Women's World Cup 2011-07-13"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Homare Sawa"
+    ]
+   ],
+   "photoKey": "homaresawain2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "688 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Homare Sawa 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Homare_Sawa_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Homare_Sawa_2015_%28cropped%29.jpg/500px-Homare_Sawa_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 1620,
+    "h": 2393,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Homare_Sawa_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "GoToVan from Vancouver, Canada",
+   "date": "2015-06-13 13:30",
+   "object": "Homare Sawa 2015 (cropped)",
+   "desc": "FIFA Women's World Cup Canada June 12th, 2015",
+   "cats": [
+    "FIFA World Cup winners patch",
+    "Homare Sawa",
+    "Japan v Cameroon, 12 June 2015",
+    "Number 10 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Homare Sawa"
+    ]
+   ],
+   "photoKey": "homaresawa2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Homare Sawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1620 x 2393: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Homare Sawa FIFA Women's World Cup Canada June 12th, 2015 (18572120910).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Homare_Sawa_FIFA_Women%27s_World_Cup_Canada_June_12th,_2015_(18572120910).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Homare_Sawa_FIFA_Women%27s_World_Cup_Canada_June_12th%2C_2015_%2818572120910%29.jpg/500px-Homare_Sawa_FIFA_Women%27s_World_Cup_Canada_June_12th%2C_2015_%2818572120910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5616,
+    "h": 3744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Homare_Sawa_FIFA_Women%27s_World_Cup_Canada_June_12th%2C_2015_%2818572120910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "GoToVan from Vancouver, Canada",
+   "date": "2015-06-13 13:30",
+   "object": "Homare Sawa FIFA Women's World Cup Canada June 12th, 2015 (18572120910)",
+   "desc": "FIFA Women's World Cup Canada June 12th, 2015",
+   "cats": [
+    "FIFA World Cup winners patch",
+    "Homare Sawa",
+    "Japan v Cameroon, 12 June 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Homare Sawa"
+    ]
+   ],
+   "photoKey": "homaresawafifawomensworldcupcanadajune12th201518572120910",
+   "photoNumber": "18572120910",
+   "passed": [
+    "in his own category \"Homare Sawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "5616 x 3744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Homare Sawa waving FIFA Women's World Cup Canada June 12th, 2015 (18139178143).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Homare_Sawa_waving_FIFA_Women%27s_World_Cup_Canada_June_12th,_2015_(18139178143).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Homare_Sawa_waving_FIFA_Women%27s_World_Cup_Canada_June_12th%2C_2015_%2818139178143%29.jpg/500px-Homare_Sawa_waving_FIFA_Women%27s_World_Cup_Canada_June_12th%2C_2015_%2818139178143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5616,
+    "h": 3744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Homare_Sawa_waving_FIFA_Women%27s_World_Cup_Canada_June_12th%2C_2015_%2818139178143%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "GoToVan from Vancouver, Canada",
+   "date": "2015-06-13 13:30",
+   "object": "Homare Sawa waving FIFA Women's World Cup Canada June 12th, 2015 (18139178143)",
+   "desc": "FIFA Women's World Cup Canada June 12th, 2015",
+   "cats": [
+    "FIFA World Cup winners patch",
+    "Homare Sawa",
+    "Japan v Cameroon, 12 June 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Homare Sawa"
+    ]
+   ],
+   "photoKey": "homaresawawavingfifawomensworldcupcanadajune12th201518139178143",
+   "photoNumber": "18139178143",
+   "passed": [
+    "in his own category \"Homare Sawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "5616 x 3744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:21:00.323Z"
+}

@@ -1,0 +1,77 @@
+{
+ "id": "Q295410",
+ "name": "Gaizka Mendieta",
+ "era": "everyone else",
+ "rank": 1562,
+ "category": "Gaizka Mendieta",
+ "categoriesOnRecord": [
+  "Gaizka Mendieta"
+ ],
+ "p18": [
+  "2018 Gaizka Mendieta.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 5,
+  "its text names another player": 4,
+  "his whole name is not in its name or description": 4,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gaizka Mendieta"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Planetas y Mendieta.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2021 - Behind the scenes SAM 5533 (51649959699).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "2021 - Behind the scenes SAM 5545 (51648469132).jpg",
+   "its text names another player",
+   "\"louis saha\""
+  ],
+  [
+   "KL 2018 (10).jpg",
+   "its text names another player",
+   "\"max tonetto\""
+  ],
+  [
+   "KL 2018 (6).jpg",
+   "its text names another player",
+   "\"william gallas\""
+  ],
+  [
+   "Mendieta 95-96.jpg",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:35:54.806Z"
+}

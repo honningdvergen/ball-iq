@@ -1,0 +1,71 @@
+{
+ "id": "Q294444",
+ "name": "Rinat Dasayev",
+ "era": "everyone else",
+ "rank": 1362,
+ "category": "Rinat Fayzrakhmanovich Dasayev",
+ "categoriesOnRecord": [
+  "Rinat Fayzrakhmanovich Dasayev"
+ ],
+ "p18": [
+  "Rinat Dasayev 2008.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "shown for another player": 4,
+  "under 400 px, or very wide": 3,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rinat Fayzrakhmanovich Dasayev"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Belgium vs ussr 1986 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Belgium vs ussr 1986.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Spartak Moscow vs. FC Krylia Sovetov Samara, 1 May 2022, dear guests of Spartak (02).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Otkrytie Arena (2014-08-27) 07.jpg",
+   "another player's last name",
+   "arena"
+  ],
+  [
+   "RIAN archive 103489 The USSR and Venezuelan soccer teams during the XXII Olympic Games.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Rinat Dasaev and Oleg Romantsev.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:27:16.457Z"
+}

@@ -1,0 +1,204 @@
+{
+ "id": "Q10585",
+ "name": "Ben Foster",
+ "era": "stopped in 2015 or later",
+ "rank": 1050,
+ "category": "Ben Foster (footballer)",
+ "categoriesOnRecord": [
+  "Ben Foster (footballer)"
+ ],
+ "p18": [
+  "Ben Foster Manchester United v West Bromwich Albion 2017.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 3,
+  "also in another person's category": 2,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ben Foster (footballer)"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (17).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (18).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Bromwich Albion, April 2017 (32).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Ben Foster (5092218685).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Abou Diaby\")"
+  ],
+  [
+   "Ben Foster 2017.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jake Livermore\")"
+  ],
+  [
+   "Ben Foster Manchester United v West Bromwich Albion 2017.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ben Foster cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_Foster_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Ben_Foster_cropped.jpg/500px-Ben_Foster_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1025,
+    "original": false
+   },
+   "original": {
+    "w": 708,
+    "h": 1452,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Ben_Foster_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2010-10-16 15:25:31",
+   "object": "Ben Foster cropped",
+   "desc": "Arsenal v Birmingham City The Emirates 16 October 2010 (2-1)",
+   "cats": [
+    "Arsenal v Birmingham City, 16 October 2010",
+    "Ben Foster (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ben Foster (footballer)"
+    ]
+   ],
+   "photoKey": "benfoster",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ben Foster (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "708 x 1452: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ben Foster 2017 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_Foster_2017_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ben_Foster_2017_%28cropped%29.jpg/500px-Ben_Foster_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 566,
+    "h": 750,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ben_Foster_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2017-11-18 15:30",
+   "object": "Ben Foster 2017 (cropped)",
+   "desc": "18.11.17",
+   "cats": [
+    "Ben Foster (footballer)",
+    "FA Premier League season 2017-2018",
+    "Photographs by Chelsea Debs in November 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ben Foster (footballer)"
+    ]
+   ],
+   "photoKey": "benfoster2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ben Foster (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "566 x 750: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ben Foster.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_Foster.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ben_Foster.jpg/500px-Ben_Foster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 551,
+    "original": false
+   },
+   "original": {
+    "w": 545,
+    "h": 601,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ben_Foster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "DWC LR",
+   "date": null,
+   "object": "Ben Foster",
+   "desc": "England and Birmingham City goalkeeper Ben Foster",
+   "cats": [
+    "Ben Foster (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ben Foster (footballer)"
+    ]
+   ],
+   "photoKey": "benfoster",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ben Foster (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "545 x 601: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:10:52.049Z"
+}

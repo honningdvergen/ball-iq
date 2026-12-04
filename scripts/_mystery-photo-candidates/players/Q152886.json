@@ -1,0 +1,322 @@
+{
+ "id": "Q152886",
+ "name": "Lars Bender",
+ "era": "stopped in 2015 or later",
+ "rank": 1209,
+ "category": "Lars Bender",
+ "categoriesOnRecord": [
+  "Lars Bender"
+ ],
+ "p18": [
+  "Lars-Bender-2018-08-19.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 6,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lars Bender"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 -Lars Bender 01.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 -Lars Bender 02.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 -Lars Bender 03.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Gdansk MOSiR GER trening 14.jpg",
+   "its text names another player",
+   "\"mario gomez\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lars-Bender-2018-08-19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lars-Bender-2018-08-19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lars-Bender-2018-08-19.jpg/500px-Lars-Bender-2018-08-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Lars-Bender-2018-08-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2018-08-19 14:20:26",
+   "object": "Lars-Bender-2018-08-19",
+   "desc": "Lars Bender, deutscher Fußballspieler.",
+   "cats": [
+    "Lars Bender"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lars Bender"
+    ]
+   ],
+   "photoKey": "larsbender20180819",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Lars Bender 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lars_Bender_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Lars_Bender_2015.jpg/500px-Lars_Bender_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 610,
+    "original": false
+   },
+   "original": {
+    "w": 2835,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lars_Bender_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas Kriehn Photography from Menden (Halingen), Germany",
+   "date": "2015-08-09 13:41",
+   "object": "Lars Bender 2015",
+   "desc": "Lars Bender at the Bayer 04 Leverkusen presentation before the 2015/16 season",
+   "cats": [
+    "Lars Bender"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lars Bender"
+    ]
+   ],
+   "photoKey": "larsbender2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lars Bender\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2835 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Lars-Bender-2015-08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lars-Bender-2015-08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lars-Bender-2015-08.jpg/500px-Lars-Bender-2015-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1125,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Lars-Bender-2015-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2015-08-09",
+   "object": "Lars-Bender-2015-08",
+   "desc": "Lars Bender, deutscher Fußballspieler",
+   "cats": [
+    "Lars Bender"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lars Bender"
+    ]
+   ],
+   "photoKey": "larsbender201508",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lars Bender\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1125 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "LarsBender.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:LarsBender.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/LarsBender.JPG/500px-LarsBender.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 656,
+    "h": 435,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/LarsBender.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2012-06-17",
+   "object": "LarsBender",
+   "desc": "Lars Bender at the Euro 2012 match against Denmark",
+   "cats": [
+    "2012 UEFA European Championship Match 20, Denmark v Germany",
+    "Association football players in 2012",
+    "Lars Bender"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lars Bender"
+    ]
+   ],
+   "photoKey": "larsbender",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lars Bender\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "656 x 435: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Lars Bender.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lars_Bender.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Lars_Bender.jpg/500px-Lars_Bender.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 907,
+    "original": false
+   },
+   "original": {
+    "w": 671,
+    "h": 1217,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Lars_Bender.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "No machine-readable author provided. Mt7 assumed (based on copyright claims).",
+   "date": "20 January 2007 (original upload date)",
+   "object": "Lars Bender",
+   "desc": "Lars Bender, player of TSV 1860 München , training, 20.01.2007, Grünwalder Str., Munich",
+   "cats": [
+    "Lars Bender"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lars Bender"
+    ]
+   ],
+   "photoKey": "larsbender",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lars Bender\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "671 x 1217: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Lars Bender 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lars_Bender_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Lars_Bender_2012.jpg/500px-Lars_Bender_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Lars_Bender_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Johann Schwarz",
+   "date": "2012-10-25",
+   "object": "Lars Bender 2012",
+   "desc": "Lars Bender playing for Bayer Leverkusen.",
+   "cats": [
+    "Lars Bender"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lars Bender"
+    ]
+   ],
+   "photoKey": "larsbender2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lars Bender\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:20:34.273Z"
+}

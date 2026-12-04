@@ -1,0 +1,54 @@
+{
+ "id": "Q147896",
+ "name": "Joseph Yobo",
+ "era": "everyone else",
+ "rank": 1205,
+ "category": "Joseph Yobo",
+ "categoriesOnRecord": [
+  "Joseph Yobo"
+ ],
+ "p18": [
+  "JosephYobo'13 (cropped).JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joseph Yobo"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Gabriel Obertan and Patrice Evra vs Everton 2009.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ryan Giggs free kick vs Everton.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Van Persie free kick.jpg",
+   "another player's last name",
+   "persie"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:20:12.308Z"
+}

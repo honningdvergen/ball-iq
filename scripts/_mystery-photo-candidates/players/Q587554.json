@@ -1,0 +1,294 @@
+{
+ "id": "Q587554",
+ "name": "Piotr Świerczewski",
+ "era": "everyone else",
+ "rank": 1107,
+ "category": "Piotr Świerczewski",
+ "categoriesOnRecord": [
+  "Piotr Świerczewski"
+ ],
+ "p18": [
+  "Piotr Świerczewski (2018).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Piotr Świerczewski"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Piotr Świerczewski (2018).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Piotr_%C5%9Awierczewski_(2018).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Piotr_%C5%9Awierczewski_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 520,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 520,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Piotr_%C5%9Awierczewski_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Fryta 73 from Strzegom (Wikimedia Commons account: Fryta73 )",
+   "date": "2018-07-06 12:35",
+   "object": "Piotr Świerczewski (2018)",
+   "desc": "Piotr Świerczewski – Polish football player",
+   "cats": [
+    "Piotr Świerczewski"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Piotr Świerczewski"
+    ]
+   ],
+   "photoKey": "piotrswierczewski2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "420 x 520: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "PiotrSwierczewski (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:PiotrSwierczewski_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/PiotrSwierczewski_%28cropped%29.JPG/500px-PiotrSwierczewski_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 602,
+    "original": false
+   },
+   "original": {
+    "w": 1373,
+    "h": 1654,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/PiotrSwierczewski_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "RealMadrid.pl",
+   "date": "2007-06",
+   "object": "PiotrSwierczewski (cropped)",
+   "desc": "Polish football/soccer player Piotr Świerczewski",
+   "cats": [
+    "Piotr Świerczewski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Piotr Świerczewski"
+    ]
+   ],
+   "photoKey": "piotrswierczewski",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Piotr Świerczewski\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1373 x 1654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Piotr Świerczewski (12389476343) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Piotr_%C5%9Awierczewski_(12389476343)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Piotr_%C5%9Awierczewski_%2812389476343%29_%28cropped%29.jpg/500px-Piotr_%C5%9Awierczewski_%2812389476343%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 1091,
+    "h": 1540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Piotr_%C5%9Awierczewski_%2812389476343%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Fryta 73",
+   "date": "2014-02-08 15:03",
+   "object": "Piotr Świerczewski (12389476343) (cropped)",
+   "desc": "OLYMPUS DIGITAL CAMERA",
+   "cats": [
+    "Piotr Świerczewski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Piotr Świerczewski"
+    ]
+   ],
+   "photoKey": "piotrswierczewski12389476343",
+   "photoNumber": "12389476343",
+   "passed": [
+    "in his own category \"Piotr Świerczewski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1091 x 1540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Swierczewski Piotr.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Swierczewski_Piotr.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Swierczewski_Piotr.jpg/500px-Swierczewski_Piotr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 770,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Swierczewski_Piotr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Sławek",
+   "date": "2007-08-14 14:25",
+   "object": "Swierczewski Piotr",
+   "desc": "Piotr Świerczewski (ur. 8 kwietnia 1972 w Nowym Sączu), polski piłkarz",
+   "cats": [
+    "Piotr Świerczewski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Piotr Świerczewski"
+    ]
+   ],
+   "photoKey": "swierczewskipiotr",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Piotr Świerczewski\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "644 x 770: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "PiotrSwierczewski.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:PiotrSwierczewski.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/PiotrSwierczewski.JPG/500px-PiotrSwierczewski.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 591,
+    "original": false
+   },
+   "original": {
+    "w": 1871,
+    "h": 2212,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/PiotrSwierczewski.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "RealMadrid.pl",
+   "date": "2007-06",
+   "object": "PiotrSwierczewski",
+   "desc": "Polish football/soccer player Piotr Świerczewski",
+   "cats": [
+    "Piotr Świerczewski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Piotr Świerczewski"
+    ]
+   ],
+   "photoKey": "piotrswierczewski",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Piotr Świerczewski\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1871 x 2212: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Piotr Świerczewski (12389476343).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Piotr_%C5%9Awierczewski_(12389476343).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Piotr_%C5%9Awierczewski_%2812389476343%29.jpg/500px-Piotr_%C5%9Awierczewski_%2812389476343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Piotr_%C5%9Awierczewski_%2812389476343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Fryta 73",
+   "date": "2014-02-08 15:03",
+   "object": "Piotr Świerczewski (12389476343)",
+   "desc": "OLYMPUS DIGITAL CAMERA",
+   "cats": [
+    "Piotr Świerczewski",
+    "Selfies with celebrities"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Piotr Świerczewski"
+    ]
+   ],
+   "photoKey": "piotrswierczewski12389476343",
+   "photoNumber": "12389476343",
+   "passed": [
+    "in his own category \"Piotr Świerczewski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:14:26.401Z"
+}

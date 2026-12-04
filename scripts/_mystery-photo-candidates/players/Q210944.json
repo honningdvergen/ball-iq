@@ -1,0 +1,171 @@
+{
+ "id": "Q210944",
+ "name": "Tiago Mendes",
+ "era": "stopped in 2015 or later",
+ "rank": 1512,
+ "category": "Tiago Mendes",
+ "categoriesOnRecord": [
+  "Tiago Mendes"
+ ],
+ "p18": [
+  "Tiago Mendes - 01.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tiago Mendes"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Juventus v Chievo, 5 April 2009 - Chiellini, Tiago and Mellberg.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "20150616 - Portugal - Italie - Genève - Tiago Mendes devant Antonio Candreva.jpg",
+   "another player's whole name",
+   "antonio candreva"
+  ],
+  [
+   "Real Madrid vs. Atlético Madrid 28 September 2013 b.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Real Madrid vs. Atlético Madrid 28 September 2013 Set B 06.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Real Madrid vs. Atlético Madrid 28 September 2013 Set B 07.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Tiago Cardoso Mendes.JPG",
+   "another player's last name",
+   "cardoso"
+  ]
+ ],
+ "doubts": [
+  [
+   "Juventus v Chievo, 5 April 2009 - Bianconeri's celebration.jpg",
+   "its text names another player",
+   "\"giorgio chiellini\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tiago Mendes - 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tiago_Mendes_-_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Tiago_Mendes_-_01.jpg/500px-Tiago_Mendes_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Tiago_Mendes_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 14:32:27",
+   "object": "Tiago Mendes - 01",
+   "desc": "Tiago Mendes, footballer of Atlético de Madrid.",
+   "cats": [
+    "Sports warm-ups",
+    "Tiago Mendes",
+    "Warm-up shirts in association football"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tiago Mendes"
+    ]
+   ],
+   "photoKey": "tiagomendes01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Juventus v Chievo, 5 April 2009 - Tiago Mendes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juventus_v_Chievo,_5_April_2009_-_Tiago_Mendes.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Juventus_v_Chievo%2C_5_April_2009_-_Tiago_Mendes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 474,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 474,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Juventus_v_Chievo%2C_5_April_2009_-_Tiago_Mendes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Carlo \"Granchius\" Bonini",
+   "date": "2009-04-05 14:36:29",
+   "object": "Juventus v Chievo, 5 April 2009 - Tiago Mendes",
+   "desc": "Turin (Italy), Olympic Stadium, April 5, 2009. Juventus F.C. — A.C. ChievoVerona 3-3, Matchday 30 of Italian League 2008–09 Serie A: Juventus' midfielder Tiago Mendes in action.",
+   "cats": [
+    "2009 photographs of Italy",
+    "History of Juventus FC",
+    "Juventus FC team jerseys (Nike)",
+    "Juventus v Chievo, 5 April 2009",
+    "Sportspeople from Italy in 2009",
+    "Tiago Mendes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tiago Mendes"
+    ]
+   ],
+   "photoKey": "juventusvchievo5april2009tiagomendes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tiago Mendes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "474 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:32:04.630Z"
+}

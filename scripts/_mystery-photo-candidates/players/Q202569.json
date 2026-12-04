@@ -1,0 +1,627 @@
+{
+ "id": "Q202569",
+ "name": "Emre Belözoğlu",
+ "era": "stopped in 2015 or later",
+ "rank": 1079,
+ "category": "Emre Belözoğlu",
+ "categoriesOnRecord": [
+  "Emre Belözoğlu"
+ ],
+ "p18": [
+  "Emre Belözoğlu Kasımpaşa SK 20260130 (4).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 3,
+  "art, by its name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emre Belözoğlu"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Emre and Derek.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mesut Özil Fenerbahçe Sign Ceremony 20210127 (4).jpg",
+   "another player's whole name",
+   "mesut ozil"
+  ],
+  [
+   "Semih Kaya emre belözoğlu.JPG",
+   "another player's whole name",
+   "semih kaya"
+  ],
+  [
+   "„Alex“ de Souza ve Emre Belözoğlu gol sevinci.png",
+   "another player's whole name",
+   "alex de souza"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emre Belözoğlu Kasımpaşa SK 20260130 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%284%29.jpg/500px-Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Zafer",
+   "date": "30 January 2026, 22:42",
+   "object": "Emre Belözoğlu Kasımpaşa SK 20260130 (4)",
+   "desc": "Emre Belözoğlu Kasımpaşa SK 20260130",
+   "cats": [
+    "Emre Belözoğlu",
+    "Kasımpaşa SK vs Samsunspor 20260130"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emrebelozoglukasimpasask202601304",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Emre Belözoğlu'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Bel%C3%B6zo%C4%9Flu%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Emre_Bel%C3%B6zo%C4%9Flu%2714.JPG/500px-Emre_Bel%C3%B6zo%C4%9Flu%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 621,
+    "original": false
+   },
+   "original": {
+    "w": 1144,
+    "h": 1421,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Emre_Bel%C3%B6zo%C4%9Flu%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-16 19:31:48",
+   "object": "Emre Belözoğlu'14",
+   "desc": "Emre Belözoğlu",
+   "cats": [
+    "Emre Belözoğlu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emrebelozoglu14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1144 x 1421: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Emre Belözoğlu 23 November 2021.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Bel%C3%B6zo%C4%9Flu_23_November_2021.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Emre_Bel%C3%B6zo%C4%9Flu_23_November_2021.png/500px-Emre_Bel%C3%B6zo%C4%9Flu_23_November_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 684,
+    "original": false
+   },
+   "original": {
+    "w": 644,
+    "h": 881,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Emre_Bel%C3%B6zo%C4%9Flu_23_November_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "beIN SPORTS Türkiye",
+   "date": "2021-11-23",
+   "object": "Emre Belözoğlu 23 November 2021",
+   "desc": "İstanbul Başakşehir Futbol Kulübü teknik direktörü Emre Belözoğlu.",
+   "cats": [
+    "Emre Belözoğlu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emrebelozoglu23november2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "644 x 881: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Emre Belözoğlu F.B. 14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Bel%C3%B6zo%C4%9Flu_F.B._14.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Emre_Bel%C3%B6zo%C4%9Flu_F.B._14.JPG/500px-Emre_Bel%C3%B6zo%C4%9Flu_F.B._14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 1097,
+    "h": 1502,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Emre_Bel%C3%B6zo%C4%9Flu_F.B._14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-16 19:02:21",
+   "object": "Emre Belözoğlu F.B. 14",
+   "desc": "Emre Belözoğlu FB-Kasımpaşa",
+   "cats": [
+    "Emre Belözoğlu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emrebelozoglufb14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1097 x 1502: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Emre in national team (11.08.2010) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_in_national_team_(11.08.2010)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Emre_in_national_team_%2811.08.2010%29_%28cropped%29.JPG/500px-Emre_in_national_team_%2811.08.2010%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 862,
+    "h": 1206,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Emre_in_national_team_%2811.08.2010%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Umi1903",
+   "date": "2010-08-11",
+   "object": "Emre in national team (11.08.2010) (cropped)",
+   "desc": "Emre Belozoglu in national jersey at match vs Romania in 11st Aug 2010, Wednesday at Fenerbahce Stadium, Istanbul",
+   "cats": [
+    "Emre Belözoğlu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emreinnationalteam11082010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "862 x 1206: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Emrebelozoglu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emrebelozoglu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Emrebelozoglu.jpg/500px-Emrebelozoglu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 786,
+    "original": false
+   },
+   "original": {
+    "w": 524,
+    "h": 824,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Emrebelozoglu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "thetelf",
+   "date": "2007-12-16",
+   "object": "Emrebelozoglu",
+   "desc": "Turkish football (soccer) player en:Emre Belözoğlu",
+   "cats": [
+    "Emre Belözoğlu",
+    "Fulham FC v Newcastle United FC, 15 December 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emrebelozoglu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "524 x 824: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Emre in national team (11.08.2010).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_in_national_team_(11.08.2010).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Emre_in_national_team_%2811.08.2010%29.JPG/500px-Emre_in_national_team_%2811.08.2010%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1346,
+    "original": false
+   },
+   "original": {
+    "w": 1039,
+    "h": 2796,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Emre_in_national_team_%2811.08.2010%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Umi1903",
+   "date": "2010-08-11",
+   "object": "Emre in national team (11.08.2010)",
+   "desc": "Emre Belozoglu in national jersey at match vs Romania in 11st Aug 2010, Wednesday at Fenerbahce Stadium, Istanbul",
+   "cats": [
+    "Emre Belözoğlu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emreinnationalteam11082010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1039 x 2796: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Anfield-Emre (356635008).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anfield-Emre_(356635008).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Anfield-Emre_%28356635008%29.jpg/500px-Anfield-Emre_%28356635008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Anfield-Emre_%28356635008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Sefik Akkurt from LIVERPOOL-UK",
+   "date": "2006-09-20 21:30",
+   "object": "Anfield-Emre (356635008)",
+   "desc": "Emre Belözoğlu",
+   "cats": [
+    "Emre Belözoğlu",
+    "Liverpool v Newcastle United, 20 September 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "anfieldemre356635008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "800 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Emre Belözoğlu Kasımpaşa SK 20260130 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%283%29.jpg/500px-Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Zafer",
+   "date": "30 January 2026, 22:42",
+   "object": "Emre Belözoğlu Kasımpaşa SK 20260130 (3)",
+   "desc": "Emre Belözoğlu Kasımpaşa SK 20260130",
+   "cats": [
+    "Emre Belözoğlu",
+    "Kasımpaşa SK vs Samsunspor 20260130"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emrebelozoglukasimpasask202601303",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Engraved portrait of Emre Belözoğlu at Emre Belözoğlu Park, Fatih, Istanbul, Turkey.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Engraved_portrait_of_Emre_Bel%C3%B6zo%C4%9Flu_at_Emre_Bel%C3%B6zo%C4%9Flu_Park,_Fatih,_Istanbul,_Turkey.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Engraved_portrait_of_Emre_Bel%C3%B6zo%C4%9Flu_at_Emre_Bel%C3%B6zo%C4%9Flu_Park%2C_Fatih%2C_Istanbul%2C_Turkey.jpg/500px-Engraved_portrait_of_Emre_Bel%C3%B6zo%C4%9Flu_at_Emre_Bel%C3%B6zo%C4%9Flu_Park%2C_Fatih%2C_Istanbul%2C_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 736,
+    "original": false
+   },
+   "original": {
+    "w": 2339,
+    "h": 3441,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Engraved_portrait_of_Emre_Bel%C3%B6zo%C4%9Flu_at_Emre_Bel%C3%B6zo%C4%9Flu_Park%2C_Fatih%2C_Istanbul%2C_Turkey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Karakalem",
+   "date": "2025-04-26 12:46:52",
+   "object": "Engraved portrait of Emre Belözoğlu at Emre Belözoğlu Park, Fatih, Istanbul, Turkey",
+   "desc": "Fatih, İstanbul'daki Emre Belözoğlu Parkı'nda bulunan Emre Belözoğlu portresi.",
+   "cats": [
+    "Emre Belözoğlu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "engravedportraitofemrebelozogluatemrebelozogluparkfatihistanbulturkey",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2339 x 3441: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Emre Belözoğlu Kasımpaşa SK 20260130 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%285%29.jpg/500px-Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 5152,
+    "h": 7728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Zafer",
+   "date": "30 January 2026, 22:42",
+   "object": "Emre Belözoğlu Kasımpaşa SK 20260130 (5)",
+   "desc": "Emre Belözoğlu Kasımpaşa SK 20260130",
+   "cats": [
+    "Emre Belözoğlu",
+    "Kasımpaşa SK vs Samsunspor 20260130"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emrebelozoglukasimpasask202601305",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5152 x 7728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Emre Belözoğlu Kasımpaşa SK 20260130 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%281%29.jpg/500px-Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 7728,
+    "h": 5152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Zafer",
+   "date": "30 January 2026, 22:41",
+   "object": "Emre Belözoğlu Kasımpaşa SK 20260130 (1)",
+   "desc": "Emre Belözoğlu Kasımpaşa SK 20250130",
+   "cats": [
+    "Emre Belözoğlu",
+    "Kasımpaşa SK vs Samsunspor 20260130"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emrebelozoglukasimpasask202601301",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "7728 x 5152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Emre Belözoğlu Kasımpaşa SK 20260130 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%282%29.jpg/500px-Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 7728,
+    "h": 5152,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Emre_Bel%C3%B6zo%C4%9Flu_Kas%C4%B1mpa%C5%9Fa_SK_20260130_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Zafer",
+   "date": "30 January 2026, 22:41",
+   "object": "Emre Belözoğlu Kasımpaşa SK 20260130 (2)",
+   "desc": "Emre Belözoğlu Kasımpaşa SK 20260130",
+   "cats": [
+    "Emre Belözoğlu",
+    "Kasımpaşa SK vs Samsunspor 20260130"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emre Belözoğlu"
+    ]
+   ],
+   "photoKey": "emrebelozoglukasimpasask202601302",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emre Belözoğlu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "7728 x 5152: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-04T16:12:48.145Z"
+}

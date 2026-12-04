@@ -1,0 +1,238 @@
+{
+ "id": "Q192031",
+ "name": "Kakha Kaladze",
+ "era": "everyone else",
+ "rank": 1176,
+ "category": "Kakha Kaladze",
+ "categoriesOnRecord": [
+  "Kakha Kaladze"
+ ],
+ "p18": [
+  "Kakha Kaladze 2021.png"
+ ],
+ "removed": {
+  "a scene, by its name": 3,
+  "file name: a joining word": 6,
+  "not a picture": 2,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 2,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kakha Kaladze"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Houses and Buildings in Tbilisi - mostafa meraji - Georgia Photos - Travel And Tourism 12.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Kakha Kaladze, Salome Zourabichvili and Carl Hartzell.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Meeting with Mayor of Tbilisi, Mr. Kakha Kaladze, Tbilisi, 15 November 2023 - 53337282408.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Meeting with Mayor of Tbilisi, Mr. Kakha Kaladze, Tbilisi, 15 November 2023.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Pazzini Kaladze.jpg",
+   "another player's last name",
+   "pazzini"
+  ],
+  [
+   "President Ilham Aliyev received mayor of Tbilisi, July 2021 01.jpg",
+   "another player's last name",
+   "aliyev"
+  ],
+  [
+   "Richard B. Norland & Kakha Kaladze (Tskaltubo, 2012).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Zourabichvili, Gharibashvili and Kaladze at Mukhatgverdi.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kakha Kaladze in 2019.jpg",
+   "description: another player's last name",
+   "mayor"
+  ],
+  [
+   "Bakhtadze, Kaladze, Zourabichvili.jpg",
+   "description: another player's last name",
+   "mayor"
+  ],
+  [
+   "Kuchava, Zourabichvili, Gharibashvili, Kaladze at Mukhatgverdi.jpg",
+   "a relative",
+   "\"brothers\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kakha Kaladze 2021.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Kakha_Kaladze_2021.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kakha_Kaladze_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 474,
+    "h": 611,
+    "original": true
+   },
+   "original": {
+    "w": 474,
+    "h": 611,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Kakha_Kaladze_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Real TV",
+   "date": "2021-07-14",
+   "object": "Kakha Kaladze 2021",
+   "desc": "Kakha Kaladze in 2021",
+   "cats": [
+    "Kakha Kaladze"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kakha Kaladze"
+    ]
+   ],
+   "photoKey": "kakhakaladze2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "474 x 611: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kakha Kaladze.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kakha_Kaladze.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kakha_Kaladze.jpg/500px-Kakha_Kaladze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Kakha_Kaladze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ілля Хохлов",
+   "date": "2014-10-04 16:19:13",
+   "object": "Kakha Kaladze",
+   "desc": "Каха Каладзе на Матчі пам'яті Белькевича, Баля і Гусіна",
+   "cats": [
+    "2014-09-28 Dynamo Kyiv memorial match for Byalkevich, Bal and Husin",
+    "Kakha Kaladze"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kakha Kaladze"
+    ]
+   ],
+   "photoKey": "kakhakaladze",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kakha Kaladze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "598 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Tbilisi celebrates EU candidate status - Kakha Kaladze speeches.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tbilisi_celebrates_EU_candidate_status_-_Kakha_Kaladze_speeches.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tbilisi_celebrates_EU_candidate_status_-_Kakha_Kaladze_speeches.jpg/500px-Tbilisi_celebrates_EU_candidate_status_-_Kakha_Kaladze_speeches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4800,
+    "h": 3200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Tbilisi_celebrates_EU_candidate_status_-_Kakha_Kaladze_speeches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jelger Groeneveld",
+   "date": "15 December 2023, 19:14:50 (according to",
+   "object": "Tbilisi celebrates EU candidate status - Kakha Kaladze speeches",
+   "desc": "Tbilisi mayor Kakha Kaladze. To the left Georgian Dream party chair Irakli Kobakhidze and to the right PM Irakli Garibashvili and Parliament chair Shalva Papuashvili.",
+   "cats": [
+    "2023 events in Tbilisi",
+    "Irakli Gharibashvili",
+    "Irakli Kobakhidze",
+    "Kakha Kaladze",
+    "Men of Georgia (country) in 2023",
+    "Relations of the European Union and Georgia (country)",
+    "Shalva Papuashvili"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kakha Kaladze"
+    ]
+   ],
+   "photoKey": "tbilisicelebrateseucandidatestatuskakhakaladzespeeches",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kakha Kaladze\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4800 x 3200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:17:10.198Z"
+}

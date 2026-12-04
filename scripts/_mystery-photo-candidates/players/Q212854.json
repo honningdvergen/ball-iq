@@ -1,0 +1,47 @@
+{
+ "id": "Q212854",
+ "name": "Brian Laudrup",
+ "era": "everyone else",
+ "rank": 1648,
+ "category": "Brian Laudrup",
+ "categoriesOnRecord": [
+  "Brian Laudrup"
+ ],
+ "p18": [
+  "Brian-Laudrup-Darren-Laver-Lars-Hogh (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Brian Laudrup"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Brian-Laudrup-Darren-Laver-Lars-Hogh (cropped).jpg",
+   "another player's last name",
+   "hogh"
+  ],
+  [
+   "Brian-Laudrup-Darren-Laver-Lars-Hogh.jpg",
+   "another player's last name",
+   "hogh"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:39:10.744Z"
+}

@@ -1,0 +1,181 @@
+{
+ "id": "Q436230",
+ "name": "Lucas Biglia",
+ "era": "stopped in 2015 or later",
+ "rank": 978,
+ "category": "Lucas Biglia",
+ "categoriesOnRecord": [
+  "Lucas Biglia"
+ ],
+ "p18": [
+  "Lucas Biglia.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 18,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lucas Biglia"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (12).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 06.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 15.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 17.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 18.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Antalyaspor vs Fatih Karagümrük SK 20220213 8.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (15).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (20) (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (20).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 -2014-07-13 (22).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 07.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Germany and Argentina face off in the final of the World Cup 2014 18.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Lucas Biglia – Portugal vs. Argentina, 9th February 2011 (1) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Lucas Biglia – Portugal vs. Argentina, 9th February 2011 (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Test vs Anderlecht.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Testspiel vs Anderlecht3.JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Argentina NT team line-up against Uruguay.jpg",
+   "its text names another player",
+   "\"jose maria basanta\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lucas Biglia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Biglia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Lucas_Biglia.jpg/500px-Lucas_Biglia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 764,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 788,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Lucas_Biglia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-16 15:52:43",
+   "object": "Lucas Biglia",
+   "desc": "Месси и Ко не смогли обыграть неуступчивых исландцев",
+   "cats": [
+    "2018 FIFA World Cup Match 7, Argentina v Iceland",
+    "Lucas Biglia"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lucas Biglia"
+    ]
+   ],
+   "photoKey": "lucasbiglia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "516 x 788: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:08:37.987Z"
+}

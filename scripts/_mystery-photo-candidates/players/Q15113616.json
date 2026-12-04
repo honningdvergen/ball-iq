@@ -1,0 +1,275 @@
+{
+ "id": "Q15113616",
+ "name": "André Silva",
+ "era": "playing now",
+ "rank": 1309,
+ "category": "André Silva",
+ "categoriesOnRecord": [
+  "André Silva"
+ ],
+ "p18": [
+  "André Silva 2021.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 10,
+  "file name: a joining word": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 13,
+  "under 400 px, or very wide": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "André Silva"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "Iran vs Portugal 2018 by Mehrnews 02.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Portugal and Iran match at the FIFA World Cup 2018 8.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "André Silva 2021.jpg",
+   "description: another player's last name",
+   "valente"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "AndreSilva (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AndreSilva_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/AndreSilva_%28cropped%29.jpg/500px-AndreSilva_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 815,
+    "original": false
+   },
+   "original": {
+    "w": 848,
+    "h": 1383,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/AndreSilva_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-10-06 18:52:58",
+   "object": "AndreSilva (cropped)",
+   "desc": "Der Fussballprofi André Silva im Trikot von Eintracht Frankfurt beim Heimspiel gegen den SV Werder Bremen am 06.10.2019.",
+   "cats": [
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "andresilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "848 x 1383: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "André Silva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Silva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Andr%C3%A9_Silva.jpg/500px-Andr%C3%A9_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 595,
+    "original": false
+   },
+   "original": {
+    "w": 829,
+    "h": 987,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Andr%C3%A9_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-06-21",
+   "object": "André Silva",
+   "desc": "Russia VS. Portugal 0 - 1, 21 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 5, Russia v Portugal",
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "andresilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "829 x 987: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "AndreSilva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AndreSilva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/AndreSilva.jpg/500px-AndreSilva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 991,
+    "original": false
+   },
+   "original": {
+    "w": 1385,
+    "h": 2746,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/AndreSilva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2019-10-06 18:52:58",
+   "object": "AndreSilva",
+   "desc": "Der Fussballprofi André Silva im Trikot von Eintracht Frankfurt beim Heimspiel gegen den SV Werder Bremen am 06.10.2019.",
+   "cats": [
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "andresilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1385 x 2746: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "New Zealand-Portugal André Silva.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Zealand-Portugal_Andr%C3%A9_Silva.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/New_Zealand-Portugal_Andr%C3%A9_Silva.jpg/500px-New_Zealand-Portugal_Andr%C3%A9_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 848,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 957,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/New_Zealand-Portugal_Andr%C3%A9_Silva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-24",
+   "object": "New Zealand-Portugal André Silva",
+   "desc": "New Zealand VS. Portugal 0 - 4, 24 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 10, New Zealand v Portugal",
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "newzealandportugalandresilva",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "564 x 957: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "André Silva na formação do Salgueiros.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Silva_na_forma%C3%A7%C3%A3o_do_Salgueiros.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Andr%C3%A9_Silva_na_forma%C3%A7%C3%A3o_do_Salgueiros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 447,
+    "h": 645,
+    "original": true
+   },
+   "original": {
+    "w": 447,
+    "h": 645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Andr%C3%A9_Silva_na_forma%C3%A7%C3%A3o_do_Salgueiros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Historiadorporto09",
+   "date": "2026-06-26",
+   "object": "André Silva na formação do Salgueiros",
+   "desc": "André Silva na formação do Salgueiros",
+   "cats": [
+    "André Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "André Silva"
+    ]
+   ],
+   "photoKey": "andresilvanaformacaodosalgueiros",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"André Silva\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "447 x 645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:23:06.489Z"
+}

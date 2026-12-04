@@ -1,0 +1,134 @@
+{
+ "id": "Q215963",
+ "name": "Andoni Zubizarreta",
+ "era": "everyone else",
+ "rank": 1515,
+ "category": "Andoni Zubizarreta",
+ "categoriesOnRecord": [
+  "Andoni Zubizarreta"
+ ],
+ "p18": [
+  "Andoni Zubizarreta.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 6,
+  "under 400 px, or very wide": 3,
+  "description: another player's last name": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andoni Zubizarreta"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Presentación Cesc Fábregas (6045490827).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6045584829).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6045586815).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6046038040).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6046039448).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ],
+  [
+   "Presentación Cesc Fábregas (6046136696).jpg",
+   "another player's whole name",
+   "cesc fabregas"
+  ]
+ ],
+ "doubts": [
+  [
+   "Andoni Zubizarreta en 2013-01.JPG",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Andoni Zubizarreta en 2013-02.JPG",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Andoni Zubizarreta en 2013-03 - versión ampliada.JPG",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Andoni Zubizarreta en 2013-03.JPG",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zubizarreta exposure (2013).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zubizarreta_exposure_(2013).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Zubizarreta_exposure_%282013%29.jpg/500px-Zubizarreta_exposure_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 648,
+    "h": 798,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Zubizarreta_exposure_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Dorieo , Ausschnittvergrößerung durch w:de:User:MattoxLp",
+   "date": null,
+   "object": "Zubizarreta exposure (2013)",
+   "desc": "Exposure of Andoni Zubizarreta",
+   "cats": [
+    "Andoni Zubizarreta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andoni Zubizarreta"
+    ]
+   ],
+   "photoKey": "zubizarretaexposure2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andoni Zubizarreta\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "648 x 798: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:32:20.620Z"
+}

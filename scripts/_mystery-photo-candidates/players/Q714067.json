@@ -1,0 +1,108 @@
+{
+ "id": "Q714067",
+ "name": "Nathaniel Clyne",
+ "era": "stopped in 2015 or later",
+ "rank": 1720,
+ "category": "Nathaniel Clyne",
+ "categoriesOnRecord": [
+  "Nathaniel Clyne"
+ ],
+ "p18": [
+  "Nathaniel Clyne 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nathaniel Clyne"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "England's Nathaniel Clyne takes a throw-in in front of England flags marked with \"Still believe Paris\" (23100234832).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Gervinho on the attack 1.jpg",
+   "another player's last name",
+   "gervinho"
+  ],
+  [
+   "Gervinho on the attack 2.jpg",
+   "another player's last name",
+   "gervinho"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nathaniel Clyne (cropped).jpg",
+   "description: another player's last name",
+   "gervinho"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nathaniel Clyne 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathaniel_Clyne_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nathaniel_Clyne_2018_%28cropped%29.jpg/500px-Nathaniel_Clyne_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 574,
+    "h": 812,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Nathaniel_Clyne_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "kyivcity.gov.ua",
+   "date": "2018-05-25 05:06:01",
+   "object": "Nathaniel Clyne 2018 (cropped)",
+   "desc": "Команда ФК «Ливерпуль» прибыла в Киев, 2018",
+   "cats": [
+    "2018 at Kyiv International Airport (Zhuliany)",
+    "Nathaniel Clyne",
+    "UEFA Champions League Final 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nathaniel Clyne"
+    ]
+   ],
+   "photoKey": "nathanielclyne2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "574 x 812: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:44:14.891Z"
+}

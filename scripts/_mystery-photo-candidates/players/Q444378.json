@@ -1,0 +1,34 @@
+{
+ "id": "Q444378",
+ "name": "Vlada Avramov",
+ "era": "stopped in 2015 or later",
+ "rank": 1697,
+ "category": "Vlada Avramov",
+ "categoriesOnRecord": [
+  "Vlada Avramov"
+ ],
+ "p18": [
+  "Vlada Avramov.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vlada Avramov"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:42:36.776Z"
+}

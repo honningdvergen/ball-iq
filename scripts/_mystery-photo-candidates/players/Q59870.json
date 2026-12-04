@@ -1,0 +1,82 @@
+{
+ "id": "Q59870",
+ "name": "Emerson Sheik",
+ "era": "stopped in 2015 or later",
+ "rank": 1632,
+ "category": "Emerson Sheik",
+ "categoriesOnRecord": [
+  "Emerson Sheik"
+ ],
+ "p18": [
+  "Emerson Sheik, October 2024 (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "also in another person's category": 1,
+  "description: another player's last name": 6,
+  "his whole name is not in its name or description": 10,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emerson Sheik"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Paolo Guerrero with Corinthians celebrate FIFA Club World Cup win (cropped).jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Emerson Sheik 2012 FIFA Club World Cup.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"David Luiz in 2012\")"
+  ],
+  [
+   "Emerson Sheik, October 2024 (2).jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "Emerson Sheik, October 2024.jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "16.10.2024 - Dia Mundial da Alimentação (54071363121).jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "16.10.2024 - Dia Mundial da Alimentação (54071615278).jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "16.10.2024 - Dia Mundial da Alimentação (54071615393).jpg",
+   "description: another player's last name",
+   "luiz"
+  ],
+  [
+   "16.10.2024 - Dia Mundial da Alimentação (54071816770).jpg",
+   "description: another player's last name",
+   "luiz"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:37:58.829Z"
+}

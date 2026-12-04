@@ -1,0 +1,648 @@
+{
+ "id": "Q329451",
+ "name": "Luiz Gustavo",
+ "era": "playing now",
+ "rank": 1082,
+ "category": "Luiz Gustavo",
+ "categoriesOnRecord": [
+  "Luiz Gustavo"
+ ],
+ "p18": [
+  "Luis Gustavo Dias.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "file name: another player's last name": 3,
+  "its text names another player": 9,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 8,
+  "under 400 px, or very wide": 8,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luiz Gustavo"
+   ],
+   "files": 52,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 52,
+ "someoneElse": [
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (22).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (23).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (56).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs Germany, in Belo Horizonte 03.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs Germany, in Belo Horizonte 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 01.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 29.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Salzburg vs Olympique Marseille (3. Mai 2018) 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Luis Gustavo ConfedCup2013Champions17.jpg",
+   "another player's last name",
+   "luis"
+  ],
+  [
+   "Luis Gustavo Dias.jpg",
+   "another player's last name",
+   "luis"
+  ],
+  [
+   "Luiz Gustavo Dias (2020-21) - beIN-Sports-Reklam.png",
+   "another player's last name",
+   "dias"
+  ]
+ ],
+ "doubts": [
+  [
+   "20141118 1914 AUTBRA 5196.jpg",
+   "its text names another player",
+   "\"zlatko junuzovic\""
+  ],
+  [
+   "20141118 1922 AUTBRA 5255.jpg",
+   "description: another player's last name",
+   "willian"
+  ],
+  [
+   "20141118 2048 AUTBRA 5828.jpg",
+   "its text names another player",
+   "\"sebastian prodl\""
+  ],
+  [
+   "20141118 AUTBRA 5210.jpg",
+   "its text names another player",
+   "\"martin harnik\""
+  ],
+  [
+   "20141118 AUTBRA 5256.jpg",
+   "its text names another player",
+   "\"martin harnik\""
+  ],
+  [
+   "20141118 AUTBRA 5310.jpg",
+   "its text names another player",
+   "\"rubin okotie\""
+  ],
+  [
+   "20141118 AUTBRA 5590.jpg",
+   "its text names another player",
+   "\"martin harnik\""
+  ],
+  [
+   "20141118 AUTBRA 5791.jpg",
+   "its text names another player",
+   "\"stefan ilsanker\""
+  ],
+  [
+   "20141118 AUTBRA 5795.jpg",
+   "its text names another player",
+   "\"stefan ilsanker\""
+  ],
+  [
+   "20141118 AUTBRA 5796.jpg",
+   "its text names another player",
+   "\"stefan ilsanker\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20141118 AUTBRA 5085.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5085.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20141118_AUTBRA_5085.jpg/500px-20141118_AUTBRA_5085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 599,
+    "h": 832,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/20141118_AUTBRA_5085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5085",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Luiz Gustavo",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "20141118autbra5085",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "599 x 832: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "20141118 AUTBRA 5031.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5031.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/20141118_AUTBRA_5031.jpg/500px-20141118_AUTBRA_5031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 566,
+    "h": 850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/20141118_AUTBRA_5031.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5031",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Luiz Gustavo",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "20141118autbra5031",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "566 x 850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Luiz Gustavo 8 Mart 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luiz_Gustavo_8_Mart_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Luiz_Gustavo_8_Mart_2018.jpg/500px-Luiz_Gustavo_8_Mart_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 953,
+    "original": false
+   },
+   "original": {
+    "w": 923,
+    "h": 1759,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Luiz_Gustavo_8_Mart_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-08",
+   "object": "Luiz Gustavo 8 Mart 2018",
+   "desc": "Luiz Gustavo 8 Mart 2018",
+   "cats": [
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "luizgustavo8mart2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "923 x 1759: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Luiz Gustavo (Wolfsburg).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luiz_Gustavo_(Wolfsburg).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Luiz_Gustavo_%28Wolfsburg%29.jpg/500px-Luiz_Gustavo_%28Wolfsburg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1318,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 1621,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Luiz_Gustavo_%28Wolfsburg%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2014-12-11 22:38:52",
+   "object": "Luiz Gustavo (Wolfsburg)",
+   "desc": "Luiz Gustavo (Wolfsburg)",
+   "cats": [
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "luizgustavowolfsburg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "615 x 1621: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "20141118 AUTBRA 5068.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5068.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/20141118_AUTBRA_5068.jpg/500px-20141118_AUTBRA_5068.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 555,
+    "h": 834,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/20141118_AUTBRA_5068.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5068",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Luiz Gustavo",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "20141118autbra5068",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "555 x 834: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "20141118 AUTBRA 5084.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5084.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20141118_AUTBRA_5084.jpg/500px-20141118_AUTBRA_5084.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 552,
+    "h": 829,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/20141118_AUTBRA_5084.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5084",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Luiz Gustavo",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "20141118autbra5084",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "552 x 829: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "20141118 AUTBRA 5046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_AUTBRA_5046.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/20141118_AUTBRA_5046.jpg/500px-20141118_AUTBRA_5046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 801,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/20141118_AUTBRA_5046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 AUTBRA 5046",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Luiz Gustavo",
+   "cats": [
+    "Austria vs. Brazil 20141118 - Portraits",
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "20141118autbra5046",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "533 x 801: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "20141118 1841 AUTBRA 4940.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_1841_AUTBRA_4940.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/20141118_1841_AUTBRA_4940.jpg/500px-20141118_1841_AUTBRA_4940.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1126,
+    "h": 1692,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/20141118_1841_AUTBRA_4940.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 1841 AUTBRA 4940",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Luiz Gustavo",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "CBF branded clothing (Nike)",
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "201411181841autbra4940",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1126 x 1692: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "20141118 2026 AUTBRA 5647.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_2026_AUTBRA_5647.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/20141118_2026_AUTBRA_5647.jpg/500px-20141118_2026_AUTBRA_5647.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 641,
+    "original": false
+   },
+   "original": {
+    "w": 1110,
+    "h": 1422,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/20141118_2026_AUTBRA_5647.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 2026 AUTBRA 5647",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Luiz Gustavo",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "201411182026autbra5647",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1110 x 1422: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "20141118 2043 AUTBRA 5793.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_2043_AUTBRA_5793.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/20141118_2043_AUTBRA_5793.jpg/500px-20141118_2043_AUTBRA_5793.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1358,
+    "h": 2041,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/20141118_2043_AUTBRA_5793.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 2043 AUTBRA 5793",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Luiz Gustavo",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "201411182043autbra5793",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1358 x 2041: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "20141118 2004 AUTBRA 5475.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141118_2004_AUTBRA_5475.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/20141118_2004_AUTBRA_5475.jpg/500px-20141118_2004_AUTBRA_5475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2612,
+    "h": 1738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/20141118_2004_AUTBRA_5475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-11-18",
+   "object": "20141118 2004 AUTBRA 5475",
+   "desc": "International Friendly Austria - Brazil November 18, 2014: Luiz Gustavo",
+   "cats": [
+    "Austria vs. Brazil 20141118",
+    "Luiz Gustavo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luiz Gustavo"
+    ]
+   ],
+   "photoKey": "201411182004autbra5475",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luiz Gustavo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2612 x 1738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-04T16:13:00.299Z"
+}

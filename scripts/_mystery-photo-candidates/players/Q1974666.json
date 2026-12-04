@@ -1,0 +1,98 @@
+{
+ "id": "Q1974666",
+ "name": "Go Oiwa",
+ "era": "everyone else",
+ "rank": 1005,
+ "category": "Go Oiwa",
+ "categoriesOnRecord": [
+  "Go Oiwa"
+ ],
+ "p18": [
+  "Go Oiwa in press conference before ACL Final 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Go Oiwa"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Go Oiwa and Ravshan Khaydarov.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Go Oiwa in press conference before ACL Final 2018 2.jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Go Oiwa in press conference before ACL Final 2018.jpg",
+   "another player's last name",
+   "press"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Go Oiwa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Go_Oiwa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Go_Oiwa.jpg/500px-Go_Oiwa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 731,
+    "original": false
+   },
+   "original": {
+    "w": 594,
+    "h": 868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Go_Oiwa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Zare",
+   "date": "2018-11-02",
+   "object": "Go Oiwa",
+   "desc": "Go Oiwa",
+   "cats": [
+    "Go Oiwa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Go Oiwa"
+    ]
+   ],
+   "photoKey": "gooiwa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Go Oiwa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "594 x 868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:09:34.002Z"
+}

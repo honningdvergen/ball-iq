@@ -1,0 +1,103 @@
+{
+ "id": "Q296965",
+ "name": "Ariel Ortega",
+ "era": "everyone else",
+ "rank": 1662,
+ "category": "Ariel Ortega",
+ "categoriesOnRecord": [
+  "Ariel Ortega"
+ ],
+ "p18": [
+  "Ariel Ortega (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 1,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ariel Ortega"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Mauricio Macri participó de un partido de fútbol con Ariel Ortega y Enzo Francéscoli (9723450213).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Mauricio Macri participó de un partido de fútbol con Ariel Ortega y Enzo Francéscoli (9723452045).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Mauricio Macri participó de un partido de fútbol con Ariel Ortega y Enzo Francéscoli (9726677902).jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Mauricio Macri participó de un partido de fútbol con Ariel Ortega y Enzo Francéscoli (9726679860).jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ariel Ortega 1991.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ariel_Ortega_1991.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ariel_Ortega_1991.jpg/500px-Ariel_Ortega_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 894,
+    "h": 1336,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ariel_Ortega_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Olé",
+   "date": "1991",
+   "object": "Ariel Ortega 1991",
+   "desc": "Ariel Ortega in 1991, playing in River Plate.",
+   "cats": [
+    "Ariel Ortega",
+    "Players of River Plate"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ariel Ortega"
+    ]
+   ],
+   "photoKey": "arielortega1991",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ariel Ortega\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1991, after he was 15",
+    "894 x 1336: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:40:16.756Z"
+}

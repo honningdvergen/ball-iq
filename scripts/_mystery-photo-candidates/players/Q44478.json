@@ -1,0 +1,226 @@
+{
+ "id": "Q44478",
+ "name": "Ottmar Hitzfeld",
+ "era": "everyone else",
+ "rank": 1167,
+ "category": "Ottmar Hitzfeld",
+ "categoriesOnRecord": [
+  "Ottmar Hitzfeld"
+ ],
+ "p18": [
+  "Otmar Hitzfeld in Bulgaria (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ottmar Hitzfeld"
+   ],
+   "files": 8,
+   "skipped": [
+    [
+     "Ottmar Hitzfeld Arena",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Hitzfeld und Hoffmann.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Ottmar Hitzfeld - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Otmar Hitzfeld in Bulgaria (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Otmar_Hitzfeld_in_Bulgaria_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Otmar_Hitzfeld_in_Bulgaria_%28cropped%29.jpg/500px-Otmar_Hitzfeld_in_Bulgaria_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2027,
+    "h": 3041,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Otmar_Hitzfeld_in_Bulgaria_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biso",
+   "date": "2011-03-26",
+   "object": "Otmar Hitzfeld in Bulgaria (cropped)",
+   "desc": "Ottmar Hitzfeld (born 12 January 1949 in Lörrach, Baden) is a German former football player (striker) and manager, nicknamed der General (\"the general\")",
+   "cats": [
+    "Ottmar Hitzfeld"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ottmar Hitzfeld"
+    ]
+   ],
+   "photoKey": "otmarhitzfeldinbulgaria",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2027 x 3041: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Hitzfeld.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hitzfeld.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Hitzfeld.jpg/500px-Hitzfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 617,
+    "original": false
+   },
+   "original": {
+    "w": 1452,
+    "h": 1791,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hitzfeld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Lokomotive74",
+   "date": "2008",
+   "object": "Hitzfeld",
+   "desc": "Ottmar Hitzfeld",
+   "cats": [
+    "Ottmar Hitzfeld"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ottmar Hitzfeld"
+    ]
+   ],
+   "photoKey": "hitzfeld",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ottmar Hitzfeld\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1452 x 1791: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Hitzfeld BMK.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hitzfeld_BMK.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Hitzfeld_BMK.jpg/500px-Hitzfeld_BMK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 786,
+    "h": 1048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Hitzfeld_BMK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "User:BMK",
+   "date": "2007-07",
+   "object": "Hitzfeld BMK",
+   "desc": "Ottmar Hitzfeld",
+   "cats": [
+    "Ottmar Hitzfeld"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ottmar Hitzfeld"
+    ]
+   ],
+   "photoKey": "hitzfeldbmk",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ottmar Hitzfeld\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "786 x 1048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Otmar Hitzfeld in Bulgaria.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Otmar_Hitzfeld_in_Bulgaria.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Otmar_Hitzfeld_in_Bulgaria.jpg/500px-Otmar_Hitzfeld_in_Bulgaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2534,
+    "h": 3801,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Otmar_Hitzfeld_in_Bulgaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biso",
+   "date": "2011-03-26",
+   "object": "Otmar Hitzfeld in Bulgaria",
+   "desc": "Ottmar Hitzfeld (born 12 January 1949 in Lörrach, Baden) is a German former football player (striker) and manager, nicknamed der General (\"the general\")",
+   "cats": [
+    "Ottmar Hitzfeld"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ottmar Hitzfeld"
+    ]
+   ],
+   "photoKey": "otmarhitzfeldinbulgaria",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ottmar Hitzfeld\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2534 x 3801: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:16:42.158Z"
+}

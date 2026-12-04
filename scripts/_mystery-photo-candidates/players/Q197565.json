@@ -1,0 +1,46 @@
+{
+ "id": "Q197565",
+ "name": "Roger Machado",
+ "era": "everyone else",
+ "rank": 1508,
+ "category": "Roger Machado",
+ "categoriesOnRecord": [
+  "Roger Machado"
+ ],
+ "p18": [
+  "Roger Machado.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roger Machado"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "doubts": [
+  [
+   "Roger Machado.jpg",
+   "description: another player's last name",
+   "bahia"
+  ],
+  [
+   "Roger Machado.png",
+   "description: another player's last name",
+   "bahia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:31:40.554Z"
+}

@@ -1,0 +1,65 @@
+{
+ "id": "Q2535801",
+ "name": "Kentaro Hayashi",
+ "era": "everyone else",
+ "rank": 1438,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Kentaro Hayashi.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kentaro Hayashi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kentaro_Hayashi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kentaro_Hayashi.jpg/500px-Kentaro_Hayashi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4320,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Kentaro_Hayashi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mr.ちゅらさん",
+   "date": "8 March 202514:19:20",
+   "object": "Kentaro Hayashi",
+   "desc": "Kentaro Hayashi of Gainare Tottori Head Coach",
+   "cats": [
+    "2025 in J3 League",
+    "2025 in sports in Osaka prefecture",
+    "Coaches of Gainare Tottori",
+    "March 2025 in Higashiosaka"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "kentarohayashi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "4320 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:29:40.532Z"
+}

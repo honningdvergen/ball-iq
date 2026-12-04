@@ -1,0 +1,47 @@
+{
+ "id": "Q10860995",
+ "name": "Naomichi Ueda",
+ "era": "playing now",
+ "rank": 1150,
+ "category": "Naomichi Ueda",
+ "categoriesOnRecord": [
+  "Naomichi Ueda"
+ ],
+ "p18": [
+  "Naomichi Ueda Japan (1).jpg"
+ ],
+ "removed": {
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Naomichi Ueda"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Naomichi Ueda Japan (1).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Gen Shoji\")"
+  ],
+  [
+   "Naomichi Ueda Japan (2).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Gen Shoji\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:15:58.123Z"
+}

@@ -1,0 +1,228 @@
+{
+ "id": "Q14778629",
+ "name": "Nabil Fekir",
+ "era": "playing now",
+ "rank": 1171,
+ "category": "Nabil Fekir",
+ "categoriesOnRecord": [
+  "Nabil Fekir"
+ ],
+ "p18": [
+  "Fekir 2018 (cropped)2.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 1,
+  "not a picture": 1,
+  "art, by its name": 1,
+  "his whole name is not in its name or description": 8,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nabil Fekir"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Argentina vs France 2018 World Cup 43.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "olivier giroud"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fekir 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fekir_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fekir_2017.jpg/500px-Fekir_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 933,
+    "original": false
+   },
+   "original": {
+    "w": 3064,
+    "h": 5719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Fekir_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Laura Jonin",
+   "date": "2017-12-01 11:28",
+   "object": "Fekir 2017",
+   "desc": "Nabil Fekir in training with Olympique Lyon in 2017.",
+   "cats": [
+    "Nabil Fekir"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nabil Fekir"
+    ]
+   ],
+   "photoKey": "fekir2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nabil Fekir\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3064 x 5719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nabil Fekir 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nabil_Fekir_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nabil_Fekir_2015.jpg/500px-Nabil_Fekir_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 817,
+    "original": false
+   },
+   "original": {
+    "w": 1295,
+    "h": 2115,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nabil_Fekir_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas FABRE",
+   "date": "2015-01-02 16:48",
+   "object": "Nabil Fekir 2015",
+   "desc": "Nabil Fekir training with Olympique Lyonnais",
+   "cats": [
+    "Nabil Fekir"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nabil Fekir"
+    ]
+   ],
+   "photoKey": "nabilfekir2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nabil Fekir\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1295 x 2115: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nabil Fekir 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nabil_Fekir_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Nabil_Fekir_2015_%28cropped%29.jpg/500px-Nabil_Fekir_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 604,
+    "original": false
+   },
+   "original": {
+    "w": 504,
+    "h": 609,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Nabil_Fekir_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas FABRE",
+   "date": "2015-01-02 16:48:04",
+   "object": "Nabil Fekir 2015 (cropped)",
+   "desc": "Nabil Fekir training with Olympique Lyonnais",
+   "cats": [
+    "Nabil Fekir"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nabil Fekir"
+    ]
+   ],
+   "photoKey": "nabilfekir2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nabil Fekir\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "504 x 609: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "OL Store - maillot de Nabil Fekir.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:OL_Store_-_maillot_de_Nabil_Fekir.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/OL_Store_-_maillot_de_Nabil_Fekir.JPG/500px-OL_Store_-_maillot_de_Nabil_Fekir.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/OL_Store_-_maillot_de_Nabil_Fekir.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Benoît Prieur",
+   "date": "2018-08-05 11:49:15",
+   "object": "OL Store - maillot de Nabil Fekir",
+   "desc": "OL Store au Parc OL.",
+   "cats": [
+    "2018 in Décines-Charpieu",
+    "August 2018 in Rhône",
+    "Nabil Fekir",
+    "OL Store"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nabil Fekir"
+    ]
+   ],
+   "photoKey": "olstoremaillotdenabilfekir",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nabil Fekir\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:16:54.254Z"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "Q481330",
+ "name": "Cédric Soares",
+ "era": "playing now",
+ "rank": 1574,
+ "category": "Cédric Soares",
+ "categoriesOnRecord": [
+  "Cédric Soares"
+ ],
+ "p18": [
+  "Cédric (cropped) 2.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "file name: another player's last name": 2,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cédric Soares"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "1 renato sanches 2016.jpg",
+   "another player's whole name",
+   "renato sanches"
+  ],
+  [
+   "20150616 - Portugal - Italie - Genève - Antonio Candreva et Cédric Soares 1.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Fulham v West Ham 0423.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Perišić (Croatia) vs Cedric (Portugal) - 2016.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "RC Lens - Arsenal FC (03-10-2023) 19.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Cédric Soares (cropped).jpg",
+   "its text names another player",
+   "\"antonio candreva\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Southampton FC versus Sevilla (35994685860) (Cédric Soares).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35994685860)_(C%C3%A9dric_Soares).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Southampton_FC_versus_Sevilla_%2835994685860%29_%28C%C3%A9dric_Soares%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835994685860%29_%28C%C3%A9dric_Soares%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1328,
+    "original": false
+   },
+   "original": {
+    "w": 821,
+    "h": 2180,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Southampton_FC_versus_Sevilla_%2835994685860%29_%28C%C3%A9dric_Soares%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 14:10",
+   "object": "Southampton FC versus Sevilla (35994685860) (Cédric Soares)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Cédric Soares",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cédric Soares"
+    ]
+   ],
+   "photoKey": "southamptonfcversussevilla35994685860cedricsoares",
+   "photoNumber": "35994685860",
+   "passed": [
+    "in his own category \"Cédric Soares\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "821 x 2180: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:36:38.783Z"
+}

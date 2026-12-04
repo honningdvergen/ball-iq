@@ -1,0 +1,208 @@
+{
+ "id": "Q295002",
+ "name": "Avraam Papadopoulos",
+ "era": "stopped in 2015 or later",
+ "rank": 972,
+ "category": "Avraam Papadopoulos",
+ "categoriesOnRecord": [
+  "Avraam Papadopoulos"
+ ],
+ "p18": [
+  "Papadopoulosavraam.JPG"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Avraam Papadopoulos"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Papadopoulosavraam.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Papadopoulosavraam.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Papadopoulosavraam.JPG/500px-Papadopoulosavraam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 489,
+    "original": false
+   },
+   "original": {
+    "w": 865,
+    "h": 846,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Papadopoulosavraam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Knop92",
+   "date": "2010-05-09",
+   "object": "Papadopoulosavraam",
+   "desc": "Avraam Papadopoulos playing for Olympiacos in 2010.",
+   "cats": [
+    "Avraam Papadopoulos"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Avraam Papadopoulos"
+    ]
+   ],
+   "photoKey": "papadopoulosavraam",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "865 x 846: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "PA110087Avraam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110087Avraam.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/PA110087Avraam.jpg/500px-PA110087Avraam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 849,
+    "original": false
+   },
+   "original": {
+    "w": 728,
+    "h": 1236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/PA110087Avraam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110087Avraam",
+   "desc": "Avraam Papadopoulos Greece vs Moldova",
+   "cats": [
+    "Avraam Papadopoulos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Avraam Papadopoulos"
+    ]
+   ],
+   "photoKey": "pa110087avraam",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Avraam Papadopoulos\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "728 x 1236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "PA110070Avraam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110070Avraam.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/PA110070Avraam.jpg/500px-PA110070Avraam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1018,
+    "original": false
+   },
+   "original": {
+    "w": 607,
+    "h": 1236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/PA110070Avraam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110070Avraam",
+   "desc": "Avraam Papadopoulos Greece vs Moldova",
+   "cats": [
+    "Avraam Papadopoulos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Avraam Papadopoulos"
+    ]
+   ],
+   "photoKey": "pa110070avraam",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Avraam Papadopoulos\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "607 x 1236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Avraam Papadopoulos Greece.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Avraam_Papadopoulos_Greece.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Avraam_Papadopoulos_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 490,
+    "h": 518,
+    "original": true
+   },
+   "original": {
+    "w": 490,
+    "h": 518,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Avraam_Papadopoulos_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 00:01, 18 November 2010 (UTC)",
+   "date": "2010-11-17",
+   "object": "Avraam Papadopoulos Greece",
+   "desc": "Greece national football team against the Austrian national football team (2:1)",
+   "cats": [
+    "Avraam Papadopoulos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Avraam Papadopoulos"
+    ]
+   ],
+   "photoKey": "avraampapadopoulosgreece",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Avraam Papadopoulos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "490 x 518: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:08:11.954Z"
+}

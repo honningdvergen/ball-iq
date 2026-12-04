@@ -1,0 +1,391 @@
+{
+ "id": "Q57567",
+ "name": "Joël Matip",
+ "era": "stopped in 2015 or later",
+ "rank": 1317,
+ "category": "Joël Matip",
+ "categoriesOnRecord": [
+  "Joël Matip"
+ ],
+ "p18": [
+  "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2092 by Stepro (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 10,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joël Matip"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "FC RB Salzburg vs. Liverpool FC (2022-07-27, Testspiel) 37.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Joel Matip cropped Liverpool vs Hull City 2016-09-24.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Joel Matip Spartak vs Liverpool.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 13.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 14.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Liverpool vs. Chelsea, UEFA Super Cup 2019-08-14 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Spartak Moscow VS. Liverpool (16).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "WINNERS (52134492753).jpg",
+   "its text names another player",
+   "\"jordan henderson\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2092 by Stepro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2092_by_Stepro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2092_by_Stepro_%28cropped%29.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2092_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 522,
+    "original": false
+   },
+   "original": {
+    "w": 2472,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2092_by_Stepro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2092 by Stepro (cropped)",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Joel Matip (FC Liverpool, 32)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Joël Matip"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joël Matip"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2092bystepro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2472 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Matip Schalke 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matip_Schalke_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Matip_Schalke_2015_%28cropped%29.jpg/500px-Matip_Schalke_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 2600,
+    "h": 3454,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Matip_Schalke_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Daniel Kraski",
+   "date": "2015-02-10 12:53:44",
+   "object": "Matip Schalke 2015 (cropped)",
+   "desc": "Joël Matip at a Schalke 04 training on 20 January 2015.",
+   "cats": [
+    "Joël Matip"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joël Matip"
+    ]
+   ],
+   "photoKey": "matipschalke2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joël Matip\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2600 x 3454: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Matip 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matip_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Matip_2010.jpg/500px-Matip_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 797,
+    "original": false
+   },
+   "original": {
+    "w": 1053,
+    "h": 1679,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Matip_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Memorino",
+   "date": "2010-08-16",
+   "object": "Matip 2010",
+   "desc": "Joel Matip",
+   "cats": [
+    "Joël Matip"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joël Matip"
+    ]
+   ],
+   "photoKey": "matip2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joël Matip\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1053 x 1679: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Joel Matip 2011-08-03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joel_Matip_2011-08-03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Joel_Matip_2011-08-03.jpg/500px-Joel_Matip_2011-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 918,
+    "h": 1302,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Joel_Matip_2011-08-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "DerHans04",
+   "date": "2011-08-03",
+   "object": "Joel Matip 2011-08-03",
+   "desc": "Joel Matip",
+   "cats": [
+    "Joël Matip"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joël Matip"
+    ]
+   ],
+   "photoKey": "joelmatip20110803",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joël Matip\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "918 x 1302: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Joel Matip 2011-08-03-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joel_Matip_2011-08-03-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Joel_Matip_2011-08-03-2.jpg/500px-Joel_Matip_2011-08-03-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 378,
+    "original": false
+   },
+   "original": {
+    "w": 1332,
+    "h": 1008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Joel_Matip_2011-08-03-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "DerHans04",
+   "date": "2011-08-03",
+   "object": "Joel Matip 2011-08-03-2",
+   "desc": "Joel Matip",
+   "cats": [
+    "Joël Matip"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joël Matip"
+    ]
+   ],
+   "photoKey": "joelmatip201108032",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joël Matip\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1332 x 1008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Matip Schalke 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matip_Schalke_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Matip_Schalke_2015.jpg/500px-Matip_Schalke_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 4316,
+    "h": 3454,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Matip_Schalke_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Daniel Kraski",
+   "date": "2015-02-10 12:53:44",
+   "object": "Matip Schalke 2015",
+   "desc": "Joël Matip at a Schalke 04 training on 20 January 2015.",
+   "cats": [
+    "Joël Matip"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joël Matip"
+    ]
+   ],
+   "photoKey": "matipschalke2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joël Matip\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4316 x 3454: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2092 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2092_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2092_by_Stepro.jpg/500px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2092_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2092_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-21",
+   "object": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2092 by Stepro",
+   "desc": "Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool: Joel Matip (FC Liverpool, 32)",
+   "cats": [
+    "2022-07-21 RB Leipzig - FC Liverpool",
+    "Joël Matip"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joël Matip"
+    ]
+   ],
+   "photoKey": "20220721fussballmannerfreundschaftsspielrbleipzigfcliverpool1dx2092bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joël Matip\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3872 x 2581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:23:14.426Z"
+}

@@ -1,0 +1,219 @@
+{
+ "id": "Q193488",
+ "name": "Steven Pienaar",
+ "era": "stopped in 2015 or later",
+ "rank": 1321,
+ "category": "Steven Pienaar",
+ "categoriesOnRecord": [
+  "Steven Pienaar"
+ ],
+ "p18": [
+  "Steven Pienaar, Everton.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Steven Pienaar"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "LOSC Lille vs Everton FC (Europa League 2014-2015).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Steven Pienaar, Everton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_Pienaar,_Everton.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Steven_Pienaar%2C_Everton.jpg/500px-Steven_Pienaar%2C_Everton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 481,
+    "original": false
+   },
+   "original": {
+    "w": 582,
+    "h": 560,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Steven_Pienaar%2C_Everton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick",
+   "date": "2009-04-24 18:00:23",
+   "object": "Steven Pienaar, Everton",
+   "desc": "Steven Pienaar of Everton against Fulham",
+   "cats": [
+    "Fulham v Everton, 24 May 2009",
+    "Steven Pienaar"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Steven Pienaar"
+    ]
+   ],
+   "photoKey": "stevenpienaareverton",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "582 x 560: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Steven Pienaar 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_Pienaar_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Steven_Pienaar_2015.jpg/500px-Steven_Pienaar_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 722,
+    "original": false
+   },
+   "original": {
+    "w": 1398,
+    "h": 2020,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Steven_Pienaar_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tommy Low from Singapore, Singapore",
+   "date": "2015-07-18 20:05",
+   "object": "Steven Pienaar 2015",
+   "desc": "Steven Pienaar warming-up for Everton in 2015.",
+   "cats": [
+    "Premier League Asia Trophy 2015",
+    "Sports warm-ups",
+    "Steven Pienaar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steven Pienaar"
+    ]
+   ],
+   "photoKey": "stevenpienaar2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steven Pienaar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1398 x 2020: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "StevenPienaar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:StevenPienaar.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/StevenPienaar.jpg/500px-StevenPienaar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 546,
+    "original": false
+   },
+   "original": {
+    "w": 733,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/StevenPienaar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2009-04-24 18:00",
+   "object": "StevenPienaar",
+   "desc": "Steven Pienaar, Everton",
+   "cats": [
+    "Fulham v Everton, 24 May 2009",
+    "Steven Pienaar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steven Pienaar"
+    ]
+   ],
+   "photoKey": "stevenpienaar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steven Pienaar\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "733 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Steven Pienaar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_Pienaar.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Steven_Pienaar.jpg/500px-Steven_Pienaar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Steven_Pienaar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Steven Pienaar",
+   "desc": "Steven Pienaar",
+   "cats": [
+    "Steven Pienaar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steven Pienaar"
+    ]
+   ],
+   "photoKey": "stevenpienaar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steven Pienaar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:23:26.350Z"
+}

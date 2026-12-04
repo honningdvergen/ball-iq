@@ -1,0 +1,47 @@
+{
+ "id": "Q207127",
+ "name": "Zlatan Ljubijankič",
+ "era": "everyone else",
+ "rank": 1325,
+ "category": "Zlatan Ljubijankić",
+ "categoriesOnRecord": [
+  "Zlatan Ljubijankić"
+ ],
+ "p18": [
+  "Zlatan Ljubijankić 2009.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zlatan Ljubijankić"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (05).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (48).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:23:42.321Z"
+}

@@ -1,0 +1,204 @@
+{
+ "id": "Q125438",
+ "name": "Massimo Oddo",
+ "era": "everyone else",
+ "rank": 1678,
+ "category": "Massimo Oddo",
+ "categoriesOnRecord": [
+  "Massimo Oddo"
+ ],
+ "p18": [
+  "Oddo Perugia (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Massimo Oddo"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Massimo Oddo Lecce-Roma 2012 (cropped).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Massimo Oddo Lecce-Roma 2012.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Mehdi Mahdavikia 13920907194533767.jpg",
+   "another player's whole name",
+   "mehdi mahdavikia"
+  ],
+  [
+   "Oddo and Mayor.png",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oddo Perugia (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oddo_Perugia_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Oddo_Perugia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 415,
+    "h": 477,
+    "original": true
+   },
+   "original": {
+    "w": 415,
+    "h": 477,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Oddo_Perugia_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mech867",
+   "date": "2019-11-23",
+   "object": "Oddo Perugia (cropped)",
+   "desc": "Udine (Italy), \"Friuli\" Stadium, November 23, 2019. Massimo Oddo, coach of A.C. Perugia Calcio, during the press conference after 0-3 loss versus Pordenone Calcio, Matchday 13 of the Italian League 2019–20 Serie B.",
+   "cats": [
+    "Association football in Italy in 2019",
+    "History of AC Perugia Calcio",
+    "Massimo Oddo",
+    "November 2019 in Udine",
+    "Press conferences in sports",
+    "Serie B 2019-2020",
+    "Serie B matches in 2019"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Massimo Oddo"
+    ]
+   ],
+   "photoKey": "oddoperugia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "415 x 477: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Massimo Oddo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Massimo_Oddo.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Massimo_Oddo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 402,
+    "h": 510,
+    "original": true
+   },
+   "original": {
+    "w": 402,
+    "h": 510,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Massimo_Oddo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Мельников Александр",
+   "date": "3.08.2007",
+   "object": "Massimo Oddo",
+   "desc": "Massimo Oddo",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "AC Milan v PSV, 3 August 2007",
+    "Massimo Oddo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Massimo Oddo"
+    ]
+   ],
+   "photoKey": "massimooddo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Massimo Oddo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "402 x 510: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Oddo Perugia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oddo_Perugia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Oddo_Perugia.jpg/500px-Oddo_Perugia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 316,
+    "original": false
+   },
+   "original": {
+    "w": 755,
+    "h": 477,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Oddo_Perugia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mech867",
+   "date": "2019-11-23",
+   "object": "Oddo Perugia",
+   "desc": "Udine (Italy), \"Friuli\" Stadium, November 23, 2019. Massimo Oddo, coach of A.C. Perugia Calcio, during the press conference after 0-3 loss versus Pordenone Calcio, Matchday 13 of the Italian League 2019–20 Serie B.",
+   "cats": [
+    "Association football in Italy in 2019",
+    "History of AC Perugia Calcio",
+    "Massimo Oddo",
+    "November 2019 in Udine",
+    "Press conferences in sports",
+    "Serie B 2019-2020",
+    "Serie B matches in 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Massimo Oddo"
+    ]
+   ],
+   "photoKey": "oddoperugia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Massimo Oddo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "755 x 477: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:41:12.829Z"
+}

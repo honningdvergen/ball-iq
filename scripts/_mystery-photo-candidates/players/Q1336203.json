@@ -1,0 +1,220 @@
+{
+ "id": "Q1336203",
+ "name": "Graham Arnold",
+ "era": "everyone else",
+ "rank": 1133,
+ "category": "Graham Arnold (soccer)",
+ "categoriesOnRecord": [
+  "Graham Arnold (soccer)"
+ ],
+ "p18": [
+  "4822290 AE7I6542 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Graham Arnold (soccer)"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Graham Arnold coaching Australia vs Syria, 15 January 20190 Asian Cup.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Graham Arnold 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Graham_Arnold_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Graham_Arnold_2026.jpg/500px-Graham_Arnold_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Graham_Arnold_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ali Mohammed Mahdi",
+   "date": "2026-02-09 03:14:09",
+   "object": "Graham Arnold 2026",
+   "desc": "غراهام أرنولد في عام 2026",
+   "cats": [
+    "Graham Arnold (soccer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Graham Arnold (soccer)"
+    ]
+   ],
+   "photoKey": "grahamarnold2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Graham Arnold (soccer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Graham Arnold.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Graham_Arnold.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Graham_Arnold.jpg/500px-Graham_Arnold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Graham_Arnold.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "AsianFC",
+   "date": "2007-07-13 22:32",
+   "object": "Graham Arnold",
+   "desc": "Australian soccrer coach Graham Arnold",
+   "cats": [
+    "AFC Asian Cup 2007",
+    "Graham Arnold (soccer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Graham Arnold (soccer)"
+    ]
+   ],
+   "photoKey": "grahamarnold",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Graham Arnold (soccer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Asian Cup Australia-Oman II.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asian_Cup_Australia-Oman_II.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Asian_Cup_Australia-Oman_II.jpg/500px-Asian_Cup_Australia-Oman_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Asian_Cup_Australia-Oman_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "AsianFC from Australia",
+   "date": "2007-07-08 22:44",
+   "object": "Asian Cup Australia-Oman II",
+   "desc": "Australian Football coach Graham Arnold at the post match press conference. a href=\" http://asianfc.com \" asianfc.com /a",
+   "cats": [
+    "AFC Asian Cup 2007",
+    "Graham Arnold (soccer)",
+    "Matches of Australia national association football team"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Graham Arnold (soccer)"
+    ]
+   ],
+   "photoKey": "asiancupaustraliaomanii",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Graham Arnold (soccer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "UAE&AUS 20190125 Asian Cup 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UAE%26AUS_20190125_Asian_Cup_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/UAE%26AUS_20190125_Asian_Cup_17.jpg/500px-UAE%26AUS_20190125_Asian_Cup_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/UAE%26AUS_20190125_Asian_Cup_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-01-25",
+   "object": "UAE&AUS 20190125 Asian Cup 17",
+   "desc": "Coach Graham Arnold. United Arab Emirates-Australia, 2019 AFC Asian Cup quarter-finals",
+   "cats": [
+    "Graham Arnold (soccer)",
+    "United Arab Emirates v Australia, 25 January 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Graham Arnold (soccer)"
+    ]
+   ],
+   "photoKey": "uaeaus20190125asiancup17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Graham Arnold (soccer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:15:34.139Z"
+}

@@ -1,0 +1,93 @@
+{
+ "id": "Q601466",
+ "name": "Shuhei Terada",
+ "era": "everyone else",
+ "rank": 1108,
+ "category": "Shuhei Terada",
+ "categoriesOnRecord": [
+  "Shuhei Terada"
+ ],
+ "p18": [
+  "Shuhei Terada.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shuhei Terada"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "FC Tokyo vs Kawasaki - corner.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Japan national team anthem vs Paraguay.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Shuhei Terada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shuhei_Terada.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Shuhei_Terada.jpg/500px-Shuhei_Terada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 499,
+    "original": false
+   },
+   "original": {
+    "w": 655,
+    "h": 654,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Shuhei_Terada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy from Kawasaki, Kanagawa, Japan",
+   "date": "2010-04-04 17:35",
+   "object": "Shuhei Terada",
+   "desc": "Kawasaki Frontale vs FC Tokyo",
+   "cats": [
+    "Kawasaki Frontale v FC Tokyo, 4 April 2010",
+    "Shuhei Terada"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Shuhei Terada"
+    ]
+   ],
+   "photoKey": "shuheiterada",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "655 x 654: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:14:30.134Z"
+}

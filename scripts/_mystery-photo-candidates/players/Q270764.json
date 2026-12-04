@@ -1,0 +1,88 @@
+{
+ "id": "Q270764",
+ "name": "Karina Maruyama",
+ "era": "everyone else",
+ "rank": 1558,
+ "category": "Karina Maruyama",
+ "categoriesOnRecord": [
+  "Karina Maruyama"
+ ],
+ "p18": [
+  "Karina Maruyama - Ibaraki - Nov 23 2020.jpeg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Karina Maruyama"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Elaine Estrela Moura.jpg",
+   "another player's last name",
+   "moura"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Karina Maruyama - Ibaraki - Nov 23 2020.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Karina_Maruyama_-_Ibaraki_-_Nov_23_2020.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Karina_Maruyama_-_Ibaraki_-_Nov_23_2020.jpeg/500px-Karina_Maruyama_-_Ibaraki_-_Nov_23_2020.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 716,
+    "h": 896,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Karina_Maruyama_-_Ibaraki_-_Nov_23_2020.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nesnad",
+   "date": "2020-11-23 22:16:20",
+   "object": "Karina Maruyama - Ibaraki - Nov 23 2020",
+   "desc": "丸山桂里奈（まるやま かりな、Karina Maruyama)",
+   "cats": [
+    "Karina Maruyama"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Karina Maruyama"
+    ]
+   ],
+   "photoKey": "karinamaruyamaibarakinov232020",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "716 x 896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:35:38.732Z"
+}

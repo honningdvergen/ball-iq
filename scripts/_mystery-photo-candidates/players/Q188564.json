@@ -1,0 +1,206 @@
+{
+ "id": "Q188564",
+ "name": "Massimo Ambrosini",
+ "era": "everyone else",
+ "rank": 1069,
+ "category": "Massimo Ambrosini",
+ "categoriesOnRecord": [
+  "Massimo Ambrosini"
+ ],
+ "p18": [
+  "Massimo Ambrosini in 2008.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 2,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 2,
+  "art, by its text or categories": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Massimo Ambrosini"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Ambrosini, AC Milan vs Real Madrid, 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mariano Rivera ready to toss coin at AC Milan vs Real Madrid.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mauro Tassotti standing in Yankee Stadium.jpg",
+   "another player's whole name",
+   "mauro tassotti"
+  ],
+  [
+   "Ozil with the ball, Real Madrid vs AC Milan.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Player entrance, Real Madrid vs AC Milan.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Robinho and Ambrosini.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Massimo Ambrosini cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Massimo_Ambrosini_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Massimo_Ambrosini_cropped.jpg/500px-Massimo_Ambrosini_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 594,
+    "original": false
+   },
+   "original": {
+    "w": 505,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Massimo_Ambrosini_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Massimo_Ambrosini.jpg : Roberto Vicario derivative work: Simo82 ( talk )",
+   "date": "2010-12-08 12:03",
+   "object": "Massimo Ambrosini cropped",
+   "desc": "Massimo Ambrosini",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Massimo Ambrosini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Massimo Ambrosini"
+    ]
+   ],
+   "photoKey": "massimoambrosini",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Massimo Ambrosini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "505 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Massimo Ambrosini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Massimo_Ambrosini.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Massimo_Ambrosini.jpg/500px-Massimo_Ambrosini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Massimo_Ambrosini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "06/05/2007",
+   "object": "Massimo Ambrosini",
+   "desc": "Massimo Ambrosini",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Massimo Ambrosini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Massimo Ambrosini"
+    ]
+   ],
+   "photoKey": "massimoambrosini",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Massimo Ambrosini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Massimo Ambrosini – A.C. Milan 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Massimo_Ambrosini_%E2%80%93_A.C._Milan_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Massimo_Ambrosini_%E2%80%93_A.C._Milan_2.jpg/500px-Massimo_Ambrosini_%E2%80%93_A.C._Milan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 982,
+    "original": false
+   },
+   "original": {
+    "w": 893,
+    "h": 1753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Massimo_Ambrosini_%E2%80%93_A.C._Milan_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2012-08-08",
+   "object": "Massimo Ambrosini – A.C. Milan 2",
+   "desc": "Taken by goatling with a Canon PowerShot SX40 HS camera. Massimo Ambrosini of A.C. Milan .",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Massimo Ambrosini",
+    "Real Madrid C.F. vs A.C. Milan, August 8, 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Massimo Ambrosini"
+    ]
+   ],
+   "photoKey": "massimoambrosiniacmilan2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Massimo Ambrosini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "893 x 1753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:12:06.106Z"
+}

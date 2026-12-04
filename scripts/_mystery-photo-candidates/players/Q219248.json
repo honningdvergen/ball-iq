@@ -1,0 +1,43 @@
+{
+ "id": "Q219248",
+ "name": "Marc Overmars",
+ "era": "everyone else",
+ "rank": 1081,
+ "category": "Marc Overmars",
+ "categoriesOnRecord": [
+  "Marc Overmars"
+ ],
+ "p18": [
+  "Marc Overmars.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "a scene, by its text": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marc Overmars"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Arsenal shirts worn by former players.jpg",
+   "its text names another player",
+   "\"sol campbell\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:12:56.077Z"
+}

@@ -1,0 +1,93 @@
+{
+ "id": "Q696463",
+ "name": "Néstor Gorosito",
+ "era": "everyone else",
+ "rank": 1229,
+ "category": "Néstor Gorosito",
+ "categoriesOnRecord": [
+  "Néstor Gorosito"
+ ],
+ "p18": [
+  "Gorosito poster sanlorenzo.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "art, by its name": 1,
+  "licence or author": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Néstor Gorosito"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Caniggia gorosito river 1986.jpg",
+   "another player's last name",
+   "caniggia"
+  ],
+  [
+   "San lorenzo celebra gol 1989.jpg",
+   "another player's last name",
+   "lorenzo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Néstor Gorosito (2010).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%A9stor_Gorosito_(2010).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/N%C3%A9stor_Gorosito_%282010%29.jpg/500px-N%C3%A9stor_Gorosito_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 873,
+    "h": 1310,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/N%C3%A9stor_Gorosito_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Justobecerra",
+   "date": null,
+   "object": "Néstor Gorosito (2010)",
+   "desc": "Néstor Gorosito, D.T. del Xerez C.D. en 2010.",
+   "cats": [
+    "2010 in association football in Europe",
+    "Néstor Gorosito"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Néstor Gorosito"
+    ]
+   ],
+   "photoKey": "nestorgorosito2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Néstor Gorosito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "873 x 1310: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:21:58.300Z"
+}

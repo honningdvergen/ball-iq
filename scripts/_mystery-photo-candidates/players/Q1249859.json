@@ -1,0 +1,96 @@
+{
+ "id": "Q1249859",
+ "name": "Rogério Ceni",
+ "era": "stopped in 2015 or later",
+ "rank": 1598,
+ "category": "Rogério Ceni",
+ "categoriesOnRecord": [
+  "Rogério Ceni"
+ ],
+ "p18": [
+  "Rogério Ceni.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 7,
+  "file name: a joining word": 1,
+  "description: another player's last name": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rogério Ceni"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "BAHIA X SP Brasileirão 2012 Pituaçu.jpg",
+   "another player's last name",
+   "bahia"
+  ],
+  [
+   "Camisa do São Paulo Futebol Clube usada pelo goleiro Rogério Ceni, 2001, Acervo do Museu do Futebol - Frente.jpg",
+   "another player's last name",
+   "paulo"
+  ],
+  [
+   "Camisa do São Paulo Futebol Clube usada pelo goleiro Rogério Ceni, 2001, Acervo do Museu do Futebol - Verso.jpg",
+   "another player's last name",
+   "paulo"
+  ],
+  [
+   "Lula and Rogério Ceni.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Rogerio-Ceni-Sao-Paulo-Juventude-jun-2022 (cropped).jpg",
+   "another player's last name",
+   "paulo"
+  ],
+  [
+   "Rogerio-Ceni-Sao-Paulo-Juventude-jun-2022-2.jpg",
+   "another player's last name",
+   "paulo"
+  ],
+  [
+   "Rogerio-Ceni-Sao-Paulo-Juventude-jun-2022.jpg",
+   "another player's last name",
+   "paulo"
+  ],
+  [
+   "São Paulo parte 3 179.jpg",
+   "another player's last name",
+   "paulo"
+  ]
+ ],
+ "doubts": [
+  [
+   "Rogerio ceni.jpg",
+   "description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Rogério Ceni 2008.jpg",
+   "description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Rogério Ceni.jpg",
+   "description: another player's last name",
+   "paulo"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:37:06.747Z"
+}

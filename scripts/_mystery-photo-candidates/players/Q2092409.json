@@ -1,0 +1,243 @@
+{
+ "id": "Q2092409",
+ "name": "Juan Fernando Quintero",
+ "era": "playing now",
+ "rank": 1711,
+ "category": "Juan Fernando Quintero",
+ "categoriesOnRecord": [
+  "Juan Fernando Quintero"
+ ],
+ "p18": [
+  "Juan Quintero (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 7,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juan Fernando Quintero"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Colombia and Ivory Coast match at the FIFA World Cup 2014-06-19 (16).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Poland vs Colombia 2018 World Cup 15.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Entrainement SRFC Dinan 20150902 - Joueurs (1).JPG",
+   "description: another player's last name",
+   "moreira"
+  ],
+  [
+   "Quintero 2018.png",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (1) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_(1)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29_%28cropped%29.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 756,
+    "original": false
+   },
+   "original": {
+    "w": 607,
+    "h": 918,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 17:04:13",
+   "object": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (1) (cropped)",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Juan Fernando Quintero .",
+   "cats": [
+    "Juan Fernando Quintero",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Fernando Quintero"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902juanfernandoquintero1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Fernando Quintero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "607 x 918: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (1).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_(1).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 1943,
+    "h": 2772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 17:04:13",
+   "object": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (1)",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Juan Fernando Quintero .",
+   "cats": [
+    "Juan Fernando Quintero",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Fernando Quintero"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902juanfernandoquintero1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Fernando Quintero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1943 x 2772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%282%29.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 545,
+    "original": false
+   },
+   "original": {
+    "w": 2141,
+    "h": 2334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 17:05:36",
+   "object": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (2)",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Juan Fernando Quintero .",
+   "cats": [
+    "Juan Fernando Quintero",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Fernando Quintero"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902juanfernandoquintero2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Fernando Quintero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2141 x 2334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (3).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_(3).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%283%29.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 1848,
+    "h": 2346,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Entrainement_SRFC_Dinan_20150902_-_Juan_Fernando_Quintero_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 17:55:05",
+   "object": "Entrainement SRFC Dinan 20150902 - Juan Fernando Quintero (3)",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Juan Fernando Quintero signe des autographes.",
+   "cats": [
+    "Juan Fernando Quintero",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juan Fernando Quintero"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902juanfernandoquintero3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juan Fernando Quintero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1848 x 2346: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:43:42.838Z"
+}

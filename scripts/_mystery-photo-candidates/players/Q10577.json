@@ -1,0 +1,169 @@
+{
+ "id": "Q10577",
+ "name": "Tom Cleverley",
+ "era": "stopped in 2015 or later",
+ "rank": 1163,
+ "category": "Tom Cleverley",
+ "categoriesOnRecord": [
+  "Tom Cleverley"
+ ],
+ "p18": [
+  "Tom Cleverley 2015.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: another player's last name": 1,
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tom Cleverley"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Chelsea 3 Aston Villa 0 (15349410556).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Cleverly + welbeck.jpg",
+   "another player's last name",
+   "welbeck"
+  ],
+  [
+   "Kick-Off, Great Britain Vs Uruguay (7725901130).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Michael Carrick and Thomas Cleverley.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Santi Cazorla on the ball 1 (16395664056).jpg",
+   "another player's whole name",
+   "santi cazorla"
+  ],
+  [
+   "Theo Walcott on the ball 1 (16420702932).jpg",
+   "another player's whole name",
+   "theo walcott"
+  ],
+  [
+   "Tom Cleverley goal vs MLS All-Stars cropped.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tom Cleverley goal vs MLS All-Stars.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tom Cleverley 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cleverley_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Tom_Cleverley_2015.jpg/500px-Tom_Cleverley_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 761,
+    "original": false
+   },
+   "original": {
+    "w": 855,
+    "h": 1301,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Tom_Cleverley_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tommy Low from Singapore, Singapore",
+   "date": "2015-07-18 21:49",
+   "object": "Tom Cleverley 2015",
+   "desc": "Tom Cleverley playing for Everton in pre-season friendly against Arsenal on 18 July 2015.",
+   "cats": [
+    "Premier League Asia Trophy 2015",
+    "Tom Cleverley"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tom Cleverley"
+    ]
+   ],
+   "photoKey": "tomcleverley2015",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "855 x 1301: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Tom Cleverley 03102026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_Cleverley_03102026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Tom_Cleverley_03102026_%281%29.jpg/500px-Tom_Cleverley_03102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 540,
+    "original": false
+   },
+   "original": {
+    "w": 2029,
+    "h": 2193,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Tom_Cleverley_03102026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-10-03 13:39:24",
+   "object": "Tom Cleverley 03102026 (1)",
+   "desc": "Tom Cleverley prior to the match between Leyton Orient and Plymouth Argyle.",
+   "cats": [
+    "Leyton Orient v Plymouth Argyle, 3 October 2026",
+    "Tom Cleverley"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tom Cleverley"
+    ]
+   ],
+   "photoKey": "tomcleverley031020261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tom Cleverley\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2029 x 2193: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:16:24.168Z"
+}

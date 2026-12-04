@@ -1,0 +1,578 @@
+{
+ "id": "Q13365847",
+ "name": "Niklas Süle",
+ "era": "stopped in 2015 or later",
+ "rank": 1039,
+ "category": "Niklas Süle",
+ "categoriesOnRecord": [
+  "Niklas Süle"
+ ],
+ "p18": [
+  "20180602 FIFA Friendly Match Austria vs. Germany Niklas Süle 850 0725.jpg",
+  "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–111.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 13,
+  "a scene, by its name": 4,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 1,
+  "its text names another player": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Niklas Süle"
+   ],
+   "files": 47,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 47,
+ "someoneElse": [
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Alessandro Schöpf scoring 850 1182.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Niklas Süle 850 0725.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Team Germany 850 0740.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "2019147183228 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 5DS R - 0006 - 5DSR0267.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147184921 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 0615 - B70I8914.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147193603 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1544 - B70I9843.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147194317 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1798 - B70I0098.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147200453 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 0787 - AK8I2400.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147201734 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 2659 - B70I0959 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147201734 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 2659 - B70I0959.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Niklas Suele James Rodriguez Training 2019-04-10 FC Bayern Muenchen-1.jpg",
+   "another player's whole name",
+   "james rodriguez"
+  ],
+  [
+   "Sandro Wagner Niklas Suele Training 2018-05-08 FC Bayern Muenchen-1.jpg",
+   "another player's whole name",
+   "sandro wagner"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 25.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "South Korea vs Germany 2018 World Cup 37.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Thomas Mueller Niklas Suele Training 2019-04-10 FC Bayern Muenchen-1.jpg",
+   "another player's last name",
+   "thomas"
+  ]
+ ],
+ "doubts": [
+  [
+   "Niklas Sule Germany Austria June 2018.jpg",
+   "its text names another player",
+   "\"manuel neuer\""
+  ],
+  [
+   "Niklas Süle - Rio 2016.jpg",
+   "description: another player's last name",
+   "mane"
+  ],
+  [
+   "Niklas Süle 2016 (cropped).jpg",
+   "description: another player's last name",
+   "mane"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-5 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-5_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-5_%28cropped%29.jpg/500px-Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-5_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 741,
+    "original": false
+   },
+   "original": {
+    "w": 1478,
+    "h": 2191,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-5_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 8 May 2018",
+   "object": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-5 (cropped)",
+   "desc": "Niklas Süle, am 8. Mai 2018 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle",
+    "Players of FC Bayern München in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20180508fcbayernmuenchen5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1478 x 2191: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-1.jpg/500px-Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 643,
+    "original": false
+   },
+   "original": {
+    "w": 2325,
+    "h": 2990,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 8 May 2018",
+   "object": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-1",
+   "desc": "Niklas Süle, am 8. Mai 2018 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle",
+    "Players of FC Bayern München in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20180508fcbayernmuenchen1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2325 x 2990: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-2.jpg/500px-Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 573,
+    "original": false
+   },
+   "original": {
+    "w": 2457,
+    "h": 2814,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 8 May 2018",
+   "object": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-2",
+   "desc": "Niklas Süle, am 8. Mai 2018 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle",
+    "Players of FC Bayern München in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20180508fcbayernmuenchen2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2457 x 2814: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-3.jpg/500px-Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 1946,
+    "h": 2765,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 8 May 2018",
+   "object": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-3",
+   "desc": "Niklas Süle, am 8. Mai 2018 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle",
+    "Players of FC Bayern München in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20180508fcbayernmuenchen3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1946 x 2765: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-4.jpg/500px-Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 627,
+    "original": false
+   },
+   "original": {
+    "w": 2310,
+    "h": 2898,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 8 May 2018",
+   "object": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-4",
+   "desc": "Niklas Süle, am 8. Mai 2018 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle",
+    "Players of FC Bayern München in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20180508fcbayernmuenchen4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2310 x 2898: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-5.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-5.jpg/500px-Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 633,
+    "original": false
+   },
+   "original": {
+    "w": 1860,
+    "h": 2355,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Niklas_Suele_Training_2018-05-08_FC_Bayern_Muenchen-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 8 May 2018",
+   "object": "Niklas Suele Training 2018-05-08 FC Bayern Muenchen-5",
+   "desc": "Niklas Süle, am 8. Mai 2018 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle",
+    "Players of FC Bayern München in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20180508fcbayernmuenchen5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1860 x 2355: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Niklas Suele Training 2019-04-10 FC Bayern Muenchen-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-1.jpg/500px-Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2020,
+    "h": 3030,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 10 April 2019",
+   "object": "Niklas Suele Training 2019-04-10 FC Bayern Muenchen-1",
+   "desc": "Niklas Süle, am 10. April 2019 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20190410fcbayernmuenchen1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2020 x 3030: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Niklas Suele Training 2019-04-10 FC Bayern Muenchen-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-2.jpg/500px-Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 728,
+    "original": false
+   },
+   "original": {
+    "w": 1970,
+    "h": 2870,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 10 April 2019",
+   "object": "Niklas Suele Training 2019-04-10 FC Bayern Muenchen-2",
+   "desc": "Niklas Süle, am 10. April 2019 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20190410fcbayernmuenchen2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1970 x 2870: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Niklas Suele Training 2019-04-10 FC Bayern Muenchen-3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-3.jpg/500px-Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 679,
+    "original": false
+   },
+   "original": {
+    "w": 2230,
+    "h": 3030,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Niklas_Suele_Training_2019-04-10_FC_Bayern_Muenchen-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 10 April 2019",
+   "object": "Niklas Suele Training 2019-04-10 FC Bayern Muenchen-3",
+   "desc": "Niklas Süle, am 10. April 2019 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20190410fcbayernmuenchen3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2230 x 3030: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Niklas Suele Training 2019-09-01 FC Bayern Muenchen-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niklas_Suele_Training_2019-09-01_FC_Bayern_Muenchen-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Niklas_Suele_Training_2019-09-01_FC_Bayern_Muenchen-1.jpg/500px-Niklas_Suele_Training_2019-09-01_FC_Bayern_Muenchen-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 3640,
+    "h": 4809,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Niklas_Suele_Training_2019-09-01_FC_Bayern_Muenchen-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Rufus46",
+   "date": "Taken on 1 September 2019",
+   "object": "Niklas Suele Training 2019-09-01 FC Bayern Muenchen-1",
+   "desc": "Niklas Süle, am 1. September 2019 beim Training auf dem Gelände des FC Bayern München",
+   "cats": [
+    "Niklas Süle"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niklas Süle"
+    ]
+   ],
+   "photoKey": "niklassueletraining20190901fcbayernmuenchen1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niklas Süle\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3640 x 4809: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-04T16:10:12.314Z"
+}

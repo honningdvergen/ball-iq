@@ -1,0 +1,385 @@
+{
+ "id": "Q284078",
+ "name": "Yevhen Konoplyanka",
+ "era": "stopped in 2015 or later",
+ "rank": 1689,
+ "category": "Yevhen Konoplyanka",
+ "categoriesOnRecord": [
+  "Yevhen Konoplyanka"
+ ],
+ "p18": [
+  "Sev tren 2016 (7).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 2,
+  "shown for another player": 5,
+  "description: another player's last name": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 13,
+  "his whole name is not in its name or description": 36
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yevhen Konoplyanka"
+   ],
+   "files": 67,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 67,
+ "someoneElse": [
+  [
+   "Mikael Lustig - Yevhen Konoplyanka 20120611.jpg",
+   "another player's whole name",
+   "mikael lustig"
+  ],
+  [
+   "Ukraine vs Luxembourg 14062015 UEFA EURO 2016 Qualifying round - Group C (3).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ukraine vs Luxembourg 14062015 UEFA EURO 2016 Qualifying round - Group C (6).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Yevhen Konoplyanka - Mikael Lustig 20120611.jpg",
+   "another player's whole name",
+   "mikael lustig"
+  ]
+ ],
+ "doubts": [
+  [
+   "Yevhen Konoplyanka 20120611.jpg",
+   "description: another player's last name",
+   "ibrahimovic"
+  ],
+  [
+   "Yevhen Konoplyanka 2016.jpg",
+   "its text names another player",
+   "\"unai emery\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sev tren 2016 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sev_tren_2016_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sev_tren_2016_%287%29.jpg/500px-Sev_tren_2016_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 465,
+    "original": false
+   },
+   "original": {
+    "w": 599,
+    "h": 557,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sev_tren_2016_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-04-30 21:35:17",
+   "object": "Sev tren 2016 (7)",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2016-04-27 Sevilla FC open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "sevtren20167",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "599 x 557: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Yevhen Konoplyanka.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Yevhen_Konoplyanka.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Yevhen_Konoplyanka.JPG/500px-Yevhen_Konoplyanka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 1333,
+    "h": 1581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Yevhen_Konoplyanka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Ed1984",
+   "date": "2010-07-18",
+   "object": "Yevhen Konoplyanka",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2010-07-18 Dnipro Dnipropetrovsk vs Volyn Lutsk",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "yevhenkonoplyanka",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1333 x 1581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Yevhen Konoplyanka (35609141196).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yevhen_Konoplyanka_(35609141196).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Yevhen_Konoplyanka_%2835609141196%29.jpg/500px-Yevhen_Konoplyanka_%2835609141196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 323,
+    "original": false
+   },
+   "original": {
+    "w": 3280,
+    "h": 2121,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Yevhen_Konoplyanka_%2835609141196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Oleg Dubyna from Poltava, Ukraine",
+   "date": "2016-09-05 22:00",
+   "object": "Yevhen Konoplyanka (35609141196)",
+   "desc": "Yevhen Konoplyanka (UKR) during the match selection to the FIFA World Cup 2018 European Qualifying Ukraine - Iceland at the NSC Olimpiyskiy Stadium in Kyiv, Ukraine",
+   "cats": [
+    "2016-09-05 Ukraine vs Iceland",
+    "2016 in association football in Europe",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "yevhenkonoplyanka35609141196",
+   "photoNumber": "35609141196",
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3280 x 2121: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sev tren 2016 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sev_tren_2016_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Sev_tren_2016_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 450,
+    "h": 780,
+    "original": true
+   },
+   "original": {
+    "w": 450,
+    "h": 780,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Sev_tren_2016_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-04-30 21:34:31",
+   "object": "Sev tren 2016 (1)",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2016-04-27 Sevilla FC open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "sevtren20161",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "450 x 780: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Yevhen Konoplyanka 2010.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yevhen_Konoplyanka_2010.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Yevhen_Konoplyanka_2010.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 416,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 416,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Yevhen_Konoplyanka_2010.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станислав Ведмидь",
+   "date": "2010-05-06",
+   "object": "Yevhen Konoplyanka 2010",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2010-05-05 Dnipro Dnipropetrovsk vs Illichivets Mariupol",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "yevhenkonoplyanka2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "416 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Sev tren 2016 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sev_tren_2016_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sev_tren_2016_%289%29.jpg/500px-Sev_tren_2016_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 475,
+    "original": false
+   },
+   "original": {
+    "w": 569,
+    "h": 540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Sev_tren_2016_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-04-30 21:34:56",
+   "object": "Sev tren 2016 (9)",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2016-04-27 Sevilla FC open training",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "sevtren20169",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "569 x 540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Sev tren 2016 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sev_tren_2016_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sev_tren_2016_%2810%29.jpg/500px-Sev_tren_2016_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Sev_tren_2016_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2016-04-30",
+   "object": "Sev tren 2016 (10)",
+   "desc": "Yevhen Konoplyanka",
+   "cats": [
+    "2016-04-27 Sevilla FC open training",
+    "Press conferences in sports",
+    "Yevhen Konoplyanka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yevhen Konoplyanka"
+    ]
+   ],
+   "photoKey": "sevtren201610",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yevhen Konoplyanka\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "900 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:42:04.908Z"
+}

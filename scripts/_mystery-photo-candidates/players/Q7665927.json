@@ -1,0 +1,328 @@
+{
+ "id": "Q7665927",
+ "name": "Sébastien Haller",
+ "era": "playing now",
+ "rank": 1613,
+ "category": "Sébastien Haller",
+ "categoriesOnRecord": [
+  "Sébastien Haller"
+ ],
+ "p18": [
+  "Sébastien Haller 2.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 18,
+  "file name: a joining word": 13,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 31,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sébastien Haller"
+   ],
+   "files": 69,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 69,
+ "someoneElse": [
+  [
+   "Hertha BSC vs. West Ham United 20190731 (097).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (114).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (135).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (174).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (175).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (176).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (177).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (178).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (182).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (002).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (091).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (131) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (131).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "West Ham v Southampton (49604210761).jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sébastien Haller 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/S%C3%A9bastien_Haller_2.jpg/500px-S%C3%A9bastien_Haller_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1181,
+    "h": 1772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/S%C3%A9bastien_Haller_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Miensah02",
+   "date": "2024-01-12",
+   "object": "Sébastien Haller 2",
+   "desc": "Footballeur international ivoirien",
+   "cats": [
+    "Sébastien Haller"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1181 x 1772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sébastien Haller (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/S%C3%A9bastien_Haller_%28cropped%29.jpg/500px-S%C3%A9bastien_Haller_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 589,
+    "original": false
+   },
+   "original": {
+    "w": 1307,
+    "h": 1540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/S%C3%A9bastien_Haller_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Effathéophile105",
+   "date": "2022-01-23",
+   "object": "Sébastien Haller (cropped)",
+   "desc": "seance d' échauffement cote d'ivoir",
+   "cats": [
+    "Ivory Coast vs Egypt, 26 January 2022",
+    "Sébastien Haller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sébastien Haller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1307 x 1540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sébastien Haller 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/S%C3%A9bastien_Haller_1.jpg/500px-S%C3%A9bastien_Haller_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1181,
+    "h": 1772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/S%C3%A9bastien_Haller_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Miensah02",
+   "date": "2024-01-12",
+   "object": "Sébastien Haller 1",
+   "desc": "Footballeur international ivoirien",
+   "cats": [
+    "Sébastien Haller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sébastien Haller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1181 x 1772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sébastien Haller 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/S%C3%A9bastien_Haller_3.jpg/500px-S%C3%A9bastien_Haller_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1181,
+    "h": 1772,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/S%C3%A9bastien_Haller_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Miensah02",
+   "date": "2024-01-12",
+   "object": "Sébastien Haller 3",
+   "desc": "Le footballeur international ivoirien Sébastien Haller à l'entrainement",
+   "cats": [
+    "Sébastien Haller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sébastien Haller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1181 x 1772: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Sébastien Haller 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Haller_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/S%C3%A9bastien_Haller_2019.jpg/500px-S%C3%A9bastien_Haller_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/S%C3%A9bastien_Haller_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "-- Steindy ( talk ) 16:13, 29 August 2019 (UTC)",
+   "date": "2019-07-31 17:07:24",
+   "object": "Sébastien Haller 2019",
+   "desc": "Friendly match Hertha BSC (blue-white shirts) vs. West Ham United (red-blue shirts) at 31-07-2019 3-5 (3-2) in the Sonnenseestadium in Ritzing . – The photo shows Sébastien Haller (West Ham United).",
+   "cats": [
+    "Hertha BSC vs. West Ham United 20190731",
+    "Sébastien Haller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sébastien Haller"
+    ]
+   ],
+   "photoKey": "sebastienhaller2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sébastien Haller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "750 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:37:26.937Z"
+}

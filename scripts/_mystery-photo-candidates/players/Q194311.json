@@ -1,0 +1,119 @@
+{
+ "id": "Q194311",
+ "name": "Javier Aguirre",
+ "era": "everyone else",
+ "rank": 1072,
+ "category": "Javier Aguirre Onaindía",
+ "categoriesOnRecord": [
+  "Javier Aguirre Onaindía"
+ ],
+ "p18": [
+  "Javier Aguirre in Moscow.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Javier Aguirre Onaindía"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Javier Aguirre in Moscow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Javier_Aguirre_in_Moscow.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Javier_Aguirre_in_Moscow.jpg/500px-Javier_Aguirre_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 409,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 491,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Javier_Aguirre_in_Moscow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2007-10-25",
+   "object": "Javier Aguirre in Moscow",
+   "desc": "Javier Aguirre",
+   "cats": [
+    "Javier Aguirre Onaindía"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Javier Aguirre Onaindía"
+    ]
+   ],
+   "photoKey": "javieraguirreinmoscow",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "600 x 491: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Wiki javier aguirre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wiki_javier_aguirre.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wiki_javier_aguirre.jpg/500px-Wiki_javier_aguirre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 3543,
+    "h": 2835,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Wiki_javier_aguirre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Juancamartos",
+   "date": "2013-12-08 20:23:15",
+   "object": "Wiki javier aguirre",
+   "desc": "Real Jaén RCD Espanyol (8-12-2013)",
+   "cats": [
+    "Javier Aguirre Onaindía"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Javier Aguirre Onaindía"
+    ]
+   ],
+   "photoKey": "wikijavieraguirre",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Javier Aguirre Onaindía\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3543 x 2835: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:12:18.047Z"
+}

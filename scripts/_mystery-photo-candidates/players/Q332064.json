@@ -1,0 +1,69 @@
+{
+ "id": "Q332064",
+ "name": "Juan Alberto Schiaffino",
+ "era": "everyone else",
+ "rank": 1659,
+ "category": "Juan Alberto Schiaffino",
+ "categoriesOnRecord": [
+  "Juan Alberto Schiaffino"
+ ],
+ "p18": [
+  "Schiaffino (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "art, by its name": 1,
+  "not a picture": 4,
+  "art, by its text or categories": 2,
+  "licence or author": 3,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juan Alberto Schiaffino"
+   ],
+   "files": 15,
+   "skipped": [
+    [
+     "Casa Juan Alberto Schiaffino",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Cremaschi y Schiaffino, Estadio, 1946-02-02 (142).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Schiaffino e Rivera.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Schiaffino, Máspoli y Vidal, Estadio, 1945-12-22 (136).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Juan Alberto Schiaffino.png",
+   "its text names another player",
+   "\"moacir barbosa\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:40:04.767Z"
+}

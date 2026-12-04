@@ -1,0 +1,162 @@
+{
+ "id": "Q7503330",
+ "name": "Shoya Nakajima",
+ "era": "playing now",
+ "rank": 1612,
+ "category": "Shoya Nakajima",
+ "categoriesOnRecord": [
+  "Shoya Nakajima"
+ ],
+ "p18": [
+  "Nakajima.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shoya Nakajima"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nakajima.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nakajima.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Nakajima.jpg/500px-Nakajima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1199,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Nakajima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Andrés Oporto",
+   "date": "2019-07-05",
+   "object": "Nakajima",
+   "desc": "Shōya Nakajima with F.C. Porto .",
+   "cats": [
+    "Shoya Nakajima"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Shoya Nakajima"
+    ]
+   ],
+   "photoKey": "nakajima",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1199 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Shoya Nakajima 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoya_Nakajima_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shoya_Nakajima_2015.jpg/500px-Shoya_Nakajima_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1079,
+    "original": false
+   },
+   "original": {
+    "w": 709,
+    "h": 1530,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Shoya_Nakajima_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "yoppy",
+   "date": "2015-04-12",
+   "object": "Shoya Nakajima 2015",
+   "desc": "Shoya Nakajima from FC Tokyo",
+   "cats": [
+    "Shoya Nakajima"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shoya Nakajima"
+    ]
+   ],
+   "photoKey": "shoyanakajima2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shoya Nakajima\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "709 x 1530: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Shoya Nakajima.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoya_Nakajima.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Shoya_Nakajima.jpg/500px-Shoya_Nakajima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1016,
+    "original": false
+   },
+   "original": {
+    "w": 523,
+    "h": 1063,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Shoya_Nakajima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Andrés Oporto",
+   "date": "2019-07-05 21:33:19",
+   "object": "Shoya Nakajima",
+   "desc": "Shōya Nakajima, Player of FC Porto.",
+   "cats": [
+    "Shoya Nakajima"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shoya Nakajima"
+    ]
+   ],
+   "photoKey": "shoyanakajima",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shoya Nakajima\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "523 x 1063: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:37:22.723Z"
+}

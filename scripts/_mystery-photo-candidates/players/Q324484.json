@@ -1,0 +1,63 @@
+{
+ "id": "Q324484",
+ "name": "Valeriy Lobanovskyi",
+ "era": "everyone else",
+ "rank": 1527,
+ "category": "Valeriy Lobanovskyi",
+ "categoriesOnRecord": [
+  "Valeriy Lobanovskyi"
+ ],
+ "p18": [
+  "Valeri Lobanovsky.jpg"
+ ],
+ "removed": {
+  "art, by its name": 3,
+  "file name: another player's last name": 1,
+  "not a picture": 3,
+  "shown for another player": 2,
+  "art, by its text or categories": 2,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Valeriy Lobanovskyi"
+   ],
+   "files": 17,
+   "skipped": [
+    [
+     "Grave of Valeriy Lobanovskyi",
+     "art or objects (\"grave\")"
+    ],
+    [
+     "Statue of Valeriy Lobanovskyi at Mykhaila Hrushevskoho Street, Kyiv",
+     "art or objects (\"statue\")"
+    ],
+    [
+     "Valeriy Lobanovskyi Memorial Day, 13 May 2015",
+     "art or objects (\"memorial\")"
+    ],
+    [
+     "Valeriy Lobanovskyi Memorial Tournament",
+     "art or objects (\"memorial\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Valeri Lobanovsky.jpg",
+   "another player's last name",
+   "valeri"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:33:04.678Z"
+}

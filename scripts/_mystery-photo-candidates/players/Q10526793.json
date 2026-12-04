@@ -1,0 +1,87 @@
+{
+ "id": "Q10526793",
+ "name": "Ryōta Nagaki",
+ "era": "playing now",
+ "rank": 1472,
+ "category": "Ryota Nagaki",
+ "categoriesOnRecord": [
+  "Ryota Nagaki"
+ ],
+ "p18": [
+  "Ryota Nagaki.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 3,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ryota Nagaki"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Ventforet Kofu vs Shonan Bellmare - 2011 - 2.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ryota Nagaki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryota_Nagaki.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Ryota_Nagaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 492,
+    "h": 867,
+    "original": true
+   },
+   "original": {
+    "w": 492,
+    "h": 867,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Ryota_Nagaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hayato from Tokyo",
+   "date": "2011-02-05 13:48",
+   "object": "Ryota Nagaki",
+   "desc": "Ryota Nagaki, cropped from kofu - shonan",
+   "cats": [
+    "Ryota Nagaki"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ryota Nagaki"
+    ]
+   ],
+   "photoKey": "ryotanagaki",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "492 x 867: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:29:58.534Z"
+}

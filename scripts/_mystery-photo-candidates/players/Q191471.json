@@ -1,0 +1,35 @@
+{
+ "id": "Q191471",
+ "name": "Pedro Cea",
+ "era": "everyone else",
+ "rank": 1503,
+ "category": "Pedro Cea",
+ "categoriesOnRecord": [
+  "Pedro Cea"
+ ],
+ "p18": [
+  "Pedro Cea (1928).jpg"
+ ],
+ "removed": {
+  "licence or author": 10,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pedro Cea"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:31:20.629Z"
+}

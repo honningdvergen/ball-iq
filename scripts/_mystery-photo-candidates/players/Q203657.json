@@ -1,0 +1,35 @@
+{
+ "id": "Q203657",
+ "name": "Jon Dahl Tomasson",
+ "era": "everyone else",
+ "rank": 1654,
+ "category": "Jon Dahl Tomasson",
+ "categoriesOnRecord": [
+  "Jon Dahl Tomasson"
+ ],
+ "p18": [
+  "Dahl Thomasson 2021 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jon Dahl Tomasson"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:39:44.766Z"
+}

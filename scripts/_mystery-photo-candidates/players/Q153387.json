@@ -1,0 +1,111 @@
+{
+ "id": "Q153387",
+ "name": "Hasan Salihamidžić",
+ "era": "everyone else",
+ "rank": 1683,
+ "category": "Hasan Salihamidžić",
+ "categoriesOnRecord": [
+  "Hasan Salihamidžić"
+ ],
+ "p18": [
+  "Hasan Salihamidzic 2006.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hasan Salihamidžić"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "2019147193840 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1676 - B70I9975.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147193840 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1678 - B70I9977.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147193841 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1683 - B70I9982.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "2019147193841 2019-05-27 Fussball 1.FC Kaiserslautern vs FC Bayern München - Sven - 1D X MK II - 1685 - B70I9984.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Bosnia and Herzegovina national football team in 2002.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Persepolis VS Bayern Munich in 13 January 2006 Tehran 5.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hasan Salihamidžić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hasan_Salihamid%C5%BEi%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Hasan_Salihamid%C5%BEi%C4%87.jpg/500px-Hasan_Salihamid%C5%BEi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2304,
+    "h": 3072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hasan_Salihamid%C5%BEi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alex Schmitt",
+   "date": "2008-07-27 12:55:33",
+   "object": "Hasan Salihamidžić",
+   "desc": "Hasan Salihamidžić , Bosnian footballer, after the game between Juventus and Borussia Dortmund",
+   "cats": [
+    "Hasan Salihamidžić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hasan Salihamidžić"
+    ]
+   ],
+   "photoKey": "hasansalihamidzic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hasan Salihamidžić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "2304 x 3072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:41:42.789Z"
+}

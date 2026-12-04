@@ -1,0 +1,226 @@
+{
+ "id": "Q14309492",
+ "name": "Miloš Degenek",
+ "era": "stopped in 2015 or later",
+ "rank": 1473,
+ "category": "Miloš Degenek",
+ "categoriesOnRecord": [
+  "Miloš Degenek"
+ ],
+ "p18": [
+  "Milos Degenek Australia v USA 19 June 2026-96 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Miloš Degenek"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Aiden O'Neill Australia v USA 19 June 2026-60.jpg",
+   "another player's whole name",
+   "aiden o neill"
+  ],
+  [
+   "Connor Metcalfe Australia v USA 19 June 2026-246.jpg",
+   "another player's whole name",
+   "connor metcalfe"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Milos Degenek Australia v USA 19 June 2026-96 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milos_Degenek_Australia_v_USA_19_June_2026-96_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Milos_Degenek_Australia_v_USA_19_June_2026-96_%28cropped%29.jpg/500px-Milos_Degenek_Australia_v_USA_19_June_2026-96_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2072,
+    "h": 3107,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Milos_Degenek_Australia_v_USA_19_June_2026-96_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:52:39",
+   "object": "Milos Degenek Australia v USA 19 June 2026-96 (cropped)",
+   "desc": "Milos Degenek during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Miloš Degenek",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Miloš Degenek"
+    ]
+   ],
+   "photoKey": "milosdegenekaustraliavusa19june202696",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2072 x 3107: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Milos Degenek Australia v USA 19 June 2026-96.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milos_Degenek_Australia_v_USA_19_June_2026-96.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Milos_Degenek_Australia_v_USA_19_June_2026-96.jpg/500px-Milos_Degenek_Australia_v_USA_19_June_2026-96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Milos_Degenek_Australia_v_USA_19_June_2026-96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-19 14:52:39",
+   "object": "Milos Degenek Australia v USA 19 June 2026-96",
+   "desc": "Milos Degenek during United States v Australia on 19 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 32, United States v Australia",
+    "Miloš Degenek",
+    "WikiPortraits at 2026 FIFA World Cup (United States v Australia, 19 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miloš Degenek"
+    ]
+   ],
+   "photoKey": "milosdegenekaustraliavusa19june202696",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miloš Degenek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Milos degenek.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milos_degenek.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Milos_degenek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 441,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 441,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Milos_degenek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": "2013-07-26",
+   "object": "Milos degenek",
+   "desc": "Milos Degenek vor seiner Einwechslung beim Spiel gegen Darmstadt 98. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Miloš Degenek",
+    "VfB Stuttgart II - SV Darmstadt 98, 2013 July 26"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miloš Degenek"
+    ]
+   ],
+   "photoKey": "milosdegenek",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miloš Degenek\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "441 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Degenek Milos Columbus Crew Meet the Team 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Degenek_Milos_Columbus_Crew_Meet_the_Team_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Degenek_Milos_Columbus_Crew_Meet_the_Team_2022.jpg/500px-Degenek_Milos_Columbus_Crew_Meet_the_Team_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 553,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 3347,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Degenek_Milos_Columbus_Crew_Meet_the_Team_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jay eyem",
+   "date": "2022-07-24 15:42:02",
+   "object": "Degenek Milos Columbus Crew Meet the Team 2022",
+   "desc": "Picture of Milos Degenek at a Columbus Crew Meet the Team event in 2022.",
+   "cats": [
+    "Miloš Degenek"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miloš Degenek"
+    ]
+   ],
+   "photoKey": "degenekmiloscolumbuscrewmeettheteam2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miloš Degenek\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3024 x 3347: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:30:02.588Z"
+}

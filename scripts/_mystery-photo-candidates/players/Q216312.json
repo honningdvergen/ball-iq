@@ -1,0 +1,81 @@
+{
+ "id": "Q216312",
+ "name": "José Luis Chilavert",
+ "era": "everyone else",
+ "rank": 1077,
+ "category": "José Luis Chilavert",
+ "categoriesOnRecord": [
+  "José Luis Chilavert"
+ ],
+ "p18": [
+  "Chilavert sanlorenzo.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 4,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 2,
+  "licence or author": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Luis Chilavert"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "1986 Rosario Central 2-San Lorenzo de Almagro 1.png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "1986 San Lorenzo de Almagro 1-Rosario Central 1.png",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Camisa do Club Atlético Vélez Sarsfield usada pelo goleiro Chilavert, 1996, Acervo do Museu do Futebol - Frente.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Camisa do Club Atlético Vélez Sarsfield usada pelo goleiro Chilavert, 1996, Acervo do Museu do Futebol - Verso.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Fillol chilavert.jpg",
+   "another player's last name",
+   "fillol"
+  ],
+  [
+   "Velez equipo 1995apertura.jpg",
+   "another player's last name",
+   "velez"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chilavert 2014 (cropped).jpg",
+   "description: another player's last name",
+   "martin"
+  ],
+  [
+   "Chilavert 2014.jpg",
+   "description: another player's last name",
+   "martin"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:12:40.060Z"
+}

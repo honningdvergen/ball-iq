@@ -1,0 +1,283 @@
+{
+ "id": "Q214886",
+ "name": "Maxi Pereira",
+ "era": "stopped in 2015 or later",
+ "rank": 1651,
+ "category": "Maxi Pereira",
+ "categoriesOnRecord": [
+  "Maxi Pereira"
+ ],
+ "p18": [
+  "20171114 AUT URU 4527.jpg"
+ ],
+ "removed": {
+  "not a picture": 26,
+  "file name: another player's whole name": 5,
+  "file name: another player's last name": 1,
+  "file name: its name is about a club or a place, not him": 2,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 12,
+  "also in another person's category": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maxi Pereira"
+   ],
+   "files": 12,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year",
+    "Maxi Pereira in 2010"
+   ],
+   "files": 17,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year",
+    "Maxi Pereira in 2014"
+   ],
+   "files": 21,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year",
+    "Maxi Pereira in 2015"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Maxi Pereira",
+    "Maxi Pereira by year",
+    "Maxi Pereira in 2017"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 57,
+ "someoneElse": [
+  [
+   "A07 Marko Arnautović U16 Maximiliano Pereira 3232.jpg",
+   "another player's whole name",
+   "marko arnautovic"
+  ],
+  [
+   "A10 Zlatko Junuzović U16 Maximiliano Pereira 3028.jpg",
+   "another player's whole name",
+   "zlatko junuzovic"
+  ],
+  [
+   "A13 Markus Suttner U11 Christian Stuani 3204.jpg",
+   "another player's whole name",
+   "markus suttner"
+  ],
+  [
+   "A27 David Alaba U16 Maximiliano Pereira 3179.jpg",
+   "another player's whole name",
+   "david alaba"
+  ],
+  [
+   "A27 David Alaba U16 Maximiliano Pereira 3244.jpg",
+   "another player's whole name",
+   "david alaba"
+  ],
+  [
+   "U11 Christian Stuani 3197.jpg",
+   "another player's last name",
+   "christian"
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (1).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (13).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Netherlands Uruguay 6.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Diego Forlán in 2010\")"
+  ],
+  [
+   "20171114 AUT URU 7801 (cropped) 2.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "20171114 AUT URU 7801.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20171114 AUT URU 4527.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4527.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/20171114_AUT_URU_4527.jpg/500px-20171114_AUT_URU_4527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1422,
+    "h": 948,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/20171114_AUT_URU_4527.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:42:05",
+   "object": "20171114 AUT URU 4527",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Maxi Pereira (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Maxi Pereira",
+    "Maxi Pereira in 2017"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Maxi Pereira"
+    ],
+    [
+     "Maxi Pereira",
+     "Maxi Pereira by year",
+     "Maxi Pereira in 2017"
+    ]
+   ],
+   "photoKey": "20171114auturu4527",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1422 x 948: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Maxi Pereira-jikatu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxi_Pereira-jikatu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Maxi_Pereira-jikatu.jpg/500px-Maxi_Pereira-jikatu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1365,
+    "h": 2047,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Maxi_Pereira-jikatu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius from Montevideo, Uruguay",
+   "date": "2013-09-10 22:45",
+   "object": "Maxi Pereira-jikatu",
+   "desc": "Maxi Pereira playing for Uruguay.",
+   "cats": [
+    "2013 in association football",
+    "Maxi Pereira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxi Pereira"
+    ]
+   ],
+   "photoKey": "maxipereirajikatu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxi Pereira\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1365 x 2047: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "LocM-Por (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LocM-Por_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/LocM-Por_%286%29.jpg/500px-LocM-Por_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 533,
+    "original": false
+   },
+   "original": {
+    "w": 552,
+    "h": 588,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/LocM-Por_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-30 14:01:36",
+   "object": "LocM-Por (6)",
+   "desc": "Maxi Pereira",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Porto, 24 October 2018",
+    "Maxi Pereira"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxi Pereira"
+    ]
+   ],
+   "photoKey": "locmpor6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxi Pereira\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "552 x 588: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:39:32.952Z"
+}

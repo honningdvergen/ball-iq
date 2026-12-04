@@ -1,0 +1,88 @@
+{
+ "id": "Q274872",
+ "name": "Émerson Leão",
+ "era": "everyone else",
+ "rank": 1559,
+ "category": "Emerson Leão",
+ "categoriesOnRecord": [
+  "Emerson Leão"
+ ],
+ "p18": [
+  "Emerson Leao.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "art, by its text or categories": 2,
+  "licence or author": 5,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emerson Leão"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "WK 74, training Brazilie keeper E Leao tijdens training, Bestanddeelnr 927-2955.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emerson Leao.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emerson_Leao.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emerson_Leao.jpg/500px-Emerson_Leao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Emerson_Leao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Júnior Faria/flickr",
+   "date": "2008-03-03",
+   "object": "Emerson Leao",
+   "desc": "(portuguese) Emerson Leão, ex-jogador e hoje técnico de futebol brasileiro",
+   "cats": [
+    "Emerson Leão"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emerson Leão"
+    ]
+   ],
+   "photoKey": "emersonleao",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:35:42.798Z"
+}

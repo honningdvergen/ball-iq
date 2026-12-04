@@ -1,0 +1,137 @@
+{
+ "id": "Q295887",
+ "name": "Vítor Baía",
+ "era": "everyone else",
+ "rank": 1666,
+ "category": "Vítor Baía",
+ "categoriesOnRecord": [
+  "Vítor Baía"
+ ],
+ "p18": [
+  "Vítor Baía.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vítor Baía"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Vitor baia in 2016.jpg",
+   "description: another player's last name",
+   "martins"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vítor Baía.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:V%C3%ADtor_Ba%C3%ADa.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/V%C3%ADtor_Ba%C3%ADa.JPG/500px-V%C3%ADtor_Ba%C3%ADa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 637,
+    "original": false
+   },
+   "original": {
+    "w": 1542,
+    "h": 1966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/V%C3%ADtor_Ba%C3%ADa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2013-01-12",
+   "object": "Vítor Baía",
+   "desc": "Vítor Baía in Geneva, Switzerland",
+   "cats": [
+    "Vítor Baía"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Vítor Baía"
+    ]
+   ],
+   "photoKey": "vitorbaia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1542 x 1966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Vitor Baia in Tehran.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vitor_Baia_in_Tehran.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Vitor_Baia_in_Tehran.jpg/500px-Vitor_Baia_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Vitor_Baia_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hossein Heidarpour",
+   "date": "2015-08-28",
+   "object": "Vitor Baia in Tehran",
+   "desc": "Vitor Baia, a player of the world soccer stars team in Tehran for a charity football match in Iran.",
+   "cats": [
+    "Iranian Stars v World Stars, 28 August 2015",
+    "Vítor Baía"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vítor Baía"
+    ]
+   ],
+   "photoKey": "vitorbaiaintehran",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vítor Baía\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "533 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:40:28.771Z"
+}

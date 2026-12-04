@@ -1,0 +1,321 @@
+{
+ "id": "Q262203",
+ "name": "Fatih Terim",
+ "era": "stopped in 2015 or later",
+ "rank": 968,
+ "category": "Fatih Terim",
+ "categoriesOnRecord": [
+  "Fatih Terim"
+ ],
+ "p18": [
+  "Fatih Terim 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 11,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fatih Terim"
+   ],
+   "files": 22,
+   "skipped": [
+    [
+     "Başakşehir Fatih Terim Stadium",
+     "not photographs of him (\"stadium\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "AUT vs. TUR 2016-03-29 (171).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (172).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (173).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (174).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (175).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (176).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (177).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (178).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (194).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (195).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (217).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fatih Terim 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fatih_Terim_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Fatih_Terim_2018.jpg/500px-Fatih_Terim_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 513,
+    "h": 770,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Fatih_Terim_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ирина Рыбакова",
+   "date": "2018-11-26 17:22:57",
+   "object": "Fatih Terim 2018",
+   "desc": "«Галатасарай» готовится к матчу с «Локомотивом»",
+   "cats": [
+    "Fatih Terim"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Fatih Terim"
+    ]
+   ],
+   "photoKey": "fatihterim2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "513 x 770: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Fatih Terim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fatih_Terim.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Fatih_Terim.jpg/500px-Fatih_Terim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 388,
+    "original": false
+   },
+   "original": {
+    "w": 599,
+    "h": 465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Fatih_Terim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Давиденко Валерий",
+   "date": "10.06.2009",
+   "object": "Fatih Terim",
+   "desc": "Fatih Terim",
+   "cats": [
+    "2009-08-12 Ukraine vs Turkey",
+    "Fatih Terim"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fatih Terim"
+    ]
+   ],
+   "photoKey": "fatihterim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fatih Terim\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "599 x 465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Adana Demirspor 1973 74-1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adana_Demirspor_1973_74-1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Adana_Demirspor_1973_74-1.jpg/500px-Adana_Demirspor_1973_74-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 342,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Adana_Demirspor_1973_74-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hayat dergisi",
+   "date": "1973-03-14",
+   "object": "Adana Demirspor 1973 74-1",
+   "desc": "Adana Demirspor in 1973-74. First season of the longest spell (1973-84) at Turkish First Tier. Fatih Terim is standing third from the left.",
+   "cats": [
+    "Adana Demirspor",
+    "Fatih Terim",
+    "Group photographs of association football clubs in 1973",
+    "Group photographs of association football teams in Turkey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fatih Terim"
+    ]
+   ],
+   "photoKey": "adanademirspor1973741",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fatih Terim\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1973, after he was 15",
+    "1024 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Fatih Terim G.Saray-Manisaspor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fatih_Terim_G.Saray-Manisaspor.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Fatih_Terim_G.Saray-Manisaspor.jpg/500px-Fatih_Terim_G.Saray-Manisaspor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 508,
+    "original": false
+   },
+   "original": {
+    "w": 509,
+    "h": 517,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Fatih_Terim_G.Saray-Manisaspor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2011-12-21",
+   "object": "Fatih Terim G.Saray-Manisaspor",
+   "desc": "Fatih Terim @ GS-Manisa match",
+   "cats": [
+    "Fatih Terim",
+    "Men of Turkey in 2011",
+    "Sportspeople from Turkey in 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fatih Terim"
+    ]
+   ],
+   "photoKey": "fatihterimgsaraymanisaspor",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fatih Terim\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "509 x 517: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ukr-Tur (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ukr-Tur_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Ukr-Tur_%283%29.jpg/500px-Ukr-Tur_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ukr-Tur_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Игорь Снисаренко",
+   "date": "2015-02-06 23:57:31",
+   "object": "Ukr-Tur (3)",
+   "desc": "Fatih Terim",
+   "cats": [
+    "2009-08-12 Ukraine vs Turkey",
+    "Fatih Terim"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fatih Terim"
+    ]
+   ],
+   "photoKey": "ukrtur3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fatih Terim\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "700 x 465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:07:55.937Z"
+}

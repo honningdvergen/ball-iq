@@ -1,0 +1,309 @@
+{
+ "id": "Q370339",
+ "name": "Wilfried Bony",
+ "era": "stopped in 2015 or later",
+ "rank": 1364,
+ "category": "Wilfried Bony",
+ "categoriesOnRecord": [
+  "Wilfried Bony"
+ ],
+ "p18": [
+  "Wilfried Bony cropped.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "shown for another player": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wilfried Bony"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Bony Jantscher 9102.JPG",
+   "another player's last name",
+   "jantscher"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wilfried Bony cropped.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Bony_cropped.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Wilfried_Bony_cropped.JPG/500px-Wilfried_Bony_cropped.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 938,
+    "h": 938,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Wilfried_Bony_cropped.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2012-11-14 21:21:59",
+   "object": "Wilfried Bony cropped",
+   "desc": "ÖFB freundschaftliches Länderspiel - Österreich vs Elfenbeinküste am 14. November 2012 The making of this work was supported by Wikimedia Austria . For other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich . Elfenbeinküste Nr. 12: Wilfried Bony",
+   "cats": [
+    "Länderspiel Österreich - Elfenbeinküste 14. November 2012",
+    "Wilfried Bony"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Wilfried Bony"
+    ]
+   ],
+   "photoKey": "wilfriedbony",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "938 x 938: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Wilfried Bony 8777.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Bony_8777.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Wilfried_Bony_8777.JPG/500px-Wilfried_Bony_8777.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2276,
+    "h": 2276,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Wilfried_Bony_8777.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2012-11-14 20:32:36",
+   "object": "Wilfried Bony 8777",
+   "desc": "ÖFB freundschaftliches Länderspiel - Österreich vs Elfenbeinküste am 14. November 2012 The making of this work was supported by Wikimedia Austria . For other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich . Elfenbeinküste Nr. 12: Wilfried Bony",
+   "cats": [
+    "Länderspiel Österreich - Elfenbeinküste 14. November 2012",
+    "Wilfried Bony"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Bony"
+    ]
+   ],
+   "photoKey": "wilfriedbony8777",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Bony\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2276 x 2276: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Wilfried Bony 8898.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Bony_8898.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wilfried_Bony_8898.JPG/500px-Wilfried_Bony_8898.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3654,
+    "h": 2436,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Wilfried_Bony_8898.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2012-11-14 21:21:59",
+   "object": "Wilfried Bony 8898",
+   "desc": "ÖFB freundschaftliches Länderspiel - Österreich vs Elfenbeinküste am 14. November 2012 The making of this work was supported by Wikimedia Austria . For other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich . Elfenbeinküste Nr. 12: Wilfried Bony",
+   "cats": [
+    "Länderspiel Österreich - Elfenbeinküste 14. November 2012",
+    "Wilfried Bony"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Bony"
+    ]
+   ],
+   "photoKey": "wilfriedbony8898",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Bony\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3654 x 2436: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Wilfried Bony 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Bony_2017.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Wilfried_Bony_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 430,
+    "h": 743,
+    "original": true
+   },
+   "original": {
+    "w": 430,
+    "h": 743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Wilfried_Bony_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2017-11-29 21:54",
+   "object": "Wilfried Bony 2017",
+   "desc": "29.11.17",
+   "cats": [
+    "FA Premier League season 2017-2018",
+    "Wilfried Bony"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Bony"
+    ]
+   ],
+   "photoKey": "wilfriedbony2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Bony\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "430 x 743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Wilfried Bony 2.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Bony_2.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Wilfried_Bony_2.png/500px-Wilfried_Bony_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 575,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Wilfried_Bony_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Conceited 2",
+   "date": "2013-05-12",
+   "object": "Wilfried Bony 2",
+   "desc": "Vitesse's Wilfried Bony captain during the Eredivisie Match Vitesse - VVV-Venlo on May 12, 2013",
+   "cats": [
+    "Vitesse v VVV-Venlo, 12 May 2013",
+    "Wilfried Bony"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Bony"
+    ]
+   ],
+   "photoKey": "wilfriedbony2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Bony\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "768 x 575: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Wilfried Bony 1.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Bony_1.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Wilfried_Bony_1.png/500px-Wilfried_Bony_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 714,
+    "h": 535,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Wilfried_Bony_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Conceited 2",
+   "date": "2012-11-11",
+   "object": "Wilfried Bony 1",
+   "desc": "Wilfried Bony in GelreDome during football match Vitesse vs. FC Twente",
+   "cats": [
+    "Vitesse v FC Twente, 11 November 2012",
+    "Wilfried Bony"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Bony"
+    ]
+   ],
+   "photoKey": "wilfriedbony1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Bony\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "714 x 535: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:27:24.483Z"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "Q200868",
+ "name": "Marek Jankulovski",
+ "era": "everyone else",
+ "rank": 1656,
+ "category": "Marek Jankulovski",
+ "categoriesOnRecord": [
+  "Marek Jankulovski"
+ ],
+ "p18": [
+  "Marek Jankulovski Jablonec-Ostrava.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marek Jankulovski"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marek Jankulovski Jablonec-Ostrava.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marek_Jankulovski_Jablonec-Ostrava.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marek_Jankulovski_Jablonec-Ostrava.jpg/500px-Marek_Jankulovski_Jablonec-Ostrava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Marek_Jankulovski_Jablonec-Ostrava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-04-27 18:08",
+   "object": "Marek Jankulovski Jablonec-Ostrava",
+   "desc": "Marek Jaklovski at the Czech First League association football match with FK Jablonec v FC Baník Ostrava",
+   "cats": [
+    "FK Jablonec v FC Baník Ostrava (27 April 2019)",
+    "Marek Jankulovski"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marek Jankulovski"
+    ]
+   ],
+   "photoKey": "marekjankulovskijablonecostrava",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marek Jankulovski.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marek_Jankulovski.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Marek_Jankulovski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 435,
+    "h": 542,
+    "original": true
+   },
+   "original": {
+    "w": 435,
+    "h": 542,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Marek_Jankulovski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Рыбакова Елена",
+   "date": "1.08.2008",
+   "object": "Marek Jankulovski",
+   "desc": "Marek Jankulovski",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Marek Jankulovski"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marek Jankulovski"
+    ]
+   ],
+   "photoKey": "marekjankulovski",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marek Jankulovski\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "435 x 542: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:39:52.759Z"
+}

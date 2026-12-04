@@ -1,0 +1,376 @@
+{
+ "id": "Q156802",
+ "name": "Paolo Guerrero",
+ "era": "stopped in 2015 or later",
+ "rank": 1354,
+ "category": "Paolo Guerrero",
+ "categoriesOnRecord": [
+  "Paolo Guerrero"
+ ],
+ "p18": [
+  "Campeonato Carioca - Flamengo - Guerrero (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 9,
+  "under 400 px, or very wide": 8,
+  "description: another player's last name": 4,
+  "his whole name is not in its name or description": 8,
+  "art, by its text or categories": 2,
+  "also in another person's category": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paolo Guerrero"
+   ],
+   "files": 43,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 43,
+ "someoneElse": [
+  [
+   "Campeonato Carioca - Flamengo - Guerrero (cropped).jpg",
+   "another player's last name",
+   "carioca"
+  ],
+  [
+   "Campeonato Carioca - Flamengo - Guerrero.jpg",
+   "another player's last name",
+   "carioca"
+  ],
+  [
+   "David Luiz, Cassio, Paolo Guerrero, FIFA Club World Cup 2012.jpg",
+   "another player's whole name",
+   "david luiz"
+  ],
+  [
+   "ECUADOR VS PERU - RUSIA 2018 (36910642261).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR VS PERU RUSIA 2018 (36881304552)-cropped.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR VS PERÚ - RUSIA 2018 (37053606295).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fernando Torres vs Corinthians 2012 FIFA Club World Cup (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fernando Torres vs Corinthians 2012 FIFA Club World Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "José Paolo Guerrero Gonzales.jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Paolo Guerrero ECUADOR VS PERU RUSIA 2018 (36910642261) cropped.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Paolo Guerrero jugando por la UCV vs Sport Boys.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Paolo Guerrero with Corinthians celebrate FIFA Club World Cup win (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Paulo Guerrero 2012 FIFA Club World Cup.jpg",
+   "another player's last name",
+   "paulo"
+  ],
+  [
+   "Persepolis VS Bayern Munich in 13 January 2006 4.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Paolo Guerrero.JPG",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Guerrero 2008.jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "JoséPaoloGuerreroGonzales.jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "MSV Pampow - Hamburger SV -2 (7110413887).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Mladen Petrić\")"
+  ],
+  [
+   "Peru tren (7).jpg",
+   "its text names another player",
+   "\"jefferson farfan\""
+  ],
+  [
+   "Хосе Паоло Герреро Гонсалес ЧМ 2018 Россия.jpg",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Guerrero-Paolo.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Guerrero-Paolo.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Guerrero-Paolo.JPG/500px-Guerrero-Paolo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1704,
+    "h": 2272,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Guerrero-Paolo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Rautenfreund",
+   "date": "0200-05-21",
+   "object": "Guerrero-Paolo",
+   "desc": "Paolo Guerrero nach dem Mannschaftstraining des HSV",
+   "cats": [
+    "Paolo Guerrero",
+    "Players of Hamburger SV 2008/2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Guerrero"
+    ]
+   ],
+   "photoKey": "guerreropaolo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Guerrero\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1704 x 2272: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Peru tren (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peru_tren_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Peru_tren_%286%29.jpg/500px-Peru_tren_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 516,
+    "original": false
+   },
+   "original": {
+    "w": 810,
+    "h": 836,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Peru_tren_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-12 19:03:10",
+   "object": "Peru tren (6)",
+   "desc": "Paolo Guerrero",
+   "cats": [
+    "Association football players in 2018",
+    "Paolo Guerrero",
+    "Peru at the 2018 FIFA World Cup"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Guerrero"
+    ]
+   ],
+   "photoKey": "perutren6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Guerrero\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "810 x 836: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Paolo Guerrero Mundial 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Guerrero_Mundial_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Paolo_Guerrero_Mundial_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 440,
+    "h": 541,
+    "original": true
+   },
+   "original": {
+    "w": 440,
+    "h": 541,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Paolo_Guerrero_Mundial_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "LLs",
+   "date": "2018-06-19 13:02:31",
+   "object": "Paolo Guerrero Mundial 2018",
+   "desc": "Paolo Guerrero durante un entrenamiento del Mundial 2018",
+   "cats": [
+    "Paolo Guerrero"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Guerrero"
+    ]
+   ],
+   "photoKey": "paologuerreromundial2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Guerrero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "440 x 541: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Paolo Guerrero, FIFA Club World Cup 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Guerrero,_FIFA_Club_World_Cup_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Paolo_Guerrero%2C_FIFA_Club_World_Cup_2012.jpg/500px-Paolo_Guerrero%2C_FIFA_Club_World_Cup_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 563,
+    "h": 822,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Paolo_Guerrero%2C_FIFA_Club_World_Cup_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tomofumi Kitano",
+   "date": "2012-12-16 21:41:35",
+   "object": "Paolo Guerrero, FIFA Club World Cup 2012",
+   "desc": "Guerrero, the Adidas bronze ball winner in FIFA Club World Cu 2012",
+   "cats": [
+    "Final of the 2012 FIFA Club World Cup",
+    "Paolo Guerrero",
+    "People with FIFA Club World Cup trophy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Guerrero"
+    ]
+   ],
+   "photoKey": "paologuerrerofifaclubworldcup2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Paolo Guerrero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "563 x 822: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Paolo Guerrero in FIFA Club World Cup Japan 2012 (8320191305) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paolo_Guerrero_in_FIFA_Club_World_Cup_Japan_2012_(8320191305)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Paolo_Guerrero_in_FIFA_Club_World_Cup_Japan_2012_%288320191305%29_%28cropped%29.jpg/500px-Paolo_Guerrero_in_FIFA_Club_World_Cup_Japan_2012_%288320191305%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 402,
+    "original": false
+   },
+   "original": {
+    "w": 1225,
+    "h": 984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Paolo_Guerrero_in_FIFA_Club_World_Cup_Japan_2012_%288320191305%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tomofumi Kitano",
+   "date": "2012-12-16 22:02",
+   "object": "Paolo Guerrero in FIFA Club World Cup Japan 2012 (8320191305) (cropped)",
+   "desc": "FIFA Club World Cup Japan 2012",
+   "cats": [
+    "Association football celebrations",
+    "Edenílson Andrade dos Santos",
+    "Final of the 2012 FIFA Club World Cup",
+    "Fábio Carille",
+    "JPG flags of Peru",
+    "National flag of Peru",
+    "Paolo Guerrero",
+    "People with flags of Peru",
+    "Photographs of flags of Peru",
+    "Romarinho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Paolo Guerrero"
+    ]
+   ],
+   "photoKey": "paologuerreroinfifaclubworldcupjapan20128320191305",
+   "photoNumber": "8320191305",
+   "passed": [
+    "in his own category \"Paolo Guerrero\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1225 x 984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:26:28.550Z"
+}

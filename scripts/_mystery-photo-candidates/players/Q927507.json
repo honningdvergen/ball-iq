@@ -1,0 +1,34 @@
+{
+ "id": "Q927507",
+ "name": "Carlos Mozer",
+ "era": "everyone else",
+ "rank": 1708,
+ "category": "Carlos Mozer",
+ "categoriesOnRecord": [
+  "Carlos Mozer"
+ ],
+ "p18": [
+  "Carlos Mozer.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carlos Mozer"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:43:18.795Z"
+}

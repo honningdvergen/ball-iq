@@ -1,0 +1,327 @@
+{
+ "id": "Q152340",
+ "name": "Jan Koller",
+ "era": "everyone else",
+ "rank": 1206,
+ "category": "Jan Koller",
+ "categoriesOnRecord": [
+  "Jan Koller"
+ ],
+ "p18": [
+  "Jan Koller 2022.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jan Koller"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jan Koller",
+    "Jan Koller in 2006"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jan Koller",
+    "Jan Koller in 2008"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jan Koller",
+    "Jan Koller in 2009"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jan Koller 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_Koller_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Jan_Koller_2022.jpg/500px-Jan_Koller_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 887,
+    "original": false
+   },
+   "original": {
+    "w": 1067,
+    "h": 1893,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Jan_Koller_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "David Sedlecký",
+   "date": "2022-12-31 12:03:50",
+   "object": "Jan Koller 2022",
+   "desc": "Jan Koller, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2022",
+    "Jan Koller",
+    "People of Czechia in 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jan Koller"
+    ]
+   ],
+   "photoKey": "jankoller2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1067 x 1893: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jan Koller 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_Koller_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jan_Koller_2023.jpg/500px-Jan_Koller_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 544,
+    "original": false
+   },
+   "original": {
+    "w": 2070,
+    "h": 2254,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Jan_Koller_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "David Sedlecký",
+   "date": "2023-12-31 11:51:17",
+   "object": "Jan Koller 2023",
+   "desc": "Jan Koller, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2023",
+    "Jan Koller",
+    "People of Czechia in 2023"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jan Koller"
+    ]
+   ],
+   "photoKey": "jankoller2023",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jan Koller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2070 x 2254: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "J Koller 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J_Koller_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/J_Koller_2019.jpg/500px-J_Koller_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 600,
+    "original": false
+   },
+   "original": {
+    "w": 1754,
+    "h": 2106,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/J_Koller_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "David Sedlecký",
+   "date": "2019-12-31 13:08:49",
+   "object": "J Koller 2019",
+   "desc": "Jan Koller, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2019",
+    "Jan Koller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jan Koller"
+    ]
+   ],
+   "photoKey": "jkoller2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jan Koller\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1754 x 2106: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "J Koller Praha.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J_Koller_Praha.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/J_Koller_Praha.jpg/500px-J_Koller_Praha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 764,
+    "original": false
+   },
+   "original": {
+    "w": 831,
+    "h": 1270,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/J_Koller_Praha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "David Sedlecký",
+   "date": "2019-12-31 13:08:48",
+   "object": "J Koller Praha",
+   "desc": "Jan Koller, Czech footballer",
+   "cats": [
+    "Association football players from the Czech Republic in 2019",
+    "Jan Koller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jan Koller"
+    ]
+   ],
+   "photoKey": "jkollerpraha",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jan Koller\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "831 x 1270: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Jan Koller.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_Koller.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Jan_Koller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 403,
+    "h": 749,
+    "original": true
+   },
+   "original": {
+    "w": 403,
+    "h": 749,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Jan_Koller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Александр Мысякин",
+   "date": "3.08.2008",
+   "object": "Jan Koller",
+   "desc": "Jan Koller",
+   "cats": [
+    "Jan Koller in 2008"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jan Koller",
+     "Jan Koller in 2008"
+    ]
+   ],
+   "photoKey": "jankoller",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jan Koller > Jan Koller in 2008\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15, agreeing with its subcategory's year",
+    "403 x 749: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Jan Koller 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_Koller_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Jan_Koller_2019.jpg/500px-Jan_Koller_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 802,
+    "h": 1134,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Jan_Koller_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "David Sedlecký",
+   "date": "2019-12-31 11:43:36",
+   "object": "Jan Koller 2019",
+   "desc": "Jan Koller, Czech footballer. Photo taken after the traditional New Year's Eve football match between Sparta Prague and Slavia Prague held in Prague, 2019.",
+   "cats": [
+    "Association football players from the Czech Republic in 2019",
+    "Jan Koller"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jan Koller"
+    ]
+   ],
+   "photoKey": "jankoller2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jan Koller\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "802 x 1134: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:20:22.282Z"
+}

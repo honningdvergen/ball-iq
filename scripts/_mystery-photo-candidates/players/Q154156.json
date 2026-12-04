@@ -1,0 +1,242 @@
+{
+ "id": "Q154156",
+ "name": "Mehmet Scholl",
+ "era": "everyone else",
+ "rank": 1552,
+ "category": "Mehmet Scholl",
+ "categoriesOnRecord": [
+  "Mehmet Scholl"
+ ],
+ "p18": [
+  "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7057.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mehmet Scholl"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7043.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7054.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7057.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "16-04-11-Pressekonferenz ARD und ZDF Fußball-EM 2016 RalfR-WAT 7066.jpg",
+   "a joining word",
+   "und"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mehmet+Reinhold.jpg",
+   "description: another player's last name",
+   "beckmann"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mehmet Scholl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Scholl.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mehmet_Scholl.jpg/500px-Mehmet_Scholl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 585,
+    "original": false
+   },
+   "original": {
+    "w": 890,
+    "h": 1042,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mehmet_Scholl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "circa 1999 date QS:P,+1999-00-00T00:00:0",
+   "object": "Mehmet Scholl",
+   "desc": "Mehmet Scholl bei einem Training der Nationalmannschaft bei Bonn",
+   "cats": [
+    "Mehmet Scholl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Scholl"
+    ]
+   ],
+   "photoKey": "mehmetscholl",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Scholl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1999, after he was 15",
+    "890 x 1042: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mehmet Scholl .jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Scholl_.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mehmet_Scholl_.jpg/500px-Mehmet_Scholl_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 992,
+    "h": 1242,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mehmet_Scholl_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Adrian Zawislak",
+   "date": "2011-05-25",
+   "object": "Mehmet Scholl",
+   "desc": "Mehmet Scholl für den WDR beim Relegationsspiel 2011 in Bochum",
+   "cats": [
+    "Association football journalists",
+    "Mehmet Scholl",
+    "Reporters of ARD"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Scholl"
+    ]
+   ],
+   "photoKey": "mehmetscholl",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Scholl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "992 x 1242: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mehmet Scholl Trainer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehmet_Scholl_Trainer.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mehmet_Scholl_Trainer.jpg/500px-Mehmet_Scholl_Trainer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 357,
+    "original": false
+   },
+   "original": {
+    "w": 2680,
+    "h": 1914,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Mehmet_Scholl_Trainer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Helfmann",
+   "date": "2009-10-24",
+   "object": "Mehmet Scholl Trainer",
+   "desc": "Mehmet Scholl als Trainer der 2. Mannschaft des Vereins Bayern München im Stadion Rote Erde in Dortmund. Das Spiel gewannen die Bayern mit 2:0.",
+   "cats": [
+    "Mehmet Scholl",
+    "Stadion Rote Erde"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Scholl"
+    ]
+   ],
+   "photoKey": "mehmetscholltrainer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Scholl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2680 x 1914: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Scholl CL Medal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scholl_CL_Medal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Scholl_CL_Medal.jpg/500px-Scholl_CL_Medal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Scholl_CL_Medal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ArtVandelay13",
+   "date": "2013-01-09",
+   "object": "Scholl CL Medal",
+   "desc": "Mehmet Scholl's 2001 UEFA Champions League medal, in the Bayern Munich museum",
+   "cats": [
+    "Gold medals in sport",
+    "Mehmet Scholl",
+    "UEFA Champions League trophy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mehmet Scholl"
+    ]
+   ],
+   "photoKey": "schollclmedal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mehmet Scholl\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:35:14.744Z"
+}

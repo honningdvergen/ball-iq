@@ -1,0 +1,78 @@
+{
+ "id": "Q464412",
+ "name": "Goce Sedloski",
+ "era": "everyone else",
+ "rank": 1571,
+ "category": "Goce Sedloski",
+ "categoriesOnRecord": [
+  "Goce Sedloski"
+ ],
+ "p18": [
+  "Goce Sedloski - SV Mattersburg.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Goce Sedloski"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Goce Sedloski - SV Mattersburg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goce_Sedloski_-_SV_Mattersburg.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Goce_Sedloski_-_SV_Mattersburg.jpg/500px-Goce_Sedloski_-_SV_Mattersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Goce_Sedloski_-_SV_Mattersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Steindy",
+   "date": "2009-04-20",
+   "object": "Goce Sedloski - SV Mattersburg",
+   "desc": "Goce Sedloski - SV Mattersburg",
+   "cats": [
+    "Goce Sedloski"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Goce Sedloski"
+    ]
+   ],
+   "photoKey": "gocesedloskisvmattersburg",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:36:30.748Z"
+}

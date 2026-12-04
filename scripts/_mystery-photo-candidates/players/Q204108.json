@@ -1,0 +1,221 @@
+{
+ "id": "Q204108",
+ "name": "Álvaro Recoba",
+ "era": "stopped in 2015 or later",
+ "rank": 1323,
+ "category": "Álvaro Recoba",
+ "categoriesOnRecord": [
+  "Álvaro Recoba"
+ ],
+ "p18": [
+  "Alvaro Recoba.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Álvaro Recoba"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Recoba y yo.png",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alvaro Recoba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alvaro_Recoba.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Alvaro_Recoba.jpg/500px-Alvaro_Recoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 1133,
+    "h": 1490,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Alvaro_Recoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "David Luu",
+   "date": "2007-06-02 16:01",
+   "object": "Alvaro Recoba",
+   "desc": "Alvaro Recoba, Urugayan forward, training before the game against Australia, 2 June 2007",
+   "cats": [
+    "Sportspeople from Uruguay in 2007",
+    "Álvaro Recoba"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Álvaro Recoba"
+    ]
+   ],
+   "photoKey": "alvarorecoba",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1133 x 1490: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Álvaro Recoba Nacional.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Recoba_Nacional.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/%C3%81lvaro_Recoba_Nacional.jpg/500px-%C3%81lvaro_Recoba_Nacional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 1428,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/%C3%81lvaro_Recoba_Nacional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "jikatu",
+   "date": "2012-05-20",
+   "object": "Álvaro Recoba Nacional",
+   "desc": "El Chino Recoba, festejando en Nacional",
+   "cats": [
+    "Club Nacional de Football celebrations",
+    "Kits of Club Nacional de Football",
+    "Number 20 on sportswear",
+    "Players of Club Nacional de Football",
+    "Álvaro Recoba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Recoba"
+    ]
+   ],
+   "photoKey": "alvarorecobanacional",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Recoba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1428 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Álvaro Chino Recoba 120520-1175-jikatu (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Chino_Recoba_120520-1175-jikatu_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%C3%81lvaro_Chino_Recoba_120520-1175-jikatu_%28cropped%29.jpg/500px-%C3%81lvaro_Chino_Recoba_120520-1175-jikatu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 825,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/%C3%81lvaro_Chino_Recoba_120520-1175-jikatu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Original: Jimmy Baikovicius / Derivative work: Danyele",
+   "date": "2012-05-20 19:39:10",
+   "object": "Álvaro Chino Recoba 120520-1175-jikatu (cropped)",
+   "desc": "Álvaro Recoba playing for Nacional.",
+   "cats": [
+    "Álvaro Recoba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Recoba"
+    ]
+   ],
+   "photoKey": "alvarochinorecoba1205201175jikatu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Recoba\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "825 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Álvaro Chino Recoba 120520-1175-jikatu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81lvaro_Chino_Recoba_120520-1175-jikatu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%C3%81lvaro_Chino_Recoba_120520-1175-jikatu.jpg/500px-%C3%81lvaro_Chino_Recoba_120520-1175-jikatu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 1327,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%C3%81lvaro_Chino_Recoba_120520-1175-jikatu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius",
+   "date": "2012-05-20 19:39:10",
+   "object": "Álvaro Chino Recoba 120520-1175-jikatu",
+   "desc": "Álvaro Recoba playing for Nacional.",
+   "cats": [
+    "Álvaro Recoba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Álvaro Recoba"
+    ]
+   ],
+   "photoKey": "alvarochinorecoba1205201175jikatu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Álvaro Recoba\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1327 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:23:34.381Z"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "Q314093",
+ "name": "Juraj Kucka",
+ "era": "playing now",
+ "rank": 1671,
+ "category": "Juraj Kucka",
+ "categoriesOnRecord": [
+  "Juraj Kucka"
+ ],
+ "p18": [
+  "Ukrain-Slovakia (5).jpg"
+ ],
+ "removed": {
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juraj Kucka"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Trabzonspor football starting crew (September 2017).jpg",
+   "its text names another player",
+   "\"esteban alvarado\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Juraj Kucka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juraj_Kucka.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Juraj_Kucka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 413,
+    "h": 483,
+    "original": true
+   },
+   "original": {
+    "w": 413,
+    "h": 483,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Juraj_Kucka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Майоров Владимир",
+   "date": "06.09.2010",
+   "object": "Juraj Kucka",
+   "desc": "Juraj Kucka",
+   "cats": [
+    "Juraj Kucka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juraj Kucka"
+    ]
+   ],
+   "photoKey": "jurajkucka",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juraj Kucka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "413 x 483: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:40:52.766Z"
+}

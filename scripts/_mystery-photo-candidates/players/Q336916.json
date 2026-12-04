@@ -1,0 +1,34 @@
+{
+ "id": "Q336916",
+ "name": "Abedi Pele",
+ "era": "everyone else",
+ "rank": 1660,
+ "category": "Abedi Pele",
+ "categoriesOnRecord": [
+  "Abedi Pele"
+ ],
+ "p18": [
+  "Abedi Pele 2007.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Abedi Pele"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:40:08.754Z"
+}

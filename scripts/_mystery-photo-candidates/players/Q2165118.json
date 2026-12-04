@@ -1,0 +1,39 @@
+{
+ "id": "Q2165118",
+ "name": "Alberto Acosta",
+ "era": "everyone else",
+ "rank": 1713,
+ "category": "Alberto Acosta",
+ "categoriesOnRecord": [
+  "Alberto Acosta"
+ ],
+ "p18": [],
+ "removed": {
+  "file name: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alberto Acosta"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "San lorenzo celebra gol 1989.jpg",
+   "another player's last name",
+   "lorenzo"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:43:47.849Z"
+}

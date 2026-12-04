@@ -1,0 +1,41 @@
+{
+ "id": "Q2015814",
+ "name": "Gilmar Rinaldi",
+ "era": "everyone else",
+ "rank": 1585,
+ "category": "Gilmar Rinaldi",
+ "categoriesOnRecord": [
+  "Gilmar Rinaldi"
+ ],
+ "p18": [
+  "Gilmar Rinaldi CBF.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gilmar Rinaldi"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "doubts": [
+  [
+   "Gilmar Rinaldi CBF.jpg",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:36:50.726Z"
+}

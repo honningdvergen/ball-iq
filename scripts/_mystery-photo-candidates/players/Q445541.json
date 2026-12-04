@@ -1,0 +1,48 @@
+{
+ "id": "Q445541",
+ "name": "Edmundo",
+ "era": "everyone else",
+ "rank": 1101,
+ "category": "Edmundo (footballer)",
+ "categoriesOnRecord": [
+  "Edmundo (footballer)"
+ ],
+ "p18": [
+  "Edmundo.jpg"
+ ],
+ "removed": {
+  "licence or author": 1,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Edmundo (footballer)"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "EdmundoVasco2008 (cropped).jpg",
+   "description: another player's last name",
+   "alves"
+  ],
+  [
+   "EdmundoVasco2008.jpg",
+   "description: another player's last name",
+   "alves"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:14:02.107Z"
+}

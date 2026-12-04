@@ -1,0 +1,49 @@
+{
+ "id": "Q203665",
+ "name": "Simão Sabrosa",
+ "era": "stopped in 2015 or later",
+ "rank": 1518,
+ "category": "Simão Sabrosa",
+ "categoriesOnRecord": [
+  "Simão Sabrosa"
+ ],
+ "p18": [
+  "Simão Sabrosa (cropped).jpg",
+  "SimaoSabrosaBJK.JPG"
+ ],
+ "removed": {
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Simão Sabrosa"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "doubts": [
+  [
+   "Simão Sabrosa (cropped).jpg",
+   "its text names another player",
+   "\"sidney govou\""
+  ],
+  [
+   "KL 2018 (11).jpg",
+   "its text names another player",
+   "\"sidney govou\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:32:28.655Z"
+}

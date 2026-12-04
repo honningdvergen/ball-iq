@@ -1,0 +1,266 @@
+{
+ "id": "Q211271",
+ "name": "Kurt Zouma",
+ "era": "playing now",
+ "rank": 1075,
+ "category": "Kurt Zouma",
+ "categoriesOnRecord": [
+  "Kurt Zouma"
+ ],
+ "p18": [
+  "Kurt Zouma West Ham (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 9,
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 1,
+  "file name: its name is about a club or a place, not him": 3,
+  "under 400 px, or very wide": 11,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 39
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kurt Zouma"
+   ],
+   "files": 71,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 71,
+ "someoneElse": [
+  [
+   "Bournemouth v West Ham 2023 line up.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Bournemouth v West Ham 2023.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21501580231).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Derlis González and Kurt Zouma - Дерлис Гонсалес и Курт Зума (22165371039).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Fulham v West Ham 0423.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Haaland Premier League first.jpeg",
+   "another player's last name",
+   "haaland"
+  ],
+  [
+   "John Terry, Asmir Begović, Nemanja Matić, Cesc Fàbregas, Kurt Zouma - Джон Терри, Асмир Бегович, Неманья Матич, Сеск Фабрегас, Курт Зума (22164514828).jpg",
+   "another player's whole name",
+   "john terry"
+  ],
+  [
+   "Kurt Zouma West Ham (cropped).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Kurt Zouma West Ham.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Liverpool vs. Chelsea, 14 August 2019 07.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Luton v West Ham 2023.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (17).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (18).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 22 January 2022 (19).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (10).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham v Alkmaar.jpeg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham v Leverkusen April 2024.jpeg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "doubts": [
+  [
+   "Kurt Zouma Chelsea 3 Watford 0 FA Cup 3rd round.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Diego Costa in 2015\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kurt Zouma (03-08-2011).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kurt_Zouma_(03-08-2011).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kurt_Zouma_%2803-08-2011%29.jpg/500px-Kurt_Zouma_%2803-08-2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1750,
+    "h": 2625,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kurt_Zouma_%2803-08-2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "KevFB",
+   "date": "2011-08-03",
+   "object": "Kurt Zouma (03-08-2011)",
+   "desc": "Football player Kurt Zouma training with AS Saint-Etienne, on August 3rd, 2011 (L'Etrat, France).",
+   "cats": [
+    "Kurt Zouma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kurt Zouma"
+    ]
+   ],
+   "photoKey": "kurtzouma03082011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kurt Zouma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1750 x 2625: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kurt Zouma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kurt_Zouma.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kurt_Zouma.jpg/500px-Kurt_Zouma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2501,
+    "h": 3751,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Kurt_Zouma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs)",
+   "date": "2017-05-15 19:07:46",
+   "object": "Kurt Zouma",
+   "desc": "Chelsea 4 Watford 3",
+   "cats": [
+    "Kurt Zouma"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kurt Zouma"
+    ]
+   ],
+   "photoKey": "kurtzouma",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kurt Zouma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2501 x 3751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Kurt Zouma October 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kurt_Zouma_October_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Kurt_Zouma_October_2014.jpg/500px-Kurt_Zouma_October_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 580,
+    "h": 688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kurt_Zouma_October_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-10-21 18:50:18",
+   "object": "Kurt Zouma October 2014",
+   "desc": "Chelsea 6 Maribor 0 Champions League",
+   "cats": [
+    "Chelsea v Maribor, 21 October 2014",
+    "Kurt Zouma",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kurt Zouma"
+    ]
+   ],
+   "photoKey": "kurtzoumaoctober2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kurt Zouma\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "580 x 688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:12:32.168Z"
+}

@@ -1,0 +1,665 @@
+{
+ "id": "Q152725",
+ "name": "Roy Makaay",
+ "era": "everyone else",
+ "rank": 1681,
+ "category": "Roy Makaay",
+ "categoriesOnRecord": [
+  "Roy Makaay"
+ ],
+ "p18": [
+  "Roy Makaay 001.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roy Makaay"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Roy Makaay 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_001.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Roy_Makaay_001.jpg/500px-Roy_Makaay_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 633,
+    "original": false
+   },
+   "original": {
+    "w": 876,
+    "h": 1109,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Roy_Makaay_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Knurftendans",
+   "date": "2007-07-07",
+   "object": "Roy Makaay 001",
+   "desc": "Roy Makaay (Feyenoord)",
+   "cats": [
+    "2007-07-07 Feyenoord open training",
+    "Players of Feyenoord 2007/2008",
+    "Roy Makaay"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay001",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "876 x 1109: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Roy Makaay 002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_002.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Roy_Makaay_002.jpg/500px-Roy_Makaay_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 535,
+    "original": false
+   },
+   "original": {
+    "w": 1974,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Roy_Makaay_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Knurftendans",
+   "date": "2007-07-07",
+   "object": "Roy Makaay 002",
+   "desc": "Roy Makaay (Feyenoord)",
+   "cats": [
+    "2007-07-07 Feyenoord open training",
+    "Players of Feyenoord 2007/2008",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay002",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1974 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Roy Makaay 004.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_004.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Roy_Makaay_004.jpg/500px-Roy_Makaay_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Roy_Makaay_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Knurftendans",
+   "date": "2007-07-07",
+   "object": "Roy Makaay 004",
+   "desc": "Roy Makaay (Feyenoord)",
+   "cats": [
+    "2007-07-07 Feyenoord open training",
+    "Players of Feyenoord 2007/2008",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay004",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "RoyMakaay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:RoyMakaay.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RoyMakaay.jpg/500px-RoyMakaay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 1426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/RoyMakaay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dustpuppy",
+   "date": "2006-05-13",
+   "object": "RoyMakaay",
+   "desc": "Roy Makaay",
+   "cats": [
+    "Players of FC Bayern München 2006/2007",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1024 x 1426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Feyenoord Helicopter 06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Feyenoord_Helicopter_06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Feyenoord_Helicopter_06.jpg/500px-Feyenoord_Helicopter_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Feyenoord_Helicopter_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Knurftendans",
+   "date": "2007-08-01",
+   "object": "Feyenoord Helicopter 06",
+   "desc": "Roy Makaay stepping out of the Feyenoord Helicopter",
+   "cats": [
+    "Feyenoord in 2007",
+    "Het Legioen (Feyenoord)",
+    "Opening Day at Feyenoord",
+    "PH-SHL (aircraft)",
+    "Players of Feyenoord 2007/2008",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "feyenoordhelicopter06",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Roy Makaay giving autographs in Munich 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_giving_autographs_in_Munich_2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Roy_Makaay_giving_autographs_in_Munich_2007.jpg/500px-Roy_Makaay_giving_autographs_in_Munich_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2816,
+    "h": 2112,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Roy_Makaay_giving_autographs_in_Munich_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "User:Mattes",
+   "date": "Taken on 17 April 2022",
+   "object": "Roy Makaay giving autographs in Munich 2007",
+   "desc": "Roy Makaay giving autographs, next to him: his sponsored Audi RS4",
+   "cats": [
+    "2007 photographs of Bavaria",
+    "Roy Makaay",
+    "Sponsored Audi fleet for FC Bayern"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaaygivingautographsinmunich2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2816 x 2112: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Roy Makaay 005.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_005.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Roy_Makaay_005.jpg/500px-Roy_Makaay_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Roy_Makaay_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Knurftendans",
+   "date": "2007-07-07",
+   "object": "Roy Makaay 005",
+   "desc": "Roy Makaay (Feyenoord)",
+   "cats": [
+    "2007-07-07 Feyenoord open training",
+    "Players of Feyenoord 2007/2008",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay005",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Roy Makaay 006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_006.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Roy_Makaay_006.jpg/500px-Roy_Makaay_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Roy_Makaay_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Knurftendans",
+   "date": "2007-07-07",
+   "object": "Roy Makaay 006",
+   "desc": "Roy Makaay (Feyenoord)",
+   "cats": [
+    "2007-07-07 Feyenoord open training",
+    "Players of Feyenoord 2007/2008",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay006",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Roy Makaay 009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Roy_Makaay_009.jpg/500px-Roy_Makaay_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Roy_Makaay_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Knurftendans",
+   "date": "2007-07-07",
+   "object": "Roy Makaay 009",
+   "desc": "Roy Makaay (Feyenoord)",
+   "cats": [
+    "2007-07-07 Feyenoord open training",
+    "Players of Feyenoord 2007/2008",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Roy Makaay 003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_003.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Roy_Makaay_003.jpg/500px-Roy_Makaay_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 615,
+    "original": false
+   },
+   "original": {
+    "w": 897,
+    "h": 1103,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Roy_Makaay_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Knurftendans",
+   "date": "2007-07-07",
+   "object": "Roy Makaay 003",
+   "desc": "Roy Makaay (Feyenoord)",
+   "cats": [
+    "2007-07-07 Feyenoord open training",
+    "Players of Feyenoord 2007/2008",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay003",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "897 x 1103: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Roy Makaay 008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_008.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Roy_Makaay_008.jpg/500px-Roy_Makaay_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 607,
+    "original": false
+   },
+   "original": {
+    "w": 713,
+    "h": 866,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Roy_Makaay_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Knurftendans",
+   "date": "2007-07-07",
+   "object": "Roy Makaay 008",
+   "desc": "Roy Makaay (Feyenoord)",
+   "cats": [
+    "2007-07-07 Feyenoord open training",
+    "Players of Feyenoord 2007/2008",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay008",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "713 x 866: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Roy Makaay.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Roy_Makaay.jpg/500px-Roy_Makaay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2848,
+    "h": 2136,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Roy_Makaay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Michael Hofmann",
+   "date": "2007-04-29",
+   "object": "Roy Makaay",
+   "desc": "Roy Makaay, FC Bayern München",
+   "cats": [
+    "Players of FC Bayern München 2006/2007",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2848 x 2136: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Roy Makaay (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Roy_Makaay_%281%29.jpg/500px-Roy_Makaay_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Roy_Makaay_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Björn Láczay from Moosburg, Germany",
+   "date": "2006-05-13 18:06",
+   "object": "Roy Makaay (1)",
+   "desc": "/ Ratr : 28.6% (7 ratings)",
+   "cats": [
+    "Players of FC Bayern München 2005/2006",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Roy Makaay2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roy_Makaay2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Roy_Makaay2.jpg/500px-Roy_Makaay2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2848,
+    "h": 2136,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Roy_Makaay2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Michael Hofmann",
+   "date": "2007-04-29",
+   "object": "Roy Makaay2",
+   "desc": "Roy Makaay",
+   "cats": [
+    "Players of FC Bayern München 2006/2007",
+    "Roy Makaay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roy Makaay"
+    ]
+   ],
+   "photoKey": "roymakaay2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roy Makaay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2848 x 2136: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 14,
+ "at": "2026-12-04T16:41:34.846Z"
+}

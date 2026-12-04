@@ -1,0 +1,176 @@
+{
+ "id": "Q1908",
+ "name": "Mathieu Debuchy",
+ "era": "stopped in 2015 or later",
+ "rank": 1048,
+ "category": "Mathieu Debuchy",
+ "categoriesOnRecord": [
+  "Mathieu Debuchy"
+ ],
+ "p18": [
+  "Mathieu Debuchy, 2015-05-31.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mathieu Debuchy"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Community Shield 27 - Celebrating Giroud's goal (14862010666).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Community Shield 28 - Celebrating Giroud's goal (14904862433).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Community Shield 29 - Celebrating Giroud's goal (14904861873).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Community Shield 30 - Celebrating Giroud's goal (14904861233).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Community Shield 31 - Celebrating Giroud's goal (14862008386).jpg",
+   "another player's last name",
+   "giroud"
+  ],
+  [
+   "Mathieu Debuchy and Jordi Alba Spain-France Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mathieu Debuchy, Stephane Mbia, Rio Mavuba, Marco Basa - TdC 2011.JPG",
+   "another player's whole name",
+   "stephane mbia"
+  ],
+  [
+   "Newcastle United vs Arsenal, 29 August 2015 (02).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mathieu Debuchy 20120611.jpg",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mathieu Debuchy, 2015-05-31.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Debuchy,_2015-05-31.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mathieu_Debuchy%2C_2015-05-31.JPG/500px-Mathieu_Debuchy%2C_2015-05-31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 586,
+    "original": false
+   },
+   "original": {
+    "w": 2554,
+    "h": 2991,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Mathieu_Debuchy%2C_2015-05-31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ed g2s",
+   "date": "2015-05-31 11:01:30",
+   "object": "Mathieu Debuchy, 2015-05-31",
+   "desc": "Mathieu Debuchy",
+   "cats": [
+    "2015 Arsenal F.C. FA Cup parade",
+    "Mathieu Debuchy"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mathieu Debuchy"
+    ]
+   ],
+   "photoKey": "mathieudebuchy20150531",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2554 x 2991: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Lille v Sochaux Debuchy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lille_v_Sochaux_Debuchy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Lille_v_Sochaux_Debuchy.jpg/500px-Lille_v_Sochaux_Debuchy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 532,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Lille_v_Sochaux_Debuchy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ryu Voelkel",
+   "date": "2011-05-19 00:03:55",
+   "object": "Lille v Sochaux Debuchy",
+   "desc": "Lille v Sochaux Mathieu Debuchy Follow me at: twitter.com/toksuede",
+   "cats": [
+    "Mathieu Debuchy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathieu Debuchy"
+    ]
+   ],
+   "photoKey": "lillevsochauxdebuchy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathieu Debuchy\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "532 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:10:44.017Z"
+}

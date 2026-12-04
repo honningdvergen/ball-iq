@@ -1,0 +1,159 @@
+{
+ "id": "Q150289",
+ "name": "Winston Reid",
+ "era": "stopped in 2015 or later",
+ "rank": 1680,
+ "category": "Winston Reid",
+ "categoriesOnRecord": [
+  "Winston Reid"
+ ],
+ "p18": [
+  "West Ham's Winston Reid.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 5,
+  "file name: its name is about a club or a place, not him": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Winston Reid"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "2012 Football League Championship play-off Final Nolan lifts the cup.jpg",
+   "another player's last name",
+   "nolan"
+  ],
+  [
+   "Edin Murga Mark Noble Winston Reid West Ham Vs Birkrikara (19946677481).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Leicester City v West Ham United April 2016.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (05).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Manchester United v West Ham United, 13 August 2017 (08).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Rowen Muscat Winston ReidWest Ham Vs Birkrikara (19753343420).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ryan Camenzuli Joey O'Brien Mauro Zarate Winston Reid West Ham Vs Birkrikara (19915408526).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "WBA v West Ham United 2016.jpeg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham 1 Chelsea 0 (38941121751).jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham United v Aston Villa August 2012.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham United Vs Manchester City (24107027383).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham United Vs Manchester City (24108958093).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "West Ham v Aston Villa November 2014 Free Kick.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham v Crystal Palace February 2015.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "West Ham's Winston Reid.jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Winston Reid in September 2014.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Winston_Reid_in_September_2014.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Winston_Reid_in_September_2014.JPG/500px-Winston_Reid_in_September_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 577,
+    "original": false
+   },
+   "original": {
+    "w": 1693,
+    "h": 1954,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Winston_Reid_in_September_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Egghead06",
+   "date": "2014-09-20 16:55:15",
+   "object": "Winston Reid in September 2014",
+   "desc": "West Ham United player warming up before their win against Liverpool at the Boleyn Ground, London in September 2014",
+   "cats": [
+    "2014 in the London Borough of Newham",
+    "Boleyn Ground",
+    "Winston Reid"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Winston Reid"
+    ]
+   ],
+   "photoKey": "winstonreidinseptember2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Winston Reid\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1693 x 1954: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:41:30.751Z"
+}

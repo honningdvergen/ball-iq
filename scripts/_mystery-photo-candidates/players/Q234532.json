@@ -1,0 +1,358 @@
+{
+ "id": "Q234532",
+ "name": "Francesco Toldo",
+ "era": "everyone else",
+ "rank": 1357,
+ "category": "Francesco Toldo",
+ "categoriesOnRecord": [
+  "Francesco Toldo"
+ ],
+ "p18": [
+  "Francesco Toldo - Inter Mailand (1).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Francesco Toldo"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Francesco Toldo - Inter Mailand (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Francesco_Toldo_-_Inter_Mailand_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Francesco_Toldo_-_Inter_Mailand_%281%29.jpg/500px-Francesco_Toldo_-_Inter_Mailand_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Francesco_Toldo_-_Inter_Mailand_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:22, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Francesco Toldo - Inter Mailand (1)",
+   "desc": "Francesco Toldo - F.C. Internazionale Milano",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Francesco Toldo",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Francesco Toldo"
+    ]
+   ],
+   "photoKey": "francescotoldointermailand1",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Francesco Toldo - Inter Mailand (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Francesco_Toldo_-_Inter_Mailand_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Francesco_Toldo_-_Inter_Mailand_%282%29.jpg/500px-Francesco_Toldo_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Francesco_Toldo_-_Inter_Mailand_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:22, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Francesco Toldo - Inter Mailand (2)",
+   "desc": "Francesco Toldo - F.C. Internazionale Milano .",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Francesco Toldo",
+    "Inter Milan in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Francesco Toldo"
+    ]
+   ],
+   "photoKey": "francescotoldointermailand2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Francesco Toldo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Francesco Toldo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Francesco_Toldo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Francesco_Toldo.jpg/500px-Francesco_Toldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Francesco_Toldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Francesco Toldo",
+   "desc": "[[w:See full size image See full size image 335 x 449 - 20k - gif - www.rankopedia.com/CandidatePix/13002.gif Image may be subject to copyright. Below is the image at: www.rankopedia.com/.../Step1/1398.htm ]]",
+   "cats": [
+    "Francesco Toldo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Francesco Toldo"
+    ]
+   ],
+   "photoKey": "francescotoldo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Francesco Toldo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "KL 2015 Final (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:KL_2015_Final_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/KL_2015_Final_%2810%29.jpg/500px-KL_2015_Final_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 452,
+    "original": false
+   },
+   "original": {
+    "w": 597,
+    "h": 540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/KL_2015_Final_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2015-02-26 20:54:51",
+   "object": "KL 2015 Final (10)",
+   "desc": "Francesco Toldo",
+   "cats": [
+    "Francesco Toldo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Francesco Toldo"
+    ]
+   ],
+   "photoKey": "kl2015final10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Francesco Toldo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "597 x 540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Maglia di francesco toldo indossata nel 2000, 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Maglia_di_francesco_toldo_indossata_nel_2000,_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Maglia_di_francesco_toldo_indossata_nel_2000%2C_01.JPG/500px-Maglia_di_francesco_toldo_indossata_nel_2000%2C_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 2160,
+    "h": 2940,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Maglia_di_francesco_toldo_indossata_nel_2000%2C_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Sailko",
+   "date": "2014-05-06 17:29:25",
+   "object": "Maglia di francesco toldo indossata nel 2000, 01",
+   "desc": "Collections of the Museo del Calcio (Florence)",
+   "cats": [
+    "2000 UEFA European Championship",
+    "Association football jerseys of Kappa",
+    "Collections of the Museo del Calcio (Florence)",
+    "Francesco Toldo",
+    "History of Italy national association football team",
+    "Number 12 on sportswear",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Francesco Toldo"
+    ]
+   ],
+   "photoKey": "magliadifrancescotoldoindossatanel200001",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Francesco Toldo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2160 x 2940: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Maglia di francesco toldo indossata nel 2000, 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Maglia_di_francesco_toldo_indossata_nel_2000,_02.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Maglia_di_francesco_toldo_indossata_nel_2000%2C_02.JPG/500px-Maglia_di_francesco_toldo_indossata_nel_2000%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 2370,
+    "h": 3282,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Maglia_di_francesco_toldo_indossata_nel_2000%2C_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Sailko",
+   "date": "2014-05-06 17:29:34",
+   "object": "Maglia di francesco toldo indossata nel 2000, 02",
+   "desc": "Collections of the Museo del Calcio (Florence)",
+   "cats": [
+    "2000 UEFA European Championship",
+    "Association football jerseys of Kappa",
+    "Collections of the Museo del Calcio (Florence)",
+    "Francesco Toldo",
+    "History of Italy national association football team",
+    "Number 12 on sportswear"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Francesco Toldo"
+    ]
+   ],
+   "photoKey": "magliadifrancescotoldoindossatanel200002",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Francesco Toldo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2370 x 3282: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Francesco Toldo - Inter Mailand (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Francesco_Toldo_-_Inter_Mailand_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Francesco_Toldo_-_Inter_Mailand_%283%29.jpg/500px-Francesco_Toldo_-_Inter_Mailand_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Francesco_Toldo_-_Inter_Mailand_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 13:23, 28 November 2009 (UTC)",
+   "date": "2009-08-16",
+   "object": "Francesco Toldo - Inter Mailand (3)",
+   "desc": "Francesco Toldo Silvino Louro - F.C. Internazionale Milano .",
+   "cats": [
+    "Bahrain v FC Internazionale Milano, 16 August 2009",
+    "FC Internazionale Milano team jerseys (Nike)",
+    "Francesco Toldo",
+    "Inter Milan in training",
+    "Silvino Louro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Francesco Toldo"
+    ]
+   ],
+   "photoKey": "francescotoldointermailand3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Francesco Toldo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:26:56.483Z"
+}

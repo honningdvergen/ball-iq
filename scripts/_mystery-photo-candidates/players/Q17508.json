@@ -1,0 +1,187 @@
+{
+ "id": "Q17508",
+ "name": "José Manuel Pinto",
+ "era": "everyone else",
+ "rank": 1622,
+ "category": "José Manuel Pinto",
+ "categoriesOnRecord": [
+  "José Manuel Pinto"
+ ],
+ "p18": [
+  "2012 2013 - 13 Pinto (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 7,
+  "under 400 px, or very wide": 4,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Manuel Pinto"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Jose Manuel Pinto - Reus Febrero 2010.jpg",
+   "another player's last name",
+   "reus"
+  ],
+  [
+   "Salida de vestuarios - Reus Deportiu-FC Barcelona.jpg",
+   "another player's last name",
+   "reus"
+  ]
+ ],
+ "doubts": [
+  [
+   "José Manuel Pinto - 004.jpg",
+   "description: another player's last name",
+   "maria"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "José Manuel Pinto - 002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Manuel_Pinto_-_002.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jos%C3%A9_Manuel_Pinto_-_002.jpg/500px-Jos%C3%A9_Manuel_Pinto_-_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 761,
+    "original": false
+   },
+   "original": {
+    "w": 985,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jos%C3%A9_Manuel_Pinto_-_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Mutari 16:30, 5 March 2008 (UTC)",
+   "date": "2008-03-05",
+   "object": "José Manuel Pinto - 002",
+   "desc": "José Manuel Pinto , more commonly known as Pinto (born 8 November 1975 in Cadiz) is a Spanish football (soccer) goalkeeper who plays for FC Barcelona.",
+   "cats": [
+    "José Manuel Pinto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Manuel Pinto"
+    ]
+   ],
+   "photoKey": "josemanuelpinto002",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Manuel Pinto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "985 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "José Manuel Pinto - 003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Manuel_Pinto_-_003.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Jos%C3%A9_Manuel_Pinto_-_003.jpg/500px-Jos%C3%A9_Manuel_Pinto_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 855,
+    "original": false
+   },
+   "original": {
+    "w": 877,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Jos%C3%A9_Manuel_Pinto_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Mutari 16:30, 5 March 2008 (UTC)",
+   "date": "2008-03-05",
+   "object": "José Manuel Pinto - 003",
+   "desc": "José Manuel Pinto , more commonly known as Pinto (born 8 November 1975 in Cadiz) is a Spanish football (soccer) goalkeeper who plays for FC Barcelona.",
+   "cats": [
+    "José Manuel Pinto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Manuel Pinto"
+    ]
+   ],
+   "photoKey": "josemanuelpinto003",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Manuel Pinto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "877 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "José Manuel Pinto - 001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Manuel_Pinto_-_001.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Jos%C3%A9_Manuel_Pinto_-_001.jpg/500px-Jos%C3%A9_Manuel_Pinto_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 895,
+    "original": false
+   },
+   "original": {
+    "w": 838,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Jos%C3%A9_Manuel_Pinto_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Mutari 16:30, 5 March 2008 (UTC)",
+   "date": "2008-03-05",
+   "object": "José Manuel Pinto - 001",
+   "desc": "José Manuel Pinto , more commonly known as Pinto (born 8 November 1975 in Cadiz) is a Spanish football (soccer) goalkeeper who plays for FC Barcelona.",
+   "cats": [
+    "José Manuel Pinto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Manuel Pinto"
+    ]
+   ],
+   "photoKey": "josemanuelpinto001",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Manuel Pinto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "838 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:37:42.836Z"
+}

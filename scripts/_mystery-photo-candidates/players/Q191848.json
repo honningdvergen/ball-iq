@@ -1,0 +1,141 @@
+{
+ "id": "Q191848",
+ "name": "Khalid Boulahrouz",
+ "era": "stopped in 2015 or later",
+ "rank": 1071,
+ "category": "Khalid Boulahrouz",
+ "categoriesOnRecord": [
+  "Khalid Boulahrouz"
+ ],
+ "p18": [
+  "Khalid Boulahrouz.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Khalid Boulahrouz"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Boulahrouz Ooijer.jpg",
+   "another player's last name",
+   "ooijer"
+  ],
+  [
+   "Heitinga, Boulahrouz en van Bronckhorst.jpg",
+   "another player's last name",
+   "heitinga"
+  ],
+  [
+   "Van Basten Boulahrouz.jpg",
+   "another player's last name",
+   "basten"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Khalid Boulahrouz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Khalid_Boulahrouz.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Khalid_Boulahrouz.jpg/500px-Khalid_Boulahrouz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Khalid_Boulahrouz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Khalid Boulahrouz",
+   "desc": "Khalid Boulahrouz",
+   "cats": [
+    "Khalid Boulahrouz"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Khalid Boulahrouz"
+    ]
+   ],
+   "photoKey": "khalidboulahrouz",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Khalid Boulahrouz.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Khalid_Boulahrouz.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Khalid_Boulahrouz.JPG/500px-Khalid_Boulahrouz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2448,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Khalid_Boulahrouz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "2006-06-13",
+   "object": "Khalid Boulahrouz",
+   "desc": "Khalid Boulahrouz, Spieler der niederländischen Fußballnationalmannschaft",
+   "cats": [
+    "2006-06-13 Netherlands national football team open training",
+    "Khalid Boulahrouz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Khalid Boulahrouz"
+    ]
+   ],
+   "photoKey": "khalidboulahrouz",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Khalid Boulahrouz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "2448 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:12:14.066Z"
+}

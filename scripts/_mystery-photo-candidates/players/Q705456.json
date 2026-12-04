@@ -1,0 +1,201 @@
+{
+ "id": "Q705456",
+ "name": "Matthew Spiranovic",
+ "era": "playing now",
+ "rank": 1596,
+ "category": "Matthew Spiranovic",
+ "categoriesOnRecord": [
+  "Matthew Spiranovic"
+ ],
+ "p18": [
+  "Matthew Špiranović (4).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matthew Spiranovic"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "doubts": [
+  [
+   "Matthew Špiranović (2).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović (3).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović (4) (cropped).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović (4).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović (5).jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Matthew Špiranović.jpg",
+   "description: another player's last name",
+   "arabi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matthew Spiranovic 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Spiranovic_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Matthew_Spiranovic_2011.jpg/500px-Matthew_Spiranovic_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 825,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Matthew_Spiranovic_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Eva Rinaldi",
+   "date": "2011-10-04 19:09:01",
+   "object": "Matthew Spiranovic 2011",
+   "desc": "",
+   "cats": [
+    "2011 Australian Football Awards",
+    "Athletes from Geelong",
+    "Matthew Spiranovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthew Spiranovic"
+    ]
+   ],
+   "photoKey": "matthewspiranovic2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthew Spiranovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "550 x 825: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Matthew Spiranovic 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Spiranovic_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Matthew_Spiranovic_2.jpg/500px-Matthew_Spiranovic_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 646,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 711,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Matthew_Spiranovic_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kevin Airs",
+   "date": null,
+   "object": "Matthew Spiranovic 2",
+   "desc": "Matthew Spiranovic at Socceroos training",
+   "cats": [
+    "Athletes from Geelong",
+    "Matthew Spiranovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthew Spiranovic"
+    ]
+   ],
+   "photoKey": "matthewspiranovic2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthew Spiranovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "550 x 711: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Matthew Spiranovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Spiranovic.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Matthew_Spiranovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 488,
+    "h": 784,
+    "original": true
+   },
+   "original": {
+    "w": 488,
+    "h": 784,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Matthew_Spiranovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kevin Airs",
+   "date": null,
+   "object": "Matthew Spiranovic",
+   "desc": "Matthew Spiranovic at Socceroos training",
+   "cats": [
+    "Athletes from Geelong",
+    "Matthew Spiranovic"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthew Spiranovic"
+    ]
+   ],
+   "photoKey": "matthewspiranovic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthew Spiranovic\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "488 x 784: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:37:02.783Z"
+}

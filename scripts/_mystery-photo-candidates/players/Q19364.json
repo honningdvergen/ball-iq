@@ -1,0 +1,345 @@
+{
+ "id": "Q19364",
+ "name": "Andrés Guardado",
+ "era": "stopped in 2015 or later",
+ "rank": 1166,
+ "category": "Andrés Guardado",
+ "categoriesOnRecord": [
+  "Andrés Guardado"
+ ],
+ "p18": [
+  "Andrés Guardado1 (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 4,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 10,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andrés Guardado"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Brazil and Mexico match at the FIFA World Cup 2014-06-17 (23).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Mexico match at the FIFA World Cup 2014-06-17 (25).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Guardado Barrios FC Zenit vs Real Betis, 17 February 2022, UEFA Europa League 03.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Guardado FC Zenit vs Real Betis, 17 February 2022, UEFA Europa League 03 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Guardado València (cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Guardado València.jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Craig Thomson (referee).jpg",
+   "its text names another player",
+   "\"julian de guzman\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andrés Guardado1 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Guardado1_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Andr%C3%A9s_Guardado1_%28cropped%29.jpg/500px-Andr%C3%A9s_Guardado1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 1490,
+    "h": 2101,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Andr%C3%A9s_Guardado1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Victor Araiza",
+   "date": "2015-07-19 17:45:46",
+   "object": "Andrés Guardado1 (cropped)",
+   "desc": "Andrés Guardado",
+   "cats": [
+    "Andrés Guardado",
+    "Number 18 on association football kits"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Andrés Guardado"
+    ]
+   ],
+   "photoKey": "andresguardado1",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1490 x 2101: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mex-Kor (25).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(25).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mex-Kor_%2825%29.jpg/500px-Mex-Kor_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 466,
+    "original": false
+   },
+   "original": {
+    "w": 1288,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mex-Kor_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-24 10:52:37",
+   "object": "Mex-Kor (25)",
+   "desc": "Andrés Guardado",
+   "cats": [
+    "2018 FIFA World Cup Match 28, Korea Republic v Mexico",
+    "Andrés Guardado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrés Guardado"
+    ]
+   ],
+   "photoKey": "mexkor25",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrés Guardado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1288 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mex-Kor (25) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(25)_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mex-Kor_%2825%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 456,
+    "h": 688,
+    "original": true
+   },
+   "original": {
+    "w": 456,
+    "h": 688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mex-Kor_%2825%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-24 10:52:37",
+   "object": "Mex-Kor (25) (cropped)",
+   "desc": "Andrés Guardado",
+   "cats": [
+    "2018 FIFA World Cup Match 28, Korea Republic v Mexico",
+    "Andrés Guardado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrés Guardado"
+    ]
+   ],
+   "photoKey": "mexkor25",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrés Guardado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "456 x 688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Andrés Guardado1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Guardado1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Andr%C3%A9s_Guardado1.jpg/500px-Andr%C3%A9s_Guardado1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Andr%C3%A9s_Guardado1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Victor Araiza",
+   "date": "2015-07-19 17:45:46",
+   "object": "Andrés Guardado1",
+   "desc": "Andrés Guardado",
+   "cats": [
+    "Andrés Guardado",
+    "Number 13 on association football kits",
+    "Number 18 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrés Guardado"
+    ]
+   ],
+   "photoKey": "andresguardado1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrés Guardado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Mex-Kor (24).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(24).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mex-Kor_%2824%29.jpg/500px-Mex-Kor_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 990,
+    "original": false
+   },
+   "original": {
+    "w": 606,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Mex-Kor_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-24 10:52:31",
+   "object": "Mex-Kor (24)",
+   "desc": "Andrés Guardado",
+   "cats": [
+    "2018 FIFA World Cup Match 28, Korea Republic v Mexico",
+    "Andrés Guardado",
+    "Number 18 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrés Guardado"
+    ]
+   ],
+   "photoKey": "mexkor24",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrés Guardado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "606 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Mex-Kor (23).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(23).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mex-Kor_%2823%29.jpg/500px-Mex-Kor_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1042,
+    "original": false
+   },
+   "original": {
+    "w": 576,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Mex-Kor_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-24 10:52:24",
+   "object": "Mex-Kor (23)",
+   "desc": "Andrés Guardado",
+   "cats": [
+    "2018 FIFA World Cup Match 28, Korea Republic v Mexico",
+    "Andrés Guardado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrés Guardado"
+    ]
+   ],
+   "photoKey": "mexkor23",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrés Guardado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "576 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:16:38.228Z"
+}

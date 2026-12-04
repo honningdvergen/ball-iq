@@ -1,0 +1,68 @@
+{
+ "id": "Q358414",
+ "name": "Carles Rexach",
+ "era": "everyone else",
+ "rank": 1564,
+ "category": "Carles Rexach",
+ "categoriesOnRecord": [
+  "Carles Rexach"
+ ],
+ "p18": [
+  "Charly.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carles Rexach"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "D'esquerra a dreta José Luis Carazo, Carles Reixach, Guillem Freixa -moderador-, Dionís Crusellas i Pere Escobar, a la tertúlia sobre futbol que es va organitzar a la sala La Canal. (7969169896).jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Foto de família en acabar la tertúlia sobre futbol en què van participar Carles Reixach, José Luis Carazo, Pere Escobar, Dionís Crusellas i Guillem Freixa com a moderador. (7969158840).jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Quimet Rifé y Charly Rexach en Escola de Futbol TARR.JPG",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Halve finale Uefa-cup PSV tegen Barcelona 3-0, elftal Barcelona, Bestanddeelnr 929-6484.jpg",
+   "its text names another player",
+   "\"antonio de la cruz\""
+  ],
+  [
+   "Het elftal van Barcelona, Bestanddeelnr 928-0927.jpg",
+   "its text names another player",
+   "\"antonio de la cruz\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:36:02.755Z"
+}

@@ -1,0 +1,325 @@
+{
+ "id": "Q2210473",
+ "name": "Wout Weghorst",
+ "era": "playing now",
+ "rank": 1122,
+ "category": "Wout Weghorst",
+ "categoriesOnRecord": [
+  "Wout Weghorst"
+ ],
+ "p18": [
+  "Wout Weghorst 2016.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "also in another person's category": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wout Weghorst"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4) (Wout Weghorst).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2536 by Stepro.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Thiago Alcântara\")"
+  ],
+  [
+   "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2659 by Stepro.jpg",
+   "its text names another player",
+   "\"josip brekalo\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wout Weghorst 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wout_Weghorst_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Wout_Weghorst_2016.jpg/500px-Wout_Weghorst_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 809,
+    "h": 1120,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Wout_Weghorst_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2016-09-29",
+   "object": "Wout Weghorst 2016",
+   "desc": "Wout Weghorst playing for AZ in a game against FC Zenit Saint Petersburg.",
+   "cats": [
+    "Wout Weghorst",
+    "Zenit Saint Petersburg v AZ Alkmaar, 29 September 2016"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Wout Weghorst"
+    ]
+   ],
+   "photoKey": "woutweghorst2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "809 x 1120: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Wout Weghorst 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wout_Weghorst_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Wout_Weghorst_2019.jpg/500px-Wout_Weghorst_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 814,
+    "original": false
+   },
+   "original": {
+    "w": 1330,
+    "h": 2165,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Wout_Weghorst_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-03-09",
+   "object": "Wout Weghorst 2019",
+   "desc": "Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg: Wout Weghorst (VfL Wolfsburg, 9)",
+   "cats": [
+    "2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg",
+    "Wout Weghorst"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wout Weghorst"
+    ]
+   ],
+   "photoKey": "woutweghorst2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wout Weghorst\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1330 x 2165: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Wout Weghorst 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wout_Weghorst_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Wout_Weghorst_2026.jpg/500px-Wout_Weghorst_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1083,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 2340,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Wout_Weghorst_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BasFCT",
+   "date": "2026-07-10 17:00:59",
+   "object": "Wout Weghorst 2026",
+   "desc": "Dutch football player",
+   "cats": [
+    "FC Twente squad presentation 2026-27 season",
+    "Wout Weghorst"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wout Weghorst"
+    ]
+   ],
+   "photoKey": "woutweghorst2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wout Weghorst\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1080 x 2340: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Wout Weghorst 2016 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wout_Weghorst_2016_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Wout_Weghorst_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 620,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 620,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Wout_Weghorst_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2016-09-29",
+   "object": "Wout Weghorst 2016 (cropped)",
+   "desc": "Wout Weghorst playing for AZ in a game against FC Zenit Saint Petersburg.",
+   "cats": [
+    "Wout Weghorst",
+    "Zenit Saint Petersburg v AZ Alkmaar, 29 September 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wout Weghorst"
+    ]
+   ],
+   "photoKey": "woutweghorst2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wout Weghorst\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "465 x 620: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Wout Weghorst 2026 Twente.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wout_Weghorst_2026_Twente.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Wout_Weghorst_2026_Twente.jpg/500px-Wout_Weghorst_2026_Twente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1439,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Wout_Weghorst_2026_Twente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "BasFCT",
+   "date": "2026-07-10 17:00:59",
+   "object": "Wout Weghorst 2026 Twente",
+   "desc": "Dutch football player",
+   "cats": [
+    "FC Twente squad presentation 2026-27 season",
+    "Wout Weghorst"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wout Weghorst"
+    ]
+   ],
+   "photoKey": "woutweghorst2026twente",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wout Weghorst\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1080 x 1439: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2585 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-03-09_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2585_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2585_by_Stepro.jpg/500px-2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2585_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2019-03-09_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_FC_Bayern_M%C3%BCnchen_-_VfL_Wolfsburg_StP_2585_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-03-09",
+   "object": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2585 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg: Wout Weghorst (VfL Wolfsburg, 9)",
+   "cats": [
+    "2018-19 Bundesliga Match FC Bayern München - VfL Wolfsburg",
+    "Wout Weghorst"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wout Weghorst"
+    ]
+   ],
+   "photoKey": "20190309fussballmanner1bundesligafcbayernmunchenvflwolfsburgstp2585bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wout Weghorst\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:15:04.136Z"
+}

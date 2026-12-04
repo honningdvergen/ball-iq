@@ -1,0 +1,168 @@
+{
+ "id": "Q203684",
+ "name": "Simone Pepe",
+ "era": "stopped in 2015 or later",
+ "rank": 1334,
+ "category": "Simone Pepe",
+ "categoriesOnRecord": [
+  "Simone Pepe"
+ ],
+ "p18": [
+  "SimonePepe.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Simone Pepe"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SimonePepe.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:SimonePepe.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/SimonePepe.JPG/500px-SimonePepe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 1215,
+    "h": 1676,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/SimonePepe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "The original uploader was Gigidelneri at Italian Wikipedia .",
+   "date": "1 November 2010 (original upload date)",
+   "object": "SimonePepe",
+   "desc": "Simone Pepe, calciatore italiano. Foto scattata prima della partita Italia-Far Oer allo stadio Artemio Franchi di Firenze (2010)",
+   "cats": [
+    "Simone Pepe"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Simone Pepe"
+    ]
+   ],
+   "photoKey": "simonepepe",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1215 x 1676: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Simone Pepe 20140816 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Simone_Pepe_20140816_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Simone_Pepe_20140816_%28cropped%29.jpg/500px-Simone_Pepe_20140816_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 828,
+    "h": 1149,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Simone_Pepe_20140816_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Original: Muhammad Ashiq from Singapore, Singapore / Derivative work: Danyele",
+   "date": "Taken on 16 August 2014, 19:36:28",
+   "object": "Simone Pepe 20140816 (cropped)",
+   "desc": "Juventus' footballers Simone Pepe playing in a pre-season friendly against Singapore Selection in August 2014.",
+   "cats": [
+    "Juventus FC team jerseys (Nike)",
+    "Simone Pepe",
+    "Singapore Selection vs Juventus FC, 16 August 2014, Exhibition Game"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simone Pepe"
+    ]
+   ],
+   "photoKey": "simonepepe20140816",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simone Pepe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "828 x 1149: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Simone Pepe 20140816.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Simone_Pepe_20140816.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Simone_Pepe_20140816.jpg/500px-Simone_Pepe_20140816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4659,
+    "h": 3101,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Simone_Pepe_20140816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Muhammad Ashiq from Singapore, Singapore",
+   "date": "Taken on 16 August 2014, 19:36",
+   "object": "Simone Pepe 20140816",
+   "desc": "Simone Pepe playing in a pre-season friendly against Singapore in August 2014.",
+   "cats": [
+    "Juventus FC team jerseys (Nike)",
+    "Simone Pepe",
+    "Singapore Selection vs Juventus FC, 16 August 2014, Exhibition Game"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Simone Pepe"
+    ]
+   ],
+   "photoKey": "simonepepe20140816",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Simone Pepe\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4659 x 3101: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:24:38.361Z"
+}

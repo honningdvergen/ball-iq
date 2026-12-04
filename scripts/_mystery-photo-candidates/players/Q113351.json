@@ -1,0 +1,76 @@
+{
+ "id": "Q113351",
+ "name": "Tomislav Marić",
+ "era": "everyone else",
+ "rank": 1545,
+ "category": "Tomislav Marić",
+ "categoriesOnRecord": [
+  "Tomislav Marić"
+ ],
+ "p18": [
+  "Tomislav maric.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tomislav Marić"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tomislav maric.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomislav_maric.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tomislav_maric.jpg/500px-Tomislav_maric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 582,
+    "original": false
+   },
+   "original": {
+    "w": 687,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Tomislav_maric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Tomislav maric",
+   "desc": "Tomilav Maric, Co-Trainer beim VfB Stuttgart. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Tomislav Marić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tomislav Marić"
+    ]
+   ],
+   "photoKey": "tomislavmaric",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "687 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:34:50.682Z"
+}

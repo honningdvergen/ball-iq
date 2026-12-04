@@ -1,0 +1,123 @@
+{
+ "id": "Q2093536",
+ "name": "Kenyu Sugimoto",
+ "era": "playing now",
+ "rank": 1712,
+ "category": "Kenyu Sugimoto",
+ "categoriesOnRecord": [
+  "Kenyu Sugimoto"
+ ],
+ "p18": [
+  "Keuyuu.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kenyu Sugimoto"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kenyu Sugimoto 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenyu_Sugimoto_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Kenyu_Sugimoto_2.jpg/500px-Kenyu_Sugimoto_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4320,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kenyu_Sugimoto_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Mr.ちゅらさん",
+   "date": "2024-07-20 19:22:47",
+   "object": "Kenyu Sugimoto 2",
+   "desc": "Kenyu Sugimoto of Omiya Ardija at Hanazono Rugby Stadium",
+   "cats": [
+    "FC Osaka v Omiya Ardija, 20 July 2024",
+    "Kenyu Sugimoto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kenyu Sugimoto"
+    ]
+   ],
+   "photoKey": "kenyusugimoto2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kenyu Sugimoto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4320 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kenyu Sugimoto.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kenyu_Sugimoto.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kenyu_Sugimoto.jpg/500px-Kenyu_Sugimoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4320,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kenyu_Sugimoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Mr.ちゅらさん",
+   "date": "2024-07-20 18:42:25",
+   "object": "Kenyu Sugimoto",
+   "desc": "Kenyu Sugimoto of Omiya Ardija at Hanazono Rugby Stadium",
+   "cats": [
+    "2024 in J.League",
+    "Kenyu Sugimoto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kenyu Sugimoto"
+    ]
+   ],
+   "photoKey": "kenyusugimoto",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kenyu Sugimoto\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4320 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:43:46.766Z"
+}

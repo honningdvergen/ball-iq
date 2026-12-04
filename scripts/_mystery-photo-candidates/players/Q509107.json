@@ -1,0 +1,87 @@
+{
+ "id": "Q509107",
+ "name": "Pedro Troglio",
+ "era": "everyone else",
+ "rank": 1127,
+ "category": "Pedro Troglio",
+ "categoriesOnRecord": [
+  "Pedro Troglio"
+ ],
+ "p18": [
+  "Pedro Troglio.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pedro Troglio"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Pedro Troglio.jpg",
+   "description: another player's last name",
+   "plata"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "TroglioPedro17012018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TroglioPedro17012018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/TroglioPedro17012018.jpg/500px-TroglioPedro17012018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1255,
+    "original": false
+   },
+   "original": {
+    "w": 1173,
+    "h": 2944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/TroglioPedro17012018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Miguel Angel Chong",
+   "date": "2018-01-17",
+   "object": "TroglioPedro17012018",
+   "desc": "Pedro Troglio (Buenos Aires, 1965) Argentine footballer and manager. Noche Crema 201",
+   "cats": [
+    "Pedro Troglio",
+    "Universitario de Deportes team jerseys (Marathon)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pedro Troglio"
+    ]
+   ],
+   "photoKey": "trogliopedro17012018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pedro Troglio\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1173 x 2944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:15:20.138Z"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "Q2316179",
+ "name": "Fábio Santos",
+ "era": "playing now",
+ "rank": 1714,
+ "category": "Fábio Santos Romeu",
+ "categoriesOnRecord": [
+  "Fábio Santos Romeu"
+ ],
+ "p18": [
+  "Fábio Santos vs Chelsea 2012 FIFA Club World Cup (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 4,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 26,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fábio Santos Romeu"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "Branislav Ivanović 2012 FIFA Club World Cup.jpg",
+   "another player's whole name",
+   "branislav ivanovic"
+  ],
+  [
+   "Fernando Torres vs Corinthians 2012 FIFA Club World Cup (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fernando Torres vs Corinthians 2012 FIFA Club World Cup.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fábio Santos vs Chelsea 2012 FIFA Club World Cup (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Juan Mata 2012 FIFA Club World Cup.jpg",
+   "another player's whole name",
+   "juan mata"
+  ],
+  [
+   "Paolo Guerrero with Corinthians celebrate FIFA Club World Cup win (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Victor Moses Fabio Santos 2012 FIFA Club World Cup.jpg",
+   "another player's whole name",
+   "victor moses"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fabio-Santos-Corinthians-Juventude-jul-2022.jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Fabio-Santos-Corinthians-Juventude-jun-22.jpg",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:43:53.114Z"
+}

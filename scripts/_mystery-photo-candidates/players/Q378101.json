@@ -1,0 +1,103 @@
+{
+ "id": "Q378101",
+ "name": "Marcelinho Carioca",
+ "era": "everyone else",
+ "rank": 1566,
+ "category": "Marcelinho Carioca",
+ "categoriesOnRecord": [
+  "Marcelinho Carioca"
+ ],
+ "p18": [
+  "Marcelinho Carioca.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "description: another player's last name": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcelinho Carioca"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Donizete Braga - Dilma Rousseff - Marcelinho Carioca.jpg",
+   "another player's last name",
+   "braga"
+  ]
+ ],
+ "doubts": [
+  [
+   "Marcelinho Carioca.JPG",
+   "description: another player's last name",
+   "pereira"
+  ],
+  [
+   "Lula142661.jpg",
+   "description: another player's last name",
+   "paulo"
+  ],
+  [
+   "Marcelinho Carioca2.jpg",
+   "description: another player's last name",
+   "pereira"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcelinho Corinthians (2010).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcelinho_Corinthians_(2010).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Marcelinho_Corinthians_%282010%29.jpg/500px-Marcelinho_Corinthians_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Marcelinho_Corinthians_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "50brian",
+   "date": "2010-01-13",
+   "object": "Marcelinho Corinthians (2010)",
+   "desc": "Player of soccer Marcelinho Carioca",
+   "cats": [
+    "Marcelinho Carioca"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcelinho Carioca"
+    ]
+   ],
+   "photoKey": "marcelinhocorinthians2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcelinho Carioca\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "800 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:36:10.733Z"
+}

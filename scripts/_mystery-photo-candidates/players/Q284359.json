@@ -1,0 +1,50 @@
+{
+ "id": "Q284359",
+ "name": "Nihat Kahveci",
+ "era": "everyone else",
+ "rank": 1219,
+ "category": "Nihat Kahveci",
+ "categoriesOnRecord": [
+  "Nihat Kahveci"
+ ],
+ "p18": [
+  "AUT vs. TUR 2016-03-29 (186).jpg",
+  "Nihat kahveci pence.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nihat Kahveci"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "AUT vs. TUR 2016-03-29 (186).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. TUR 2016-03-29 (193).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:21:18.252Z"
+}

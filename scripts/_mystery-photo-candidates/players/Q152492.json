@@ -1,0 +1,184 @@
+{
+ "id": "Q152492",
+ "name": "Roque Santa Cruz",
+ "era": "stopped in 2015 or later",
+ "rank": 1207,
+ "category": "Roque Santa Cruz",
+ "categoriesOnRecord": [
+  "Roque Santa Cruz"
+ ],
+ "p18": [
+  "Roque Santa Cruz 2025 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roque Santa Cruz"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Ferdinand Santa Cruz.jpg",
+   "another player's last name",
+   "ferdinand"
+  ],
+  [
+   "Ignacio Villalba con un homenaje para Roque Santa Cruz.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Roque Luis Santa Cruz.jpg",
+   "another player's last name",
+   "luis"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Roque Santa Cruz 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roque_Santa_Cruz_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Roque_Santa_Cruz_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 434,
+    "h": 619,
+    "original": true
+   },
+   "original": {
+    "w": 434,
+    "h": 619,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Roque_Santa_Cruz_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mundo arte Paraguay",
+   "date": "12 de diciembre de 2025",
+   "object": "Roque Santa Cruz 2025 (cropped)",
+   "desc": "El artista Ignacio Villalba Roque Santa Cruz",
+   "cats": [
+    "Roque Santa Cruz"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Roque Santa Cruz"
+    ]
+   ],
+   "photoKey": "roquesantacruz2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "434 x 619: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "R. Santa Cruz Blackburn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:R._Santa_Cruz_Blackburn.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/R._Santa_Cruz_Blackburn.jpg/500px-R._Santa_Cruz_Blackburn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 739,
+    "original": false
+   },
+   "original": {
+    "w": 966,
+    "h": 1428,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/R._Santa_Cruz_Blackburn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Paolo Camera",
+   "date": "2009-02-21 20:02:16",
+   "object": "R. Santa Cruz Blackburn",
+   "desc": "Roque Santa Cruz of Blackburn Rovers",
+   "cats": [
+    "Roque Santa Cruz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roque Santa Cruz"
+    ]
+   ],
+   "photoKey": "rsantacruzblackburn",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roque Santa Cruz\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "966 x 1428: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Roque Santa cruz Olimpia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roque_Santa_cruz_Olimpia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Roque_Santa_cruz_Olimpia.jpg/500px-Roque_Santa_cruz_Olimpia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 1300,
+    "h": 862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Roque_Santa_cruz_Olimpia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Jorgefleitaspy",
+   "date": "2018-12-17",
+   "object": "Roque Santa cruz Olimpia",
+   "desc": "Roqie Santa Cruz en olimpia",
+   "cats": [
+    "Roque Santa Cruz"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roque Santa Cruz"
+    ]
+   ],
+   "photoKey": "roquesantacruzolimpia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roque Santa Cruz\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1300 x 862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:20:26.262Z"
+}

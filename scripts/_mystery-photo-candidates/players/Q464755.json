@@ -1,0 +1,42 @@
+{
+ "id": "Q464755",
+ "name": "Nenad Đorđević",
+ "era": "stopped in 2015 or later",
+ "rank": 1702,
+ "category": "Nenad Đorđević",
+ "categoriesOnRecord": [
+  "Nenad Đorđević"
+ ],
+ "p18": [
+  "Nenad Djordjevic 2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nenad Đorđević"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Simon Vukčević free kick at Serbia and Montenegro vs. Italy in Toronto (photo by Djuradj Vujcic).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:42:56.772Z"
+}

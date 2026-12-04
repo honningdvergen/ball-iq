@@ -1,0 +1,43 @@
+{
+ "id": "Q361024",
+ "name": "Branko Ilić",
+ "era": "stopped in 2015 or later",
+ "rank": 1694,
+ "category": "Branko Ilić",
+ "categoriesOnRecord": [
+  "Branko Ilić"
+ ],
+ "p18": [
+  "Ukr-Slov (4).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Branko Ilić"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Russia vs Slovenia World Cup 2010 Qualification, 2009-11-14 (05).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:42:24.769Z"
+}

@@ -1,0 +1,217 @@
+{
+ "id": "Q215460",
+ "name": "Vladimir Stojković",
+ "era": "stopped in 2015 or later",
+ "rank": 1514,
+ "category": "Vladimir Stojković",
+ "categoriesOnRecord": [
+  "Vladimir Stojković"
+ ],
+ "p18": [
+  "Vladimir Stojković FWC 2018 - Group E - SRB v BRA - Photo 061 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 3,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vladimir Stojković"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 014.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 015.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 061.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 062.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 063.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 117.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Vladimir Stojković FWC 2018 - Group E - SRB v BRA - Photo 061 (cropped).jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Serbian team.jpg",
+   "its text names another player",
+   "\"danko lazovic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vladimir Stojković.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Stojkovi%C4%87.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Vladimir_Stojkovi%C4%87.JPG/500px-Vladimir_Stojkovi%C4%87.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 883,
+    "original": false
+   },
+   "original": {
+    "w": 1287,
+    "h": 2272,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Vladimir_Stojkovi%C4%87.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Botend",
+   "date": "2015-10-03 19:41:25",
+   "object": "Vladimir Stojković",
+   "desc": "Hapoel Ra'anana vs. Maccabi Haifa F.C., 3 October, 2015",
+   "cats": [
+    "Hapoel Ra'anana vs. Maccabi Haifa F.C., 3 October, 2015",
+    "Number 88 on association football kits",
+    "Vladimir Stojković"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vladimir Stojković"
+    ]
+   ],
+   "photoKey": "vladimirstojkovic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vladimir Stojković\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1287 x 2272: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Vladimir Stojković (2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Stojkovi%C4%87_(2).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Vladimir_Stojkovi%C4%87_%282%29.JPG/500px-Vladimir_Stojkovi%C4%87_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Vladimir_Stojkovi%C4%87_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Botend",
+   "date": "2015-10-03 19:26:12",
+   "object": "Vladimir Stojković (2)",
+   "desc": "Hapoel Ra'anana vs. Maccabi Haifa F.C., 3 October, 2015",
+   "cats": [
+    "Hapoel Ra'anana vs. Maccabi Haifa F.C., 3 October, 2015",
+    "Vladimir Stojković"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vladimir Stojković"
+    ]
+   ],
+   "photoKey": "vladimirstojkovic2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vladimir Stojković\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Vladimir Stojković 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Stojkovi%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Vladimir_Stojkovi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 486,
+    "h": 775,
+    "original": true
+   },
+   "original": {
+    "w": 486,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Vladimir_Stojkovi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-27 20:12:52",
+   "object": "Vladimir Stojković 2018",
+   "desc": "Сборная Бразилии оставляет Сербию за бортом ЧМ-2018 и выходит в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Number 1 on association football goalkeeper kits",
+    "Vladimir Stojković"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vladimir Stojković"
+    ]
+   ],
+   "photoKey": "vladimirstojkovic2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vladimir Stojković\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "486 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:32:16.650Z"
+}

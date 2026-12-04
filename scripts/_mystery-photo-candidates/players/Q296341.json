@@ -1,0 +1,209 @@
+{
+ "id": "Q296341",
+ "name": "Demba Ba",
+ "era": "stopped in 2015 or later",
+ "rank": 1661,
+ "category": "Demba Ba",
+ "categoriesOnRecord": [
+  "Demba Ba"
+ ],
+ "p18": [
+  "Demba Ba BJK'14.JPG"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 3,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Demba Ba"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (56).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (57).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (61).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Demba Ba - John Terry.JPG",
+   "another player's whole name",
+   "john terry"
+  ],
+  [
+   "Olcay, Ba, Frei, Hutchinson, Motta.JPG",
+   "another player's last name",
+   "frei"
+  ]
+ ],
+ "doubts": [
+  [
+   "Demba Ba BJK'14.JPG",
+   "description: another player's last name",
+   "soma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Demba ba chelsea.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Demba_ba_chelsea.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Demba_ba_chelsea.JPG/500px-Demba_ba_chelsea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 1123,
+    "h": 1558,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Demba_ba_chelsea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-26 21:18:37",
+   "object": "Demba ba chelsea",
+   "desc": "Ba with Chelsea",
+   "cats": [
+    "Demba Ba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Demba Ba"
+    ]
+   ],
+   "photoKey": "dembabachelsea",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Demba Ba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1123 x 1558: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "DembaBa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DembaBa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/DembaBa.jpg/500px-DembaBa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1158,
+    "original": false
+   },
+   "original": {
+    "w": 875,
+    "h": 2027,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/DembaBa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Egghead06",
+   "date": "2011-03-05",
+   "object": "DembaBa",
+   "desc": "West Ham United's Demba Ba warming-up before their home game against Stoke City. Ba scored the first goal in a 3-0 win.",
+   "cats": [
+    "2011 in the London Borough of Newham",
+    "Boleyn Ground",
+    "Demba Ba",
+    "March 2011 in London",
+    "People in the London Borough of Newham",
+    "People looking right",
+    "People with gloves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Demba Ba"
+    ]
+   ],
+   "photoKey": "dembaba",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Demba Ba\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "875 x 2027: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Demba Ba Sinsheim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Demba_Ba_Sinsheim.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Demba_Ba_Sinsheim.jpg/500px-Demba_Ba_Sinsheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 744,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Demba_Ba_Sinsheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Benutzer:Smalltown Boy",
+   "date": "2009-01-31",
+   "object": "Demba Ba Sinsheim",
+   "desc": "Fußballer Demba Ba nach dem Spiel TSG 1899 Hoffenheim gegen Energie Cottbus in der Sinsheimer Rhein-Neckar-Arena",
+   "cats": [
+    "Demba Ba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Demba Ba"
+    ]
+   ],
+   "photoKey": "dembabasinsheim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Demba Ba\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "744 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:40:12.784Z"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "Q467194",
+ "name": "Washington Stecanela Cerqueira",
+ "era": "everyone else",
+ "rank": 1703,
+ "category": "Washington Stecanela Cerqueira",
+ "categoriesOnRecord": [
+  "Washington Stecanela Cerqueira"
+ ],
+ "p18": [
+  "Washington Libertadores.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Washington Stecanela Cerqueira"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:43:00.797Z"
+}

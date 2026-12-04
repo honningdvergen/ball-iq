@@ -1,0 +1,627 @@
+{
+ "id": "Q44470",
+ "name": "Uwe Seeler",
+ "era": "everyone else",
+ "rank": 1058,
+ "category": "Uwe Seeler",
+ "categoriesOnRecord": [
+  "Uwe Seeler"
+ ],
+ "p18": [
+  "Uwe Seeler 1966 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 6,
+  "art, by its name": 3,
+  "file name: a joining word": 1,
+  "its text names another player": 8,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 6,
+  "licence or author": 2,
+  "art, by its text or categories": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Uwe Seeler"
+   ],
+   "files": 42,
+   "skipped": [
+    [
+     "Grave Uwe Seeler at Friedhof Ohlsdorf",
+     "art or objects (\"grave\")"
+    ],
+    [
+     "Uwe Seeler - Tag der Legenden 2016",
+     "its title is about something else"
+    ],
+    [
+     "Uwe-Seeler-Fuß (Volksparkstadion)",
+     "its title could be a namesake"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "Het West-Duitse elftal zoals dat tegen Nederland zal uitkomen, spelers tijdens d, Bestanddeelnr 918-9577.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Het West-Duitse elftal zoals dat tegen Nederland zal uitkomen, Uwe Seeler (kop), Bestanddeelnr 918-9578.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Lloyd-Passage-Bremen(MaxLorenzUweSeeler).jpg",
+   "another player's last name",
+   "lloyd"
+  ],
+  [
+   "Nederland tegen West-Duitsland 2-4, eerste Duitse doelpunt Graafland, Seiter, Sc, Bestanddeelnr 918-9493.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Nederland tegen West-Duitsland 2-4, spelmomenten, Bestanddeelnr 918-9497.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Otto Rehhagel und Uwe Seeler.jpg",
+   "a joining word",
+   "und"
+  ],
+  [
+   "Vogts, Seeler, Eckel.JPG",
+   "another player's last name",
+   "vogts"
+  ]
+ ],
+ "doubts": [
+  [
+   "Aankomst Duitse voetbalelftal in Rottedam, links Uwe Seeler , rechts coach Helmu, Bestanddeelnr 918-9485.jpg",
+   "its text names another player",
+   "\"helmut schon\""
+  ],
+  [
+   "Aankomst Duitse voetbalelftal in Rottedam, Uwe Seeler, Bestanddeelnr 918-9485 (cropped).jpg",
+   "its text names another player",
+   "\"helmut schon\""
+  ],
+  [
+   "Aankomst HSV Hamburg op Schiphol. Frans Honig , Willy Schultz en Uwe Seeler, Bestanddeelnr 921-3677.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Willi Schulz\")"
+  ],
+  [
+   "Aankomst HSV Hamburg op Schiphol. Frans Honig , Willy Schultz en Uwe Seeler, Bestanddeelnr 921-3678.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Willi Schulz\")"
+  ],
+  [
+   "Uwe Seeler (Kiel 56.303).jpg",
+   "description: another player's last name",
+   "west"
+  ],
+  [
+   "Uwe Seeler 1966 (cropped).jpg",
+   "its text names another player",
+   "\"helmut schon\""
+  ],
+  [
+   "Ball des Sports 1975 im Schloss (Kiel 65.661).jpg",
+   "description: another player's last name",
+   "hansen"
+  ],
+  [
+   "Ball des Sports 1975 im Schloss (Kiel 65.662).jpg",
+   "description: another player's last name",
+   "hansen"
+  ],
+  [
+   "EhrenkapitäneRickmerRickmers.JPG",
+   "description: another player's last name",
+   "fuchs"
+  ],
+  [
+   "Fußballmannschaft der Deutschen Fußballnationalmannschaft (Kiel 77.611).jpg",
+   "its text names another player",
+   "\"karl heinz schnellinger\""
+  ],
+  [
+   "Sportpressefest 1963 in der Ostseehalle (Kiel 76.666).jpg",
+   "description: another player's last name",
+   "heinrich"
+  ],
+  [
+   "Sportpressefest 1983 in der Ostseehalle (Kiel 74.684).jpg",
+   "description: another player's last name",
+   "otto"
+  ],
+  [
+   "Sportpressefest 1983 in der Ostseehalle (Kiel 74.689).jpg",
+   "its text names another player",
+   "\"gunter netzer\""
+  ],
+  [
+   "Sportpressefest 1983 in der Ostseehalle (Kiel 74.690).jpg",
+   "its text names another player",
+   "\"franz beckenbauer\""
+  ],
+  [
+   "Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente (Kiel 77.612).jpg",
+   "its text names another player",
+   "\"willi schulz\""
+  ],
+  [
+   "Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente (Kiel 77.614).jpg",
+   "its text names another player",
+   "\"hans tilkowski\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Uwe Seeler 1968 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uwe_Seeler_1968_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Uwe_Seeler_1968_%28cropped%29.jpg/500px-Uwe_Seeler_1968_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 609,
+    "h": 826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Uwe_Seeler_1968_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2",
+   "date": "1968-05-23",
+   "object": "Uwe Seeler 1968 (cropped)",
+   "desc": "Uwe Seeler in 1968 tijdens de Europacup II-finale tussen HSV en AC Milan",
+   "cats": [
+    "Photographs by Ron Kroon",
+    "UEFA Cup Winners' Cup final 1968",
+    "Uwe Seeler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "uweseeler1968",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1968, after he was 15",
+    "609 x 826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Uwe Seeler NA.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uwe_Seeler_NA.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Uwe_Seeler_NA.jpg/500px-Uwe_Seeler_NA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 651,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2001,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Uwe_Seeler_NA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Joop van Bilsen / Anefo",
+   "date": "1966-03-22",
+   "object": "Uwe Seeler NA",
+   "desc": "Uwe Seeler",
+   "cats": [
+    "Uwe Seeler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "uweseelerna",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1966, after he was 15",
+    "1536 x 2001: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Uwe Seeler.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Uwe_Seeler.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Uwe_Seeler.JPG/500px-Uwe_Seeler.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 461,
+    "original": false
+   },
+   "original": {
+    "w": 1542,
+    "h": 1421,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Uwe_Seeler.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K.",
+   "date": "2006-04-06",
+   "object": "Uwe Seeler",
+   "desc": "Uwe Seeler , a German manager and retired football player.",
+   "cats": [
+    "Men wearing glasses",
+    "Men with microphones",
+    "Uwe Seeler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "uweseeler",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1542 x 1421: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Uwe Seeler, Buchmesse 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uwe_Seeler,_Buchmesse_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Uwe_Seeler%2C_Buchmesse_2013.jpg/500px-Uwe_Seeler%2C_Buchmesse_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 502,
+    "original": false
+   },
+   "original": {
+    "w": 3250,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Uwe_Seeler%2C_Buchmesse_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Smokeonthewater",
+   "date": "2013-10-12 12:18:40",
+   "object": "Uwe Seeler, Buchmesse 2013",
+   "desc": "Uwe Seeler at Frankfurt Book Fair, October 2013",
+   "cats": [
+    "Fußball-Bundesliga (Germany)",
+    "Men in 2013",
+    "Men wearing glasses",
+    "Men with microphones",
+    "Uwe Seeler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "uweseelerbuchmesse2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3250 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Uwe Seeler – Tag der Legenden 2016 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uwe_Seeler_%E2%80%93_Tag_der_Legenden_2016_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Uwe_Seeler_%E2%80%93_Tag_der_Legenden_2016_03.jpg/500px-Uwe_Seeler_%E2%80%93_Tag_der_Legenden_2016_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 630,
+    "original": false
+   },
+   "original": {
+    "w": 2121,
+    "h": 2674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Uwe_Seeler_%E2%80%93_Tag_der_Legenden_2016_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Frank Schwichtenberg",
+   "date": "2016-09-04 12:33:50",
+   "object": "Uwe Seeler – Tag der Legenden 2016 03",
+   "desc": "Uwe Seeler beim Tag der Legenden 2016 in Hamburg",
+   "cats": [
+    "Uwe Seeler",
+    "Uwe Seeler - Tag der Legenden 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "uweseelertagderlegenden201603",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2121 x 2674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "1986 - Uwe-Seeler Traditionself.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1986_-_Uwe-Seeler_Traditionself.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/1986_-_Uwe-Seeler_Traditionself.jpg/500px-1986_-_Uwe-Seeler_Traditionself.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 362,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 926,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/1986_-_Uwe-Seeler_Traditionself.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "JunkSebastian",
+   "date": "2018-01-29",
+   "object": "1986 - Uwe-Seeler Traditionself",
+   "desc": "1986 - Uwe-Seeler Traditionself",
+   "cats": [
+    "Uwe Seeler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "1986uweseelertraditionself",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1280 x 926: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Ball des Sports 1975 im Schloss (Kiel 65.663).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ball_des_Sports_1975_im_Schloss_(Kiel_65.663).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ball_des_Sports_1975_im_Schloss_%28Kiel_65.663%29.jpg/500px-Ball_des_Sports_1975_im_Schloss_%28Kiel_65.663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 740,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 1515,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Ball_des_Sports_1975_im_Schloss_%28Kiel_65.663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Magnussen, Friedrich (1914-1987)",
+   "date": "1975-03-01",
+   "object": "Ball des Sports 1975 im Schloss (Kiel 65.663)",
+   "desc": "Veranstalter ist der Landessportverband (LSV). Im Bild Fußballspieler Uwe Seeler schreibt fleißig Autogramme. Der Ball brachte 40.000 DM Reinerlös zugunsten verunglückter Sportler.",
+   "cats": [
+    "Ball des Sports 1975",
+    "Culture images from Stadtarchiv Kiel",
+    "Uwe Seeler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "balldessports1975imschlosskiel65663",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1975, after he was 15",
+    "1024 x 1515: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Finale Europa Cup II AC Milan tegen HSV Hamburg 2-0. Uwe Seeler, Bestanddeelnr 921-3780.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finale_Europa_Cup_II_AC_Milan_tegen_HSV_Hamburg_2-0._Uwe_Seeler,_Bestanddeelnr_921-3780.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Finale_Europa_Cup_II_AC_Milan_tegen_HSV_Hamburg_2-0._Uwe_Seeler%2C_Bestanddeelnr_921-3780.jpg/500px-Finale_Europa_Cup_II_AC_Milan_tegen_HSV_Hamburg_2-0._Uwe_Seeler%2C_Bestanddeelnr_921-3780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 3690,
+    "h": 2428,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Finale_Europa_Cup_II_AC_Milan_tegen_HSV_Hamburg_2-0._Uwe_Seeler%2C_Bestanddeelnr_921-3780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Ron Kroon / Anefo",
+   "date": "1968-05-23",
+   "object": "Finale Europa Cup II AC Milan tegen HSV Hamburg 2-0. Uwe Seeler, Bestanddeelnr 921-3780",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Finale Europa Cup II AC Milan tegen HSV Hamburg 2-0. Uwe Seeler Datum : 23 mei 1968 Locatie : Rotterdam Trefwoorden : voetbal, voetballers Persoonsnaam : Seeler, Uwe Instellingsnaam : AC Milaan Fotograaf : Kroon, Ron / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 921-3780",
+   "cats": [
+    "Congregation der Alster-Schleusenwärter",
+    "Football photography by Ron Kroon",
+    "UEFA Cup Winners' Cup final 1968",
+    "Uwe Seeler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "finaleeuropacupiiacmilantegenhsvhamburg20uweseelerbestanddeelnr9213780",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1968, after he was 15",
+    "3690 x 2428: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente (Kiel 77.610).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trainingslager_der_Deutschen_Fu%C3%9Fballnationalmannschaft_in_der_Sportschule_Malente_(Kiel_77.610).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Trainingslager_der_Deutschen_Fu%C3%9Fballnationalmannschaft_in_der_Sportschule_Malente_%28Kiel_77.610%29.jpg/500px-Trainingslager_der_Deutschen_Fu%C3%9Fballnationalmannschaft_in_der_Sportschule_Malente_%28Kiel_77.610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 336,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Trainingslager_der_Deutschen_Fu%C3%9Fballnationalmannschaft_in_der_Sportschule_Malente_%28Kiel_77.610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Magnussen, Friedrich (1914-1987)",
+   "date": "1965-09-21",
+   "object": "Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente (Kiel 77.610)",
+   "desc": "Fußballspieler Uwe Seeler trainiert mit dem Ball.",
+   "cats": [
+    "History of Germany national association football team",
+    "Sport images from Stadtarchiv Kiel",
+    "Sportschule Malente",
+    "Uwe Seeler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "trainingslagerderdeutschenfussballnationalmannschaftindersportschulemalentekiel77610",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15",
+    "1024 x 688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente (Kiel 77.609).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trainingslager_der_Deutschen_Fu%C3%9Fballnationalmannschaft_in_der_Sportschule_Malente_(Kiel_77.609).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Trainingslager_der_Deutschen_Fu%C3%9Fballnationalmannschaft_in_der_Sportschule_Malente_%28Kiel_77.609%29.jpg/500px-Trainingslager_der_Deutschen_Fu%C3%9Fballnationalmannschaft_in_der_Sportschule_Malente_%28Kiel_77.609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 681,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Trainingslager_der_Deutschen_Fu%C3%9Fballnationalmannschaft_in_der_Sportschule_Malente_%28Kiel_77.609%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Magnussen, Friedrich (1914-1987)",
+   "date": "1965-09-21",
+   "object": "Trainingslager der Deutschen Fußballnationalmannschaft in der Sportschule Malente (Kiel 77.609)",
+   "desc": "Fußballspieler Rudolf Brunnenmeier (2.v.l.), Alfred Heiß (4.v.l.) und Uwe Seeler (6.v.l.) beim Training mit Ball.",
+   "cats": [
+    "Alfred Heiß",
+    "History of Germany national association football team",
+    "Rudolf Brunnenmeier",
+    "Sport images from Stadtarchiv Kiel",
+    "Sportschule Malente",
+    "Uwe Seeler"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Uwe Seeler"
+    ]
+   ],
+   "photoKey": "trainingslagerderdeutschenfussballnationalmannschaftindersportschulemalentekiel77609",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Uwe Seeler\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15",
+    "1024 x 681: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 10,
+ "at": "2026-12-04T16:11:28.196Z"
+}

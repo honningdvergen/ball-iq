@@ -1,0 +1,122 @@
+{
+ "id": "Q531080",
+ "name": "Tinga",
+ "era": "stopped in 2015 or later",
+ "rank": 1704,
+ "category": "Tinga (footballer)",
+ "categoriesOnRecord": [
+  "Tinga (footballer)"
+ ],
+ "p18": [
+  "Tinga2.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tinga (footballer)"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tinga2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tinga2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tinga2.jpg/500px-Tinga2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 496,
+    "original": false
+   },
+   "original": {
+    "w": 1960,
+    "h": 1944,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Tinga2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Helmut S. Otto",
+   "date": "Summer 2006 date QS:P,+2006-00-00T00:00:",
+   "object": "Tinga2",
+   "desc": "Tinga nach dem Training von Borussia Dortmund",
+   "cats": [
+    "Tinga (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tinga (footballer)"
+    ]
+   ],
+   "photoKey": "tinga2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1960 x 1944: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Tinga061115.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tinga061115.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tinga061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 640,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Tinga061115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Reto Stauffer, www.hopp-schwiiz.ch",
+   "date": "2006-11-15",
+   "object": "Tinga061115",
+   "desc": "Tinga, St. Jakob Stadion, Basel (Switzerland), Switzerland - Brasil 1:2",
+   "cats": [
+    "Switzerland - Brazil, 15 Nov 2006",
+    "Tinga (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tinga (footballer)"
+    ]
+   ],
+   "photoKey": "tinga061115",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tinga (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "480 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:43:04.800Z"
+}

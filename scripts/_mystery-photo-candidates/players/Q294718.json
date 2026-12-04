@@ -1,0 +1,112 @@
+{
+ "id": "Q294718",
+ "name": "Roberto Donadoni",
+ "era": "everyone else",
+ "rank": 1561,
+ "category": "Roberto Donadoni",
+ "categoriesOnRecord": [
+  "Roberto Donadoni"
+ ],
+ "p18": [
+  "Roberto Donadoni - SSC Neapel (2) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 11,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roberto Donadoni"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Donadoni e Napolitano.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Roberto Donadoni, Mario Bortolazzi - SSC Neapel (2).jpg",
+   "another player's last name",
+   "mario"
+  ],
+  [
+   "Roberto Donadoni, Mario Bortolazzi - SSC Neapel.jpg",
+   "another player's last name",
+   "mario"
+  ]
+ ],
+ "doubts": [
+  [
+   "Roberto Donadoni - SSC Neapel (1).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (10).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (2) (cropped).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (2).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (3).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (4).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (5).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (6).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (7).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (8).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Roberto Donadoni - SSC Neapel (9).jpg",
+   "description: another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:35:50.819Z"
+}

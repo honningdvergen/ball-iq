@@ -1,0 +1,455 @@
+{
+ "id": "Q207800",
+ "name": "Artur Boruc",
+ "era": "stopped in 2015 or later",
+ "rank": 1182,
+ "category": "Artur Boruc",
+ "categoriesOnRecord": [
+  "Artur Boruc"
+ ],
+ "p18": [
+  "Artur Boruc 2021 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Artur Boruc"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Manchester United v Bournemouth, March 2017 (31) (cropped).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (31).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (32).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (49).JPG",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Manchester United v Bournemouth, March 2017 (50).JPG",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Artur Boruc 2021 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artur_Boruc_2021_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Artur_Boruc_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 537,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Artur_Boruc_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2021-09-14 23:06:48",
+   "object": "Artur Boruc 2021 (cropped)",
+   "desc": "Травма Зобнина, стычка игроков и «Спартак» перед гневом трибун. Красно-белые уступили «Легии» в Москве",
+   "cats": [
+    "Artur Boruc"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Artur Boruc"
+    ]
+   ],
+   "photoKey": "arturboruc2021",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "489 x 537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Artur Boruc 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artur_Boruc_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Artur_Boruc_2014.jpg/500px-Artur_Boruc_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 624,
+    "original": false
+   },
+   "original": {
+    "w": 1217,
+    "h": 1518,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Artur_Boruc_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2014-09-23 20:07",
+   "object": "Artur Boruc 2014",
+   "desc": "Polish association football goalkeeper Artur Boruc playing for Bournemouth.",
+   "cats": [
+    "Artur Boruc",
+    "High-visibility yellow",
+    "Yellow male clothing"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artur Boruc"
+    ]
+   ],
+   "photoKey": "arturboruc2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artur Boruc\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1217 x 1518: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Artur Boruc 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artur_Boruc_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Artur_Boruc_2013.jpg/500px-Artur_Boruc_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 646,
+    "original": false
+   },
+   "original": {
+    "w": 803,
+    "h": 1037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Artur_Boruc_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ja Fryta from Strzegom",
+   "date": "2013-11-15 09:59",
+   "object": "Artur Boruc 2013",
+   "desc": "Artur Boruc",
+   "cats": [
+    "Artur Boruc"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artur Boruc"
+    ]
+   ],
+   "photoKey": "arturboruc2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artur Boruc\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "803 x 1037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "ArturBoruc.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ArturBoruc.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/ArturBoruc.jpg/500px-ArturBoruc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 590,
+    "original": false
+   },
+   "original": {
+    "w": 1357,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/ArturBoruc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gor",
+   "date": "2013-11-18 17:32",
+   "object": "ArturBoruc",
+   "desc": "Artur Boruc podczas treningu reprezentacji Polski.",
+   "cats": [
+    "Artur Boruc"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artur Boruc"
+    ]
+   ],
+   "photoKey": "arturboruc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artur Boruc\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1357 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Chelsea 0 Bournemouth 1 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_0_Bournemouth_1_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Chelsea_0_Bournemouth_1_%284%29.jpg/500px-Chelsea_0_Bournemouth_1_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1219,
+    "original": false
+   },
+   "original": {
+    "w": 850,
+    "h": 2073,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Chelsea_0_Bournemouth_1_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-12-05 18:58:47",
+   "object": "Chelsea 0 Bournemouth 1 (4)",
+   "desc": "Artur Boruc",
+   "cats": [
+    "Artur Boruc",
+    "Photographs by Chelsea Debs in December 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artur Boruc"
+    ]
+   ],
+   "photoKey": "chelsea0bournemouth14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artur Boruc\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "850 x 2073: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Artur Boruc Dinamo Moscow Celts.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artur_Boruc_Dinamo_Moscow_Celts.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Artur_Boruc_Dinamo_Moscow_Celts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 414,
+    "h": 494,
+    "original": true
+   },
+   "original": {
+    "w": 414,
+    "h": 494,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Artur_Boruc_Dinamo_Moscow_Celts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2009-08-05",
+   "object": "Artur Boruc Dinamo Moscow Celts",
+   "desc": "Artur Boruc (born 20 February 1980 in Siedlce ) is a Polish footballer .",
+   "cats": [
+    "Artur Boruc"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artur Boruc"
+    ]
+   ],
+   "photoKey": "arturborucdinamomoscowcelts",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artur Boruc\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "414 x 494: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Artur Boruc Dinamo Moscow Celts 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artur_Boruc_Dinamo_Moscow_Celts_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Artur_Boruc_Dinamo_Moscow_Celts_1.jpg/500px-Artur_Boruc_Dinamo_Moscow_Celts_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Artur_Boruc_Dinamo_Moscow_Celts_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2009-08-05",
+   "object": "Artur Boruc Dinamo Moscow Celts 1",
+   "desc": "Artur Boruc (born 20 February 1980 in Siedlce ) is a Polish footballer .",
+   "cats": [
+    "Artur Boruc"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artur Boruc"
+    ]
+   ],
+   "photoKey": "arturborucdinamomoscowcelts1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artur Boruc\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Artur Boruc 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artur_Boruc_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Artur_Boruc_2021.jpg/500px-Artur_Boruc_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 716,
+    "h": 1074,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Artur_Boruc_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2021-09-14 23:06:48",
+   "object": "Artur Boruc 2021",
+   "desc": "Травма Зобнина, стычка игроков и «Спартак» перед гневом трибун. Красно-белые уступили «Легии» в Москве",
+   "cats": [
+    "Artur Boruc"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artur Boruc"
+    ]
+   ],
+   "photoKey": "arturboruc2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artur Boruc\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "716 x 1074: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Artur Boruc Dinamo Moscow Celts 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Artur_Boruc_Dinamo_Moscow_Celts_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Artur_Boruc_Dinamo_Moscow_Celts_2.jpg/500px-Artur_Boruc_Dinamo_Moscow_Celts_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Artur_Boruc_Dinamo_Moscow_Celts_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2009-08-05",
+   "object": "Artur Boruc Dinamo Moscow Celts 2",
+   "desc": "Artur Boruc (born 20 February 1980 in Siedlce ) is a Polish footballer .",
+   "cats": [
+    "Artur Boruc",
+    "Łukasz Załuska"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Artur Boruc"
+    ]
+   ],
+   "photoKey": "arturborucdinamomoscowcelts2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Artur Boruc\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:17:34.196Z"
+}

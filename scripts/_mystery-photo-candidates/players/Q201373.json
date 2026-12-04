@@ -1,0 +1,80 @@
+{
+ "id": "Q201373",
+ "name": "Nikola Žigić",
+ "era": "everyone else",
+ "rank": 1521,
+ "category": "Nikola Žigić",
+ "categoriesOnRecord": [
+  "Nikola Žigić"
+ ],
+ "p18": [
+  "Zigic vs Antwerp (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nikola Žigić"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Abou Diaby, Nikola Zigic, Alexander Song and Alexander Hleb (5092800664).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexander Song bites the dust! (5092183473).jpg",
+   "another player's last name",
+   "song"
+  ],
+  [
+   "Hleb Ferguson Zigic.jpg",
+   "another player's last name",
+   "hleb"
+  ],
+  [
+   "Nikola Žigić Arsenal vs Birmingham.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sebastien Squillaci, Nikola Zigic, Alexander Song (5092131155).jpg",
+   "another player's whole name",
+   "sebastien squillaci"
+  ],
+  [
+   "Simon Vukčević free kick at Serbia and Montenegro vs. Italy in Toronto (photo by Djuradj Vujcic).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Zigic vs Antwerp (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Zigic vs Antwerp.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:32:40.603Z"
+}

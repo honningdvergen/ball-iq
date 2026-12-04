@@ -1,0 +1,939 @@
+{
+ "id": "Q342698",
+ "name": "Mircea Lucescu",
+ "era": "everyone else",
+ "rank": 1188,
+ "category": "Mircea Lucescu",
+ "categoriesOnRecord": [
+  "Mircea Lucescu"
+ ],
+ "p18": [
+  "Mircea Lucescu 2009.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 2,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 7,
+  "licence or author": 8,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 378
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mircea Lucescu"
+   ],
+   "files": 418,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 418,
+ "someoneElse": [
+  [
+   "Fernando Shaht (1).jpg",
+   "another player's last name",
+   "fernando"
+  ],
+  [
+   "Lucescu and Spiridon.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spiridon & Lucescu in 2009.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mircea Lucescu (2011 Ukrainian Cup).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Darijo Srna\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mircea Lucescu 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mircea_Lucescu_2009.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Mircea_Lucescu_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 494,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 494,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Mircea_Lucescu_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ИЛЬЯ ХОХЛОВ",
+   "date": "2009-05-26",
+   "object": "Mircea Lucescu 2009",
+   "desc": "Динамо - Шахтер",
+   "cats": [
+    "2009-05-26 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Mircea Lucescu"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu2009",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "494 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "România - Anglia 1968 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rom%C3%A2nia_-_Anglia_1968_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Rom%C3%A2nia_-_Anglia_1968_3.jpg/500px-Rom%C3%A2nia_-_Anglia_1968_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 1222,
+    "h": 1474,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Rom%C3%A2nia_-_Anglia_1968_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Paul Romoșan or Ion Mihăică",
+   "date": "1968-11-06",
+   "object": "România - Anglia 1968 3",
+   "desc": "România - Anglia 0-0 pe stadionul 23 August din București. Mircea Lucescu «corp la corp» cu Keith Newton",
+   "cats": [
+    "Keith Newton (footballer)",
+    "Mircea Lucescu",
+    "Romania - England, 6 November 1968"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "romaniaanglia19683",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1968, after he was 15",
+    "1222 x 1474: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mircea Lucescu 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mircea_Lucescu_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mircea_Lucescu_2017.jpg/500px-Mircea_Lucescu_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 701,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 1026,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mircea_Lucescu_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-05-17 15:06:30",
+   "object": "Mircea Lucescu 2017",
+   "desc": "«Зенит» - «Краснодар»",
+   "cats": [
+    "Mircea Lucescu",
+    "Russian Premier League season 2016-17"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "732 x 1026: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mircea Lucescu 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mircea_Lucescu_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mircea_Lucescu_2015.jpg/500px-Mircea_Lucescu_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 472,
+    "original": false
+   },
+   "original": {
+    "w": 635,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mircea_Lucescu_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олександр Осіпов",
+   "date": "2010-10-15",
+   "object": "Mircea Lucescu 2015",
+   "desc": "Мірча Пуческу під час роботи з Шахтарем",
+   "cats": [
+    "2015-09-11 Metalist Kharkiv vs Shakhtar Donetsk",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "635 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "ZL16 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ZL16_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/ZL16_%281%29.jpg/500px-ZL16_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 1247,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/ZL16_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2016-07-31",
+   "object": "ZL16 (1)",
+   "desc": "Mircea Lucescu",
+   "cats": [
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "zl161",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1247 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Мирча Луческу - Mircea Lucescu (22051886529).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_(22051886529).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2822051886529%29.jpg/500px-%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2822051886529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2822051886529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:26",
+   "object": "Мирча Луческу - Mircea Lucescu (22051886529)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu22051886529",
+   "photoNumber": "22051886529",
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Мирча Луческу - Mircea Lucescu (22225938902).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_(22225938902).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2822225938902%29.jpg/500px-%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2822225938902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2822225938902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:25",
+   "object": "Мирча Луческу - Mircea Lucescu (22225938902)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu22225938902",
+   "photoNumber": "22225938902",
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Zenit-Ufa16 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Ufa16_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Zenit-Ufa16_%283%29.jpg/500px-Zenit-Ufa16_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 764,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Zenit-Ufa16_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-08-06 18:22:48",
+   "object": "Zenit-Ufa16 (3)",
+   "desc": "Mircea Lucescu",
+   "cats": [
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "zenitufa163",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "764 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Zen-SporLis (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SporLis_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Zen-SporLis_%2811%29.jpg/500px-Zen-SporLis_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Zen-SporLis_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-16 18:44:06",
+   "object": "Zen-SporLis (11)",
+   "desc": "Mircea Lucescu",
+   "cats": [
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "zensporlis11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "700 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Mircea Lucescu in July 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mircea_Lucescu_in_July_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mircea_Lucescu_in_July_2016.jpg/500px-Mircea_Lucescu_in_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 831,
+    "original": false
+   },
+   "original": {
+    "w": 632,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Mircea_Lucescu_in_July_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-19",
+   "object": "Mircea Lucescu in July 2016",
+   "desc": "Mircea Lucescu",
+   "cats": [
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescuinjuly2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "632 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Lucescumircea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucescumircea.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lucescumircea.jpg/500px-Lucescumircea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 518,
+    "original": false
+   },
+   "original": {
+    "w": 510,
+    "h": 528,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lucescumircea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Razvanflorian at English Wikipedia",
+   "date": "17 June 2008 (original upload date)",
+   "object": "Lucescumircea",
+   "desc": "Mircea Lucescu photographed at the end of a football match between FC Braşov and Sportul Studenţesc.",
+   "cats": [
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "lucescumircea",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "510 x 528: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Zen-SporLis (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-SporLis_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Zen-SporLis_%282%29.jpg/500px-Zen-SporLis_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 884,
+    "original": false
+   },
+   "original": {
+    "w": 565,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Zen-SporLis_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-16 19:21:47",
+   "object": "Zen-SporLis (2)",
+   "desc": "Mircea Lucescu",
+   "cats": [
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "zensporlis2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "565 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Z-L2016 (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Z-L2016_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Z-L2016_%2812%29.jpg/500px-Z-L2016_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 450,
+    "original": false
+   },
+   "original": {
+    "w": 1051,
+    "h": 945,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Z-L2016_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2016-07-30 17:33:28",
+   "object": "Z-L2016 (12)",
+   "desc": "Mircea Lucescu",
+   "cats": [
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "zl201612",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1051 x 945: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Mircea Lucescu Shakhtar Donetsk-Arsenal Kiev 2013 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mircea_Lucescu_Shakhtar_Donetsk-Arsenal_Kiev_2013_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Mircea_Lucescu_Shakhtar_Donetsk-Arsenal_Kiev_2013_%281%29.jpg/500px-Mircea_Lucescu_Shakhtar_Donetsk-Arsenal_Kiev_2013_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 466,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Mircea_Lucescu_Shakhtar_Donetsk-Arsenal_Kiev_2013_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Михаил Масловский",
+   "date": "2014-02-04 17:21:41",
+   "object": "Mircea Lucescu Shakhtar Donetsk-Arsenal Kiev 2013 (1)",
+   "desc": "Mircea Lucescu, Shakhtar Donetsk-Arsenal Kiev (7-0) 5th October 2013, Ukrainian Premier League",
+   "cats": [
+    "2013-10-05 Shakhtar Donetsk vs Arsenal Kyiv",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescushakhtardonetskarsenalkiev20131",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "700 x 466: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Mircea Lucescu Shakhtar Donetsk-Arsenal Kiev 2013 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mircea_Lucescu_Shakhtar_Donetsk-Arsenal_Kiev_2013_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mircea_Lucescu_Shakhtar_Donetsk-Arsenal_Kiev_2013_%282%29.jpg/500px-Mircea_Lucescu_Shakhtar_Donetsk-Arsenal_Kiev_2013_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 466,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Mircea_Lucescu_Shakhtar_Donetsk-Arsenal_Kiev_2013_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Михаил Масловский",
+   "date": "2014-02-04 17:21:40",
+   "object": "Mircea Lucescu Shakhtar Donetsk-Arsenal Kiev 2013 (2)",
+   "desc": "Mircea Lucescu, Shakhtar Donetsk-Arsenal Kiev (7-0) 5th October 2013, Ukrainian Premier League",
+   "cats": [
+    "2013-10-05 Shakhtar Donetsk vs Arsenal Kyiv",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescushakhtardonetskarsenalkiev20132",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "700 x 466: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Mircea Lucescu 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mircea_Lucescu_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mircea_Lucescu_2011.jpg/500px-Mircea_Lucescu_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 551,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Mircea_Lucescu_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ВАЛЕРИЙ ДУДУШ",
+   "date": "2011-10-02",
+   "object": "Mircea Lucescu 2011",
+   "desc": "Шахтер 4:1 Заря",
+   "cats": [
+    "2011-10-02 Shakhtar Donetsk vs Zorya Luhansk",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "551 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Мирча Луческу - Mircea Lucescu (22225940082).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_(22225940082).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2822225940082%29.jpg/500px-%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2822225940082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2822225940082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:26",
+   "object": "Мирча Луческу - Mircea Lucescu (22225940082)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu22225940082",
+   "photoNumber": "22225940082",
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Мирча Луческу - Mircea Lucescu (21615995904).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_(21615995904).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2821615995904%29.jpg/500px-%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2821615995904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/%D0%9C%D0%B8%D1%80%D1%87%D0%B0_%D0%9B%D1%83%D1%87%D0%B5%D1%81%D0%BA%D1%83_-_Mircea_Lucescu_%2821615995904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:26",
+   "object": "Мирча Луческу - Mircea Lucescu (21615995904)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu21615995904",
+   "photoNumber": "21615995904",
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Mircea Lucescu3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mircea_Lucescu3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Mircea_Lucescu3.jpg/500px-Mircea_Lucescu3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 666,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mircea_Lucescu3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Руденко Денис",
+   "date": "2011-05-25",
+   "object": "Mircea Lucescu3",
+   "desc": "Mircea Lucescu",
+   "cats": [
+    "2011-05-25 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "533 x 666: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Mircea Lucescu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mircea_Lucescu.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Mircea_Lucescu.jpg/500px-Mircea_Lucescu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 376,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 527,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Mircea_Lucescu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Давиденко Валерий",
+   "date": "2009-11-21",
+   "object": "Mircea Lucescu",
+   "desc": "Mircea Lucescu , Romanian football coach, at the press conference after the game of Shakhtar Donetsk",
+   "cats": [
+    "2009-11-21 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Mircea Lucescu"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mircea Lucescu"
+    ]
+   ],
+   "photoKey": "mircealucescu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mircea Lucescu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "700 x 527: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 20,
+ "at": "2026-12-04T16:18:39.108Z"
+}

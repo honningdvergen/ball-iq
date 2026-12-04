@@ -1,0 +1,34 @@
+{
+ "id": "Q308925",
+ "name": "Jürgen Kohler",
+ "era": "everyone else",
+ "rank": 1199,
+ "category": "Jürgen Kohler",
+ "categoriesOnRecord": [
+  "Jürgen Kohler"
+ ],
+ "p18": [
+  "Jürgen Kohler 2005.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jürgen Kohler"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:19:48.185Z"
+}

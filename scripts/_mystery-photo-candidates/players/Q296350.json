@@ -1,0 +1,93 @@
+{
+ "id": "Q296350",
+ "name": "Cesare Maldini",
+ "era": "everyone else",
+ "rank": 1342,
+ "category": "Cesare Maldini",
+ "categoriesOnRecord": [
+  "Cesare Maldini"
+ ],
+ "p18": [
+  "NEC tegen Feyenoord 0-2. A. C. Milaan hulptrainer Maldini op tribune, Bestanddeelnr 922-9044.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "art, by its name": 2,
+  "licence or author": 10,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cesare Maldini"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Italia - Turchia (1962) Fabbri, Maldini, Pascutti, Orlando, Fogli, Sormani.jpg",
+   "another player's last name",
+   "pascutti"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cesare Maldini op de tribune bij N.E.C. (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cesare_Maldini_op_de_tribune_bij_N.E.C._(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cesare_Maldini_op_de_tribune_bij_N.E.C._%28cropped%29.jpg/500px-Cesare_Maldini_op_de_tribune_bij_N.E.C._%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 618,
+    "original": false
+   },
+   "original": {
+    "w": 788,
+    "h": 974,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cesare_Maldini_op_de_tribune_bij_N.E.C._%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2",
+   "date": "1969-10-26",
+   "object": "Cesare Maldini op de tribune bij N.E.C. (cropped)",
+   "desc": "Cesare Maldini op de tribune bij N.E.C.",
+   "cats": [
+    "1968 in the Netherlands",
+    "Black and white photographs in the 1960s",
+    "Black and white photographs of the Netherlands",
+    "Cesare Maldini",
+    "NEC v Feyenoord, 26 October 1969",
+    "Portraits by Koen Suyk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cesare Maldini"
+    ]
+   ],
+   "photoKey": "cesaremaldiniopdetribunebijnec",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cesare Maldini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15",
+    "788 x 974: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:25:40.474Z"
+}

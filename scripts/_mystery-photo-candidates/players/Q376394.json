@@ -1,0 +1,196 @@
+{
+ "id": "Q376394",
+ "name": "Rodrigo",
+ "era": "playing now",
+ "rank": 1696,
+ "category": "Rodrigo Moreno Machado",
+ "categoriesOnRecord": [
+  "Rodrigo Moreno Machado"
+ ],
+ "p18": [
+  "Valencia-Zenit (7).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: a joining word": 7,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 9,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rodrigo Moreno Machado"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Emirates Cup - Benfica v Valencia (14675462480).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Emirates Cup - Benfica v Valencia (14839156696).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Florent Malouda free kick - Chelsea vs Bolton Wanderers.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Iran vs Spain 2018 World Cup 40.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Rodrigo Moreno Machado.jpg",
+   "another player's last name",
+   "moreno"
+  ],
+  [
+   "Rodrigo Moreno.jpg",
+   "another player's last name",
+   "moreno"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 133.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 147.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 190.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 191.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA EURO qualifiers Sweden vs Spain 20191015 49.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Valencia-Zenit (7).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Russia-Spain 2017 (2).jpg",
+   "description: another player's last name",
+   "moreno"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rodrigo VCF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodrigo_VCF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rodrigo_VCF.jpg/500px-Rodrigo_VCF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1114,
+    "original": false
+   },
+   "original": {
+    "w": 673,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rodrigo_VCF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "DSanchez17 from St Albans, England",
+   "date": "2014-08-03 15:20",
+   "object": "Rodrigo VCF",
+   "desc": "Emirates Cup, 3 d'agost de 2014.",
+   "cats": [
+    "Benfica - Valencia, 3-VIII-2014",
+    "Rodrigo Moreno Machado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rodrigo Moreno Machado"
+    ]
+   ],
+   "photoKey": "rodrigovcf",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rodrigo Moreno Machado\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "673 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rodrigo 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rodrigo_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Rodrigo_2018.jpg/500px-Rodrigo_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 941,
+    "original": false
+   },
+   "original": {
+    "w": 516,
+    "h": 971,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Rodrigo_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-01 13:49:49",
+   "object": "Rodrigo 2018",
+   "desc": "История творится на наших глазах! Россия бьет Испанию в серии пенальти",
+   "cats": [
+    "2018 FIFA World Cup Match 51, Spain v Russia",
+    "Rodrigo Moreno Machado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rodrigo Moreno Machado"
+    ]
+   ],
+   "photoKey": "rodrigo2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rodrigo Moreno Machado\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "516 x 971: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:42:32.824Z"
+}

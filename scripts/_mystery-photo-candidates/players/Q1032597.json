@@ -1,0 +1,195 @@
+{
+ "id": "Q1032597",
+ "name": "Luis Muriel",
+ "era": "playing now",
+ "rank": 1263,
+ "category": "Luis Muriel",
+ "categoriesOnRecord": [
+  "Luis Muriel"
+ ],
+ "p18": [
+  "FWC 2018 - Round of 16 - COL v ENG - Luis Muriel.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 41,
+  "also in another person's category": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luis Muriel"
+   ],
+   "files": 52,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 52,
+ "someoneElse": [
+  [
+   "Óscar Pareja.jpg",
+   "another player's last name",
+   "oscar"
+  ]
+ ],
+ "doubts": [
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 109.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Harry Maguire in 2018\")"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 110.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Danny Rose\")"
+  ],
+  [
+   "FWC 2018 - Round of 16 - COL v ENG - Photo 112.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jordan Pickford\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Luis Muriel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Luis_Muriel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Luis_Muriel.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Luis_Muriel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 1631,
+    "h": 2444,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Luis_Muriel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 23:59:04",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Luis Muriel",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Luis Muriel before his penalty kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Luis Muriel",
+    "Valued images by User:Voltmetro"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Luis Muriel"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengluismuriel",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1631 x 2444: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Luis Muriel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luis_Muriel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Luis_Muriel.jpg/500px-Luis_Muriel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Luis_Muriel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Keiteay",
+   "date": "2025-08-02 19:55:12",
+   "object": "Luis Muriel",
+   "desc": "Luis Muriel during the Orlando City-Atlas match on August 2, 2025",
+   "cats": [
+    "Luis Muriel",
+    "Orlando City SC v Club Atlas, 2 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Muriel"
+    ]
+   ],
+   "photoKey": "luismuriel",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Muriel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 111.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_111.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_111.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-03 23:59:04",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 111",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Luis Muriel before his penalty kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Luis Muriel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luis Muriel"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto111",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luis Muriel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:22:12.399Z"
+}

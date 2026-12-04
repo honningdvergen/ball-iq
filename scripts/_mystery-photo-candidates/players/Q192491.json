@@ -1,0 +1,247 @@
+{
+ "id": "Q192491",
+ "name": "Olof Mellberg",
+ "era": "everyone else",
+ "rank": 1504,
+ "category": "Olof Mellberg",
+ "categoriesOnRecord": [
+  "Olof Mellberg"
+ ],
+ "p18": [
+  "Olof Mellberg 2006.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 1,
+  "description: another player's last name": 1,
+  "dated before he was 15": 1,
+  "under 400 px, or very wide": 12,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Olof Mellberg"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Juventus v Chievo, 5 April 2009 - Chiellini, Tiago and Mellberg.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Goteborg Gamla Ullevi SWE-ICE 27 Olof Mellberg Alfred Finnbogason.jpg",
+   "another player's whole name",
+   "alfred finnbogason"
+  ],
+  [
+   "Olof Mellberg Euro 2012 vs France.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Olof Mellberg - 2008 - Juventus.jpg",
+   "description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Juventus v Chievo, 5 April 2009 - Bianconeri's celebration.jpg",
+   "its text names another player",
+   "\"giorgio chiellini\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Olof Mellberg'13.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Olof_Mellberg%2713.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Olof_Mellberg%2713.JPG/500px-Olof_Mellberg%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 844,
+    "original": false
+   },
+   "original": {
+    "w": 1179,
+    "h": 1991,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Olof_Mellberg%2713.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2013-10-23 22:11:16",
+   "object": "Olof Mellberg'13",
+   "desc": "Olof Mellberg in 2013",
+   "cats": [
+    "Galatasaray SK - FC København, 23 October 2013",
+    "Olof Mellberg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Olof Mellberg"
+    ]
+   ],
+   "photoKey": "olofmellberg13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Olof Mellberg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1179 x 1991: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Olof Mellberg (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Olof_Mellberg_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Olof_Mellberg_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 445,
+    "h": 645,
+    "original": true
+   },
+   "original": {
+    "w": 445,
+    "h": 645,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Olof_Mellberg_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ricardo Alvarez",
+   "date": "2006-06-10",
+   "object": "Olof Mellberg (cropped)",
+   "desc": "Olof Mellberg (Swedish national football team) before the FIFA World Cup match against Trinidad and Tobago on June 10, 2006",
+   "cats": [
+    "Olof Mellberg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Olof Mellberg"
+    ]
+   ],
+   "photoKey": "olofmellberg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Olof Mellberg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "445 x 645: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Olof Mellberg 2012 Olympiacos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Olof_Mellberg_2012_Olympiacos.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Olof_Mellberg_2012_Olympiacos.jpg/500px-Olof_Mellberg_2012_Olympiacos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 466,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Olof_Mellberg_2012_Olympiacos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Неймырок/Dmitriy Neymyrok/Dmitrij Niejmyrok",
+   "date": "2012-03-09",
+   "object": "Olof Mellberg 2012 Olympiacos",
+   "desc": "Swedish football player during match Metalist Kharkiv vs Olympiacos Pireus",
+   "cats": [
+    "2012-03-08 Metalist Kharkiv vs Olympiacos",
+    "Olof Mellberg"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Olof Mellberg"
+    ]
+   ],
+   "photoKey": "olofmellberg2012olympiacos",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Olof Mellberg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "700 x 466: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Goteborg Gamla Ullevi SWE-ICE 28 Olof Mellberg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goteborg_Gamla_Ullevi_SWE-ICE_28_Olof_Mellberg.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Goteborg_Gamla_Ullevi_SWE-ICE_28_Olof_Mellberg.jpg/500px-Goteborg_Gamla_Ullevi_SWE-ICE_28_Olof_Mellberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 866,
+    "original": false
+   },
+   "original": {
+    "w": 820,
+    "h": 1420,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Goteborg_Gamla_Ullevi_SWE-ICE_28_Olof_Mellberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrzej Otrębski",
+   "date": "Taken on 30 May 2012",
+   "object": "Goteborg Gamla Ullevi SWE-ICE 28 Olof Mellberg",
+   "desc": "Gothenburg - Gamla Ullevi - Sweden-Iceland friendly - Olof Mellberg",
+   "cats": [
+    "Association football players in 2012",
+    "Number 3 on association football kits",
+    "Olof Mellberg",
+    "Sweden–Iceland, 2012-05-30"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Olof Mellberg"
+    ]
+   ],
+   "photoKey": "goteborggamlaullevisweice28olofmellberg",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Olof Mellberg\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "820 x 1420: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:31:24.676Z"
+}

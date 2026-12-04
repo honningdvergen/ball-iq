@@ -1,0 +1,194 @@
+{
+ "id": "Q210102",
+ "name": "Jairzinho",
+ "era": "everyone else",
+ "rank": 1073,
+ "category": "Jairzinho",
+ "categoriesOnRecord": [
+  "Jairzinho"
+ ],
+ "p18": [
+  "Jairzinho 1970s.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "art, by its name": 2,
+  "file name: another player's last name": 4,
+  "licence or author": 9,
+  "a relative": 1,
+  "art, by its text or categories": 5,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jairzinho"
+   ],
+   "files": 32,
+   "skipped": [
+    [
+     "Jairzinho (given name)",
+     "its title could be a namesake"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "26.02.2026 - Cerimônia de apresentação das taças da Copa do Mundo de 2026 e da Copa do Mundo Feminina de 2027 (55118079751).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "26.02.2026 - Cerimônia de apresentação das taças da Copa do Mundo de 2026 e da Copa do Mundo Feminina de 2027 (55118283048).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "26.02.2026 - Cerimônia de apresentação das taças da Copa do Mundo de 2026 e da Copa do Mundo Feminina de 2027 (55118283088).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "26.02.2026 - Cerimônia de apresentação das taças da Copa do Mundo de 2026 e da Copa do Mundo Feminina de 2027 (55118473400).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Elso Venâncio, Pc Caju e Jairzinho.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Jair, Carlos Alberto e Dario AgBr28082011.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Jairzinho (Jair Ventura Filho, 1970).jpg",
+   "another player's last name",
+   "ventura"
+  ],
+  [
+   "Valdomiro Vaz Franco, Roberto Rivelino, Jairzinho 1974.jpg",
+   "another player's last name",
+   "franco"
+  ],
+  [
+   "WK 74, training Brazilie nr 10 Valdoniro Vaz Franco , Rivelino en Jairzinko (v, Bestanddeelnr 927-2953.jpg",
+   "another player's last name",
+   "franco"
+  ],
+  [
+   "WK 74, training Brazilie Rivelino (l) en Jairzinko (r) tijdens training, Bestanddeelnr 927-2952.jpg",
+   "another player's last name",
+   "rivelino"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jairzinho Furacão1.JPG",
+   "a relative",
+   "\"filho\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jairzinho 1974.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jairzinho_1974.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Jairzinho_1974.jpg/500px-Jairzinho_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 510,
+    "h": 714,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Jairzinho_1974.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Mieremet, Rob / Anefo",
+   "date": "1974-07-01",
+   "object": "Jairzinho 1974",
+   "desc": "WK 74, training Brazilie; Jairzinho",
+   "cats": [
+    "Brazil at the World Cup 1974",
+    "Jairzinho",
+    "Photographs by Rob Mieremet"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jairzinho"
+    ]
+   ],
+   "photoKey": "jairzinho1974",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jairzinho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1974, after he was 15",
+    "510 x 714: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jairzinho o Furacão da Copa.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Jairzinho_o_Furac%C3%A3o_da_Copa.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jairzinho_o_Furac%C3%A3o_da_Copa.JPG/500px-Jairzinho_o_Furac%C3%A3o_da_Copa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Jairzinho_o_Furac%C3%A3o_da_Copa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Junius",
+   "date": "2010-02-27",
+   "object": "Jairzinho o Furacão da Copa",
+   "desc": "Jairzinho, o Furacão da Copa.",
+   "cats": [
+    "Jairzinho"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jairzinho"
+    ]
+   ],
+   "photoKey": "jairzinhoofuracaodacopa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jairzinho\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:12:22.878Z"
+}

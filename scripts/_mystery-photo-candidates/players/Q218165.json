@@ -1,0 +1,67 @@
+{
+ "id": "Q218165",
+ "name": "Pauleta",
+ "era": "everyone else",
+ "rank": 1525,
+ "category": "Pedro Pauleta",
+ "categoriesOnRecord": [
+  "Pedro Pauleta"
+ ],
+ "p18": [
+  "Pauleta2011.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pedro Pauleta"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Pedro Pauleta 2012.jpg",
+   "another player's last name",
+   "pedro"
+  ],
+  [
+   "Pedro Pauleta.jpg",
+   "another player's last name",
+   "pedro"
+  ],
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Pauleta Coupe de la Ligue.jpg",
+   "its text names another player",
+   "\"pedro miguel\""
+  ],
+  [
+   "KL 2018 (12).jpg",
+   "description: another player's last name",
+   "pedro"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:32:56.622Z"
+}

@@ -1,0 +1,123 @@
+{
+ "id": "Q207399",
+ "name": "Marko Pantelić",
+ "era": "everyone else",
+ "rank": 1645,
+ "category": "Marko Pantelić",
+ "categoriesOnRecord": [
+  "Marko Pantelić"
+ ],
+ "p18": [
+  "Marko Pantelić.jpg"
+ ],
+ "removed": {
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marko Pantelić"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marko Pantelić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marko_Panteli%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Marko_Panteli%C4%87.jpg/500px-Marko_Panteli%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Marko_Panteli%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Marko Pantelić",
+   "desc": "Marko Pantelić",
+   "cats": [
+    "Marko Pantelić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marko Pantelić"
+    ]
+   ],
+   "photoKey": "markopantelic",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marko-Pantelic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marko-Pantelic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Marko-Pantelic.jpg/500px-Marko-Pantelic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Marko-Pantelic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Paul Blank",
+   "date": "13 September 2009",
+   "object": "Marko-Pantelic",
+   "desc": "Marko Pantelic",
+   "cats": [
+    "Ajax v NAC, 13 September 2009",
+    "Marko Pantelić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marko Pantelić"
+    ]
+   ],
+   "photoKey": "markopantelic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marko Pantelić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:38:58.762Z"
+}

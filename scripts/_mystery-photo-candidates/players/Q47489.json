@@ -1,0 +1,174 @@
+{
+ "id": "Q47489",
+ "name": "Djalminha",
+ "era": "everyone else",
+ "rank": 1482,
+ "category": "Djalminha",
+ "categoriesOnRecord": [
+  "Djalminha"
+ ],
+ "p18": [
+  "Djalminha.jpg"
+ ],
+ "removed": {
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Djalminha"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "doubts": [
+  [
+   "Camisa Djalminha.jpg",
+   "a relative",
+   "\"padre\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Djalminha.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Djalminha.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Djalminha.jpg/500px-Djalminha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 531,
+    "original": false
+   },
+   "original": {
+    "w": 1053,
+    "h": 1118,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Djalminha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Romean2",
+   "date": "2016-08-21 17:25:39",
+   "object": "Djalminha",
+   "desc": "Djalminha",
+   "cats": [
+    "Djalminha"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Djalminha"
+    ]
+   ],
+   "photoKey": "djalminha",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1053 x 1118: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Camisetadjalminhaliga9900.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Camisetadjalminhaliga9900.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Camisetadjalminhaliga9900.jpg/500px-Camisetadjalminhaliga9900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 4096,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Camisetadjalminhaliga9900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Magno2002",
+   "date": "2026-05-21 18:05:39",
+   "object": "Camisetadjalminhaliga9900",
+   "desc": "Camiseta usada por Djalminha en la temporada 99/00.",
+   "cats": [
+    "Association football jerseys of Spain",
+    "Djalminha",
+    "Museum of Deportivo da Coruña"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djalminha"
+    ]
+   ],
+   "photoKey": "camisetadjalminhaliga9900",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djalminha\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3072 x 4096: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Djalminha2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Djalminha2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Djalminha2.jpg/500px-Djalminha2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 4096,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Djalminha2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Cláudio Ptolomeu",
+   "date": "2026-08-26 19:02:03",
+   "object": "Djalminha2",
+   "desc": "Djalminha com a camisa do Deportivo da Corunha que homenageia à seleção brasileira.",
+   "cats": [
+    "Deportivo de A Coruña",
+    "Djalminha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Djalminha"
+    ]
+   ],
+   "photoKey": "djalminha2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Djalminha\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3072 x 4096: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:30:14.525Z"
+}

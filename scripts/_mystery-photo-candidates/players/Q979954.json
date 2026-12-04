@@ -1,0 +1,130 @@
+{
+ "id": "Q979954",
+ "name": "Steve Corica",
+ "era": "everyone else",
+ "rank": 1583,
+ "category": "Steve Corica",
+ "categoriesOnRecord": [
+  "Steve Corica"
+ ],
+ "p18": [
+  "Steve Corica-27.04.09 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Steve Corica"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Steve Corica.jpg",
+   "description: another player's last name",
+   "adelaide"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Steve Corica-27.04.09 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Corica-27.04.09_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Steve_Corica-27.04.09_%28cropped%29.jpg/500px-Steve_Corica-27.04.09_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 720,
+    "original": false
+   },
+   "original": {
+    "w": 1102,
+    "h": 1586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Steve_Corica-27.04.09_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2009-04-27",
+   "object": "Steve Corica-27.04.09 (cropped)",
+   "desc": "Steve Corica at 2009-2010 pre-season training with Sydney FC.",
+   "cats": [
+    "Steve Corica"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Steve Corica"
+    ]
+   ],
+   "photoKey": "stevecorica270409",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1102 x 1586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Steve Corica-27.04.09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steve_Corica-27.04.09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Steve_Corica-27.04.09.jpg/500px-Steve_Corica-27.04.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1290,
+    "original": false
+   },
+   "original": {
+    "w": 1197,
+    "h": 3089,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Steve_Corica-27.04.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2009-04-27",
+   "object": "Steve Corica-27.04.09",
+   "desc": "Steve Corica at 2009-2010 pre-season training with Sydney FC.",
+   "cats": [
+    "Steve Corica"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steve Corica"
+    ]
+   ],
+   "photoKey": "stevecorica270409",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steve Corica\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1197 x 3089: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:36:46.791Z"
+}

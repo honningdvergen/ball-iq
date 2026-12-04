@@ -1,0 +1,121 @@
+{
+ "id": "Q340595",
+ "name": "Akhrik Tsveiba",
+ "era": "everyone else",
+ "rank": 1341,
+ "category": "Akhrik Tsveiba",
+ "categoriesOnRecord": [
+  "Akhrik Tsveiba"
+ ],
+ "p18": [
+  "Rus-Ger 2012 (5).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Akhrik Tsveiba"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Rus-Ger 2012 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Ger_2012_(5).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Rus-Ger_2012_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 519,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 519,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Rus-Ger_2012_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2014-11-02 09:34:05",
+   "object": "Rus-Ger 2012 (5)",
+   "desc": "Akhrik Tsveiba",
+   "cats": [
+    "Akhrik Tsveiba"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Akhrik Tsveiba"
+    ]
+   ],
+   "photoKey": "rusger20125",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "442 x 519: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rus-Ger 2012 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Ger_2012_(7).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rus-Ger_2012_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 469,
+    "h": 754,
+    "original": true
+   },
+   "original": {
+    "w": 469,
+    "h": 754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Rus-Ger_2012_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2014-11-02 09:34:10",
+   "object": "Rus-Ger 2012 (7)",
+   "desc": "Akhrik Tsveiba",
+   "cats": [
+    "Akhrik Tsveiba"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Akhrik Tsveiba"
+    ]
+   ],
+   "photoKey": "rusger20127",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Akhrik Tsveiba\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "469 x 754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:25:36.372Z"
+}

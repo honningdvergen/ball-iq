@@ -1,0 +1,1668 @@
+{
+ "id": "Q1883203",
+ "name": "Fiodor Smolov",
+ "era": "stopped in 2015 or later",
+ "rank": 1710,
+ "category": "Fyodor Smolov",
+ "categoriesOnRecord": [
+  "Fyodor Smolov"
+ ],
+ "p18": [
+  "Fedor Smolov 2020.jpg",
+  "Fyodor Smolov in 2022.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 10,
+  "his whole name is not in its name or description": 18,
+  "its text names another player": 3,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fyodor Smolov"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fyodor Smolov",
+    "Fyodor Smolov by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fyodor Smolov",
+    "Fyodor Smolov by year",
+    "Fyodor Smolov in 2015"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fyodor Smolov",
+    "Fyodor Smolov by year",
+    "Fyodor Smolov in 2016"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fyodor Smolov",
+    "Fyodor Smolov by year",
+    "Fyodor Smolov in 2017"
+   ],
+   "files": 21,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fyodor Smolov",
+    "Fyodor Smolov by year",
+    "Fyodor Smolov in 2018"
+   ],
+   "files": 22,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fyodor Smolov",
+    "Fyodor Smolov by year",
+    "Fyodor Smolov in 2022"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 68,
+ "someoneElse": [
+  [
+   "2018 Russia vs. Brazil - Smolov.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Rus-SK2017 (6).jpg",
+   "its text names another player",
+   "\"jang hyun soo\""
+  ],
+  [
+   "Russia-New Zeland (6).jpg",
+   "description: another player's last name",
+   "andrew"
+  ],
+  [
+   "Russia-New Zeland (7).jpg",
+   "description: another player's last name",
+   "ryan"
+  ],
+  [
+   "Russia-Spain 2017 (12).jpg",
+   "its text names another player",
+   "\"sergio ramos\""
+  ],
+  [
+   "Russia-Brazil 2018 (1).jpg",
+   "its text names another player",
+   "\"thiago silva\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fyodor Smolov in 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fyodor_Smolov_in_2022.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Fyodor_Smolov_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 431,
+    "h": 573,
+    "original": true
+   },
+   "original": {
+    "w": 431,
+    "h": 573,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Fyodor_Smolov_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-03-06",
+   "object": "Fyodor Smolov in 2022",
+   "desc": "Чудо-гол Промеса, радость Николсона и приз для Шунина. «Спартак» победил «Динамо»",
+   "cats": [
+    "FC Dynamo Moscow vs. FC Spartak Moscow, 6 March 2022",
+    "Fyodor Smolov in 2022"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2022"
+    ]
+   ],
+   "photoKey": "fyodorsmolovin2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "431 x 573: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Федор Смолов 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D0%B4%D0%BE%D1%80_%D0%A1%D0%BC%D0%BE%D0%BB%D0%BE%D0%B2_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/%D0%A4%D0%B5%D0%B4%D0%BE%D1%80_%D0%A1%D0%BC%D0%BE%D0%BB%D0%BE%D0%B2_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 445,
+    "h": 533,
+    "original": true
+   },
+   "original": {
+    "w": 445,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/%D0%A4%D0%B5%D0%B4%D0%BE%D1%80_%D0%A1%D0%BC%D0%BE%D0%BB%D0%BE%D0%B2_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2013-08-04 13:52:32",
+   "object": "Федор Смолов 2013",
+   "desc": "Fyodor Smolov 2013",
+   "cats": [
+    "Fyodor Smolov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fyodor Smolov"
+    ]
+   ],
+   "photoKey": "2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fyodor Smolov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "445 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Fyodor Smolov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fyodor_Smolov.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Fyodor_Smolov.jpg/500px-Fyodor_Smolov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 783,
+    "original": false
+   },
+   "original": {
+    "w": 978,
+    "h": 1532,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Fyodor_Smolov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Dimka Pukalik",
+   "date": "2017-05-01 02:12:47",
+   "object": "Fyodor Smolov",
+   "desc": "«Краснодар» - «Анжи»",
+   "cats": [
+    "Fyodor Smolov in 2017",
+    "Russian Premier League season 2016-17"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "fyodorsmolov",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "978 x 1532: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Fyodor Smolov 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fyodor_Smolov_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Fyodor_Smolov_2022.jpg/500px-Fyodor_Smolov_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 505,
+    "original": false
+   },
+   "original": {
+    "w": 981,
+    "h": 991,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Fyodor_Smolov_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-03-06",
+   "object": "Fyodor Smolov 2022",
+   "desc": "Fyodor Smolov with FC Dynamo Moscow in a game against FC Spartak Moscow.",
+   "cats": [
+    "FC Dynamo Moscow vs. FC Spartak Moscow, 6 March 2022",
+    "Fyodor Smolov in 2022"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2022"
+    ]
+   ],
+   "photoKey": "fyodorsmolov2022",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2022\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15, agreeing with its subcategory's year",
+    "981 x 991: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Spartak-krasnodar-63.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-krasnodar-63.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Spartak-krasnodar-63.jpg/500px-Spartak-krasnodar-63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1197,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Spartak-krasnodar-63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-08-22",
+   "object": "Spartak-krasnodar-63",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "FC Spartak Moscow vs. FC Krasnodar, 21 August 2016",
+    "Fyodor Smolov in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2016"
+    ]
+   ],
+   "photoKey": "spartakkrasnodar63",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1197 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Rus-IvoryCoast (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-IvoryCoast_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rus-IvoryCoast_%2811%29.jpg/500px-Rus-IvoryCoast_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 1140,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rus-IvoryCoast_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2017-03-26",
+   "object": "Rus-IvoryCoast (11)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "rusivorycoast11",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1140 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Russia sbor 2016 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia_sbor_2016_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Russia_sbor_2016_%285%29.jpg/500px-Russia_sbor_2016_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 558,
+    "original": false
+   },
+   "original": {
+    "w": 1070,
+    "h": 1195,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Russia_sbor_2016_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-06-01 19:52:38",
+   "object": "Russia sbor 2016 (5)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2016"
+    ]
+   ],
+   "photoKey": "russiasbor20165",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1070 x 1195: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Russia-Spain 2017 (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-Spain_2017_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Russia-Spain_2017_%2813%29.jpg/500px-Russia-Spain_2017_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 450,
+    "original": false
+   },
+   "original": {
+    "w": 1110,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Russia-Spain_2017_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-11-18 09:48:08",
+   "object": "Russia-Spain 2017 (13)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2017",
+    "Russia - Spain, 14 November 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "russiaspain201713",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1110 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Zen-Loco18 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Loco18_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Zen-Loco18_%281%29.jpg/500px-Zen-Loco18_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 475,
+    "original": false
+   },
+   "original": {
+    "w": 1052,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Zen-Loco18_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-09-29 23:12:09",
+   "object": "Zen-Loco18 (1)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2018"
+    ]
+   ],
+   "photoKey": "zenloco181",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "1052 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Spartak-krasnodar-65 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-krasnodar-65_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Spartak-krasnodar-65_%28cropped%29.jpg/500px-Spartak-krasnodar-65_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 910,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 1027,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Spartak-krasnodar-65_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-08-22",
+   "object": "Spartak-krasnodar-65 (cropped)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "FC Spartak Moscow vs. FC Krasnodar, 21 August 2016",
+    "Fyodor Smolov in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2016"
+    ]
+   ],
+   "photoKey": "spartakkrasnodar65",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "564 x 1027: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Russia sbor 2016 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia_sbor_2016_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Russia_sbor_2016_%284%29.jpg/500px-Russia_sbor_2016_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 854,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Russia_sbor_2016_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-06-01 19:54:35",
+   "object": "Russia sbor 2016 (4)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2016"
+    ]
+   ],
+   "photoKey": "russiasbor20164",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "854 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Rus-SK2017 (27).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-SK2017_(27).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Rus-SK2017_%2827%29.jpg/500px-Rus-SK2017_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 554,
+    "original": false
+   },
+   "original": {
+    "w": 903,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Rus-SK2017_%2827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-10-08 10:58:19",
+   "object": "Rus-SK2017 (27)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2017",
+    "Russia - Korea Republic, 7 october 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "russk201727",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "903 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Rus-SK2017 (26).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-SK2017_(26).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Rus-SK2017_%2826%29.jpg/500px-Rus-SK2017_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 634,
+    "original": false
+   },
+   "original": {
+    "w": 789,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Rus-SK2017_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-10-08 10:58:08",
+   "object": "Rus-SK2017 (26)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2017",
+    "Russia - Korea Republic, 7 october 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "russk201726",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "789 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "ESP-RUS (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ESP-RUS_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/ESP-RUS_%2812%29.jpg/500px-ESP-RUS_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 715,
+    "h": 955,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/ESP-RUS_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-02 21:11:04",
+   "object": "ESP-RUS (12)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "2018 FIFA World Cup Match 51, Spain v Russia",
+    "Fyodor Smolov in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2018"
+    ]
+   ],
+   "photoKey": "esprus12",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "715 x 955: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Russia-Spain 2017 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-Spain_2017_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Russia-Spain_2017_%288%29.jpg/500px-Russia-Spain_2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 659,
+    "original": false
+   },
+   "original": {
+    "w": 709,
+    "h": 934,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Russia-Spain_2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-11-18 09:46:01",
+   "object": "Russia-Spain 2017 (8)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2017",
+    "Russia - Spain, 14 November 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "russiaspain20178",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "709 x 934: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "ESP-RUS (25).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ESP-RUS_(25).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/ESP-RUS_%2825%29.jpg/500px-ESP-RUS_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 769,
+    "original": false
+   },
+   "original": {
+    "w": 610,
+    "h": 938,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/ESP-RUS_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-07-02 21:10:43",
+   "object": "ESP-RUS (25)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "2018 FIFA World Cup Match 51, Spain v Russia",
+    "Fyodor Smolov in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2018"
+    ]
+   ],
+   "photoKey": "esprus25",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "610 x 938: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Krasnodar-Rubin 2018 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-Rubin_2018_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Krasnodar-Rubin_2018_%2811%29.jpg/500px-Krasnodar-Rubin_2018_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 625,
+    "h": 867,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Krasnodar-Rubin_2018_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2018-05-15 20:06:36",
+   "object": "Krasnodar-Rubin 2018 (11)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2018"
+    ]
+   ],
+   "photoKey": "krasnodarrubin201811",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "625 x 867: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Rus-Turkey (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Turkey_(14).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Rus-Turkey_%2814%29.jpg/500px-Rus-Turkey_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 553,
+    "original": false
+   },
+   "original": {
+    "w": 694,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Rus-Turkey_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-07",
+   "object": "Rus-Turkey (14)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2018"
+    ]
+   ],
+   "photoKey": "rusturkey14",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "694 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Dinamo-Hapoel (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Hapoel_(14).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Dinamo-Hapoel_%2814%29.jpg/500px-Dinamo-Hapoel_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 499,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Dinamo-Hapoel_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2014-08-02 12:25:22",
+   "object": "Dinamo-Hapoel (14)",
+   "desc": "Fyodor Smolov 2014",
+   "cats": [
+    "Fyodor Smolov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fyodor Smolov"
+    ]
+   ],
+   "photoKey": "dinamohapoel14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fyodor Smolov\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Krasnodar-SM 17 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-SM_17_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Krasnodar-SM_17_%284%29.jpg/500px-Krasnodar-SM_17_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Krasnodar-SM_17_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2017-11-19",
+   "object": "Krasnodar-SM 17 (4)",
+   "desc": "Fyodor Smolov, Artyom Sergeyevich Samsonov",
+   "cats": [
+    "Artyom Sergeyevich Samsonov",
+    "Fyodor Smolov in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "krasnodarsm174",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Rus-IvoryCoast (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-IvoryCoast_(12).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rus-IvoryCoast_%2812%29.jpg/500px-Rus-IvoryCoast_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Rus-IvoryCoast_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2017-03-26",
+   "object": "Rus-IvoryCoast (12)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "rusivorycoast12",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Spartak-krasnodar-65.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-krasnodar-65.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Spartak-krasnodar-65.jpg/500px-Spartak-krasnodar-65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1107,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Spartak-krasnodar-65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-08-22",
+   "object": "Spartak-krasnodar-65",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "FC Spartak Moscow vs. FC Krasnodar, 21 August 2016",
+    "Fyodor Smolov in 2016"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2016"
+    ]
+   ],
+   "photoKey": "spartakkrasnodar65",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2016\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1107: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Din-Loc18 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Din-Loc18_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Din-Loc18_%283%29.jpg/500px-Din-Loc18_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 636,
+    "original": false
+   },
+   "original": {
+    "w": 573,
+    "h": 729,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Din-Loc18_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2018-09-16 21:56:21",
+   "object": "Din-Loc18 (3)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2018"
+    ]
+   ],
+   "photoKey": "dinloc183",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2018\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "573 x 729: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Zen-Krasn2015 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Krasn2015_(4).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Zen-Krasn2015_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 466,
+    "h": 823,
+    "original": true
+   },
+   "original": {
+    "w": 466,
+    "h": 823,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Zen-Krasn2015_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-08-15",
+   "object": "Zen-Krasn2015 (4)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2015"
+    ]
+   ],
+   "photoKey": "zenkrasn20154",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2015\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "466 x 823: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "SM-Kras15 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-Kras15_(4).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/SM-Kras15_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 407,
+    "h": 679,
+    "original": true
+   },
+   "original": {
+    "w": 407,
+    "h": 679,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/SM-Kras15_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2015-11-26 20:35:44",
+   "object": "SM-Kras15 (4)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2015"
+    ]
+   ],
+   "photoKey": "smkras154",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2015\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "407 x 679: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Rosnov-Krasnodar2015 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rosnov-Krasnodar2015_(7).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Rosnov-Krasnodar2015_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 448,
+    "h": 575,
+    "original": true
+   },
+   "original": {
+    "w": 448,
+    "h": 575,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Rosnov-Krasnodar2015_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2015-08-05",
+   "object": "Rosnov-Krasnodar2015 (7)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2015"
+    ]
+   ],
+   "photoKey": "rosnovkrasnodar20157",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2015\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "448 x 575: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Tor-Ural (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tor-Ural_(4).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Tor-Ural_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 425,
+    "h": 560,
+    "original": true
+   },
+   "original": {
+    "w": 425,
+    "h": 560,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Tor-Ural_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2015-05-25 23:27:15",
+   "object": "Tor-Ural (4)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "Fyodor Smolov in 2015"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2015"
+    ]
+   ],
+   "photoKey": "torural4",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2015\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15, agreeing with its subcategory's year",
+    "425 x 560: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Russia-New Zeland (18).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-New_Zeland_(18).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Russia-New_Zeland_%2818%29.jpg/500px-Russia-New_Zeland_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 322,
+    "original": false
+   },
+   "original": {
+    "w": 1574,
+    "h": 1014,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Russia-New_Zeland_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-18 10:59:40",
+   "object": "Russia-New Zeland (18)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 1, Russia v New Zealand",
+    "Fyodor Smolov in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "russianewzeland18",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1574 x 1014: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Russia-New Zeland (24).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-New_Zeland_(24).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Russia-New_Zeland_%2824%29.jpg/500px-Russia-New_Zeland_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 317,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1014,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Russia-New_Zeland_%2824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-18 11:02:28",
+   "object": "Russia-New Zeland (24)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 1, Russia v New Zealand",
+    "Fyodor Smolov in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "russianewzeland24",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1600 x 1014: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "2017 FRIENDLY MATCH RUSSIA v ARGENTINA - Fyodor Smolov.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_Fyodor_Smolov.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_Fyodor_Smolov.jpg/500px-2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_Fyodor_Smolov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1071,
+    "original": false
+   },
+   "original": {
+    "w": 1436,
+    "h": 3076,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/2017_FRIENDLY_MATCH_RUSSIA_v_ARGENTINA_-_Fyodor_Smolov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-11-11 17:58:06",
+   "object": "2017 FRIENDLY MATCH RUSSIA v ARGENTINA - Fyodor Smolov",
+   "desc": "A friendly match between Russia and Argentina in Moscow, Luzhniki stadium, on November 11, 2017.",
+   "cats": [
+    "Fyodor Smolov in 2017",
+    "Russia vs. Argentina, 11 November 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "2017friendlymatchrussiavargentinafyodorsmolov",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1436 x 3076: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Fyodor Smolov 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fyodor_Smolov_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Fyodor_Smolov_2017.jpg/500px-Fyodor_Smolov_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 671,
+    "h": 1007,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Fyodor_Smolov_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2017-08-20 02:19:41",
+   "object": "Fyodor Smolov 2017",
+   "desc": "«Ростов» - «Краснодар»",
+   "cats": [
+    "Fyodor Smolov in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "fyodorsmolov2017",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "671 x 1007: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Russia-New Zeland (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-New_Zeland_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Russia-New_Zeland_%283%29.jpg/500px-Russia-New_Zeland_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 316,
+    "original": false
+   },
+   "original": {
+    "w": 1588,
+    "h": 1003,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Russia-New_Zeland_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-18 10:59:01",
+   "object": "Russia-New Zeland (3)",
+   "desc": "Fyodor Smolov",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 1, Russia v New Zealand",
+    "Fyodor Smolov in 2017"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2017"
+    ]
+   ],
+   "photoKey": "russianewzeland3",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2017\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15, agreeing with its subcategory's year",
+    "1588 x 1003: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "Fyodor Smolov 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fyodor_Smolov_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Fyodor_Smolov_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 442,
+    "h": 664,
+    "original": true
+   },
+   "original": {
+    "w": 442,
+    "h": 664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Fyodor_Smolov_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-08-26 19:17:03",
+   "object": "Fyodor Smolov 2018",
+   "desc": "Дебютный гол Смолова принес победу «Локомотиву» над «Анжи»",
+   "cats": [
+    "Fyodor Smolov in 2018"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fyodor Smolov",
+     "Fyodor Smolov by year",
+     "Fyodor Smolov in 2018"
+    ]
+   ],
+   "photoKey": "fyodorsmolov2018",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fyodor Smolov > Fyodor Smolov by year > Fyodor Smolov in 2018\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15, agreeing with its subcategory's year",
+    "442 x 664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "Fyodor Smolov 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fyodor_Smolov_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Fyodor_Smolov_2013.jpg/500px-Fyodor_Smolov_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 382,
+    "original": false
+   },
+   "original": {
+    "w": 612,
+    "h": 468,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Fyodor_Smolov_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Лаут Екатерина",
+   "date": "2013-08-03",
+   "object": "Fyodor Smolov 2013",
+   "desc": "Fyodor Smolov with FC Dynamo Moscow in 2013.",
+   "cats": [
+    "Fyodor Smolov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fyodor Smolov"
+    ]
+   ],
+   "photoKey": "fyodorsmolov2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fyodor Smolov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "612 x 468: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 34,
+ "at": "2026-12-04T16:43:39.120Z"
+}

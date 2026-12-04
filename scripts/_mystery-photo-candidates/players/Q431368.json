@@ -1,0 +1,672 @@
+{
+ "id": "Q431368",
+ "name": "Asmir Begović",
+ "era": "playing now",
+ "rank": 1366,
+ "category": "Asmir Begović",
+ "categoriesOnRecord": [
+  "Asmir Begović"
+ ],
+ "p18": [
+  "20150331 2026 AUT BIH 2176.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 4,
+  "its text names another player": 1,
+  "also in another person's category": 4,
+  "his whole name is not in its name or description": 11,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Asmir Begović"
+   ],
+   "files": 38,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Andreas Bjelland, 2017.jpg",
+   "another player's whole name",
+   "andreas bjelland"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (20870322584) (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (20870322584).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Chelsea, 26 September 2015 (03).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Pickford and Begović 10052025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Asmir Begović - Асмир Бегович (22362906761).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Asmir Begović 10052025 (2).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Bernd Leno\")"
+  ],
+  [
+   "Asmir Begović 10052025 (3).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Bernd Leno\")"
+  ],
+  [
+   "Asmir Begović 10052025 (4).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Bernd Leno\")"
+  ],
+  [
+   "Asmir Begović 23082025 (7).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Oliver Skipp\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Asmir Begović 07112026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_07112026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Asmir_Begovi%C4%87_07112026_%281%29.jpg/500px-Asmir_Begovi%C4%87_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 479,
+    "original": false
+   },
+   "original": {
+    "w": 3981,
+    "h": 3810,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Asmir_Begovi%C4%87_07112026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 13:01:06",
+   "object": "Asmir Begović 07112026 (1)",
+   "desc": "Asmir Begović arriving at Craven Cottage prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Asmir Begović",
+    "Fulham v Newcastle United, 7 November 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic071120261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3981 x 3810: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Asmir Begović 07112026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_07112026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Asmir_Begovi%C4%87_07112026_%282%29.jpg/500px-Asmir_Begovi%C4%87_07112026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 479,
+    "original": false
+   },
+   "original": {
+    "w": 4060,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Asmir_Begovi%C4%87_07112026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 13:01:09",
+   "object": "Asmir Begović 07112026 (2)",
+   "desc": "Asmir Begović arriving at Craven Cottage prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Asmir Begović",
+    "Fulham v Newcastle United, 7 November 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic071120262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4060 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Asmir Begovic (8438726923).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovic_(8438726923).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Asmir_Begovic_%288438726923%29.jpg/500px-Asmir_Begovic_%288438726923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Asmir_Begovic_%288438726923%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-02-02 15:33",
+   "object": "Asmir Begovic (8438726923)",
+   "desc": "Asmir Begovic",
+   "cats": [
+    "Arsenal v Stoke City, 2 February 2013",
+    "Asmir Begović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic8438726923",
+   "photoNumber": "8438726923",
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Asmir Begovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Asmir_Begovic.jpg/500px-Asmir_Begovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Asmir_Begovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2011-02-23",
+   "object": "Asmir Begovic",
+   "desc": "Begovic playing against Arsenal in 2011",
+   "cats": [
+    "Arsenal v Stoke City, 23 February 2011",
+    "Asmir Begović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Asmir Begović 07112026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_07112026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Asmir_Begovi%C4%87_07112026_%283%29.jpg/500px-Asmir_Begovi%C4%87_07112026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 563,
+    "original": false
+   },
+   "original": {
+    "w": 3433,
+    "h": 3866,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Asmir_Begovi%C4%87_07112026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-11-07 13:01:11",
+   "object": "Asmir Begović 07112026 (3)",
+   "desc": "Asmir Begović arriving at Craven Cottage prior to the match between Fulham and Newcastle United.",
+   "cats": [
+    "Asmir Begović",
+    "Fulham v Newcastle United, 7 November 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic071120263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3433 x 3866: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Asmir Begović 23082025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_23082025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Asmir_Begovi%C4%87_23082025_%281%29.jpg/500px-Asmir_Begovi%C4%87_23082025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 873,
+    "original": false
+   },
+   "original": {
+    "w": 1221,
+    "h": 2131,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Asmir_Begovi%C4%87_23082025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 12:15:24",
+   "object": "Asmir Begović 23082025 (1)",
+   "desc": "Asmir Begović training prior to the Charlton Athletic and Leicester City match on 23 August 2025.",
+   "cats": [
+    "Asmir Begović",
+    "Charlton Athletic v Leicester City, 23 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic230820251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1221 x 2131: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Asmir Begović 23082025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_23082025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Asmir_Begovi%C4%87_23082025_%282%29.jpg/500px-Asmir_Begovi%C4%87_23082025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 528,
+    "original": false
+   },
+   "original": {
+    "w": 1998,
+    "h": 2111,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Asmir_Begovi%C4%87_23082025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 12:15:25",
+   "object": "Asmir Begović 23082025 (2)",
+   "desc": "Asmir Begović training prior to the Charlton Athletic and Leicester City match on 23 August 2025.",
+   "cats": [
+    "Asmir Begović",
+    "Charlton Athletic v Leicester City, 23 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic230820252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1998 x 2111: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Asmir Begović 10052025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_10052025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Asmir_Begovi%C4%87_10052025_%281%29.jpg/500px-Asmir_Begovi%C4%87_10052025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Asmir_Begovi%C4%87_10052025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-05-10 14:13:03",
+   "object": "Asmir Begović 10052025 (1)",
+   "desc": "Asmir Begović warming up prior to the Premier League match between Fulham FC and Everton at Craven Cottage.",
+   "cats": [
+    "Asmir Begović",
+    "Fulham v Everton, 10 May 2025",
+    "Ross Morrison (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic100520251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Asmir Begović 23082025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_23082025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Asmir_Begovi%C4%87_23082025_%283%29.jpg/500px-Asmir_Begovi%C4%87_23082025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Asmir_Begovi%C4%87_23082025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 12:28:00",
+   "object": "Asmir Begović 23082025 (3)",
+   "desc": "Asmir Begović walking to the substitute bench prior to the Charlton Athletic and Leicester City match.",
+   "cats": [
+    "Asmir Begović",
+    "Charlton Athletic v Leicester City, 23 August 2025",
+    "Ibrahim Fullah",
+    "Isaac Olaofe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic230820253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Asmir Begović 23082025 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_23082025_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Asmir_Begovi%C4%87_23082025_%284%29.jpg/500px-Asmir_Begovi%C4%87_23082025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Asmir_Begovi%C4%87_23082025_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 12:28:01",
+   "object": "Asmir Begović 23082025 (4)",
+   "desc": "Asmir Begović walking to the substitute bench prior to the Charlton Athletic and Leicester City match.",
+   "cats": [
+    "Asmir Begović",
+    "Charlton Athletic v Leicester City, 23 August 2025",
+    "Ibrahim Fullah",
+    "Isaac Olaofe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic230820254",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Asmir Begović 23082025 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_23082025_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Asmir_Begovi%C4%87_23082025_%285%29.jpg/500px-Asmir_Begovi%C4%87_23082025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Asmir_Begovi%C4%87_23082025_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 12:28:02",
+   "object": "Asmir Begović 23082025 (5)",
+   "desc": "Asmir Begović walking to the substitute bench prior to the Charlton Athletic and Leicester City match.",
+   "cats": [
+    "Asmir Begović",
+    "Charlton Athletic v Leicester City, 23 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic230820255",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Asmir Begović 23082025 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_23082025_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Asmir_Begovi%C4%87_23082025_%286%29.jpg/500px-Asmir_Begovi%C4%87_23082025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Asmir_Begovi%C4%87_23082025_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 13:37:20",
+   "object": "Asmir Begović 23082025 (6)",
+   "desc": "Asmir Begović walking to the substitute bench at the half time before the second half between the Charlton Athletic and Leicester City match start on 23 August 2025.",
+   "cats": [
+    "Asmir Begović",
+    "Boubakary Soumaré",
+    "Charlton Athletic v Leicester City, 23 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic230820256",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Asmir Begović 23082025 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asmir_Begovi%C4%87_23082025_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Asmir_Begovi%C4%87_23082025_%288%29.jpg/500px-Asmir_Begovi%C4%87_23082025_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 442,
+    "original": false
+   },
+   "original": {
+    "w": 2929,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Asmir_Begovi%C4%87_23082025_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-08-23 13:37:24",
+   "object": "Asmir Begović 23082025 (8)",
+   "desc": "Asmir Begović walking to the substitute bench at the half time before the second half between the Charlton Athletic and Leicester City match start on 23 August 2025.",
+   "cats": [
+    "Asmir Begović",
+    "Charlton Athletic v Leicester City, 23 August 2025"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Asmir Begović"
+    ]
+   ],
+   "photoKey": "asmirbegovic230820258",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Asmir Begović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2929 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-04T16:27:32.600Z"
+}

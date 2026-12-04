@@ -1,0 +1,35 @@
+{
+ "id": "Q31376",
+ "name": "Ivan Hašek",
+ "era": "everyone else",
+ "rank": 1304,
+ "category": "Ivan Hašek",
+ "categoriesOnRecord": [
+  "Ivan Hašek"
+ ],
+ "p18": [
+  "IvanHasek.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ivan Hašek"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:22:54.355Z"
+}

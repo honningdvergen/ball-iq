@@ -1,0 +1,298 @@
+{
+ "id": "Q276544",
+ "name": "Igor Tudor",
+ "era": "everyone else",
+ "rank": 1560,
+ "category": "Igor Tudor",
+ "categoriesOnRecord": [
+  "Igor Tudor"
+ ],
+ "p18": [
+  "Igor Tudor 2018.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Igor Tudor"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Igor Tudor 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Tudor_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Igor_Tudor_2018.jpg/500px-Igor_Tudor_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 665,
+    "original": false
+   },
+   "original": {
+    "w": 529,
+    "h": 704,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Igor_Tudor_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Davide Marchiol",
+   "date": "2018-05-12 14:23:09",
+   "object": "Igor Tudor 2018",
+   "desc": "Tudor in conferenza stampa durante la sua avventura all'Udinese del 2018",
+   "cats": [
+    "Igor Tudor"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Igor Tudor"
+    ]
+   ],
+   "photoKey": "igortudor2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "529 x 704: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Igor Tudor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Tudor.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Igor_Tudor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 463,
+    "h": 598,
+    "original": true
+   },
+   "original": {
+    "w": 463,
+    "h": 598,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Igor_Tudor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2014-08-21 01:16:12",
+   "object": "Igor Tudor",
+   "desc": "Игра против Днепра.",
+   "cats": [
+    "2014-08-20 Dnipro Dnipropetrovsk vs Hajduk Split",
+    "Igor Tudor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Tudor"
+    ]
+   ],
+   "photoKey": "igortudor",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Tudor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "463 x 598: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Igor Tudor Udinese 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Tudor_Udinese_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Igor_Tudor_Udinese_2.jpg/500px-Igor_Tudor_Udinese_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4272,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Igor_Tudor_Udinese_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mech867",
+   "date": "2019-08-03 19:54:33",
+   "object": "Igor Tudor Udinese 2",
+   "desc": "Igor Tudor durante l'amichevole tra Udinese e Cjarlins Muzane",
+   "cats": [
+    "Igor Tudor",
+    "Sportspeople from Croatia in 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Tudor"
+    ]
+   ],
+   "photoKey": "igortudorudinese2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Tudor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4272 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Igor Tudor Udinese 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Tudor_Udinese_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Igor_Tudor_Udinese_3.jpg/500px-Igor_Tudor_Udinese_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4272,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Igor_Tudor_Udinese_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mech867",
+   "date": "2019-07-29 14:18:07",
+   "object": "Igor Tudor Udinese 3",
+   "desc": "Igor Tudor negli anni dell'Udinese",
+   "cats": [
+    "Igor Tudor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Tudor"
+    ]
+   ],
+   "photoKey": "igortudorudinese3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Tudor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4272 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Dnepr-Hajduk (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dnepr-Hajduk_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Dnepr-Hajduk_%281%29.jpg/500px-Dnepr-Hajduk_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 461,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 553,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Dnepr-Hajduk_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2014-08-20 01:11:56",
+   "object": "Dnepr-Hajduk (1)",
+   "desc": "Igor Tudor",
+   "cats": [
+    "2014-08-19 HNK Hajduk Split open training",
+    "Igor Tudor"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Tudor"
+    ]
+   ],
+   "photoKey": "dneprhajduk1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Tudor\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "600 x 553: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Igor Tudor Udinese.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Tudor_Udinese.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Igor_Tudor_Udinese.jpg/500px-Igor_Tudor_Udinese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4272,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Igor_Tudor_Udinese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mech867",
+   "date": "2019-08-03 19:46:07",
+   "object": "Igor Tudor Udinese",
+   "desc": "Igor Tudor con la divisa dell'Udinese",
+   "cats": [
+    "Igor Tudor",
+    "Sportspeople from Croatia in 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Igor Tudor"
+    ]
+   ],
+   "photoKey": "igortudorudinese",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Igor Tudor\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4272 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:35:46.782Z"
+}

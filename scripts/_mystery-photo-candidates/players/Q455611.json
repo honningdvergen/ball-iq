@@ -1,0 +1,103 @@
+{
+ "id": "Q455611",
+ "name": "Rafinha",
+ "era": "stopped in 2015 or later",
+ "rank": 1567,
+ "category": "Rafa Alcántara",
+ "categoriesOnRecord": [
+  "Rafa Alcántara"
+ ],
+ "p18": [
+  "Brasil conquista primeiro ouro olímpico nos penaltis 1039259-20082016- mg 4209 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 8,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "a namesake": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rafa Alcántara"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Barça - Napoli - 20140806 - 19.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça - Napoli - 20140806 - Echauffement.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça Napoli 14.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Barcelona - Club León (Trofeu Joan Gamper 2014) 10.jpg",
+   "another player's whole name",
+   "joan gamper"
+  ],
+  [
+   "Naples vs Barcelone - Genève - aout 2014 - Rafael Alcántara (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Naples vs Barcelone - Genève - aout 2014 - Rafael Alcántara.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Rafa Alcântara (crop).jpg",
+   "another player's last name",
+   "alcantara"
+  ],
+  [
+   "Rafa Alcântara.jpg",
+   "another player's last name",
+   "alcantara"
+  ],
+  [
+   "Rafael Alcantara.jpg",
+   "another player's last name",
+   "alcantara"
+  ],
+  [
+   "Rafael Alcántara.jpg",
+   "another player's last name",
+   "alcantara"
+  ],
+  [
+   "Rafinha Alcântara; Rafael Alcântara (31760341682) (cropped).jpg",
+   "another player's last name",
+   "alcantara"
+  ]
+ ],
+ "doubts": [
+  [
+   "2012 2013 - Rafinha - Flickr - Castroquini-FCB.jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:36:14.749Z"
+}

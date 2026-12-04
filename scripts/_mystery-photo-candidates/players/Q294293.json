@@ -1,0 +1,232 @@
+{
+ "id": "Q294293",
+ "name": "Federico Balzaretti",
+ "era": "stopped in 2015 or later",
+ "rank": 1691,
+ "category": "Federico Balzaretti",
+ "categoriesOnRecord": [
+  "Federico Balzaretti"
+ ],
+ "p18": [
+  "Federico Balzaretti Udinese Wikipedia.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 2,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Federico Balzaretti"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Cesc Fàbregas and Federico Balzaretti Euro 2012 final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "De Rossi tackle on Rooney England-Italy Euro 2012.jpg",
+   "another player's last name",
+   "rossi"
+  ],
+  [
+   "Federico Balzaretti and David Silva Euro 2012 final 01.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Federico Balzaretti and David Silva Euro 2012 final 02.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Federico Balzaretti Chelsea vs AS-Roma 10AUG2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Federico Balzaretti Euro 2012 vs England (cropped).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Federico Balzaretti Euro 2012 vs England cropped.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Federico Balzaretti Euro 2012 vs England.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Formazione Nazionale italiana vs Slovenia 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Italy national football team Euro 2012 vs England.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Steven Gerrard and Federico Balzaretti England-Italy Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Álvaro Arbeloa Euro 2012 final.jpg",
+   "another player's whole name",
+   "alvaro arbeloa"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Federico Balzaretti Udinese Wikipedia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Federico_Balzaretti_Udinese_Wikipedia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Federico_Balzaretti_Udinese_Wikipedia.jpg/500px-Federico_Balzaretti_Udinese_Wikipedia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2724,
+    "h": 2724,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Federico_Balzaretti_Udinese_Wikipedia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mech867",
+   "date": "2023-10-26 14:14:34",
+   "object": "Federico Balzaretti Udinese Wikipedia",
+   "desc": "Federico Balzaretti nel 2023, ai tempi dell'Udinese come Responsabile dell'Area Tecnica.",
+   "cats": [
+    "Federico Balzaretti"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Federico Balzaretti"
+    ]
+   ],
+   "photoKey": "federicobalzarettiudinesewikipedia",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "2724 x 2724: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Federico Balzaretti 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Federico_Balzaretti_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Federico_Balzaretti_2.jpg/500px-Federico_Balzaretti_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 579,
+    "h": 798,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Federico_Balzaretti_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Salvo da Palermo at Italian Wikipedia",
+   "date": "30 October 2008 (according to Exif data)",
+   "object": "Federico Balzaretti 2",
+   "desc": "Il calciatore Federico Balzaretti",
+   "cats": [
+    "Federico Balzaretti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Balzaretti"
+    ]
+   ],
+   "photoKey": "federicobalzaretti2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Balzaretti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "579 x 798: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Federico Balzaretti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Federico_Balzaretti.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Federico_Balzaretti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 675,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 675,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Federico_Balzaretti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-10-07",
+   "object": "Federico Balzaretti",
+   "desc": "Federico Balzaretti",
+   "cats": [
+    "ACF Fiorentina team jerseys (Lotto)",
+    "Federico Balzaretti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Balzaretti"
+    ]
+   ],
+   "photoKey": "federicobalzaretti",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Balzaretti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "500 x 675: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:42:12.821Z"
+}

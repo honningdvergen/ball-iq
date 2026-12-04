@@ -1,0 +1,360 @@
+{
+ "id": "Q314617",
+ "name": "Diego López",
+ "era": "stopped in 2015 or later",
+ "rank": 1672,
+ "category": "Diego López",
+ "categoriesOnRecord": [
+  "Diego López"
+ ],
+ "p18": [
+  "Diego López - RCD Espanyol - WMES 04 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Diego López"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Diego Costa - Asier Illarramendi - Diego López.JPG",
+   "another player's whole name",
+   "diego costa"
+  ],
+  [
+   "Real Madrid vs. Atlético Madrid 28 September 2013 set 11.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Real Madrid vs. Atlético Madrid 28 September 2013 set 2.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Diego López - RCD Espanyol - WMES 04 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_04_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_04_%28cropped%29.jpg/500px-Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 761,
+    "original": false
+   },
+   "original": {
+    "w": 1579,
+    "h": 2403,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:43:42",
+   "object": "Diego López - RCD Espanyol - WMES 04 (cropped)",
+   "desc": "Diego López - RCD Espanyol",
+   "cats": [
+    "Diego López"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Diego López"
+    ]
+   ],
+   "photoKey": "diegolopezrcdespanyolwmes04",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1579 x 2403: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Diego López.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_L%C3%B3pez.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Diego_L%C3%B3pez.JPG/500px-Diego_L%C3%B3pez.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Diego_L%C3%B3pez.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto",
+   "date": "2013-05-17 20:48:11",
+   "object": "Diego López",
+   "desc": "Diego López en la final de la Copa del Rey 2013.",
+   "cats": [
+    "Copa del Rey (association football) 2012-2013 final",
+    "Diego López",
+    "Vodafone advertisements"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego López"
+    ]
+   ],
+   "photoKey": "diegolopez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego López\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Diego López - RCD Espanyol - WMES 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_01.jpg/500px-Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5788,
+    "h": 3862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:33:28",
+   "object": "Diego López - RCD Espanyol - WMES 01",
+   "desc": "Diego López - RCD Espanyol",
+   "cats": [
+    "Diego López"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego López"
+    ]
+   ],
+   "photoKey": "diegolopezrcdespanyolwmes01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego López\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5788 x 3862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Diego López - RCD Espanyol - WMES 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_02.jpg/500px-Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5788,
+    "h": 3862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:43:38",
+   "object": "Diego López - RCD Espanyol - WMES 02",
+   "desc": "Diego López - RCD Espanyol",
+   "cats": [
+    "Diego López"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego López"
+    ]
+   ],
+   "photoKey": "diegolopezrcdespanyolwmes02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego López\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5788 x 3862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Diego Lopez autograph signing, Wigan Athletic v Villarreal CF, 7 August 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Lopez_autograph_signing,_Wigan_Athletic_v_Villarreal_CF,_7_August_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Diego_Lopez_autograph_signing%2C_Wigan_Athletic_v_Villarreal_CF%2C_7_August_2011.jpg/500px-Diego_Lopez_autograph_signing%2C_Wigan_Athletic_v_Villarreal_CF%2C_7_August_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 424,
+    "original": false
+   },
+   "original": {
+    "w": 1102,
+    "h": 934,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Diego_Lopez_autograph_signing%2C_Wigan_Athletic_v_Villarreal_CF%2C_7_August_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Dan Farrimond",
+   "date": "2009-04-06 18:37:05",
+   "object": "Diego Lopez autograph signing, Wigan Athletic v Villarreal CF, 7 August 2011",
+   "desc": "Diego Lopez of Villarreal",
+   "cats": [
+    "2009 in association football",
+    "Association football players giving autographs",
+    "Diego López"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego López"
+    ]
+   ],
+   "photoKey": "diegolopezautographsigningwiganathleticvvillarrealcf7august2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego López\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1102 x 934: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Diego López - RCD Espanyol - WMES 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_03.jpg/500px-Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 337,
+    "original": false
+   },
+   "original": {
+    "w": 4381,
+    "h": 2951,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:31:39",
+   "object": "Diego López - RCD Espanyol - WMES 03",
+   "desc": "Diego López - RCD Espanyol",
+   "cats": [
+    "Diego López"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego López"
+    ]
+   ],
+   "photoKey": "diegolopezrcdespanyolwmes03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego López\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4381 x 2951: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Diego López - RCD Espanyol - WMES 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_04.jpg/500px-Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5788,
+    "h": 3862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Diego_L%C3%B3pez_-_RCD_Espanyol_-_WMES_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harpagornis",
+   "date": "2017-03-01 21:43:42",
+   "object": "Diego López - RCD Espanyol - WMES 04",
+   "desc": "Diego López - RCD Espanyol",
+   "cats": [
+    "Diego López"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Diego López"
+    ]
+   ],
+   "photoKey": "diegolopezrcdespanyolwmes04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Diego López\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5788 x 3862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:40:56.852Z"
+}

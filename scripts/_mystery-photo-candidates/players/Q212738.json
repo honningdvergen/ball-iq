@@ -1,0 +1,68 @@
+{
+ "id": "Q212738",
+ "name": "Geoff Hurst",
+ "era": "everyone else",
+ "rank": 1184,
+ "category": "Geoff Hurst",
+ "categoriesOnRecord": [
+  "Geoff Hurst"
+ ],
+ "p18": [
+  "Geoff Hurst (2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "art, by its name": 1,
+  "description: another player's last name": 3,
+  "under 400 px, or very wide": 1,
+  "art, by its text or categories": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Geoff Hurst"
+   ],
+   "files": 9,
+   "skipped": [
+    [
+     "The Champions statue, Upton Park",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "2012 Football League Championship play-off Final Nolan lifts the cup.jpg",
+   "another player's last name",
+   "nolan"
+  ]
+ ],
+ "doubts": [
+  [
+   "Geoff Hurst (2) (cropped cubic).jpg",
+   "description: another player's last name",
+   "west"
+  ],
+  [
+   "Geoff Hurst (2) (cropped).jpg",
+   "description: another player's last name",
+   "west"
+  ],
+  [
+   "Geoff Hurst (2).jpg",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:17:38.166Z"
+}

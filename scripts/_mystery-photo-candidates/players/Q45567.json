@@ -1,0 +1,267 @@
+{
+ "id": "Q45567",
+ "name": "Fernando Morientes",
+ "era": "stopped in 2015 or later",
+ "rank": 1625,
+ "category": "Fernando Morientes",
+ "categoriesOnRecord": [
+  "Fernando Morientes"
+ ],
+ "p18": [
+  "Fernando Morientes 2010.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "a scene, by its text": 6,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fernando Morientes"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Casillas a por todas (2795198549).jpg",
+   "another player's last name",
+   "casillas"
+  ],
+  [
+   "Changement Morientes-Brandao.jpg",
+   "another player's last name",
+   "brandao"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fernando Morientes 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Morientes_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Fernando_Morientes_2010.jpg/500px-Fernando_Morientes_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 565,
+    "h": 737,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Fernando_Morientes_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2010",
+   "object": "Fernando Morientes 2010",
+   "desc": "The Spanish footballer Fernando Morientes.",
+   "cats": [
+    "Fernando Morientes"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Fernando Morientes"
+    ]
+   ],
+   "photoKey": "fernandomorientes2010",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "565 x 737: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Morientes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morientes.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Morientes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 471,
+    "h": 471,
+    "original": true
+   },
+   "original": {
+    "w": 471,
+    "h": 471,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Morientes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "Mr. Phillip Chambers",
+   "date": "2005-07-13",
+   "object": "Morientes",
+   "desc": "Liverpool footballer Fernando Morientes .",
+   "cats": [
+    "Fernando Morientes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Morientes"
+    ]
+   ],
+   "photoKey": "morientes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Morientes\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "471 x 471: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Fernando Morientes - 53822470816.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Morientes_-_53822470816.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Fernando_Morientes_-_53822470816.jpg/500px-Fernando_Morientes_-_53822470816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3069,
+    "h": 4603,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Fernando_Morientes_-_53822470816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-06-28 22:30:33",
+   "object": "Fernando Morientes - 53822470816",
+   "desc": "Taken at the Charity Football Match on 28 June 2024.",
+   "cats": [
+    "Charity Football Match, 28 June 2024",
+    "Fernando Morientes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Morientes"
+    ]
+   ],
+   "photoKey": "fernandomorientes53822470816",
+   "photoNumber": "53822470816",
+   "passed": [
+    "in his own category \"Fernando Morientes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3069 x 4603: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "20170122 FUENCEMILLAN 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20170122_FUENCEMILLAN_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/20170122_FUENCEMILLAN_03.jpg/500px-20170122_FUENCEMILLAN_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/20170122_FUENCEMILLAN_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "L. Vadillo - MaLéPhotoSpain",
+   "date": "2017-01-22",
+   "object": "20170122 FUENCEMILLAN 03",
+   "desc": "El Futbolista Fernando Morientes recibiendo la Botarga de Honor de Fuencemillán en 2017.",
+   "cats": [
+    "2017 in the province of Guadalajara",
+    "Fernando Morientes",
+    "Fuencemillán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Morientes"
+    ]
+   ],
+   "photoKey": "20170122fuencemillan03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Morientes\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Fernando Morientes 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fernando_Morientes_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Fernando_Morientes_2019.jpg/500px-Fernando_Morientes_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1329,
+    "original": false
+   },
+   "original": {
+    "w": 846,
+    "h": 2248,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fernando_Morientes_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Campeones 2008",
+   "date": "2019-08-06 09:23:33",
+   "object": "Fernando Morientes 2019",
+   "desc": "Fernando Morientes con la elástica del Real Madrid disputando un encuentro de veteranos a favor de los niños que padecen cáncer. 24 de noviembre de 2019. Estadio de La Romareda.",
+   "cats": [
+    "Fernando Morientes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Morientes"
+    ]
+   ],
+   "photoKey": "fernandomorientes2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Morientes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "846 x 2248: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:37:50.839Z"
+}

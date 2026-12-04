@@ -1,0 +1,308 @@
+{
+ "id": "Q210914",
+ "name": "Juanfran Torres",
+ "era": "stopped in 2015 or later",
+ "rank": 1074,
+ "category": "Juanfran Torres",
+ "categoriesOnRecord": [
+  "Juanfran Torres"
+ ],
+ "p18": [
+  "Juanfran 2012.jpg",
+  "Juanfran Torres - 03.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juanfran Torres"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Juanfran Torres y José Antonio Verza - 01.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Juanfran Torres - 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juanfran_Torres_-_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Juanfran_Torres_-_03.jpg/500px-Juanfran_Torres_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1601,
+    "h": 2401,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Juanfran_Torres_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 16:38:58",
+   "object": "Juanfran Torres - 03",
+   "desc": "Juanfran Torres, footballer of Atlético de Madrid.",
+   "cats": [
+    "Juanfran Torres"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "juanfrantorres03",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1601 x 2401: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Juanfran Torres - 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juanfran_Torres_-_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Juanfran_Torres_-_01.jpg/500px-Juanfran_Torres_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Juanfran_Torres_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 16:05:12",
+   "object": "Juanfran Torres - 01",
+   "desc": "Juanfran Torres, footballer of Atlético de Madrid.",
+   "cats": [
+    "Juanfran Torres"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "juanfrantorres01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Juanfran Torres - 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juanfran_Torres_-_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Juanfran_Torres_-_02.jpg/500px-Juanfran_Torres_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Juanfran_Torres_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 16:34:18",
+   "object": "Juanfran Torres - 02",
+   "desc": "Juanfran Torres, footballer of Atlético de Madrid.",
+   "cats": [
+    "Juanfran Torres",
+    "People of Spain in 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "juanfrantorres02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Loko-AM2018 tren (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_tren_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Loko-AM2018_tren_%288%29.jpg/500px-Loko-AM2018_tren_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 675,
+    "h": 953,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Loko-AM2018_tren_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 11:48:54",
+   "object": "Loko-AM2018 tren (8)",
+   "desc": "Juanfran Torres",
+   "cats": [
+    "Association football players in 2018",
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "Juanfran Torres"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "lokoam2018tren8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "675 x 953: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Loko-AM2018 tren (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_tren_(14).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Loko-AM2018_tren_%2814%29.jpg/500px-Loko-AM2018_tren_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 641,
+    "original": false
+   },
+   "original": {
+    "w": 526,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Loko-AM2018_tren_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 11:52:25",
+   "object": "Loko-AM2018 tren (14)",
+   "desc": "Juanfran Torres",
+   "cats": [
+    "Association football players in 2018",
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "Juanfran Torres"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "lokoam2018tren14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "526 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Juanfran Torres - 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juanfran_Torres_-_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Juanfran_Torres_-_04.jpg/500px-Juanfran_Torres_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Juanfran_Torres_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 16:41:57",
+   "object": "Juanfran Torres - 04",
+   "desc": "Juanfran Torres, footballer of Atlético de Madrid.",
+   "cats": [
+    "Juanfran Torres"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Juanfran Torres"
+    ]
+   ],
+   "photoKey": "juanfrantorres04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Juanfran Torres\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:12:26.092Z"
+}

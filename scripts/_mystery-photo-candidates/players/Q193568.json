@@ -1,0 +1,153 @@
+{
+ "id": "Q193568",
+ "name": "Nuno Gomes",
+ "era": "everyone else",
+ "rank": 1642,
+ "category": "Nuno Gomes",
+ "categoriesOnRecord": [
+  "Nuno Gomes"
+ ],
+ "p18": [
+  "Web Summit 2016 - SportsTrade - Nov 8 - Day 1 ws (67 of 79) (30860213285) (cropped).jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nuno Gomes"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "doubts": [
+  [
+   "Nuno Gomes - Web Summit 2026 (2).jpg",
+   "description: another player's last name",
+   "cardoso"
+  ],
+  [
+   "Web Summit 2017 - SportsTrade CG1 7194 (24373526808) (cropped).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Web Summit 2017 - SportsTrade CG1 7194 (24373526808).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Web Summit 2017 - SportsTrade CG1 7290 (24373529138).jpg",
+   "its text names another player",
+   "\"jorge andrade\""
+  ],
+  [
+   "Web Summit 2017 - SportsTrade CG1 7293 (38190340066).jpg",
+   "its text names another player",
+   "\"jorge andrade\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nuno Gomes (1388215345).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nuno_Gomes_(1388215345).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Nuno_Gomes_%281388215345%29.jpg/500px-Nuno_Gomes_%281388215345%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 369,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 755,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nuno_Gomes_%281388215345%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "José Goulão from Lisbon, Portugal",
+   "date": "2007-09-15 22:26",
+   "object": "Nuno Gomes (1388215345)",
+   "desc": "Benfica 3 - 0 Naval Nuno Gomes celebrating Benfica's 3rd Goal my first game as a lusa photographer at a Benfica match, my team.. It was hard not to celebrate the goals and photograph it instead :)",
+   "cats": [
+    "Matches of SL Benfica",
+    "Nuno Gomes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nuno Gomes"
+    ]
+   ],
+   "photoKey": "nunogomes1388215345",
+   "photoNumber": "1388215345",
+   "passed": [
+    "in his own category \"Nuno Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1024 x 755: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nuno Gomes - Web Summit 2026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nuno_Gomes_-_Web_Summit_2026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nuno_Gomes_-_Web_Summit_2026_%281%29.jpg/500px-Nuno_Gomes_-_Web_Summit_2026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Nuno_Gomes_-_Web_Summit_2026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Web Summit",
+   "date": "2026-11-12 14:43:12",
+   "object": "Nuno Gomes - Web Summit 2026 (1)",
+   "desc": "12 November 2026; Nuno Gomes, Footballer High Performance Specialist at FIFA, during “The World Cup effect: Portugal's global ambition” on Stage 3 – Creative Summit during day four of Web Summit 2026 in Lisbon, Portugal. Photo by Vasco Prazeres / Web Summit.",
+   "cats": [
+    "Nuno Gomes",
+    "Web Summit (2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nuno Gomes"
+    ]
+   ],
+   "photoKey": "nunogomeswebsummit20261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nuno Gomes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:38:46.822Z"
+}

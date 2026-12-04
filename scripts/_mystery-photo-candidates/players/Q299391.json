@@ -1,0 +1,134 @@
+{
+ "id": "Q299391",
+ "name": "Tony Adams",
+ "era": "everyone else",
+ "rank": 1197,
+ "category": "Tony Adams",
+ "categoriesOnRecord": [
+  "Tony Adams"
+ ],
+ "p18": [
+  "Tony Adams 2017 portrait (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tony Adams"
+   ],
+   "files": 5,
+   "skipped": [
+    [
+     "Statue of Tony Adams, Emirates Stadium",
+     "art or objects (\"statue\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "EK voetbal in West Duitsland Engeland tegen Nederland 1-3, Bestanddeelnr 934-2662.jpg",
+   "another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tony Adams 2017 portrait (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Adams_2017_portrait_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Tony_Adams_2017_portrait_%28cropped%29.jpg/500px-Tony_Adams_2017_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 662,
+    "h": 909,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tony_Adams_2017_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Jade Moulds",
+   "date": "2017-02-27 01:38",
+   "object": "Tony Adams 2017 portrait (cropped)",
+   "desc": "Portrait of Tony Adams holding a dog",
+   "cats": [
+    "Tony Adams"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Tony Adams"
+    ]
+   ],
+   "photoKey": "tonyadams2017portrait",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "662 x 909: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Tony Adams 2017 portrait.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tony_Adams_2017_portrait.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tony_Adams_2017_portrait.jpg/500px-Tony_Adams_2017_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 867,
+    "h": 1176,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Tony_Adams_2017_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Jade Moulds",
+   "date": "2017-02-27 01:38",
+   "object": "Tony Adams 2017 portrait",
+   "desc": "Portrait of Tony Adams holding a dog",
+   "cats": [
+    "Tony Adams"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tony Adams"
+    ]
+   ],
+   "photoKey": "tonyadams2017portrait",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tony Adams\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "867 x 1176: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:19:44.211Z"
+}

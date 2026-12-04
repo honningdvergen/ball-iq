@@ -1,0 +1,217 @@
+{
+ "id": "Q54084",
+ "name": "José Callejón",
+ "era": "stopped in 2015 or later",
+ "rank": 1172,
+ "category": "José Callejón",
+ "categoriesOnRecord": [
+  "José Callejón"
+ ],
+ "p18": [
+  "Russia-Spain 2017 (4).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 17,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Callejón"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "\"Cristiano Ronaldo\" (5014441554).jpg",
+   "another player's whole name",
+   "cristiano ronaldo"
+  ],
+  [
+   "Barça - Napoli - 20140806 - 23.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Callejon Napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 28.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 35.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 53.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (Championsleague 3. Runde 23. Oktober 2019) 62.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg gegen SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 44.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 03.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 08.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 13.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 23.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 24.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 30.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 33.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 34.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 35.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "FC Salzburg versus SSC Napoli (UEFA Euroleague Achtelfinalrückspiel 14. März 2019) 49.jpg",
+   "another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Russia-Spain 2017 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-Spain_2017_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Russia-Spain_2017_%284%29.jpg/500px-Russia-Spain_2017_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 805,
+    "original": false
+   },
+   "original": {
+    "w": 621,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Russia-Spain_2017_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-11-18 09:51:35",
+   "object": "Russia-Spain 2017 (4)",
+   "desc": "José Callejón",
+   "cats": [
+    "José Callejón",
+    "Russia - Spain, 14 November 2017"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "José Callejón"
+    ]
+   ],
+   "photoKey": "russiaspain20174",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "621 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "JoseCallejon.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:JoseCallejon.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/JoseCallejon.JPG/500px-JoseCallejon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 478,
+    "original": false
+   },
+   "original": {
+    "w": 2002,
+    "h": 1914,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/JoseCallejon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Elemaki",
+   "date": "2009-08-02",
+   "object": "JoseCallejon",
+   "desc": "José Callejón del RCD Espanyol, lanzando un corner en el encuentro que enfrentó a su club con el Liverpool FC, que sirvió para dar por inagurado oficialmente el Estadio de Cornellà-El Prat.",
+   "cats": [
+    "José Callejón",
+    "People of Andalusia in 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "José Callejón"
+    ]
+   ],
+   "photoKey": "josecallejon",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"José Callejón\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2002 x 1914: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:16:58.124Z"
+}

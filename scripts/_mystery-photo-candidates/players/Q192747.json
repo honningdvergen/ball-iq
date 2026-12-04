@@ -1,0 +1,140 @@
+{
+ "id": "Q192747",
+ "name": "Shaun Wright-Phillips",
+ "era": "stopped in 2015 or later",
+ "rank": 1505,
+ "category": "Shaun Wright-Phillips",
+ "categoriesOnRecord": [
+  "Shaun Wright-Phillips"
+ ],
+ "p18": [
+  "Shaun Wright-Phillips warming up.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 5,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shaun Wright-Phillips"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "doubts": [
+  [
+   "Chelseaplayers.jpg",
+   "its text names another player",
+   "\"salomon kalou\""
+  ],
+  [
+   "City v Chelsea 130908 warmup1.jpg",
+   "its text names another player",
+   "\"dietmar hamann\""
+  ],
+  [
+   "Lech - Manchester 057.jpg",
+   "its text names another player",
+   "\"joleon lescott\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Shaun Wright-Phillips warming up.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shaun_Wright-Phillips_warming_up.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Shaun_Wright-Phillips_warming_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 427,
+    "h": 827,
+    "original": true
+   },
+   "original": {
+    "w": 427,
+    "h": 827,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Shaun_Wright-Phillips_warming_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "John Dobson",
+   "date": "2008-01-12 15:20:40",
+   "object": "Shaun Wright-Phillips warming up",
+   "desc": "Shaun Wright-Phillips",
+   "cats": [
+    "Shaun Wright-Phillips"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Shaun Wright-Phillips"
+    ]
+   ],
+   "photoKey": "shaunwrightphillipswarmingup",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "427 x 827: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Shaun Wright-Phillips.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shaun_Wright-Phillips.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Shaun_Wright-Phillips.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 474,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 474,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Shaun_Wright-Phillips.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Александр Мысякин",
+   "date": "1.08.2008",
+   "object": "Shaun Wright-Phillips",
+   "desc": "Shaun Wright-Phillips",
+   "cats": [
+    "Shaun Wright-Phillips"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Shaun Wright-Phillips"
+    ]
+   ],
+   "photoKey": "shaunwrightphillips",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Shaun Wright-Phillips\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "400 x 474: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:31:28.607Z"
+}

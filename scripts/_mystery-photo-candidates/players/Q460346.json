@@ -1,0 +1,79 @@
+{
+ "id": "Q460346",
+ "name": "Lê Công Vinh",
+ "era": "playing now",
+ "rank": 1570,
+ "category": "Lê Công Vinh",
+ "categoriesOnRecord": [
+  "Lê Công Vinh"
+ ],
+ "p18": [
+  "Cong Vinh.png"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lê Công Vinh"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Le Cong Vinh, V-League 2009.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Cong_Vinh,_V-League_2009.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Le_Cong_Vinh%2C_V-League_2009.JPG/500px-Le_Cong_Vinh%2C_V-League_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 990,
+    "h": 1385,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Le_Cong_Vinh%2C_V-League_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vinhtantran",
+   "date": "2009-08-09",
+   "object": "Le Cong Vinh, V-League 2009",
+   "desc": "Le Cong Vinh in T T Hà Nội in V-League 2009.",
+   "cats": [
+    "Lê Công Vinh"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lê Công Vinh"
+    ]
+   ],
+   "photoKey": "lecongvinhvleague2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lê Công Vinh\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "990 x 1385: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:36:26.730Z"
+}

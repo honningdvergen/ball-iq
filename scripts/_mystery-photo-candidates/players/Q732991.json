@@ -1,0 +1,79 @@
+{
+ "id": "Q732991",
+ "name": "Satoshi Yamaguchi",
+ "era": "stopped in 2015 or later",
+ "rank": 1130,
+ "category": "Satoshi Yamaguchi",
+ "categoriesOnRecord": [
+  "Satoshi Yamaguchi"
+ ],
+ "p18": [
+  "Satoshi Yamaguchi.jpg"
+ ],
+ "removed": {
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Satoshi Yamaguchi"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Satoshi Yamaguchi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Satoshi_Yamaguchi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Satoshi_Yamaguchi.jpg/500px-Satoshi_Yamaguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 1158,
+    "h": 1517,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Satoshi_Yamaguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2011-07-10 19:01",
+   "object": "Satoshi Yamaguchi",
+   "desc": "Satoshi Yamaguchi cropped from, 2011.07.10 Omiya Ardija 2-3 Gamba Osaka_105",
+   "cats": [
+    "Omiya Ardija vs Gamba Osaka 10th July 2011",
+    "Satoshi Yamaguchi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Satoshi Yamaguchi"
+    ]
+   ],
+   "photoKey": "satoshiyamaguchi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1158 x 1517: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:15:30.102Z"
+}

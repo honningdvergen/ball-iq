@@ -1,0 +1,48 @@
+{
+ "id": "Q10711",
+ "name": "Manuel Almunia",
+ "era": "everyone else",
+ "rank": 1051,
+ "category": "Manuel Almunia",
+ "categoriesOnRecord": [
+  "Manuel Almunia"
+ ],
+ "p18": [
+  "AlmuniaWHU.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Almunia"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Arsenal vs Porto.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Wojciech Szczesny and Almunia warming up.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:10:56.078Z"
+}

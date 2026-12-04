@@ -1,0 +1,187 @@
+{
+ "id": "Q204407",
+ "name": "Ramires",
+ "era": "stopped in 2015 or later",
+ "rank": 1179,
+ "category": "Ramires",
+ "categoriesOnRecord": [
+  "Ramires"
+ ],
+ "p18": [
+  "Ramires santos do nascimento.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 15,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 17,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ramires"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "Alan Hutton 3 (5575849802).jpg",
+   "another player's whole name",
+   "alan hutton"
+  ],
+  [
+   "André Santos, Neymar and Ramires celebrate Neymars goal.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (42).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Croatia match at the FIFA World Cup 2014-06-12 (22).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Mexico match at the FIFA World Cup 2014-06-17 (17).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 25.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Brazil vs. Chile in Mineirão 36.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21306136599).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21466815416) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Chelsea Vs Maccabi Tel-Aviv (21466815416).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "David Luiz & Ramires Champions League Final 2012.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Emerson falls 2012 FIFA Club World Cup.jpg",
+   "another player's last name",
+   "emerson"
+  ],
+  [
+   "Lucas Leiva, Neymar and Ramires celebrate Neymars goal 2 (5575110815).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Luis Suarez against Chelsea.jpg",
+   "another player's whole name",
+   "luis suarez"
+  ],
+  [
+   "Newcastle United FC vs Chelsea FC, 28 November 2010 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Paulo Andre vs Fernando Torres 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ramires Chelsea vs AS-Roma 10AUG2013.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ramires santos do nascimento.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Snodgrass vs Brazil.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chelsea FC 2012 Club World Cup Final starting XI.jpg",
+   "its text names another player",
+   "\"juan mata\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ramires'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ramires%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ramires%2714.JPG/500px-Ramires%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 715,
+    "original": false
+   },
+   "original": {
+    "w": 1665,
+    "h": 2381,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ramires%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2014-02-26 23:15:40",
+   "object": "Ramires'14",
+   "desc": "Ramires",
+   "cats": [
+    "Ramires"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ramires"
+    ]
+   ],
+   "photoKey": "ramires14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ramires\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1665 x 2381: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:17:22.288Z"
+}

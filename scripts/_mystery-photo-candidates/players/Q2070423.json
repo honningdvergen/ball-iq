@@ -1,0 +1,43 @@
+{
+ "id": "Q2070423",
+ "name": "Antônio Carlos Zago",
+ "era": "everyone else",
+ "rank": 1587,
+ "category": "Antônio Carlos Zago",
+ "categoriesOnRecord": [
+  "Antônio Carlos Zago"
+ ],
+ "p18": [
+  "Antônio Carlos Zago (2010).JPG"
+ ],
+ "removed": {
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antônio Carlos Zago"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Antonio-Carlos-Zago-Palmeiras-2018.jpg",
+   "description: another player's last name",
+   "paulo"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:36:54.739Z"
+}

@@ -1,0 +1,267 @@
+{
+ "id": "Q44389",
+ "name": "Bernd Schuster",
+ "era": "everyone else",
+ "rank": 1481,
+ "category": "Bernd Schuster",
+ "categoriesOnRecord": [
+  "Bernd Schuster"
+ ],
+ "p18": [
+  "Bernd Schuster 2013 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "shown for another player": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bernd Schuster"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Barcelona vs argentina 01.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Bernd Schuster.JPG",
+   "description: another player's last name",
+   "angel"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Bernd Schuster 2013 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Schuster_2013_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bernd_Schuster_2013_%28cropped%29.jpg/500px-Bernd_Schuster_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 686,
+    "h": 1025,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bernd_Schuster_2013_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "mustapha ennaimi from casablanca, maroc",
+   "date": "2013-08-03 04:33",
+   "object": "Bernd Schuster 2013 (cropped)",
+   "desc": "DSC_3374",
+   "cats": [
+    "Bernd Schuster"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Bernd Schuster"
+    ]
+   ],
+   "photoKey": "berndschuster2013",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "686 x 1025: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Bernd Schuster (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Schuster_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bernd_Schuster_%28cropped%29.JPG/500px-Bernd_Schuster_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 644,
+    "original": false
+   },
+   "original": {
+    "w": 693,
+    "h": 892,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Bernd_Schuster_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "2007-11-27",
+   "object": "Bernd Schuster (cropped)",
+   "desc": "Champions League-Match Werder Bremen - Real Madrid 2:3",
+   "cats": [
+    "Bernd Schuster"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Schuster"
+    ]
+   ],
+   "photoKey": "berndschuster",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Schuster\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "693 x 892: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Bernd Schuster (2007).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Schuster_(2007).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Bernd_Schuster_%282007%29.JPG/500px-Bernd_Schuster_%282007%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 1055,
+    "h": 1624,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Bernd_Schuster_%282007%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "2007-11-27",
+   "object": "Bernd Schuster (2007)",
+   "desc": "Champions League-Match Werder Bremen - Real Madrid 2:3",
+   "cats": [
+    "Bernd Schuster"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Schuster"
+    ]
+   ],
+   "photoKey": "berndschuster2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Schuster\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1055 x 1624: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Bernd Schuster (9462583890).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Schuster_(9462583890).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bernd_Schuster_%289462583890%29.jpg/500px-Bernd_Schuster_%289462583890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 1791,
+    "h": 2477,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Bernd_Schuster_%289462583890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "mustapha ennaimi from casablanca, maroc",
+   "date": "2013-08-03 04:33",
+   "object": "Bernd Schuster (9462583890)",
+   "desc": "DSC_3374",
+   "cats": [
+    "Bernd Schuster"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Schuster"
+    ]
+   ],
+   "photoKey": "berndschuster9462583890",
+   "photoNumber": "9462583890",
+   "passed": [
+    "in his own category \"Bernd Schuster\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1791 x 2477: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Bernd Schuster (2007) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bernd_Schuster_(2007)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bernd_Schuster_%282007%29_%28cropped%29.JPG/500px-Bernd_Schuster_%282007%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 470,
+    "original": false
+   },
+   "original": {
+    "w": 747,
+    "h": 702,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Bernd_Schuster_%282007%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "2007-11-27",
+   "object": "Bernd Schuster (2007) (cropped)",
+   "desc": "Champions League-Match Werder Bremen - Real Madrid 2:3",
+   "cats": [
+    "Bernd Schuster"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bernd Schuster"
+    ]
+   ],
+   "photoKey": "berndschuster2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bernd Schuster\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "747 x 702: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:30:10.583Z"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "Q2427306",
+ "name": "Stephen Laybutt",
+ "era": "everyone else",
+ "rank": 1602,
+ "category": "Stephen Laybutt",
+ "categoriesOnRecord": [
+  "Stephen Laybutt"
+ ],
+ "p18": [
+  "SteveLaybut.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stephen Laybutt"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SteveLaybut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SteveLaybut.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SteveLaybut.jpg/500px-SteveLaybut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 513,
+    "h": 651,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/SteveLaybut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kevin Airs",
+   "date": null,
+   "object": "SteveLaybut",
+   "desc": "Stephen Laybutt at Newcastle Jets training.",
+   "cats": [
+    "Stephen Laybutt"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stephen Laybutt"
+    ]
+   ],
+   "photoKey": "stevelaybut",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "513 x 651: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:37:10.755Z"
+}

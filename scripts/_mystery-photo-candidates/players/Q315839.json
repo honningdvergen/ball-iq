@@ -1,0 +1,72 @@
+{
+ "id": "Q315839",
+ "name": "Claudio Gentile",
+ "era": "everyone else",
+ "rank": 1715,
+ "category": "Claudio Gentile",
+ "categoriesOnRecord": [
+  "Claudio Gentile"
+ ],
+ "p18": [
+  "Claudio Gentile.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 2,
+  "licence or author": 15,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Claudio Gentile"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Juventus FC - Gentile and Musiello - Summer 1973.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1974–75 Serie A - SS Lazio v Juventus - Claudio Gentile and Roberto Bettega.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Serie A 1974-75 - Juventus v Varese - Claudio Gentile & Giannantonio Sperotto.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "ITA v USA 1975 Roma.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Maradona gentile.jpg",
+   "another player's last name",
+   "maradona"
+  ]
+ ],
+ "doubts": [
+  [
+   "1973–74 Juventus Football Club.jpg",
+   "its text names another player",
+   "\"sandro salvadore\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:43:56.864Z"
+}

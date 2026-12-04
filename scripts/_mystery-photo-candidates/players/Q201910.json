@@ -1,0 +1,43 @@
+{
+ "id": "Q201910",
+ "name": "Miloš Krasić",
+ "era": "stopped in 2015 or later",
+ "rank": 1189,
+ "category": "Miloš Krasić",
+ "categoriesOnRecord": [
+  "Miloš Krasić"
+ ],
+ "p18": [
+  "MilosKrasic.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Miloš Krasić"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Roberto Carlos in Moscow 6 and Miloš Krasić.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:18:42.182Z"
+}

@@ -1,0 +1,238 @@
+{
+ "id": "Q31442",
+ "name": "Emiliano Sala",
+ "era": "stopped in 2015 or later",
+ "rank": 1054,
+ "category": "Emiliano Sala",
+ "categoriesOnRecord": [
+  "Emiliano Sala"
+ ],
+ "p18": [
+  "Emiliano Sala.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emiliano Sala"
+   ],
+   "files": 16,
+   "skipped": [
+    [
+     "2019 English Channel Piper PA-46 crash",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "RC Lens - FC Metz (09-02-2019) 69.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (09-02-2019) 71.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (09-02-2019) 72.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emiliano Sala.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emiliano_Sala.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Emiliano_Sala.jpg/500px-Emiliano_Sala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2765,
+    "h": 4147,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Emiliano_Sala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fabrizio Neitzke",
+   "date": "2017-05-14 21:05:20",
+   "object": "Emiliano Sala",
+   "desc": "Emiliano Sala in a match against Guingamp. Check uploader's description below.",
+   "cats": [
+    "2017 in Nantes",
+    "Emiliano Sala"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emiliano Sala"
+    ]
+   ],
+   "photoKey": "emilianosala",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2765 x 4147: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Emiliano Sala (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emiliano_Sala_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Emiliano_Sala_%28cropped%29.jpg/500px-Emiliano_Sala_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 1203,
+    "h": 1527,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Emiliano_Sala_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fabrizio Neitzke",
+   "date": "2017-05-14 21:05:20",
+   "object": "Emiliano Sala (cropped)",
+   "desc": "Emiliano Sala in a match against Guingamp. Check uploader's description below.",
+   "cats": [
+    "2017 in Nantes",
+    "Emiliano Sala"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Sala"
+    ]
+   ],
+   "photoKey": "emilianosala",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emiliano Sala\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1203 x 1527: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Emiliano Sala (cropped 2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emiliano_Sala_(cropped_2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Emiliano_Sala_%28cropped_2%29.jpg/500px-Emiliano_Sala_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 603,
+    "original": false
+   },
+   "original": {
+    "w": 765,
+    "h": 923,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Emiliano_Sala_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fabrizio Neitzke",
+   "date": "2017-05-14 21:05:20",
+   "object": "Emiliano Sala (cropped 2)",
+   "desc": "Emiliano Sala in a match against Guingamp. Check uploader's description below.",
+   "cats": [
+    "2017 in Nantes",
+    "Emiliano Sala"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Sala"
+    ]
+   ],
+   "photoKey": "emilianosala",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emiliano Sala\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "765 x 923: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Tributes at the Cardiff City Stadium for the missing Cardiff City (former FC Nantes) footballer Emiliano Sala. (32998930728).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tributes_at_the_Cardiff_City_Stadium_for_the_missing_Cardiff_City_(former_FC_Nantes)_footballer_Emiliano_Sala._(32998930728).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tributes_at_the_Cardiff_City_Stadium_for_the_missing_Cardiff_City_%28former_FC_Nantes%29_footballer_Emiliano_Sala._%2832998930728%29.jpg/500px-Tributes_at_the_Cardiff_City_Stadium_for_the_missing_Cardiff_City_%28former_FC_Nantes%29_footballer_Emiliano_Sala._%2832998930728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 314,
+    "original": false
+   },
+   "original": {
+    "w": 6003,
+    "h": 3774,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Tributes_at_the_Cardiff_City_Stadium_for_the_missing_Cardiff_City_%28former_FC_Nantes%29_footballer_Emiliano_Sala._%2832998930728%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Dennis Kallmer",
+   "date": "2019-01-25 12:49",
+   "object": "Tributes at the Cardiff City Stadium for the missing Cardiff City (former FC Nantes) footballer Emiliano Sala. (32998930728)",
+   "desc": "Tributes at the Cardiff City Stadium for the missing Cardiff City (former FC Nantes) footballer Emiliano Sala.",
+   "cats": [
+    "Buildings in Cardiff photographed in 2019",
+    "Cardiff City Stadium",
+    "Emiliano Sala",
+    "Floral tributes",
+    "January 2019 in Cardiff"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emiliano Sala"
+    ]
+   ],
+   "photoKey": "tributesatthecardiffcitystadiumforthemissingcardiffcityformerfcnantesfootballeremilianosala32998930728",
+   "photoNumber": "32998930728",
+   "passed": [
+    "in his own category \"Emiliano Sala\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "6003 x 3774: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:11:08.122Z"
+}

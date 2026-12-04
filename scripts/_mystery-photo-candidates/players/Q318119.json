@@ -1,0 +1,41 @@
+{
+ "id": "Q318119",
+ "name": "Miranda",
+ "era": "stopped in 2015 or later",
+ "rank": 1716,
+ "category": "Miranda (footballer born 1984)",
+ "categoriesOnRecord": [
+  "Miranda (footballer born 1984)"
+ ],
+ "p18": [
+  "20180610 FIFA Friendly Match Austria vs. Brazil Miranda 850 1585.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Miranda (footballer born 1984)"
+   ],
+   "files": 0,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "20180610 FIFA Friendly Match Austria vs. Brazil Miranda 850 1585.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:43:57.869Z"
+}

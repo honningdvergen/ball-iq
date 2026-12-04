@@ -1,0 +1,565 @@
+{
+ "id": "Q713895",
+ "name": "Dušan Tadić",
+ "era": "playing now",
+ "rank": 1432,
+ "category": "Dušan Tadić",
+ "categoriesOnRecord": [
+  "Dušan Tadić"
+ ],
+ "p18": [
+  "Dušan Tadić (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 28
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dušan Tadić"
+   ],
+   "files": 51,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 51,
+ "someoneElse": [
+  [
+   "Chelsea 4 Ajax 4 (49022677533) (cropped, Kurt Zouma and Nicolás Tagliafico).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 049.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 067.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 101.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (14).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (17).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Snajperinjo with Dusan Tadic and Filip Kostic.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Audi- quattro-Cup 47 (Dusan Tadic).JPG",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dušan Tadić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Du%C5%A1an_Tadi%C4%87.jpg/500px-Du%C5%A1an_Tadi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Du%C5%A1an_Tadi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-27 20:27:18",
+   "object": "Dušan Tadić",
+   "desc": "Сборная Бразилии оставляет Сербию за бортом ЧМ-2018 и выходит в плей-офф",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Dušan Tadić",
+    "Number 10 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "564 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Dušan Tadić 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Du%C5%A1an_Tadi%C4%87_2018.jpg/500px-Du%C5%A1an_Tadi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 531,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Du%C5%A1an_Tadi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-27",
+   "object": "Dušan Tadić 2018",
+   "desc": "Serbian footballer Dušan Tadić on 27 June 2018, during the 2018 FIFA World Cup group stage match between Serbia and Brazil.",
+   "cats": [
+    "2018 FIFA World Cup Match 41, Serbia v Brazil",
+    "Dušan Tadić",
+    "Number 10 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadic2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "531 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Dusan Tadic Beerschot.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dusan_Tadic_Beerschot.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Dusan_Tadic_Beerschot.jpg/500px-Dusan_Tadic_Beerschot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3056,
+    "h": 2292,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Dusan_Tadic_Beerschot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Postma1989",
+   "date": "2011-07-09",
+   "object": "Dusan Tadic Beerschot",
+   "desc": "Tadiç during the game FC Groningen - Beerschot AC",
+   "cats": [
+    "Dušan Tadić",
+    "FC Groningen v Beerschot AC, 9 July 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicbeerschot",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3056 x 2292: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ser-Swi (36).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ser-Swi_(36).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ser-Swi_%2836%29.jpg/500px-Ser-Swi_%2836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 762,
+    "original": false
+   },
+   "original": {
+    "w": 614,
+    "h": 936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ser-Swi_%2836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "Taken on 24 June 2018, 00:42:51",
+   "object": "Ser-Swi (36)",
+   "desc": "Dušan Tadić",
+   "cats": [
+    "2018 FIFA World Cup Match 26, Serbia v Switzerland",
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "serswi36",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "614 x 936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Dusan Tadic v Sevilla 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dusan_Tadic_v_Sevilla_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Dusan_Tadic_v_Sevilla_2017.jpg/500px-Dusan_Tadic_v_Sevilla_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 605,
+    "original": false
+   },
+   "original": {
+    "w": 676,
+    "h": 818,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Dusan_Tadic_v_Sevilla_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:46",
+   "object": "Dusan Tadic v Sevilla 2017",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Dušan Tadić",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicvsevilla2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "676 x 818: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Dusan Tadic EURO2024.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Dusan_Tadic_EURO2024.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dusan_Tadic_EURO2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 490,
+    "h": 848,
+    "original": true
+   },
+   "original": {
+    "w": 490,
+    "h": 848,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dusan_Tadic_EURO2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "3 SPORTS RWANDA",
+   "date": "2024-06-15",
+   "object": "Dusan Tadic EURO2024",
+   "desc": "Screenshot from the YouTube clip of Dusana Tadic's press conference at EURO2024.",
+   "cats": [
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadiceuro2024",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "490 x 848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Dušan Tadić, Fenerbahçe v. Ankaragücü.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87,_Fenerbah%C3%A7e_v._Ankarag%C3%BCc%C3%BC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Du%C5%A1an_Tadi%C4%87%2C_Fenerbah%C3%A7e_v._Ankarag%C3%BCc%C3%BC.jpg/500px-Du%C5%A1an_Tadi%C4%87%2C_Fenerbah%C3%A7e_v._Ankarag%C3%BCc%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 2868,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Du%C5%A1an_Tadi%C4%87%2C_Fenerbah%C3%A7e_v._Ankarag%C3%BCc%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bjelica",
+   "date": "2024-01-28 20:18:31",
+   "object": "Dušan Tadić, Fenerbahçe v. Ankaragücü",
+   "desc": "Dušan Tadić, Fenerbahçe v. Ankaragücü",
+   "cats": [
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicfenerbahcevankaragucu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2868 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Dušan Tadić ve Zaferin Rengi tanıtım.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87_ve_Zaferin_Rengi_tan%C4%B1t%C4%B1m.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Du%C5%A1an_Tadi%C4%87_ve_Zaferin_Rengi_tan%C4%B1t%C4%B1m.jpg/500px-Du%C5%A1an_Tadi%C4%87_ve_Zaferin_Rengi_tan%C4%B1t%C4%B1m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Du%C5%A1an_Tadi%C4%87_ve_Zaferin_Rengi_tan%C4%B1t%C4%B1m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bjelica",
+   "date": "2024-01-21 15:21:24",
+   "object": "Dušan Tadić ve Zaferin Rengi tanıtım",
+   "desc": "Fenerbahçe vs. Samsunspor maçında Dušan Tadić ve arka planda Zaferin Rengi film tanıtımı",
+   "cats": [
+    "2023–24 Fenerbahçe SK season",
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicvezaferinrengitanitim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Dusan Tadic penalty against Arsenal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dusan_Tadic_penalty_against_Arsenal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Dusan_Tadic_penalty_against_Arsenal.jpg/500px-Dusan_Tadic_penalty_against_Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3774,
+    "h": 2516,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Dusan_Tadic_penalty_against_Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2014-09-23 20:05:57",
+   "object": "Dusan Tadic penalty against Arsenal",
+   "desc": "Southampton's Dusan Tadic scoring a penalty, his first goal for the club, as they defated Arsenal in 2014",
+   "cats": [
+    "Dušan Tadić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicpenaltyagainstarsenal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3774 x 2516: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Dušan Tadić na utakmici protiv Crne Gore 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg/500px-Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 21:10:20",
+   "object": "Dušan Tadić na utakmici protiv Crne Gore 2",
+   "desc": "Dušan Tadić at the game against Montenegro im Podgorica, 27. march 2023.",
+   "cats": [
+    "Dušan Tadić",
+    "UEFA Euro 2024 qualifier Montenegro v Serbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicnautakmiciprotivcrnegore2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Dušan Tadić na utakmici protiv Crne Gore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore.jpg/500px-Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 507,
+    "original": false
+   },
+   "original": {
+    "w": 1601,
+    "h": 1624,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Du%C5%A1an_Tadi%C4%87_na_utakmici_protiv_Crne_Gore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Vux33",
+   "date": "2023-03-27 20:27:32",
+   "object": "Dušan Tadić na utakmici protiv Crne Gore",
+   "desc": "Dušan Tadić at the game against Montenegro im Podgorica, 27. march 2023.",
+   "cats": [
+    "Dušan Tadić",
+    "UEFA Euro 2024 qualifier Montenegro v Serbia"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dušan Tadić"
+    ]
+   ],
+   "photoKey": "dusantadicnautakmiciprotivcrnegore",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dušan Tadić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1601 x 1624: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 11,
+ "at": "2026-12-04T16:28:12.560Z"
+}

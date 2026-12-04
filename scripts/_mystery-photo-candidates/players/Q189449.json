@@ -1,0 +1,341 @@
+{
+ "id": "Q189449",
+ "name": "Yossi Benayoun",
+ "era": "stopped in 2015 or later",
+ "rank": 1640,
+ "category": "Yossi Benayoun",
+ "categoriesOnRecord": [
+  "Yossi Benayoun"
+ ],
+ "p18": [
+  "Benayoun Haifa (2a).jpg",
+  "Yossibenayounch.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "a scene, by its name": 1,
+  "file name: another player's last name": 3,
+  "shown for another player": 1,
+  "his whole name is not in its name or description": 2,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yossi Benayoun"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Arsenal vs Aston Villa (6865647328).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Aston Villa (6865656256).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Benayoun and Babayev.JPG",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Henry celebration arsenal.jpg",
+   "another player's last name",
+   "henry"
+  ],
+  [
+   "MALAYSIA VS CHELSEA 2011 (5969602242).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Middlesbrough West Ham FA Cup semi-final 2006.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Oxlade-Chamberlain (7011765929).jpg",
+   "another player's last name",
+   "chamberlain"
+  ],
+  [
+   "Yossi Benayoun Arsenal vs Swansea.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yossibenayounch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yossibenayounch.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Yossibenayounch.jpg/500px-Yossibenayounch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 657,
+    "original": false
+   },
+   "original": {
+    "w": 632,
+    "h": 830,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Yossibenayounch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Brian Minkoff- London Pixels",
+   "date": "2010-09-23",
+   "object": "Yossibenayounch",
+   "desc": "Yossi Benayoun prepares to come on as a substitute for Chelsea, September 2010",
+   "cats": [
+    "Yossi Benayoun"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yossi Benayoun"
+    ]
+   ],
+   "photoKey": "yossibenayounch",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "632 x 830: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Benayoun Haifa (2a).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benayoun_Haifa_(2a).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Benayoun_Haifa_%282a%29.jpg/500px-Benayoun_Haifa_%282a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 2196,
+    "h": 3504,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Benayoun_Haifa_%282a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Botend",
+   "date": "2015-10-03 19:16:53",
+   "object": "Benayoun Haifa (2a)",
+   "desc": "Yossi Benayoun , Maccabi Haifa FC , 2015",
+   "cats": [
+    "Yossi Benayoun"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yossi Benayoun"
+    ]
+   ],
+   "photoKey": "benayounhaifa2a",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2196 x 3504: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Benayoun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benayoun.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Benayoun.jpg/500px-Benayoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1788,
+    "h": 2682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Benayoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "David Lee",
+   "date": "2009-07-25 14:59",
+   "object": "Benayoun",
+   "desc": "Yossi Benayoun",
+   "cats": [
+    "Yossi Benayoun"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yossi Benayoun"
+    ]
+   ],
+   "photoKey": "benayoun",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yossi Benayoun\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1788 x 2682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Benayoun.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Benayoun.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Benayoun.JPG/500px-Benayoun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1341,
+    "original": false
+   },
+   "original": {
+    "w": 840,
+    "h": 2253,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Benayoun.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Elemaki",
+   "date": "2009-08-02",
+   "object": "Benayoun",
+   "desc": "Yossi Benayoun con la camiseta del Liverpool en el partido de presentación del Estadio de Cornella-El Prat disputado ante el RCD Español de Barcelona",
+   "cats": [
+    "Yossi Benayoun"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yossi Benayoun"
+    ]
+   ],
+   "photoKey": "benayoun",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yossi Benayoun\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "840 x 2253: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Yossi Benayoun Arsenal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yossi_Benayoun_Arsenal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Yossi_Benayoun_Arsenal.jpg/500px-Yossi_Benayoun_Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Yossi_Benayoun_Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker",
+   "date": "2011-09-10 16:15:43",
+   "object": "Yossi Benayoun Arsenal",
+   "desc": "Yossi Benayoun of Arsenal FC.",
+   "cats": [
+    "Yossi Benayoun"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yossi Benayoun"
+    ]
+   ],
+   "photoKey": "yossibenayounarsenal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yossi Benayoun\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Benayoun2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Benayoun2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Benayoun2.jpg/500px-Benayoun2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 638,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 1149,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Benayoun2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Benayoun.jpg : David Lee derivative work: TheCuriousGnome ( talk )",
+   "date": "2010-02-17 18:33",
+   "object": "Benayoun2",
+   "desc": "Yossi Benayoun",
+   "cats": [
+    "Yossi Benayoun"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yossi Benayoun"
+    ]
+   ],
+   "photoKey": "benayoun2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yossi Benayoun\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "900 x 1149: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:38:38.876Z"
+}

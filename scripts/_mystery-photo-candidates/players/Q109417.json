@@ -1,0 +1,166 @@
+{
+ "id": "Q109417",
+ "name": "Aggelos Charisteas",
+ "era": "everyone else",
+ "rank": 1091,
+ "category": "Angelos Charisteas",
+ "categoriesOnRecord": [
+  "Angelos Charisteas"
+ ],
+ "p18": [
+  "Charisteas 2008.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Angelos Charisteas"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Angelos Charisteas 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Angelos_Charisteas_2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Angelos_Charisteas_2007.jpg/500px-Angelos_Charisteas_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 693,
+    "original": false
+   },
+   "original": {
+    "w": 952,
+    "h": 1319,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Angelos_Charisteas_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "No machine-readable author provided. Jarlhelm assumed (based on copyright claims).",
+   "date": "24 December 2007 (original upload date)",
+   "object": "Angelos Charisteas 2007",
+   "desc": "Angelos Charisteas ( en:Angelos Charisteas , el:Angelos Charisteas , de:Angelos Charisteas ), a soccer player from Greece. Photo taken 2007 Photo by User:Jarlhelm",
+   "cats": [
+    "Angelos Charisteas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Angelos Charisteas"
+    ]
+   ],
+   "photoKey": "angeloscharisteas2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Angelos Charisteas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "952 x 1319: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "PA110203Haristeas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110203Haristeas.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/PA110203Haristeas.jpg/500px-PA110203Haristeas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 951,
+    "original": false
+   },
+   "original": {
+    "w": 772,
+    "h": 1468,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/PA110203Haristeas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110203Haristeas",
+   "desc": "Angelos Charisteas Greece vs Moldova",
+   "cats": [
+    "Angelos Charisteas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Angelos Charisteas"
+    ]
+   ],
+   "photoKey": "pa110203haristeas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Angelos Charisteas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "772 x 1468: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Charisteas' Siegtreffer im Finale der Euro 2004.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Charisteas%27_Siegtreffer_im_Finale_der_Euro_2004.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Charisteas%27_Siegtreffer_im_Finale_der_Euro_2004.jpg/500px-Charisteas%27_Siegtreffer_im_Finale_der_Euro_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Charisteas%27_Siegtreffer_im_Finale_der_Euro_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fritz Duras",
+   "date": "2004-07-04",
+   "object": "Charisteas' Siegtreffer im Finale der Euro 2004",
+   "desc": "Angelos Charisteas köpft das 1:0 für Griechenland im Finale der Fußball-Europameisterschaft 2004 .",
+   "cats": [
+    "Angelos Charisteas",
+    "Matches of the 2004 UEFA European Championship",
+    "Relations of Greece and Portugal"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Angelos Charisteas"
+    ]
+   ],
+   "photoKey": "charisteassiegtrefferimfinaledereuro2004",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Angelos Charisteas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2004, after he was 15",
+    "640 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:13:30.113Z"
+}

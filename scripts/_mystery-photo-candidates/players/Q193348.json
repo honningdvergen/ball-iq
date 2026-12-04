@@ -1,0 +1,252 @@
+{
+ "id": "Q193348",
+ "name": "Roberto Di Matteo",
+ "era": "everyone else",
+ "rank": 1507,
+ "category": "Roberto Di Matteo",
+ "categoriesOnRecord": [
+  "Roberto Di Matteo"
+ ],
+ "p18": [
+  "Roberto Di Matteo S04 2015 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roberto Di Matteo"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Roberto Di Matteo S04 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roberto_Di_Matteo_S04_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Roberto_Di_Matteo_S04_2015_%28cropped%29.jpg/500px-Roberto_Di_Matteo_S04_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 717,
+    "original": false
+   },
+   "original": {
+    "w": 1391,
+    "h": 1995,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Roberto_Di_Matteo_S04_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Daniel Kraski",
+   "date": "2015-05-03 21:13:13",
+   "object": "Roberto Di Matteo S04 2015 (cropped)",
+   "desc": "Di Matteo, 2015 yılında Schalke 04 ile antrenmanda.",
+   "cats": [
+    "Roberto Di Matteo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Roberto Di Matteo"
+    ]
+   ],
+   "photoKey": "robertodimatteos042015",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1391 x 1995: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Dimatteo2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dimatteo2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Dimatteo2.jpg/500px-Dimatteo2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 548,
+    "original": false
+   },
+   "original": {
+    "w": 1492,
+    "h": 1635,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Dimatteo2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2012-09-22 15:17:38",
+   "object": "Dimatteo2",
+   "desc": "Roberto Di Matteo, Stamford Bridge, Chelsea September 2012",
+   "cats": [
+    "Roberto Di Matteo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roberto Di Matteo"
+    ]
+   ],
+   "photoKey": "dimatteo2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roberto Di Matteo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1492 x 1635: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Dimatteo2 cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dimatteo2_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Dimatteo2_cropped.jpg/500px-Dimatteo2_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 778,
+    "original": false
+   },
+   "original": {
+    "w": 571,
+    "h": 888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Dimatteo2_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Dimatteo2.jpg : Brian Minkoff-London Pixels derivative work: Py21",
+   "date": "2012-09-22 15:17:38",
+   "object": "Dimatteo2 cropped",
+   "desc": "Roberto Di Matteo, Stamford Bridge, Chelsea September 2012",
+   "cats": [
+    "Italian Football Managers",
+    "Roberto Di Matteo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roberto Di Matteo"
+    ]
+   ],
+   "photoKey": "dimatteo2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roberto Di Matteo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "571 x 888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Roberto Di Matteo S04 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roberto_Di_Matteo_S04_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Roberto_Di_Matteo_S04_2015.jpg/500px-Roberto_Di_Matteo_S04_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 353,
+    "original": false
+   },
+   "original": {
+    "w": 4261,
+    "h": 3008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Roberto_Di_Matteo_S04_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Daniel Kraski",
+   "date": "2015-02-04 15:16",
+   "object": "Roberto Di Matteo S04 2015",
+   "desc": "Roberto Di Matteo in training with FC Schalke 04",
+   "cats": [
+    "Roberto Di Matteo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roberto Di Matteo"
+    ]
+   ],
+   "photoKey": "robertodimatteos042015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roberto Di Matteo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4261 x 3008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Dimatteo3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dimatteo3.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Dimatteo3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 449,
+    "h": 433,
+    "original": true
+   },
+   "original": {
+    "w": 449,
+    "h": 433,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Dimatteo3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2012-09-22 15:17:38",
+   "object": "Dimatteo3",
+   "desc": "Profile of Roberto Di Matteo, 2011",
+   "cats": [
+    "Roberto Di Matteo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roberto Di Matteo"
+    ]
+   ],
+   "photoKey": "dimatteo3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roberto Di Matteo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "449 x 433: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:31:36.598Z"
+}

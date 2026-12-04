@@ -1,0 +1,43 @@
+{
+ "id": "Q937157",
+ "name": "Valdo",
+ "era": "everyone else",
+ "rank": 1381,
+ "category": "Valdo (footballer)",
+ "categoriesOnRecord": [
+  "Valdo (footballer)"
+ ],
+ "p18": [
+  "Valdo Cândido Oliveira Filho.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 2,
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Valdo (footballer)"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Valdo Cândido Oliveira Filho.jpg",
+   "another player's last name",
+   "candido"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:27:46.526Z"
+}

@@ -1,0 +1,106 @@
+{
+ "id": "Q219976",
+ "name": "Oleksandr Shovkovskyi",
+ "era": "stopped in 2015 or later",
+ "rank": 1192,
+ "category": "Oleksandr Shovkovskyi",
+ "categoriesOnRecord": [
+  "Oleksandr Shovkovskyi"
+ ],
+ "p18": [
+  "Oleksandr Shovkovskiy March 2015.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 2,
+  "a scene, by its name": 4,
+  "shown for another player": 2,
+  "his whole name is not in its name or description": 279,
+  "under 400 px, or very wide": 44
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oleksandr Shovkovskyi"
+   ],
+   "files": 333,
+   "skipped": [
+    [
+     "Meeting of Oleksandr Shovkovskyi with fans, 17 February 2017",
+     "fans (\"fans\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 333,
+ "someoneElse": [
+  [
+   "Oleksandr Shovkovskiy March 2015.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Oleksandr Shovkovskiy with Ukrainian Cup.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Olexandr Shovkovskiy and Serhiy Rybalka - Александр Шовковский и Сергей Рыбалка (22352230525).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oleksandr Shovkovskyi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleksandr_Shovkovskyi.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Oleksandr_Shovkovskyi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 462,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 462,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Oleksandr_Shovkovskyi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Александр Мысякин",
+   "date": "2008-08-13",
+   "object": "Oleksandr Shovkovskyi",
+   "desc": "Oleksandr Shovkovskyi , Ukrainian footballer, during the game for Dynamo Kyiv",
+   "cats": [
+    "2008-08-13 Spartak Moscow vs Dynamo Kyiv",
+    "Oleksandr Shovkovskyi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oleksandr Shovkovskyi"
+    ]
+   ],
+   "photoKey": "oleksandrshovkovskyi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oleksandr Shovkovskyi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "462 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:19:28.880Z"
+}

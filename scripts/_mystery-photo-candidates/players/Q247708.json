@@ -1,0 +1,412 @@
+{
+ "id": "Q247708",
+ "name": "Suso",
+ "era": "playing now",
+ "rank": 1686,
+ "category": "Suso",
+ "categoriesOnRecord": [
+  "Suso"
+ ],
+ "p18": [
+  "Suso (31931880485).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 14,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Suso"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Adam Morgan.jpg",
+   "another player's last name",
+   "adam"
+  ],
+  [
+   "Atlético de Madrid vs UD Almería - 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Atlético de Madrid vs UD Almería - 12 (José María Giménez).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Atlético de Madrid vs UD Almería - 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Atlético de Madrid vs UD Almería - 14.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Brad Jones organizes his defense.jpg",
+   "another player's whole name",
+   "brad jones"
+  ],
+  [
+   "Daniel Martins and Suso (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Daniel Martins and Suso.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Deulofeu, Jese, Osede, Ramalho, Suso.jpg",
+   "another player's last name",
+   "deulofeu"
+  ],
+  [
+   "Liverpool FC warm-up before the game vs Roma 2014 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Liverpool FC warm-up before the game vs Roma 2014 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Shelvey, Florenzi, Suso, Heinze.jpg",
+   "another player's last name",
+   "shelvey"
+  ],
+  [
+   "Skrtel, Bojan, Agger, Suso, Enrique, Osvaldo, Spearing, Adam.jpg",
+   "another player's last name",
+   "skrtel"
+  ],
+  [
+   "Suso dribbles with the ball.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Suso vs Portugal 2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Suso vs Roma (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Suso vs Roma (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Suso vs Roma.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Wisdom, Suso, Eccleston, Skrtel & Aquilani walk off after the game..jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "LFC players warming up.jpg",
+   "its text names another player",
+   "\"fabio borini\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Suso (31931880485).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suso_(31931880485).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Suso_%2831931880485%29.jpg/500px-Suso_%2831931880485%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 571,
+    "original": false
+   },
+   "original": {
+    "w": 1806,
+    "h": 2064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Suso_%2831931880485%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Doha Stadium Plus Qatar from Doha, Qatar",
+   "date": "2016-12-23 19:33",
+   "object": "Suso (31931880485)",
+   "desc": "AC Milan's Spanish player Suso during their Italian Super Cup match against Juventus in Doha, Qatar. Doha Stadium Plus - Vinod Divakaran",
+   "cats": [
+    "2016 Supercoppa Italiana",
+    "A.C. Milan team jerseys (adidas)",
+    "Suso"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Suso"
+    ]
+   ],
+   "photoKey": "suso31931880485",
+   "photoNumber": "31931880485",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1806 x 2064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Suso (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suso_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Suso_%281%29.jpg/500px-Suso_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 2226,
+    "h": 1486,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Suso_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:11",
+   "object": "Suso (1)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Men of Spain in 2012",
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Suso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Suso"
+    ]
+   ],
+   "photoKey": "suso1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Suso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2226 x 1486: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Suso 2016 ICC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suso_2016_ICC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Suso_2016_ICC.jpg/500px-Suso_2016_ICC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 722,
+    "original": false
+   },
+   "original": {
+    "w": 926,
+    "h": 1337,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Suso_2016_ICC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling from Wherever my imagination can afford to go",
+   "date": "2016-07-27 22:11",
+   "object": "Suso 2016 ICC",
+   "desc": "Suso, Bayern Munich v AC Milan, International Champions Cup 2016",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Bayern Munich v AC Milan, 27 July 2016",
+    "Fly Emirates",
+    "Suso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Suso"
+    ]
+   ],
+   "photoKey": "suso2016icc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Suso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "926 x 1337: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Suso LFC Reserves 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suso_LFC_Reserves_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Suso_LFC_Reserves_2012.jpg/500px-Suso_LFC_Reserves_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2848,
+    "h": 2136,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Suso_LFC_Reserves_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Alexander Fruman",
+   "date": "2012-05-25 12:58",
+   "object": "Suso LFC Reserves 2012",
+   "desc": "Suso playing for Liverpool F.C. Reserves in May 2012.",
+   "cats": [
+    "Suso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Suso"
+    ]
+   ],
+   "photoKey": "susolfcreserves2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Suso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2848 x 2136: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Suso (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suso_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Suso_%282%29.jpg/500px-Suso_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 2577,
+    "h": 1719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Suso_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:11",
+   "object": "Suso (2)",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Association football players in 2012",
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Suso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Suso"
+    ]
+   ],
+   "photoKey": "suso2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Suso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2577 x 1719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Suso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suso.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Suso.jpg/500px-Suso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 2773,
+    "h": 1851,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Suso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+   "date": "2012-07-06 20:11",
+   "object": "Suso",
+   "desc": "U-19 Portugal vs Spain.",
+   "cats": [
+    "Portugal U-19 - Spain U-19, 6 July 2012",
+    "Suso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Suso"
+    ]
+   ],
+   "photoKey": "suso",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Suso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2773 x 1851: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:41:54.794Z"
+}

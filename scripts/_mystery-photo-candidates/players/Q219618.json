@@ -1,0 +1,128 @@
+{
+ "id": "Q219618",
+ "name": "Morgan De Sanctis",
+ "era": "stopped in 2015 or later",
+ "rank": 1340,
+ "category": "Morgan De Sanctis",
+ "categoriesOnRecord": [
+  "Morgan De Sanctis"
+ ],
+ "p18": [
+  "Morgan De Sanctis 2012 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "a scene, by its text": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Morgan De Sanctis"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Buffon and De Sanctis(2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Buffon and De Sanctis.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "De Sanctis, Sirigu, Buffon.jpg",
+   "another player's last name",
+   "sirigu"
+  ],
+  [
+   "Gianluigi Buffon, Salvatore Sirigu and Morgan de Sanctis.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sirigu and De Sanctis (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sirigu and De Sanctis.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Morgan De Sanctis (HPIM3272).jpg",
+   "description: another player's last name",
+   "king"
+  ],
+  [
+   "GalatasaraySKFootballTeam.JPG",
+   "its text names another player",
+   "\"harry kewell\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Morgan De Sanctis 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Morgan_De_Sanctis_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Morgan_De_Sanctis_2012.jpg/500px-Morgan_De_Sanctis_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 602,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 925,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Morgan_De_Sanctis_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Piotr Drabik",
+   "date": "2012-06-22 14:29:33",
+   "object": "Morgan De Sanctis 2012",
+   "desc": "Morgan De Sanctis during press conference in Kraków on 22.06.2012",
+   "cats": [
+    "Italy national football team training sessions and press conferences during UEFA Euro 2012",
+    "Morgan De Sanctis"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Morgan De Sanctis"
+    ]
+   ],
+   "photoKey": "morgandesanctis2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Morgan De Sanctis\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "768 x 925: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:25:32.390Z"
+}

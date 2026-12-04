@@ -1,0 +1,102 @@
+{
+ "id": "Q84272",
+ "name": "Niko Kranjčar",
+ "era": "stopped in 2015 or later",
+ "rank": 1203,
+ "category": "Niko Kranjčar",
+ "categoriesOnRecord": [
+  "Niko Kranjčar"
+ ],
+ "p18": [
+  "Niko Kranjčar.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "a scene, by its text": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Niko Kranjčar"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Clint Dempsey free kick vs Tottenham December 2009.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tottenham Hotspur and Alex Smith.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Niko Kranjcar autographs 1.jpg",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Niko Kranjčar 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Niko_Kranj%C4%8Dar_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Niko_Kranj%C4%8Dar_2012.jpg/500px-Niko_Kranj%C4%8Dar_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 465,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Niko_Kranj%C4%8Dar_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2012-07-20",
+   "object": "Niko Kranjčar 2012",
+   "desc": "Niko Kranjčar in 2012",
+   "cats": [
+    "Niko Kranjčar",
+    "Sportspeople from Croatia in 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Niko Kranjčar"
+    ]
+   ],
+   "photoKey": "nikokranjcar2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Niko Kranjčar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "700 x 465: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:20:04.302Z"
+}

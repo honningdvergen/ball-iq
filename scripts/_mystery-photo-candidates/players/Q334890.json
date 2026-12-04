@@ -1,0 +1,213 @@
+{
+ "id": "Q334890",
+ "name": "Sofiane Feghouli",
+ "era": "stopped in 2015 or later",
+ "rank": 1528,
+ "category": "Sofiane Feghouli",
+ "categoriesOnRecord": [
+  "Sofiane Feghouli"
+ ],
+ "p18": [
+  "Algérie - Arménie - 20140531 - Sofiane Feghouli.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 3,
+  "his whole name is not in its name or description": 15,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sofiane Feghouli"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Feghouli West Ham.jpg",
+   "another player's last name",
+   "west"
+  ],
+  [
+   "Feghouli-Belfodil.jpg",
+   "another player's last name",
+   "belfodil"
+  ],
+  [
+   "Sofiane Feghouli-crop-VCF vs ESP.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sofiane Feghouli-cropped-VCF vs ESP.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sofiane Feghouli-VCF vs ESP-2012.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Valencia-Zenit (2).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Zenit-Valencia (3).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Algérie-Roumanie - 20140604 - 07.jpg",
+   "its text names another player",
+   "\"razvan rat\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Algérie - Arménie - 20140531 - Sofiane Feghouli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Sofiane_Feghouli.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Sofiane_Feghouli.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Sofiane_Feghouli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 1819,
+    "h": 2747,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Sofiane_Feghouli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 16:55:23",
+   "object": "Algérie - Arménie - 20140531 - Sofiane Feghouli",
+   "desc": "Algérie - Arménie - 20140531 - Sofiane Feghouli",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Sofiane Feghouli"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sofiane Feghouli"
+    ]
+   ],
+   "photoKey": "algeriearmenie20140531sofianefeghouli",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1819 x 2747: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sofiane Feghouli, 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sofiane_Feghouli,_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Sofiane_Feghouli%2C_2018_%28cropped%29.jpg/500px-Sofiane_Feghouli%2C_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 739,
+    "h": 1033,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sofiane_Feghouli%2C_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "senolsengul",
+   "date": "2018-02-06",
+   "object": "Sofiane Feghouli, 2018 (cropped)",
+   "desc": "Sofiane Feghouli in 2018",
+   "cats": [
+    "Sofiane Feghouli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sofiane Feghouli"
+    ]
+   ],
+   "photoKey": "sofianefeghouli2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sofiane Feghouli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "739 x 1033: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sofiane Feghouli, 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sofiane_Feghouli,_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sofiane_Feghouli%2C_2018.jpg/500px-Sofiane_Feghouli%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 995,
+    "original": false
+   },
+   "original": {
+    "w": 1143,
+    "h": 2274,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Sofiane_Feghouli%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "senolsengul",
+   "date": "2018-02-06",
+   "object": "Sofiane Feghouli, 2018",
+   "desc": "Sofiane Feghouli in 2018",
+   "cats": [
+    "Sofiane Feghouli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sofiane Feghouli"
+    ]
+   ],
+   "photoKey": "sofianefeghouli2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sofiane Feghouli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1143 x 2274: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:33:08.712Z"
+}

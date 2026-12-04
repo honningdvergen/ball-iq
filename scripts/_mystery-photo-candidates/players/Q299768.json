@@ -1,0 +1,58 @@
+{
+ "id": "Q299768",
+ "name": "Eduardo Carvalho",
+ "era": "stopped in 2015 or later",
+ "rank": 1667,
+ "category": "Eduardo dos Reis Carvalho",
+ "categoriesOnRecord": [
+  "Eduardo dos Reis Carvalho"
+ ],
+ "p18": [
+  "Eduardo dos Reis Carvalho, Portugal - Argentina, 9th February 2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eduardo dos Reis Carvalho"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Argentine - Portugal - Portugal et enfants.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Eduardo Carvalho - Croatia vs. Portugal, 10th June 2013.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Eduardo dos Reis Carvalho, Portugal - Argentina, 9th February 2011.jpg",
+   "another player's last name",
+   "reis"
+  ],
+  [
+   "Eduardo recebe o Alvará da concessão da Ordem do Mérito das mãos de Marcelo Rebelo de Sousa.png",
+   "another player's last name",
+   "sousa"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:40:32.781Z"
+}

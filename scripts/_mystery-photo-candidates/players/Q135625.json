@@ -1,0 +1,43 @@
+{
+ "id": "Q135625",
+ "name": "Dejan Savićević",
+ "era": "everyone else",
+ "rank": 1549,
+ "category": "Dejan Savićević",
+ "categoriesOnRecord": [
+  "Dejan Savićević"
+ ],
+ "p18": [
+  "Dejan Savićević.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dejan Savićević"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Jerseys of Paolo Maldini & Dejan Savicevic.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:35:02.692Z"
+}

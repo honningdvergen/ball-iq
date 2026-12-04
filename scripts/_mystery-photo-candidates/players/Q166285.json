@@ -1,0 +1,183 @@
+{
+ "id": "Q166285",
+ "name": "Fabian Delph",
+ "era": "stopped in 2015 or later",
+ "rank": 1344,
+ "category": "Fabian Delph",
+ "categoriesOnRecord": [
+  "Fabian Delph"
+ ],
+ "p18": [
+  "Fabian Delph 2018-06-28 3.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 15
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fabian Delph"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "someoneElse": [
+  [
+   "Mesut Özil on the ball 2 (16235408149).jpg",
+   "another player's whole name",
+   "mesut ozil"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fabian Delph 2017.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FabianDelph.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:FabianDelph.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FabianDelph.JPG/500px-FabianDelph.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2448,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/FabianDelph.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Qside",
+   "date": "2013-08-04 14:33:38",
+   "object": "FabianDelph",
+   "desc": "Fabian Delph playing for Aston Villa v Shamrock Rovers 04/08/2013",
+   "cats": [
+    "Fabian Delph",
+    "Players of Aston Villa FC"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Delph"
+    ]
+   ],
+   "photoKey": "fabiandelph",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Delph\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2448 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Fabian Delph.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabian_Delph.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Fabian_Delph.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 800,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Fabian_Delph.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vilnietis",
+   "date": "2009-11-17",
+   "object": "Fabian Delph",
+   "desc": "Fabian Delph playing for England U21 national team.",
+   "cats": [
+    "Fabian Delph",
+    "Number 8 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Delph"
+    ]
+   ],
+   "photoKey": "fabiandelph",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Delph\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "480 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Fabian Delph York City v. Leeds United 1.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabian_Delph_York_City_v._Leeds_United_1.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Fabian_Delph_York_City_v._Leeds_United_1.png/500px-Fabian_Delph_York_City_v._Leeds_United_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 575,
+    "original": false
+   },
+   "original": {
+    "w": 712,
+    "h": 819,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Fabian_Delph_York_City_v._Leeds_United_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mattythewhite",
+   "date": "2009-07-12",
+   "object": "Fabian Delph York City v. Leeds United 1",
+   "desc": "Fabian Delph",
+   "cats": [
+    "Fabian Delph"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fabian Delph"
+    ]
+   ],
+   "photoKey": "fabiandelphyorkcityvleedsunited1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fabian Delph\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "712 x 819: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:25:48.470Z"
+}

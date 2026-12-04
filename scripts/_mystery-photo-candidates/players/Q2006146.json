@@ -1,0 +1,78 @@
+{
+ "id": "Q2006146",
+ "name": "Satoru Mochizuki",
+ "era": "everyone else",
+ "rank": 1250,
+ "category": "Satoru Mochizuki",
+ "categoriesOnRecord": [
+  "Satoru Mochizuki"
+ ],
+ "p18": [
+  "Satoru Mochizuki.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Satoru Mochizuki"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Satoru Mochizuki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Satoru_Mochizuki.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Satoru_Mochizuki.jpg/500px-Satoru_Mochizuki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1242,
+    "h": 1862,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Satoru_Mochizuki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Timnas Indonesia",
+   "date": "2024-05-01",
+   "object": "Satoru Mochizuki",
+   "desc": "Satoru Mochizuki, Japanese association football coach",
+   "cats": [
+    "Indonesia women's national association football team in training",
+    "Kliping Youtube",
+    "Satoru Mochizuki"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Satoru Mochizuki"
+    ]
+   ],
+   "photoKey": "satorumochizuki",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1242 x 1862: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:22:06.286Z"
+}

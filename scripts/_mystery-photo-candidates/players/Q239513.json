@@ -1,0 +1,87 @@
+{
+ "id": "Q239513",
+ "name": "Mark Viduka",
+ "era": "everyone else",
+ "rank": 1557,
+ "category": "Mark Viduka",
+ "categoriesOnRecord": [
+  "Mark Viduka"
+ ],
+ "p18": [
+  "Mark Viduka 2005 WCQ.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mark Viduka"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Joseenriquemarkviduka.JPG",
+   "its text names another player",
+   "\"jose enrique\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mark Viduka in pink scarf.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mark_Viduka_in_pink_scarf.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Mark_Viduka_in_pink_scarf.JPG/500px-Mark_Viduka_in_pink_scarf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 573,
+    "h": 791,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Mark_Viduka_in_pink_scarf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "thetelf",
+   "date": "2007-12-16",
+   "object": "Mark Viduka in pink scarf",
+   "desc": "Australian football (soccer) player en:Mark Viduka",
+   "cats": [
+    "Fulham FC v Newcastle United FC, 15 December 2007",
+    "Mark Viduka"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mark Viduka"
+    ]
+   ],
+   "photoKey": "markvidukainpinkscarf",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mark Viduka\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "573 x 791: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:35:34.742Z"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "Q4023294",
+ "name": "Yuya Kubo",
+ "era": "playing now",
+ "rank": 1036,
+ "category": "Yuya Kubo (association football player)",
+ "categoriesOnRecord": [
+  "Yuya Kubo (association football player)"
+ ],
+ "p18": [
+  "Football against poverty 2014 - Yuya Kubo.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 6,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yuya Kubo (association football player)"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 39.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "YB vs. FCL - Kubo 1.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Kubo 2.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Kubo 3.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Kubo 4.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Kubo 5.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Lamas - Kubo.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Football against poverty 2014 - Yuya Kubo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Football_against_poverty_2014_-_Yuya_Kubo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Football_against_poverty_2014_-_Yuya_Kubo.jpg/500px-Football_against_poverty_2014_-_Yuya_Kubo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2141,
+    "h": 3211,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Football_against_poverty_2014_-_Yuya_Kubo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2014-03-04 22:36:37",
+   "object": "Football against poverty 2014 - Yuya Kubo",
+   "desc": "Football against poverty 2014 - Yuya Kubo",
+   "cats": [
+    "Football against poverty 2014",
+    "Yuya Kubo (association football player)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yuya Kubo (association football player)"
+    ]
+   ],
+   "photoKey": "footballagainstpoverty2014yuyakubo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2141 x 3211: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:09:57.974Z"
+}

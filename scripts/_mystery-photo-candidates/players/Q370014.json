@@ -1,0 +1,86 @@
+{
+ "id": "Q370014",
+ "name": "Thiago Neves",
+ "era": "stopped in 2015 or later",
+ "rank": 1565,
+ "category": "Thiago Neves",
+ "categoriesOnRecord": [
+  "Thiago Neves"
+ ],
+ "p18": [
+  "Thiago Neves Augusto.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Thiago Neves"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Thiago Neves Augusto.jpg",
+   "another player's last name",
+   "augusto"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Thiago Neves na Seleçao.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Thiago_Neves_na_Sele%C3%A7ao.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Thiago_Neves_na_Sele%C3%A7ao.JPG/500px-Thiago_Neves_na_Sele%C3%A7ao.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 1441,
+    "h": 1640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Thiago_Neves_na_Sele%C3%A7ao.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Murilo ferreira silva",
+   "date": "2011-06-04 17:46:41",
+   "object": "Thiago Neves na Seleçao",
+   "desc": "(Brasil 0X0 Holanda)",
+   "cats": [
+    "Thiago Neves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Thiago Neves"
+    ]
+   ],
+   "photoKey": "thiagonevesnaselecao",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Thiago Neves\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1441 x 1640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:36:06.748Z"
+}

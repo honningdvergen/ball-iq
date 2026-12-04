@@ -1,0 +1,229 @@
+{
+ "id": "Q309645",
+ "name": "Guillermo Stábile",
+ "era": "everyone else",
+ "rank": 1347,
+ "category": "Guillermo Stábile",
+ "categoriesOnRecord": [
+  "Guillermo Stábile"
+ ],
+ "p18": [
+  "Stabile hurac 1926.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 8,
+  "file name: another player's last name": 2,
+  "file name: another player's whole name": 1,
+  "licence or author": 11,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Guillermo Stábile"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "Dellacha y Stábile, Estadio, 1955-03-05 (616).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Guillermo stabile mayor.jpg",
+   "another player's last name",
+   "mayor"
+  ],
+  [
+   "Guillermo Stábile y Francisco Rodríguez - El Gráfico 513.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "José Salomón y Guillermo Stábile D.T. Selección Argentina - El Gráfico 1390.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Onzari y Stábile - El Gráfico 511.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Paternoster onzari stabile.jpg",
+   "another player's last name",
+   "paternoster"
+  ],
+  [
+   "Roberto Cherro, Guillermo Stábile, Jacobo Urso - National Historical Museum.jpg",
+   "another player's whole name",
+   "roberto cherro"
+  ],
+  [
+   "Sanlorenzo equipo vs huracan 1940.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stábile y Tirado, Estadio, 1946-03-02 (146).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Stábile y Tirado, Estadio, 1955-04-09 (621).jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Stábile, Pontoni, Martino y Boyé, Estadio, 1946-01-12 (139).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Guillermo Stábile - El Gráfico 345.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_345.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_345.jpg/500px-Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_345.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 744,
+    "original": false
+   },
+   "original": {
+    "w": 1344,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_345.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "El Gráfico",
+   "date": null,
+   "object": "Guillermo Stábile - El Gráfico 345",
+   "desc": "El Grafico del 13 de Febrero de 1926. Edicion 345",
+   "cats": [
+    "Association football in El Gráfico in 1926",
+    "Guillermo Stábile"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Guillermo Stábile"
+    ]
+   ],
+   "photoKey": "guillermostabileelgrafico345",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Guillermo Stábile\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1344 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Guillermo Stábile - El Gráfico 562.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_562.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_562.jpg/500px-Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_562.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 760,
+    "original": false
+   },
+   "original": {
+    "w": 1315,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_562.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "El Gráfico",
+   "date": null,
+   "object": "Guillermo Stábile - El Gráfico 562",
+   "desc": "El Grafico del 19 de Abril de 1930. Edicion 562",
+   "cats": [
+    "Association football in El Gráfico in 1930",
+    "Guillermo Stábile"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Guillermo Stábile"
+    ]
+   ],
+   "photoKey": "guillermostabileelgrafico562",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Guillermo Stábile\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1315 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Guillermo Stábile - El Gráfico 577.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_577.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_577.jpg/500px-Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 711,
+    "original": false
+   },
+   "original": {
+    "w": 1407,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Guillermo_St%C3%A1bile_-_El_Gr%C3%A1fico_577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "El Gráfico",
+   "date": null,
+   "object": "Guillermo Stábile - El Gráfico 577",
+   "desc": "El Grafico del 02 de Agosto de 1930. Edicion 577",
+   "cats": [
+    "Association football in Argentina in 1930",
+    "Association football in El Gráfico in 1930",
+    "Guillermo Stábile"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Guillermo Stábile"
+    ]
+   ],
+   "photoKey": "guillermostabileelgrafico577",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Guillermo Stábile\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1407 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:26:00.462Z"
+}

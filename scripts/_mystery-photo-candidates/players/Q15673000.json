@@ -1,0 +1,268 @@
+{
+ "id": "Q15673000",
+ "name": "Sergej Milinković-Savić",
+ "era": "playing now",
+ "rank": 1490,
+ "category": "Sergej Milinković-Savić",
+ "categoriesOnRecord": [
+  "Sergej Milinković-Savić"
+ ],
+ "p18": [
+  "Ser-Swi (40).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 18,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 5,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sergej Milinković-Savić"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 011.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 014.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 034.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 049.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 059.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Coutinho and Sergej Milinković-Savić (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 025.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 030.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 054.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 064.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 069.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 076.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 099.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 100.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 109.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 110.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FWC 2018 - Group E - SRB v BRA - Photo 118.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ser-Swi (15).jpg",
+   "its text names another player",
+   "\"stephan lichtsteiner\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ser-Swi (40).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ser-Swi_(40).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ser-Swi_%2840%29.jpg/500px-Ser-Swi_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 649,
+    "original": false
+   },
+   "original": {
+    "w": 673,
+    "h": 874,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ser-Swi_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "Taken on 24 June 2018, 00:45:58",
+   "object": "Ser-Swi (40)",
+   "desc": "Sergej Milinković-Savić",
+   "cats": [
+    "2018 FIFA World Cup Match 26, Serbia v Switzerland",
+    "Sergej Milinković-Savić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sergej Milinković-Savić"
+    ]
+   ],
+   "photoKey": "serswi40",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "673 x 874: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Milinković-Savić 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Milinkovi%C4%87-Savi%C4%87_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Milinkovi%C4%87-Savi%C4%87_2018.jpg/500px-Milinkovi%C4%87-Savi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 647,
+    "h": 905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Milinkovi%C4%87-Savi%C4%87_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2018-06-23",
+   "object": "Milinković-Savić 2018",
+   "desc": "Serbian footballer Sergej Milinković-Savić on 22 June 2018, during the 2018 FIFA World Cup group stage match between Serbia and Switzerland.",
+   "cats": [
+    "Sergej Milinković-Savić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergej Milinković-Savić"
+    ]
+   ],
+   "photoKey": "milinkovicsavic2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergej Milinković-Savić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "647 x 905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ser-Swi (38).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ser-Swi_(38).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ser-Swi_%2838%29.jpg/500px-Ser-Swi_%2838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 733,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ser-Swi_%2838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "Taken on 24 June 2018, 00:44:10",
+   "object": "Ser-Swi (38)",
+   "desc": "Sergej Milinković-Savić",
+   "cats": [
+    "2018 FIFA World Cup Match 26, Serbia v Switzerland",
+    "Sergej Milinković-Savić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergej Milinković-Savić"
+    ]
+   ],
+   "photoKey": "serswi38",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergej Milinković-Savić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "733 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:30:26.642Z"
+}

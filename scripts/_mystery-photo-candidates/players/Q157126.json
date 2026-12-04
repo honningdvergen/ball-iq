@@ -1,0 +1,850 @@
+{
+ "id": "Q157126",
+ "name": "Ernst Happel",
+ "era": "everyone else",
+ "rank": 1531,
+ "category": "Ernst Happel",
+ "categoriesOnRecord": [
+  "Ernst Happel"
+ ],
+ "p18": [
+  "Ernst Happel(k).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 9,
+  "file name: another player's whole name": 2,
+  "art, by its text or categories": 1,
+  "description: another player's last name": 12,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 20,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ernst Happel"
+   ],
+   "files": 5,
+   "skipped": [
+    [
+     "Gedenktafel für Ernst Happel (Tafel 1) (Wien, Meiereistraße 7, Ernst-Happel-Stadion)",
+     "its title could be a namesake"
+    ],
+    [
+     "Gedenktafel für Ernst Happel (Tafel 2) (Wien, Meiereistraße 7, Ernst-Happel-Stadion)",
+     "its title could be a namesake"
+    ]
+   ]
+  },
+  {
+   "path": [
+    "Ernst Happel",
+    "Ernst Happel in 1958"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ernst Happel",
+    "Ernst Happel in 1965"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ernst Happel",
+    "Ernst Happel in 1969"
+   ],
+   "files": 8,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ernst Happel",
+    "Ernst Happel in 1970"
+   ],
+   "files": 13,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ernst Happel",
+    "Ernst Happel in 1971"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ernst Happel",
+    "Ernst Happel in 1972"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ernst Happel",
+    "Ernst Happel in 1977"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ernst Happel",
+    "Ernst Happel in 1978"
+   ],
+   "files": 18,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ernst Happel",
+    "Ernst Happel in 1981"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 62,
+ "someoneElse": [
+  [
+   "Holland Sport tegen Feyenoord 0-0. Van Hanegem geblesseerd, Bestanddeelnr 923-0044.jpg",
+   "another player's last name",
+   "holland"
+  ],
+  [
+   "Telstar tegen Feyenoord 1-3 nr. 19,20 v.l.n.r. Happel, Geels, Pieters Graaflan, Bestanddeelnr 922-6961.jpg",
+   "another player's last name",
+   "geels"
+  ],
+  [
+   "Elftal Feijenoord ontvangen op Catshuis, Den Haag De Jong en Klompe met Cup en, Bestanddeelnr 923-5086.jpg",
+   "another player's last name",
+   "jong"
+  ],
+  [
+   "Feijenoord tegen Holland-Sport 8-2 Ernst Happel wordt op schouders genomen door, Bestanddeelnr 923-5125.jpg",
+   "another player's last name",
+   "holland"
+  ],
+  [
+   "V.l.n.r. Wim van Hanegem , Trainer Ernst Happel en Coen Moulijn, Bestanddeelnr 923-4648.jpg",
+   "another player's last name",
+   "hanegem"
+  ],
+  [
+   "Puskas (l), trainer van Panathinaikos FC, en Happel (r), trainer van Feyenoord ,, Bestanddeelnr 924-5814.jpg",
+   "another player's last name",
+   "puskas"
+  ],
+  [
+   "Feyenoord tegen Ajax 2-0, trainer Kovacs (links) en Happel, Bestanddeelnr 925-8850.jpg",
+   "another player's last name",
+   "kovacs"
+  ],
+  [
+   "Oefenwedstrijd Nederlands elftal tegen DHS Happel (l) en Wim Jansen, Bestanddeelnr 929-7378.jpg",
+   "another player's whole name",
+   "wim jansen"
+  ],
+  [
+   "Training Nederlands elftal in Zeist Neeskens (l) en Happel, Bestanddeelnr 929-7155.jpg",
+   "another player's last name",
+   "neeskens"
+  ],
+  [
+   "Training Nederlands elftal in Zeist vlnr Happel, Neeskens, Van Hanegem, Bestanddeelnr 929-7154.jpg",
+   "another player's last name",
+   "neeskens"
+  ],
+  [
+   "Trainer Ernst Happel met (links) Manfred Kaltz, Bestanddeelnr 931-7104.jpg",
+   "another player's whole name",
+   "manfred kaltz"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ernst Happel (l) en Henk Wery (r) tijdens training, Bestanddeelnr 923-4649.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Manager Guus Brox en trainer Ernst Happel (links) van Feyenoord vertrekken van S, Bestanddeelnr 923-3779.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Manager Guus Brox en trainer Ernst Happel (midden) van Feyenoord vertrekken van , Bestanddeelnr 923-3780.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Manager Guus Brox en trainer Ernst Happel (rechts) van Feyenoord vertrekken van , Bestanddeelnr 923-3778.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "NAC tegen Ajax 0-0, Nederlands elftal trainer Ernst Happel op tribune, Bestanddeelnr 929-3231.jpg",
+   "description: another player's last name",
+   "peters"
+  ],
+  [
+   "Eerste bespreking in Zeist van Ernst Happel met Nederlands elftal selectie voor, Bestanddeelnr 929-5610.jpg",
+   "description: another player's last name",
+   "peters"
+  ],
+  [
+   "Vertrek Nederlands elftal van Schipol Ernst Happel (kop), Bestanddeelnr 929-7424.jpg",
+   "description: another player's last name",
+   "peters"
+  ],
+  [
+   "Ernst Happel daalt de vliegtuigtrap af bij aankomst op Schiphol, Bestanddeelnr 931-7105.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Voetbal Fifa wedstrijd stadion Amsterdam, Fifa-elftal, Bestanddeelnr 906-0064.jpg",
+   "its text names another player",
+   "\"benito lorenzi\""
+  ],
+  [
+   "Österrike 1958.jpg",
+   "its text names another player",
+   "\"karl koller\""
+  ],
+  [
+   "Elftal Feyenoord arriveert op Schiphol uit Milaan. Bij de bagageband o.a. Coen M, Bestanddeelnr 922-9692.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Celtic tegen Feijenoord 1-2 finale Europacup-I in Milaan Feijenoordleiding juic, Bestanddeelnr 923-5035.jpg",
+   "description: another player's last name",
+   "koch"
+  ],
+  [
+   "Elftal Feijenoord vertrekt van Schiphol naar Argentinie voor wedstrijd tegen E, Bestanddeelnr 923-7694.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Selectie Nederlandse elftal in Zeist v.l.n.r. Jan van Beveren, Willem van Haneg, Bestanddeelnr 929-3267.jpg",
+   "its text names another player",
+   "\"willem van hanegem\""
+  ],
+  [
+   "Trainer van de selectie voor de Wereldkampioenschappen voetbal in Argentinië. Er, Bestanddeelnr 253-8015.jpg",
+   "description: another player's last name",
+   "peters"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ernst Happel(k).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ernst_Happel(k).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ernst_Happel%28k%29.jpg/500px-Ernst_Happel%28k%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2352,
+    "h": 2352,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ernst_Happel%28k%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Hans Peters for Anefo",
+   "date": "1978-05",
+   "object": "Ernst Happel(k)",
+   "desc": "Trainer van de selectie voor de Wereldkampioenschappen voetbal in Argentinië. Ernst Happel.",
+   "cats": [
+    "Ernst Happel in 1978",
+    "Portrait photographs by Hans Peters"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1978"
+    ]
+   ],
+   "photoKey": "ernsthappelk",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15",
+    "2352 x 2352: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ernst Happel 1978.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ernst_Happel_1978.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Ernst_Happel_1978.jpg/500px-Ernst_Happel_1978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 562,
+    "original": false
+   },
+   "original": {
+    "w": 857,
+    "h": 963,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Ernst_Happel_1978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Bert Verhoeff for Anefo",
+   "date": "1978-05-13",
+   "object": "Ernst Happel 1978",
+   "desc": "Oefenwedstrijd FC Brugge tegen Nederlands elftal 1-3; wisselspelers in trainers in dugout, nr. 7a Ernst Happel.",
+   "cats": [
+    "Club Brugge v Netherlands, 13 May 1978",
+    "Ernst Happel in 1978",
+    "Portrait photographs by Bert Verhoeff"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1978"
+    ]
+   ],
+   "photoKey": "ernsthappel1978",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "857 x 963: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ernst Happel 1978b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ernst_Happel_1978b.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ernst_Happel_1978b.jpg/500px-Ernst_Happel_1978b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 638,
+    "h": 851,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Ernst_Happel_1978b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Hans Peters for Anefo",
+   "date": "1978-05-26",
+   "object": "Ernst Happel 1978b",
+   "desc": "Vertrek Nederlands elftal van Schipol; Ernst Happel .",
+   "cats": [
+    "Ernst Happel in 1978",
+    "Portrait photographs by Hans Peters"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1978"
+    ]
+   ],
+   "photoKey": "ernsthappel1978b",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1978\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "638 x 851: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ernst-Happel-01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ernst-Happel-01_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ernst-Happel-01_%28cropped%29.jpg/500px-Ernst-Happel-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 689,
+    "original": false
+   },
+   "original": {
+    "w": 587,
+    "h": 809,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ernst-Happel-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Priwo",
+   "date": "Taken on 12 November 2010",
+   "object": "Ernst-Happel-01 (cropped)",
+   "desc": "Gedenktafel für Ernst Happel montiert am Ernst-Happel-Stadion in Wien",
+   "cats": [
+    "Ernst Happel",
+    "Gedenktafel für Ernst Happel (Tafel 2) (Wien, Meiereistraße 7, Ernst-Happel-Stadion)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ernst Happel"
+    ]
+   ],
+   "photoKey": "ernsthappel01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ernst Happel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "587 x 809: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ernst Happel Trainer.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ernst_Happel_Trainer.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Ernst_Happel_Trainer.jpg/500px-Ernst_Happel_Trainer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1294,
+    "h": 1725,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Ernst_Happel_Trainer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "HeinzLW",
+   "date": "2009-10-14",
+   "object": "Ernst Happel Trainer",
+   "desc": "Ernst Happel, Fussballer, Trainer",
+   "cats": [
+    "Ernst Happel",
+    "Hernalser Friedhof",
+    "People of Vienna"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ernst Happel"
+    ]
+   ],
+   "photoKey": "ernsthappeltrainer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ernst Happel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1294 x 1725: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Ernst Happel 1965.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ernst_Happel_1965.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ernst_Happel_1965.jpg/500px-Ernst_Happel_1965.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 493,
+    "original": false
+   },
+   "original": {
+    "w": 856,
+    "h": 844,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ernst_Happel_1965.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "NL-HaNA, ANEFO / neg. stroken, 1945-1989, 2.24.01.05, item number 918-3890",
+   "date": "1965-10-31",
+   "object": "Ernst Happel 1965",
+   "desc": "Match de football Elinkwijck - ADO (1-1) à Utrecht. Photographie de l'entraîneur de ADO fr:Ernst Happel par Joost Evers / Anefo.",
+   "cats": [
+    "1965 black and white photographs",
+    "Black and white photographs of the Netherlands in the 1960s",
+    "Ernst Happel in 1965",
+    "Football photography by Joost Evers"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1965"
+    ]
+   ],
+   "photoKey": "ernsthappel1965",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1965\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15, agreeing with its subcategory's year",
+    "856 x 844: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Trainer Ernst Happel van ADO, Bestanddeelnr 918-3890.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trainer_Ernst_Happel_van_ADO,_Bestanddeelnr_918-3890.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Trainer_Ernst_Happel_van_ADO%2C_Bestanddeelnr_918-3890.jpg/500px-Trainer_Ernst_Happel_van_ADO%2C_Bestanddeelnr_918-3890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Trainer_Ernst_Happel_van_ADO%2C_Bestanddeelnr_918-3890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Anefo",
+   "date": "1965-10-31",
+   "object": "Trainer Ernst Happel van ADO, Bestanddeelnr 918-3890",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : Voetbalwedstrijd Elinkwijk - ADO te Utrecht: 1-1 Beschrijving : Trainer Ernst Happel van ADO Datum : 31 oktober 1965 Locatie : Utrecht, Utrecht Trefwoorden : portretten, sport, trainers, voetbal Persoonsnaam : Happel, Ernst Fotograaf : Joost Evers / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 918-3890",
+   "cats": [
+    "1965 black and white photographs",
+    "Black and white photographs of the Netherlands in the 1960s",
+    "Ernst Happel in 1965",
+    "Football photography by Joost Evers"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1965"
+    ]
+   ],
+   "photoKey": "trainerernsthappelvanadobestanddeelnr9183890",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1965\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15, agreeing with its subcategory's year",
+    "3648 x 2406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Ajax tegen Borussia Mönchengladbach 4-3 Ernst Happel (traine Feyenoord) op de t, Bestanddeelnr 924-7982.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ajax_tegen_Borussia_M%C3%B6nchengladbach_4-3_Ernst_Happel_(traine_Feyenoord)_op_de_t,_Bestanddeelnr_924-7982.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ajax_tegen_Borussia_M%C3%B6nchengladbach_4-3_Ernst_Happel_%28traine_Feyenoord%29_op_de_t%2C_Bestanddeelnr_924-7982.jpg/500px-Ajax_tegen_Borussia_M%C3%B6nchengladbach_4-3_Ernst_Happel_%28traine_Feyenoord%29_op_de_t%2C_Bestanddeelnr_924-7982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 758,
+    "original": false
+   },
+   "original": {
+    "w": 2420,
+    "h": 3668,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ajax_tegen_Borussia_M%C3%B6nchengladbach_4-3_Ernst_Happel_%28traine_Feyenoord%29_op_de_t%2C_Bestanddeelnr_924-7982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Rob Mieremet / Anefo",
+   "date": "1971-08-08",
+   "object": "Ajax tegen Borussia Mönchengladbach 4-3 Ernst Happel (traine Feyenoord) op de t, Bestanddeelnr 924-7982",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Ajax tegen Borussia Mönchengladbach 4-3. Ernst Happel (traine Feyenoord) op de tribune Datum : 8 augustus 1971 Trefwoorden : sport, voetbal Instellingsnaam : AJAX Fotograaf : Mieremet, Rob / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 924-7982",
+   "cats": [
+    "Ajax v Borussia Mönchengladbach, 8 August 1971",
+    "Ernst Happel in 1971",
+    "Football photography by Rob Mieremet"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1971"
+    ]
+   ],
+   "photoKey": "ajaxtegenborussiamonchengladbach43ernsthappeltrainefeyenoordopdetbestanddeelnr9247982",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1971\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1971, after he was 15, agreeing with its subcategory's year",
+    "2420 x 3668: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Oefenwedstrijd FC Brugge tegen Nederlands elftal 1-3 wisselspelers in trainers , Bestanddeelnr 929-7183.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oefenwedstrijd_FC_Brugge_tegen_Nederlands_elftal_1-3_wisselspelers_in_trainers_,_Bestanddeelnr_929-7183.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Oefenwedstrijd_FC_Brugge_tegen_Nederlands_elftal_1-3_wisselspelers_in_trainers_%2C_Bestanddeelnr_929-7183.jpg/500px-Oefenwedstrijd_FC_Brugge_tegen_Nederlands_elftal_1-3_wisselspelers_in_trainers_%2C_Bestanddeelnr_929-7183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 2457,
+    "h": 3472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Oefenwedstrijd_FC_Brugge_tegen_Nederlands_elftal_1-3_wisselspelers_in_trainers_%2C_Bestanddeelnr_929-7183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Bert Verhoeff for Anefo",
+   "date": "1978-05-13",
+   "object": "Oefenwedstrijd FC Brugge tegen Nederlands elftal 1-3 wisselspelers in trainers , Bestanddeelnr 929-7183",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Oefenwedstrijd FC Brugge tegen Nederlands elftal 1-3; wisselspelers in trainers in dugout, nr. 7a Ernst Happel (kop) Datum : 13 mei 1978 Trefwoorden : TRAINERS, sport, voetbal Persoonsnaam : Ernst Happel, FC Brugge Fotograaf : Verhoeff, Bert / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 929-7183",
+   "cats": [
+    "Club Brugge v Netherlands, 13 May 1978",
+    "Ernst Happel in 1978",
+    "Football photography by Bert Verhoeff"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1978"
+    ]
+   ],
+   "photoKey": "oefenwedstrijdfcbruggetegennederlandselftal13wisselspelersintrainersbestanddeelnr9297183",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1978\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1978, after he was 15, agreeing with its subcategory's year",
+    "2457 x 3472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Trainer Ernst Happel in gespannen aandacht, Bestanddeelnr 923-4441.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trainer_Ernst_Happel_in_gespannen_aandacht,_Bestanddeelnr_923-4441.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Trainer_Ernst_Happel_in_gespannen_aandacht%2C_Bestanddeelnr_923-4441.jpg/500px-Trainer_Ernst_Happel_in_gespannen_aandacht%2C_Bestanddeelnr_923-4441.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3693,
+    "h": 2449,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Trainer_Ernst_Happel_in_gespannen_aandacht%2C_Bestanddeelnr_923-4441.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Anefo",
+   "date": "1970-04-15",
+   "object": "Trainer Ernst Happel in gespannen aandacht, Bestanddeelnr 923-4441",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : Europacup I, halve finale: Feijenoord tegen Legia-Warschau, 2-0 Beschrijving : Trainer Ernst Happel in gespannen aandacht Datum : 15 april 1970 Trefwoorden : trainers, voetbal Persoonsnaam : Happel, Ernst Fotograaf : Fotograaf Onbekend / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 923-4441",
+   "cats": [
+    "Ernst Happel in 1970",
+    "Feyenoord v Legia Warszawa, 15 April 1970"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1970"
+    ]
+   ],
+   "photoKey": "trainerernsthappelingespannenaandachtbestanddeelnr9234441",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1970\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1970, after he was 15, agreeing with its subcategory's year",
+    "3693 x 2449: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "De voetballers in aktie. In het midden trainer Ernst Happel, Bestanddeelnr 923-4409.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:De_voetballers_in_aktie._In_het_midden_trainer_Ernst_Happel,_Bestanddeelnr_923-4409.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/De_voetballers_in_aktie._In_het_midden_trainer_Ernst_Happel%2C_Bestanddeelnr_923-4409.jpg/500px-De_voetballers_in_aktie._In_het_midden_trainer_Ernst_Happel%2C_Bestanddeelnr_923-4409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3666,
+    "h": 2437,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/De_voetballers_in_aktie._In_het_midden_trainer_Ernst_Happel%2C_Bestanddeelnr_923-4409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Anefo",
+   "date": "1970-04-14",
+   "object": "De voetballers in aktie. In het midden trainer Ernst Happel, Bestanddeelnr 923-4409",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : het elftal van Feijenoord traint in sportcentrum Zeist voor de wedstrijd tegen Legia-Warschau Beschrijving : De voetballers in aktie. In het midden trainer Ernst Happel Datum : 14 april 1970 Locatie : Utrecht, Zeist Trefwoorden : voetbal Persoonsnaam : Happel, Ernst Fotograaf : Fotograaf Onbekend / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 923-4409",
+   "cats": [
+    "1970-04-14 Feyenoord open training",
+    "Ernst Happel in 1970"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1970"
+    ]
+   ],
+   "photoKey": "devoetballersinaktieinhetmiddentrainerernsthappelbestanddeelnr9234409",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1970\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1970, after he was 15, agreeing with its subcategory's year",
+    "3666 x 2437: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Dug-out van Feyenoord tijdens de wedstrijd tweede van r trainer Ernst Happel, Bestanddeelnr 924-5610.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dug-out_van_Feyenoord_tijdens_de_wedstrijd_tweede_van_r_trainer_Ernst_Happel,_Bestanddeelnr_924-5610.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Dug-out_van_Feyenoord_tijdens_de_wedstrijd_tweede_van_r_trainer_Ernst_Happel%2C_Bestanddeelnr_924-5610.jpg/500px-Dug-out_van_Feyenoord_tijdens_de_wedstrijd_tweede_van_r_trainer_Ernst_Happel%2C_Bestanddeelnr_924-5610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3675,
+    "h": 2446,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Dug-out_van_Feyenoord_tijdens_de_wedstrijd_tweede_van_r_trainer_Ernst_Happel%2C_Bestanddeelnr_924-5610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Anefo",
+   "date": "1971-05-16",
+   "object": "Dug-out van Feyenoord tijdens de wedstrijd tweede van r trainer Ernst Happel, Bestanddeelnr 924-5610",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : NAC tegen Feyenoord 1-3 Beschrijving : Dug-out van Feyenoord tijdens de wedstrijd; tweede van r trainer Ernst Happel Datum : 16 mei 1971 Locatie : Breda, Noord-Brabant Trefwoorden : sport, trainers, voetbal, voetballers, wedstrijden Persoonsnaam : Happel, Ernst Instellingsnaam : Feyenoord Fotograaf : Fotograaf Onbekend / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 924-5610",
+   "cats": [
+    "Association football dugouts in the Netherlands",
+    "Ernst Happel in 1971",
+    "NAC v Feyenoord, 16 May 1971"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1971"
+    ]
+   ],
+   "photoKey": "dugoutvanfeyenoordtijdensdewedstrijdtweedevanrtrainerernsthappelbestanddeelnr9245610",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1971\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1971, after he was 15, agreeing with its subcategory's year",
+    "3675 x 2446: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Voetbal Nederland tegen IJsland (kwalificatie WK) 4-1, interim-bondscoach Ernst , Bestanddeelnr 929-3303.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Voetbal_Nederland_tegen_IJsland_(kwalificatie_WK)_4-1,_interim-bondscoach_Ernst_,_Bestanddeelnr_929-3303.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Voetbal_Nederland_tegen_IJsland_%28kwalificatie_WK%29_4-1%2C_interim-bondscoach_Ernst_%2C_Bestanddeelnr_929-3303.jpg/500px-Voetbal_Nederland_tegen_IJsland_%28kwalificatie_WK%29_4-1%2C_interim-bondscoach_Ernst_%2C_Bestanddeelnr_929-3303.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3682,
+    "h": 2442,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Voetbal_Nederland_tegen_IJsland_%28kwalificatie_WK%29_4-1%2C_interim-bondscoach_Ernst_%2C_Bestanddeelnr_929-3303.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Bert Verhoeff for Anefo",
+   "date": "1977-08-31",
+   "object": "Voetbal Nederland tegen IJsland (kwalificatie WK) 4-1, interim-bondscoach Ernst , Bestanddeelnr 929-3303",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Voetbal Nederland tegen IJsland (kwalificatie WK) 4-1, interim-bondscoach Ernst Happel Datum : 31 augustus 1977 Locatie : IJsland Trefwoorden : sport, voetbal Persoonsnaam : Ernst Happel Fotograaf : Verhoeff, Bert / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 929-3303",
+   "cats": [
+    "Ernst Happel in 1977",
+    "Football photography by Bert Verhoeff",
+    "Netherlands v Iceland, 31 August 1977"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ernst Happel",
+     "Ernst Happel in 1977"
+    ]
+   ],
+   "photoKey": "voetbalnederlandtegenijslandkwalificatiewk41interimbondscoachernstbestanddeelnr9293303",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ernst Happel > Ernst Happel in 1977\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1977, after he was 15, agreeing with its subcategory's year",
+    "3682 x 2442: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-04T16:33:36.772Z"
+}

@@ -1,0 +1,197 @@
+{
+ "id": "Q221349",
+ "name": "Harry Redknapp",
+ "era": "everyone else",
+ "rank": 1332,
+ "category": "Harry Redknapp",
+ "categoriesOnRecord": [
+  "Harry Redknapp"
+ ],
+ "p18": [
+  "Harry Redknapp 2011 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 1,
+  "art, by its name": 1,
+  "file name: a joining word": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 1,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Harry Redknapp"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Gareth Bale injury (5194451707).jpg",
+   "another player's whole name",
+   "gareth bale"
+  ],
+  [
+   "Marc Rieper with Harry Redknapp.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "West Ham United v Queens Park Rangers October 2014 Kick-off.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Harry Redknapp.jpg",
+   "a relative",
+   "\"father\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Harry Redknapp 2011 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Redknapp_2011_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Harry_Redknapp_2011_%28cropped%29.jpg/500px-Harry_Redknapp_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 1221,
+    "h": 1740,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Harry_Redknapp_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2011-07-30 14:55",
+   "object": "Harry Redknapp 2011 (cropped)",
+   "desc": "Brighton v Spurs Amex Opening 30/7/11",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Harry Redknapp"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Harry Redknapp"
+    ]
+   ],
+   "photoKey": "harryredknapp2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1221 x 1740: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Harry Redknapp 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Redknapp_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Harry_Redknapp_2011.jpg/500px-Harry_Redknapp_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Harry_Redknapp_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2011-07-30 14:55",
+   "object": "Harry Redknapp 2011",
+   "desc": "Brighton v Spurs Amex Opening 30/7/11",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Harry Redknapp"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Redknapp"
+    ]
+   ],
+   "photoKey": "harryredknapp2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Redknapp\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Harry Redknapp Brighton v Spurs Amex Opening 30711.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_Redknapp_Brighton_v_Spurs_Amex_Opening_30711.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Harry_Redknapp_Brighton_v_Spurs_Amex_Opening_30711.jpg/500px-Harry_Redknapp_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Harry_Redknapp_Brighton_v_Spurs_Amex_Opening_30711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2011-07-30 17:19:21",
+   "object": "Harry Redknapp Brighton v Spurs Amex Opening 30711",
+   "desc": "Harry Redknapp, manager of Tottenham Hotspur, before a preseason match against Brighton Hove Albion in July 2011.",
+   "cats": [
+    "Brighton & Hove Albion FC v Tottenham Hotspur FC, 30 July 2011",
+    "Harry Redknapp"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Harry Redknapp"
+    ]
+   ],
+   "photoKey": "harryredknappbrightonvspursamexopening30711",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Harry Redknapp\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:24:30.340Z"
+}

@@ -1,0 +1,297 @@
+{
+ "id": "Q2444565",
+ "name": "Mário Fernandes",
+ "era": "stopped in 2015 or later",
+ "rank": 1445,
+ "category": "Mário Fernandes",
+ "categoriesOnRecord": [
+  "Mário Fernandes"
+ ],
+ "p18": [
+  "Mário Fernandes 2022.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 18
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mário Fernandes"
+   ],
+   "files": 32,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mário Fernandes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Fernandes.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/M%C3%A1rio_Fernandes.jpg/500px-M%C3%A1rio_Fernandes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 463,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/M%C3%A1rio_Fernandes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-08-02 18:38:58",
+   "object": "Mário Fernandes",
+   "desc": "ЦСКА - АЕК",
+   "cats": [
+    "Mário Fernandes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mário Fernandes"
+    ]
+   ],
+   "photoKey": "mariofernandes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mário Fernandes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1080 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mário Fernandes (12.06.2021).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Fernandes_(12.06.2021).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/M%C3%A1rio_Fernandes_%2812.06.2021%29.jpg/500px-M%C3%A1rio_Fernandes_%2812.06.2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 632,
+    "h": 950,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/M%C3%A1rio_Fernandes_%2812.06.2021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-06-13",
+   "object": "Mário Fernandes (12.06.2021)",
+   "desc": "Mário Fernandes during Belgium vs. Russia football match (12 June 2021)",
+   "cats": [
+    "2020 UEFA European Championship Match 4, Belgium v Russia",
+    "Mário Fernandes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mário Fernandes"
+    ]
+   ],
+   "photoKey": "mariofernandes12062021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mário Fernandes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "632 x 950: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mário Fernandes 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Fernandes_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/M%C3%A1rio_Fernandes_2017.jpg/500px-M%C3%A1rio_Fernandes_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 611,
+    "h": 916,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/M%C3%A1rio_Fernandes_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-08-02 18:41:39",
+   "object": "Mário Fernandes 2017",
+   "desc": "ЦСКА - АЕК",
+   "cats": [
+    "Mário Fernandes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mário Fernandes"
+    ]
+   ],
+   "photoKey": "mariofernandes2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mário Fernandes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "611 x 916: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mario Fernandes (10.10.2019).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Fernandes_(10.10.2019).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mario_Fernandes_%2810.10.2019%29.jpg/500px-Mario_Fernandes_%2810.10.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mario_Fernandes_%2810.10.2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Джалалян / Anna Jalalyan",
+   "date": "2019-10-10",
+   "object": "Mario Fernandes (10.10.2019)",
+   "desc": "Mário Fernandes on 10 October 2019, during the 2020 UEFA European Championship qualifying match between Russia and Scotland in Moscow.",
+   "cats": [
+    "Mário Fernandes",
+    "Russia vs. Scotland, 10 October 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mário Fernandes"
+    ]
+   ],
+   "photoKey": "mariofernandes10102019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mário Fernandes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Mário Fernandes CSKA.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Fernandes_CSKA.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/M%C3%A1rio_Fernandes_CSKA.jpg/500px-M%C3%A1rio_Fernandes_CSKA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 666,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/M%C3%A1rio_Fernandes_CSKA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-08-23 22:14:45",
+   "object": "Mário Fernandes CSKA",
+   "desc": "ЦСКА - «Янг Бойз»",
+   "cats": [
+    "Mário Fernandes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mário Fernandes"
+    ]
+   ],
+   "photoKey": "mariofernandescska",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mário Fernandes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "666 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Mário Fernandes 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1rio_Fernandes_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/M%C3%A1rio_Fernandes_2018.jpg/500px-M%C3%A1rio_Fernandes_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 720,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 864,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/M%C3%A1rio_Fernandes_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-25 20:14:01",
+   "object": "Mário Fernandes 2018",
+   "desc": "Холодный душ для команды Черчесова. Уругвай громит Россию",
+   "cats": [
+    "2018 FIFA World Cup Match 33, Uruguay v Russia",
+    "Mário Fernandes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mário Fernandes"
+    ]
+   ],
+   "photoKey": "mariofernandes2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mário Fernandes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "600 x 864: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:29:44.785Z"
+}

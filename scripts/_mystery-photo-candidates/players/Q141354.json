@@ -1,0 +1,237 @@
+{
+ "id": "Q141354",
+ "name": "Sebastian Kehl",
+ "era": "stopped in 2015 or later",
+ "rank": 1550,
+ "category": "Sebastian Kehl",
+ "categoriesOnRecord": [
+  "Sebastian Kehl"
+ ],
+ "p18": [
+  "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–078.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 2,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 2,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sebastian Kehl"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Subotić, Kehl & Weidenfeller 2012-07-04 001.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sebastian Kehl 2016 (cropped).jpg",
+   "description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "Kehl 2012-07-04 001 (cropped).jpg",
+   "its text names another player",
+   "\"neven subotic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sebastian Kehl IMG 1626.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Kehl_IMG_1626.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sebastian_Kehl_IMG_1626.jpg/500px-Sebastian_Kehl_IMG_1626.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 2688,
+    "h": 3681,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Sebastian_Kehl_IMG_1626.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas Rodenbücher",
+   "date": "2014-01-21 19:51",
+   "object": "Sebastian Kehl IMG 1626",
+   "desc": "Sebastian Kehl (Borussia Dortmund)",
+   "cats": [
+    "Photographs by Thomas Rodenbücher",
+    "Sebastian Kehl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Kehl"
+    ]
+   ],
+   "photoKey": "sebastiankehlimg1626",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Kehl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2688 x 3681: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sebastian Kehl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Kehl.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sebastian_Kehl.jpg/500px-Sebastian_Kehl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 632,
+    "original": false
+   },
+   "original": {
+    "w": 866,
+    "h": 1095,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sebastian_Kehl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Helmut S. Otto",
+   "date": "2007-07-06",
+   "object": "Sebastian Kehl",
+   "desc": "Sebastian Kehl bei der Mannschaftspräsentation 2007",
+   "cats": [
+    "Lahrbach",
+    "Men smiling with teeth",
+    "Men with short hair",
+    "Sebastian Kehl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Kehl"
+    ]
+   ],
+   "photoKey": "sebastiankehl",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Kehl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "866 x 1095: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sebastian Kehl 2013.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Kehl_2013.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Sebastian_Kehl_2013.jpeg/500px-Sebastian_Kehl_2013.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 932,
+    "original": false
+   },
+   "original": {
+    "w": 509,
+    "h": 949,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Sebastian_Kehl_2013.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Eastfrisian",
+   "date": "2013-08-03",
+   "object": "Sebastian Kehl 2013",
+   "desc": "Sebastian Kehl 2013 in Wilhelmshaven",
+   "cats": [
+    "Sebastian Kehl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Kehl"
+    ]
+   ],
+   "photoKey": "sebastiankehl2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Kehl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "509 x 949: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "BVB Walk of Fame 106.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BVB_Walk_of_Fame_106.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BVB_Walk_of_Fame_106.jpg/500px-BVB_Walk_of_Fame_106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/BVB_Walk_of_Fame_106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gereon K.",
+   "date": "2016-08-23 00:19:49",
+   "object": "BVB Walk of Fame 106",
+   "desc": "Number 106 of the Walk of Fame of Borussia Dortmund. This one is commemorating Sebastian Kehl.",
+   "cats": [
+    "BVB Walk of Fame",
+    "Evonik Industries",
+    "Sebastian Kehl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Kehl"
+    ]
+   ],
+   "photoKey": "bvbwalkoffame106",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Kehl\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:35:06.758Z"
+}

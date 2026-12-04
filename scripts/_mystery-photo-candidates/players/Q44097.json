@@ -1,0 +1,71 @@
+{
+ "id": "Q44097",
+ "name": "Marco Borriello",
+ "era": "stopped in 2015 or later",
+ "rank": 1480,
+ "category": "Marco Borriello",
+ "categoriesOnRecord": [
+  "Marco Borriello"
+ ],
+ "p18": [
+  "Marco Borriello (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marco Borriello"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Alberto Paloschi e Marco Borriello (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Alberto Paloschi e Marco Borriello.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Emmanuel Frimpong, Gennaro Gattuso & Marco Borriello (4867537778).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Marco Borriello, Kieran Gibbs & Ignazio Abate (4867545034).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mirco Antenucci, Alberto Paloschi, Marco Borriello e Luca Mora.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Marco Borriello Spal .jpg",
+   "its text names another player",
+   "\"alberto paloschi\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:30:06.564Z"
+}

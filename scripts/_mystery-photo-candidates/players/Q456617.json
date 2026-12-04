@@ -1,0 +1,290 @@
+{
+ "id": "Q456617",
+ "name": "Nolito",
+ "era": "stopped in 2015 or later",
+ "rank": 1700,
+ "category": "Manuel Agudo Durán",
+ "categoriesOnRecord": [
+  "Manuel Agudo Durán"
+ ],
+ "p18": [
+  "Nolito.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "description: another player's last name": 3,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Agudo Durán"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Nolito and Zé Gomes.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nolito and Éder.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nolito 2.jpg",
+   "description: another player's last name",
+   "gomes"
+  ],
+  [
+   "Nolito after Goal.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Javier Saviola\")"
+  ],
+  [
+   "Ukr-Spain2015 (1).jpg",
+   "description: another player's last name",
+   "duran"
+  ],
+  [
+   "Ukr-Spain2015 (3).jpg",
+   "description: another player's last name",
+   "duran"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nolito.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Nolito.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nolito.JPG/500px-Nolito.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2448,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Nolito.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roi González Villa (Vivaelcelta)",
+   "date": "2013-09-29 19:26:07",
+   "object": "Nolito",
+   "desc": "Nolito después del partido Celta-Elche",
+   "cats": [
+    "Manuel Agudo Durán"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Manuel Agudo Durán"
+    ]
+   ],
+   "photoKey": "nolito",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2448 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nolito (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Nolito_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nolito_%28cropped%29.JPG/500px-Nolito_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 669,
+    "original": false
+   },
+   "original": {
+    "w": 1307,
+    "h": 1748,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Nolito_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roi González Villa (Vivaelcelta)",
+   "date": "2013-09-29 19:26:07",
+   "object": "Nolito (cropped)",
+   "desc": "Nolito después del partido Celta-Elche",
+   "cats": [
+    "Manuel Agudo Durán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Agudo Durán"
+    ]
+   ],
+   "photoKey": "nolito",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Agudo Durán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1307 x 1748: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nolito on Benfica (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nolito_on_Benfica_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Nolito_on_Benfica_%28cropped%29.jpg/500px-Nolito_on_Benfica_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 675,
+    "original": false
+   },
+   "original": {
+    "w": 1044,
+    "h": 1409,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Nolito_on_Benfica_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Alface",
+   "date": "2011-12-16",
+   "object": "Nolito on Benfica (cropped)",
+   "desc": "Nolito",
+   "cats": [
+    "Manuel Agudo Durán",
+    "SL Benfica vs Rio Ave FC, 16 December, 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Agudo Durán"
+    ]
+   ],
+   "photoKey": "nolitoonbenfica",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Agudo Durán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1044 x 1409: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nolito Jugador.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Nolito_Jugador.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Nolito_Jugador.JPG/500px-Nolito_Jugador.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Nolito_Jugador.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ruben Ortega",
+   "date": "2016-03-05 17:13:46",
+   "object": "Nolito Jugador",
+   "desc": "Nolito",
+   "cats": [
+    "Manuel Agudo Durán",
+    "Real Madrid - Celta de Vigo, 5 March 2016"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Agudo Durán"
+    ]
+   ],
+   "photoKey": "nolitojugador",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Agudo Durán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nolito on Benfica.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nolito_on_Benfica.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Nolito_on_Benfica.jpg/500px-Nolito_on_Benfica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 344,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1409,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Nolito_on_Benfica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Alface",
+   "date": "2011-12-16",
+   "object": "Nolito on Benfica",
+   "desc": "Nolito",
+   "cats": [
+    "Manuel Agudo Durán",
+    "SL Benfica vs Rio Ave FC, 16 December, 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Agudo Durán"
+    ]
+   ],
+   "photoKey": "nolitoonbenfica",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Agudo Durán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2048 x 1409: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:42:48.835Z"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "Q368345",
+ "name": "Lassad Nouioui",
+ "era": "playing now",
+ "rank": 1695,
+ "category": "Lassad Nouioui",
+ "categoriesOnRecord": [
+  "Lassad Nouioui"
+ ],
+ "p18": [
+  "Lassad Nouioui.jpg"
+ ],
+ "removed": {
+  "not a picture": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lassad Nouioui"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lassad Nouioui.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lassad_Nouioui.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lassad_Nouioui.jpg/500px-Lassad_Nouioui.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2160,
+    "h": 2880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lassad_Nouioui.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Rory from Glasgow, United Kingdom",
+   "date": "2013-01-27 16:37",
+   "object": "Lassad Nouioui",
+   "desc": "IMG_7558",
+   "cats": [
+    "Gary Teale",
+    "Lassad Nouioui"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lassad Nouioui"
+    ]
+   ],
+   "photoKey": "lassadnouioui",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2160 x 2880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:42:28.781Z"
+}

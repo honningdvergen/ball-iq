@@ -1,0 +1,150 @@
+{
+ "id": "Q221570",
+ "name": "Michael Krohn-Dehli",
+ "era": "stopped in 2015 or later",
+ "rank": 1554,
+ "category": "Michael Krohn-Dehli",
+ "categoriesOnRecord": [
+  "Michael Krohn-Dehli"
+ ],
+ "p18": [
+  "Krohn-Dehli.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michael Krohn-Dehli"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Iceland vs Denmark 4.6.2011 (5799944665).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Michael Krohn-Dehli - Gregory van der Wiel 20120609.jpg",
+   "another player's whole name",
+   "gregory van der wiel"
+  ],
+  [
+   "Michael Krohn-Dehli - Maarten Stekelenburg 20120609.jpg",
+   "another player's whole name",
+   "maarten stekelenburg"
+  ]
+ ],
+ "doubts": [
+  [
+   "NED-DEN Euro 2012 (12).jpg",
+   "its text names another player",
+   "\"jetro willems\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Michael Krohn-Dehli.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Krohn-Dehli.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Michael_Krohn-Dehli.JPG/500px-Michael_Krohn-Dehli.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 763,
+    "original": false
+   },
+   "original": {
+    "w": 2819,
+    "h": 4300,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Michael_Krohn-Dehli.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Roi González Villa (Vivaelcelta)",
+   "date": "2015-05-10 23:46:19",
+   "object": "Michael Krohn-Dehli",
+   "desc": "O futbolista Michael Krohn-Dehli",
+   "cats": [
+    "Michael Krohn-Dehli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Krohn-Dehli"
+    ]
+   ],
+   "photoKey": "michaelkrohndehli",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Krohn-Dehli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2819 x 4300: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Michael Krohn-Dehli partido Celta-Depor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Krohn-Dehli_partido_Celta-Depor.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Michael_Krohn-Dehli_partido_Celta-Depor.jpg/500px-Michael_Krohn-Dehli_partido_Celta-Depor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 379,
+    "original": false
+   },
+   "original": {
+    "w": 792,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Michael_Krohn-Dehli_partido_Celta-Depor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Zelia García",
+   "date": "2012-10-27 21:36:27",
+   "object": "Michael Krohn-Dehli partido Celta-Depor",
+   "desc": "Michael Krohn-Dehli no partido Celta-Dépor do 27 de outubro do 2012.",
+   "cats": [
+    "Deportivo da Coruña Vs Celta Vigo, 27 October 2012",
+    "Li Ning Company",
+    "Michael Krohn-Dehli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Krohn-Dehli"
+    ]
+   ],
+   "photoKey": "michaelkrohndehlipartidoceltadepor",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Krohn-Dehli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "792 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:35:22.770Z"
+}

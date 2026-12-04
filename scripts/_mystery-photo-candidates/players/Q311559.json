@@ -1,0 +1,138 @@
+{
+ "id": "Q311559",
+ "name": "Joshua Kennedy",
+ "era": "stopped in 2015 or later",
+ "rank": 1087,
+ "category": "Joshua Kennedy",
+ "categoriesOnRecord": [
+  "Joshua Kennedy"
+ ],
+ "p18": [
+  "Joshua Kennedy.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joshua Kennedy"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Penalty kick, game 1.FC Nürnberg vs. Bayer 04 (26.09.2007).JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Joshua Kennedy KSC.jpg",
+   "description: another player's last name",
+   "blake"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joshua Kennedy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joshua_Kennedy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Joshua_Kennedy.jpg/500px-Joshua_Kennedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 661,
+    "original": false
+   },
+   "original": {
+    "w": 756,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Joshua_Kennedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2009-03-31",
+   "object": "Joshua Kennedy",
+   "desc": "Joshua Kennedy after a training session at ANZ Stadium the day before a World Cup Qualifying game against Uzbekistan.",
+   "cats": [
+    "Joshua Kennedy"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joshua Kennedy"
+    ]
+   ],
+   "photoKey": "joshuakennedy",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "756 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "5juni - Joshua Kennedy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:5juni_-_Joshua_Kennedy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/5juni_-_Joshua_Kennedy.jpg/500px-5juni_-_Joshua_Kennedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2112,
+    "h": 2816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/5juni_-_Joshua_Kennedy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Gruesome Gary",
+   "date": "2006-06-05",
+   "object": "5juni - Joshua Kennedy",
+   "desc": "Josh Kennedy at Rotterdam Airport before leaving for the World Cup Finals in Germany in June 2006.",
+   "cats": [
+    "2006 FIFA World Cup",
+    "Joshua Kennedy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joshua Kennedy"
+    ]
+   ],
+   "photoKey": "5junijoshuakennedy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joshua Kennedy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "2112 x 2816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:13:12.112Z"
+}

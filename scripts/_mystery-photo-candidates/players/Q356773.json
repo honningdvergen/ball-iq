@@ -1,0 +1,232 @@
+{
+ "id": "Q356773",
+ "name": "Gerardo Martino",
+ "era": "everyone else",
+ "rank": 973,
+ "category": "Gerardo Martino",
+ "categoriesOnRecord": [
+  "Gerardo Martino"
+ ],
+ "p18": [
+  "El Tata Martino.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 4,
+  "licence or author": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gerardo Martino"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "CINvMIA 2023-08-23 - Lionel Messi, Tata Martino (PXL 20230824 010525464).jpg",
+   "another player's whole name",
+   "lionel messi"
+  ],
+  [
+   "Newells vs nacional libertadores 1988.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tata Martino and Jorge Theiler.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "El Tata Martino.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_Tata_Martino.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/El_Tata_Martino.jpg/500px-El_Tata_Martino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 582,
+    "original": false
+   },
+   "original": {
+    "w": 1104,
+    "h": 1284,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/El_Tata_Martino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "https://www.youtube.com/c/miseleccionmx",
+   "date": "2019-01-07",
+   "object": "El Tata Martino",
+   "desc": "¡Presentamos a Gerardo Martino como nuestro nuevo D.T.! Estas fueron sus primeras palabras 👀",
+   "cats": [
+    "2019-01-07",
+    "Gerardo Martino",
+    "January 2019 in Mexico",
+    "Sportspeople from Mexico in 2019"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gerardo Martino"
+    ]
+   ],
+   "photoKey": "eltatamartino",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1104 x 1284: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gerardo Martino (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerardo_Martino_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gerardo_Martino_%28cropped%29.jpg/500px-Gerardo_Martino_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 660,
+    "h": 880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Gerardo_Martino_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "中国新闻社",
+   "date": "2024-02-05",
+   "object": "Gerardo Martino (cropped)",
+   "desc": "​对于梅西和苏亚雷斯的未能上场比赛，迈阿密国际主教练马蒂诺在赛后记者会上表示，梅西目前正受肌肉炎症困扰，苏亚雷斯则是膝盖受伤，如果上场比赛会面临风险。",
+   "cats": [
+    "Gerardo Martino",
+    "Hong Kong v Inter Miami, 4 February 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerardo Martino"
+    ]
+   ],
+   "photoKey": "gerardomartino",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerardo Martino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "660 x 880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Gerardo Martino.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerardo_Martino.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Gerardo_Martino.jpg/500px-Gerardo_Martino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 898,
+    "h": 1198,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Gerardo_Martino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "中国新闻社",
+   "date": "2024-02-05",
+   "object": "Gerardo Martino",
+   "desc": "​对于梅西和苏亚雷斯的未能上场比赛，迈阿密国际主教练马蒂诺在赛后记者会上表示，梅西目前正受肌肉炎症困扰，苏亚雷斯则是膝盖受伤，如果上场比赛会面临风险。",
+   "cats": [
+    "Gerardo Martino"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerardo Martino"
+    ]
+   ],
+   "photoKey": "gerardomartino",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerardo Martino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "898 x 1198: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Gerardo Martino (marzo de 2014).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gerardo_Martino_(marzo_de_2014).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Gerardo_Martino_%28marzo_de_2014%29.jpg/500px-Gerardo_Martino_%28marzo_de_2014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 522,
+    "original": false
+   },
+   "original": {
+    "w": 1672,
+    "h": 1744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Gerardo_Martino_%28marzo_de_2014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "rubénortegavega",
+   "date": "2014-03-08 16:46",
+   "object": "Gerardo Martino (marzo de 2014)",
+   "desc": "Gerardo Martino, Argentine football coach.",
+   "cats": [
+    "Gerardo Martino"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gerardo Martino"
+    ]
+   ],
+   "photoKey": "gerardomartinomarzode2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gerardo Martino\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1672 x 1744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:08:15.968Z"
+}

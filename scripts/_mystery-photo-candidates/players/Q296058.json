@@ -1,0 +1,62 @@
+{
+ "id": "Q296058",
+ "name": "Edmílson",
+ "era": "everyone else",
+ "rank": 1535,
+ "category": "José Edmílson Gomes Moraes",
+ "categoriesOnRecord": [
+  "José Edmílson Gomes Moraes"
+ ],
+ "p18": [
+  "Edmílson - 001.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Edmílson Gomes Moraes"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Edmilson y Cristiano Ronaldo.JPG",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Edmílson - 001.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Edmílson - 002.jpg",
+   "description: another player's last name",
+   "jose"
+  ],
+  [
+   "Barcabilbao.JPG",
+   "also in another person's category",
+   "also in a category of another player (\"Andoni Iraola\")"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:33:54.671Z"
+}

@@ -1,0 +1,507 @@
+{
+ "id": "Q1943",
+ "name": "Abou Diaby",
+ "era": "stopped in 2015 or later",
+ "rank": 1302,
+ "category": "Abou Diaby",
+ "categoriesOnRecord": [
+  "Abou Diaby"
+ ],
+ "p18": [
+  "Abou Diaby Arsenal vs Birmingham 2010-11.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 23,
+  "file name: another player's whole name": 3,
+  "file name: another player's last name": 4,
+  "under 400 px, or very wide": 1,
+  "also in another person's category": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Abou Diaby"
+   ],
+   "files": 45,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 45,
+ "someoneElse": [
+  [
+   "Abou Diaby Arsenal vs Birmingham 2010-11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Abou Diaby, Fernando Torres & Aaron Ramsey (6954496692) (cropped).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Abou Diaby, Fernando Torres & Aaron Ramsey (6954496692).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Abou Diaby, Nikola Zigic, Alexander Song and Alexander Hleb (5092800664).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexander Hleb and Abou Diaby (5092226131).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexander Hleb, Gaël Clichy and Abou Diaby (5092850178).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Alexander Hleb, Stephen Carr and Abou Diaby (5092250637).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Arsenal vs Chelsea.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Sunderland, 18 August 2012, Pre match 7.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arsenal vs Sunderland.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ben Foster (5092218685).jpg",
+   "another player's whole name",
+   "ben foster"
+  ],
+  [
+   "Celebrating Chamakh’s goal! (1) (5092765540).jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Celebrating Chamakh’s goal! (2) (5092762132).jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Celebrating Chamakh’s goal! (3) (5092758458).jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Fernando Torres, Laurent Koscielny & Gervinho (6954523436).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Fernando Torres, Laurent Koscielny & Gervinho.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Abou Diaby ^ Carlos Cuellar.jpg",
+   "another player's whole name",
+   "carlos cuellar"
+  ],
+  [
+   "Flickr - Ronnie Macdonald - Mikel Arteta ^ Abou Diaby.jpg",
+   "another player's whole name",
+   "mikel arteta"
+  ],
+  [
+   "Johan Djourou, Alex Song, Sebastien Squillaci and Abou Diaby.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Robert Huth, Abou Diaby, Laurent Koscielny & Geoff Cameron.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Roger Johnson, Marouane Chamakh and Abou Diaby (5092233707).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sagna throw in.jpg",
+   "another player's last name",
+   "sagna"
+  ],
+  [
+   "Scott Dann and Abou Diaby (5092791982).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Stephen Carr and Abou Diaby (5092174615).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Stephen Carr and Abou Diaby (5092206913).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Stephen Carr and Abou Diaby (5092768236).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Stephen Carr and Abou Diaby (5092806522).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Stephen Carr, Abou Diaby and Scott Dann (5092292915).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Stephen Carr, Abou Diaby and Scott Dann (5092886922).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Torres with ball Arsenal v Chelsea 04.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Abou Diaby.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Aliaksandr Hleb\")"
+  ],
+  [
+   "Arsenal end of 2008-09 season walkabout.jpg",
+   "its text names another player",
+   "\"kieran gibbs\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Abou Diaby (5092111161).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abou_Diaby_(5092111161).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Abou_Diaby_%285092111161%29.jpg/500px-Abou_Diaby_%285092111161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Abou_Diaby_%285092111161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-10-16 16:24",
+   "object": "Abou Diaby (5092111161)",
+   "desc": "Arsenal v Birmingham City The Emirates 16 October 2010 (2-1)",
+   "cats": [
+    "Abou Diaby"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abou Diaby"
+    ]
+   ],
+   "photoKey": "aboudiaby5092111161",
+   "photoNumber": "5092111161",
+   "passed": [
+    "in his own category \"Abou Diaby\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Abou Diaby (5092158607).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abou_Diaby_(5092158607).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Abou_Diaby_%285092158607%29.jpg/500px-Abou_Diaby_%285092158607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 341,
+    "original": false
+   },
+   "original": {
+    "w": 5273,
+    "h": 3591,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Abou_Diaby_%285092158607%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-10-16 16:09",
+   "object": "Abou Diaby (5092158607)",
+   "desc": "Arsenal v Birmingham City The Emirates 16 October 2010 (2-1)",
+   "cats": [
+    "Abou Diaby"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abou Diaby"
+    ]
+   ],
+   "photoKey": "aboudiaby5092158607",
+   "photoNumber": "5092158607",
+   "passed": [
+    "in his own category \"Abou Diaby\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "5273 x 3591: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Diaby Scored (4075905277).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diaby_Scored_(4075905277).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Diaby_Scored_%284075905277%29.jpg/500px-Diaby_Scored_%284075905277%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Diaby_Scored_%284075905277%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "wonker from London, United Kingdom",
+   "date": "2009-11-04 22:14",
+   "object": "Diaby Scored (4075905277)",
+   "desc": "Abou Diaby during the 2009–10 UEFA Champions League group stage game between Arsenal and AZ Alkmaar (4–1), Emirates Stadium , London, England",
+   "cats": [
+    "Abou Diaby",
+    "Arsenal v AZ, 4 November 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abou Diaby"
+    ]
+   ],
+   "photoKey": "diabyscored4075905277",
+   "photoNumber": "4075905277",
+   "passed": [
+    "in his own category \"Abou Diaby\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Abou Diaby corner.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Abou_Diaby_corner.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Abou_Diaby_corner.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 469,
+    "h": 1124,
+    "original": true
+   },
+   "original": {
+    "w": 469,
+    "h": 1124,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Abou_Diaby_corner.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Arsenal_vs_Chelsea.jpg : Wonker derivative work: Kiagla ( talk )",
+   "date": "2010-07-14 20:21",
+   "object": "Abou Diaby corner",
+   "desc": "Abou Diaby",
+   "cats": [
+    "Abou Diaby"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abou Diaby"
+    ]
+   ],
+   "photoKey": "aboudiabycorner",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abou Diaby\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "469 x 1124: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Abou Diaby (5092198235).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abou_Diaby_(5092198235).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Abou_Diaby_%285092198235%29.jpg/500px-Abou_Diaby_%285092198235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Abou_Diaby_%285092198235%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-10-16 16:20",
+   "object": "Abou Diaby (5092198235)",
+   "desc": "Arsenal v Birmingham City The Emirates 16 October 2010 (2-1)",
+   "cats": [
+    "Abou Diaby"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abou Diaby"
+    ]
+   ],
+   "photoKey": "aboudiaby5092198235",
+   "photoNumber": "5092198235",
+   "passed": [
+    "in his own category \"Abou Diaby\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Abou Diaby (5092212791).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abou_Diaby_(5092212791).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Abou_Diaby_%285092212791%29.jpg/500px-Abou_Diaby_%285092212791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Abou_Diaby_%285092212791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-10-16 16:17",
+   "object": "Abou Diaby (5092212791)",
+   "desc": "Arsenal v Birmingham City The Emirates 16 October 2010 (2-1)",
+   "cats": [
+    "Abou Diaby"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abou Diaby"
+    ]
+   ],
+   "photoKey": "aboudiaby5092212791",
+   "photoNumber": "5092212791",
+   "passed": [
+    "in his own category \"Abou Diaby\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Abou Diaby (5092215891).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abou_Diaby_(5092215891).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Abou_Diaby_%285092215891%29.jpg/500px-Abou_Diaby_%285092215891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Abou_Diaby_%285092215891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2010-10-16 16:17",
+   "object": "Abou Diaby (5092215891)",
+   "desc": "Arsenal v Birmingham City The Emirates 16 October 2010 (2-1)",
+   "cats": [
+    "Abou Diaby"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abou Diaby"
+    ]
+   ],
+   "photoKey": "aboudiaby5092215891",
+   "photoNumber": "5092215891",
+   "passed": [
+    "in his own category \"Abou Diaby\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:22:50.394Z"
+}

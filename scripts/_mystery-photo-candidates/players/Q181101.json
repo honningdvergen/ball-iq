@@ -1,0 +1,34 @@
+{
+ "id": "Q181101",
+ "name": "Oleg Pashinin",
+ "era": "everyone else",
+ "rank": 1500,
+ "category": "Oleg Pashinin",
+ "categoriesOnRecord": [
+  "Oleg Pashinin"
+ ],
+ "p18": [
+  "Oleg Pashinin 2021.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oleg Pashinin"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:31:08.558Z"
+}

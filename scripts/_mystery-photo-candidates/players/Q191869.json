@@ -1,0 +1,181 @@
+{
+ "id": "Q191869",
+ "name": "Vincenzo Iaquinta",
+ "era": "everyone else",
+ "rank": 1175,
+ "category": "Vincenzo Iaquinta",
+ "categoriesOnRecord": [
+  "Vincenzo Iaquinta"
+ ],
+ "p18": [
+  "Vincenzo Iaquinta 2010.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vincenzo Iaquinta"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Gattuso & Iaquinta Cyprus-Italy.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vincenzo Iaquinta 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincenzo_Iaquinta_2010.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Vincenzo_Iaquinta_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 493,
+    "h": 727,
+    "original": true
+   },
+   "original": {
+    "w": 493,
+    "h": 727,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Vincenzo_Iaquinta_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2010",
+   "object": "Vincenzo Iaquinta 2010",
+   "desc": "Vincenzo Iaquinta in 2010",
+   "cats": [
+    "Vincenzo Iaquinta"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Vincenzo Iaquinta"
+    ]
+   ],
+   "photoKey": "vincenzoiaquinta2010",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "493 x 727: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Vincenzo Iaquinta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincenzo_Iaquinta.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Vincenzo_Iaquinta.jpg/500px-Vincenzo_Iaquinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 370,
+    "original": false
+   },
+   "original": {
+    "w": 718,
+    "h": 531,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Vincenzo_Iaquinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-10-07",
+   "object": "Vincenzo Iaquinta",
+   "desc": "Vincenzo Iaquinta",
+   "cats": [
+    "Juventus FC team jerseys (Nike)",
+    "Vincenzo Iaquinta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vincenzo Iaquinta"
+    ]
+   ],
+   "photoKey": "vincenzoiaquinta",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vincenzo Iaquinta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "718 x 531: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Juventus v Chievo, 5 April 2009 - Vincenzo Iaquinta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juventus_v_Chievo,_5_April_2009_-_Vincenzo_Iaquinta.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Juventus_v_Chievo%2C_5_April_2009_-_Vincenzo_Iaquinta.jpg/500px-Juventus_v_Chievo%2C_5_April_2009_-_Vincenzo_Iaquinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 518,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Juventus_v_Chievo%2C_5_April_2009_-_Vincenzo_Iaquinta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Carlo \"Granchius\" Bonini",
+   "date": "2009-04-05 14:58:36",
+   "object": "Juventus v Chievo, 5 April 2009 - Vincenzo Iaquinta",
+   "desc": "Turin (Italy), Olympic Stadium, April 5, 2009. Juventus F.C. — A.C. ChievoVerona 3-3, Matchday 30 of Italian League 2008–09 Serie A: Juventus' forward Vincenzo Iaquinta in action.",
+   "cats": [
+    "2009 photographs of Italy",
+    "History of Juventus FC",
+    "Juventus FC team jerseys (Nike)",
+    "Juventus v Chievo, 5 April 2009",
+    "Number 9 on association football kits",
+    "People with Nike association football shoes",
+    "Sportspeople from Italy in 2009",
+    "Vincenzo Iaquinta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vincenzo Iaquinta"
+    ]
+   ],
+   "photoKey": "juventusvchievo5april2009vincenzoiaquinta",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vincenzo Iaquinta\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "518 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:17:06.149Z"
+}

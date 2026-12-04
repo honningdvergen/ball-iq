@@ -1,0 +1,278 @@
+{
+ "id": "Q74681",
+ "name": "Carlos Bacca",
+ "era": "playing now",
+ "rank": 1544,
+ "category": "Carlos Bacca",
+ "categoriesOnRecord": [
+  "Carlos Bacca"
+ ],
+ "p18": [
+  "Carlos Bacca, 2012-07-17.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carlos Bacca"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (19).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Glorioso Deportivo Cali vs Boyacá Chicó 1-11-26 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Glorioso Deportivo Cali vs Boyacá Chicó 1-11-26 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Michael Bradley header (45272402752).jpg",
+   "another player's whole name",
+   "michael bradley"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Carlos Bacca, 2012-07-17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_Bacca,_2012-07-17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Carlos_Bacca%2C_2012-07-17.jpg/500px-Carlos_Bacca%2C_2012-07-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 868,
+    "original": false
+   },
+   "original": {
+    "w": 1849,
+    "h": 3209,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Carlos_Bacca%2C_2012-07-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mooi is de wereld",
+   "date": "2012-07-17",
+   "object": "Carlos Bacca, 2012-07-17",
+   "desc": "Foto van de Colombiaanse voetballer Carlos Bacca (°1986), genomen na een training op 17 juli 2012",
+   "cats": [
+    "Carlos Bacca"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Carlos Bacca"
+    ]
+   ],
+   "photoKey": "carlosbacca20120717",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1849 x 3209: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Carlos Bacca (16-01-2013).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_Bacca_(16-01-2013).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Carlos_Bacca_%2816-01-2013%29.JPG/500px-Carlos_Bacca_%2816-01-2013%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Carlos_Bacca_%2816-01-2013%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mooi is de wereld",
+   "date": "2013-01-16",
+   "object": "Carlos Bacca (16-01-2013)",
+   "desc": "Carlos Bacca tijdens een veldtraining van Club Brugge op 16 januari 2013",
+   "cats": [
+    "2013 in association football",
+    "Carlos Bacca"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Bacca"
+    ]
+   ],
+   "photoKey": "carlosbacca16012013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Bacca\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 125.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_125.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_125.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 547,
+    "original": false
+   },
+   "original": {
+    "w": 2253,
+    "h": 2467,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-04 00:01:55",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 125",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Carlos Bacca before his kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Carlos Bacca"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Bacca"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto125",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Bacca\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2253 x 2467: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 126.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_126.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_126.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-04 00:02:21",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 126",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Carlos Bacca before his kick during the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Carlos Bacca"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Bacca"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto126",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Bacca\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "FWC 2018 - Round of 16 - COL v ENG - Photo 127.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_127.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_127.jpg/500px-FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/FWC_2018_-_Round_of_16_-_COL_v_ENG_-_Photo_127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2018-07-04 00:02:39",
+   "object": "FWC 2018 - Round of 16 - COL v ENG - Photo 127",
+   "desc": "FIFA World Cup 2018, Round of 16, Colombia vs. England. Carlos Bacca after his missed kick at the shoot-out",
+   "cats": [
+    "2018 FIFA World Cup Match 56, Colombia v England",
+    "Carlos Bacca"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Bacca"
+    ]
+   ],
+   "photoKey": "fwc2018roundof16colvengphoto127",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Bacca\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:34:46.732Z"
+}

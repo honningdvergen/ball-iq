@@ -1,0 +1,34 @@
+{
+ "id": "Q467232",
+ "name": "Dudu Cearense",
+ "era": "stopped in 2015 or later",
+ "rank": 1367,
+ "category": "Dudu Cearense",
+ "categoriesOnRecord": [
+  "Dudu Cearense"
+ ],
+ "p18": [
+  "Dudu.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dudu Cearense"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:27:36.464Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "Q11365943",
+ "name": "Kosuke Nakamura",
+ "era": "playing now",
+ "rank": 1038,
+ "category": "Kōsuke Nakamura",
+ "categoriesOnRecord": [
+  "Kōsuke Nakamura"
+ ],
+ "p18": [
+  "Kosuke Nakamura Japan 2018.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kōsuke Nakamura"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kosuke Nakamura Japan 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kosuke_Nakamura_Japan_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kosuke_Nakamura_Japan_2018.jpg/500px-Kosuke_Nakamura_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 834,
+    "original": false
+   },
+   "original": {
+    "w": 573,
+    "h": 956,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Kosuke_Nakamura_Japan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Endoyatto",
+   "date": "2018-06-08",
+   "object": "Kosuke Nakamura Japan 2018",
+   "desc": "Kōsuke Nakamura at Switzerland vs Japan (June 2018)",
+   "cats": [
+    "Kōsuke Nakamura"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kōsuke Nakamura"
+    ]
+   ],
+   "photoKey": "kosukenakamurajapan2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "573 x 956: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:10:07.986Z"
+}

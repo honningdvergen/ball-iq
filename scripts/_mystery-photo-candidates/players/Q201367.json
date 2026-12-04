@@ -1,0 +1,264 @@
+{
+ "id": "Q201367",
+ "name": "Gregory van der Wiel",
+ "era": "stopped in 2015 or later",
+ "rank": 1520,
+ "category": "Gregory van der Wiel",
+ "categoriesOnRecord": [
+  "Gregory van der Wiel"
+ ],
+ "p18": [
+  "Gregory van der Wiel 20120609.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "file name: another player's whole name": 3,
+  "not a picture": 1,
+  "his whole name is not in its name or description": 7,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gregory van der Wiel"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Ajax at the White House.jpg",
+   "another player's last name",
+   "white"
+  ],
+  [
+   "De Jong V.d. Wiel NL 2011.jpg",
+   "another player's last name",
+   "jong"
+  ],
+  [
+   "Ebecilio Stekelenburg Van der Wiel.jpg",
+   "another player's last name",
+   "ebecilio"
+  ],
+  [
+   "EdgarDavids Vermaelen VdWiel.jpg",
+   "another player's last name",
+   "vermaelen"
+  ],
+  [
+   "Michael Krohn-Dehli - Gregory van der Wiel 20120609.jpg",
+   "another player's whole name",
+   "michael krohn dehli"
+  ],
+  [
+   "Nicolai Boilesen.jpg",
+   "another player's whole name",
+   "nicolai boilesen"
+  ],
+  [
+   "V Bommel, vd Wiel, de Zeeuw, v Bronckhorst.jpg",
+   "another player's last name",
+   "bommel"
+  ],
+  [
+   "Zoumana Camara, capitaine du PSG.jpg",
+   "another player's whole name",
+   "zoumana camara"
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Final Netherlands team.JPG",
+   "its text names another player",
+   "\"robin van persie\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gregory van der Wiel 20120609.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregory_van_der_Wiel_20120609.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gregory_van_der_Wiel_20120609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 437,
+    "h": 656,
+    "original": true
+   },
+   "original": {
+    "w": 437,
+    "h": 656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gregory_van_der_Wiel_20120609.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Неймырок/Dmitriy Neymyrok/Dmitrij Nejmyrok",
+   "date": "2012-06-09",
+   "object": "Gregory van der Wiel 20120609",
+   "desc": "UEFA Euro 2012 match between Netherlands and Denmark that took place in Kharkiv. Final result was 0:1 (Krohn-Delhi)",
+   "cats": [
+    "Gregory van der Wiel",
+    "Netherlands - Denmark, 9 Jun 2012",
+    "Sportspeople with tattoos"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gregory van der Wiel"
+    ]
+   ],
+   "photoKey": "gregoryvanderwiel20120609",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "437 x 656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gregory van der Wiel oranje.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregory_van_der_Wiel_oranje.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gregory_van_der_Wiel_oranje.jpg/500px-Gregory_van_der_Wiel_oranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 4644,
+    "h": 3060,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Gregory_van_der_Wiel_oranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "TBWA\\Busted",
+   "date": "2010-06-05 19:55:24",
+   "object": "Gregory van der Wiel oranje",
+   "desc": "Gregory van der Wiel",
+   "cats": [
+    "Gregory van der Wiel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregory van der Wiel"
+    ]
+   ],
+   "photoKey": "gregoryvanderwieloranje",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregory van der Wiel\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4644 x 3060: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Van der Wiel Ajax.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_der_Wiel_Ajax.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Van_der_Wiel_Ajax.jpg/500px-Van_der_Wiel_Ajax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 444,
+    "original": false
+   },
+   "original": {
+    "w": 743,
+    "h": 660,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Van_der_Wiel_Ajax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Давиденко Валерий",
+   "date": "2010-08-17",
+   "object": "Van der Wiel Ajax",
+   "desc": "Gregory van der Wiel",
+   "cats": [
+    "2010-08-17 Dynamo Kyiv vs Ajax",
+    "Gregory van der Wiel",
+    "Sportspeople with tattoos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregory van der Wiel"
+    ]
+   ],
+   "photoKey": "vanderwielajax",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregory van der Wiel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "743 x 660: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Gregory-van-der-Wiel3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gregory-van-der-Wiel3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Gregory-van-der-Wiel3.jpg/500px-Gregory-van-der-Wiel3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gregory-van-der-Wiel3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Paul Blank",
+   "date": "2007-10-21",
+   "object": "Gregory-van-der-Wiel3",
+   "desc": "Gregory van der Wiel",
+   "cats": [
+    "Gregory van der Wiel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gregory van der Wiel"
+    ]
+   ],
+   "photoKey": "gregoryvanderwiel3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gregory van der Wiel\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:32:36.694Z"
+}

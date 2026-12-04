@@ -1,0 +1,78 @@
+{
+ "id": "Q982153",
+ "name": "Kazuma Watanabe",
+ "era": "playing now",
+ "rank": 1116,
+ "category": "Kazuma Watanabe (footballer)",
+ "categoriesOnRecord": [
+  "Kazuma Watanabe (footballer)"
+ ],
+ "p18": [
+  "Kazuma Watanabe 2013.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kazuma Watanabe (footballer)"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kazuma Watanabe 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kazuma_Watanabe_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Kazuma_Watanabe_2017.jpg/500px-Kazuma_Watanabe_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1092,
+    "original": false
+   },
+   "original": {
+    "w": 715,
+    "h": 1561,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Kazuma_Watanabe_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2017-09-09",
+   "object": "Kazuma Watanabe 2017",
+   "desc": "Kazuma Watanabe （ Vissel Kobe ）",
+   "cats": [
+    "Kazuma Watanabe (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kazuma Watanabe (footballer)"
+    ]
+   ],
+   "photoKey": "kazumawatanabe2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kazuma Watanabe (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "715 x 1561: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:14:56.105Z"
+}

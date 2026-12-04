@@ -1,0 +1,130 @@
+{
+ "id": "Q201885",
+ "name": "Theofanis Gekas",
+ "era": "stopped in 2015 or later",
+ "rank": 1523,
+ "category": "Theofanis Gekas",
+ "categoriesOnRecord": [
+  "Theofanis Gekas"
+ ],
+ "p18": [
+  "Gekas.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Theofanis Gekas"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Gdansk PGE Arena GER-GRE Euro 2012 28 Gekas.jpg",
+   "another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gekas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gekas.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gekas.jpg/500px-Gekas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 2133,
+    "h": 2998,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Gekas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Andreas Nowak",
+   "date": "2007-08-03",
+   "object": "Gekas",
+   "desc": "Theofanis Gekas beim Training von Bayer 04 Leverkusen",
+   "cats": [
+    "Theofanis Gekas"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Theofanis Gekas"
+    ]
+   ],
+   "photoKey": "gekas",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "2133 x 2998: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "PA110087Gekas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PA110087Gekas.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/PA110087Gekas.jpg/500px-PA110087Gekas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 811,
+    "original": false
+   },
+   "original": {
+    "w": 762,
+    "h": 1236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/PA110087Gekas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Sportingn",
+   "date": "2008-10-11",
+   "object": "PA110087Gekas",
+   "desc": "Theofanis Gekas Greece vs Moldova",
+   "cats": [
+    "Greece v Moldova, 11 October 2008",
+    "Theofanis Gekas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Theofanis Gekas"
+    ]
+   ],
+   "photoKey": "pa110087gekas",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Theofanis Gekas\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "762 x 1236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:32:48.626Z"
+}

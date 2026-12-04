@@ -1,0 +1,243 @@
+{
+ "id": "Q493081",
+ "name": "Paco Gento",
+ "era": "everyone else",
+ "rank": 1126,
+ "category": "Francisco Gento",
+ "categoriesOnRecord": [
+  "Francisco Gento"
+ ],
+ "p18": [
+  "Gento with Leo Horn , Di Stefano (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 4,
+  "file name: another player's whole name": 2,
+  "art, by its text or categories": 1,
+  "licence or author": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 9,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Francisco Gento"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "1961–62 European Cup - Juventus v Real Madrid - John Charles and Francisco Gento.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1961–62 European Cup - Juventus v Real Madrid - Puskás, Gento and Araquistáin.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Real Madrid tegen Ajax 2-1. Gento (links) en Veloso die de doelpunten maakten, Bestanddeelnr 920-7773.jpg",
+   "another player's last name",
+   "veloso"
+  ],
+  [
+   "Amancio, Muñoz, Gento.jpg",
+   "another player's last name",
+   "munoz"
+  ],
+  [
+   "Amsterdam tegen Real Madrid 1-4 in het Olympisch Stadion te Amsterdam, vlnr, Gento, Leo Horn , Di Stefano en Wilkes; Bestanddeelnr 910-4823.jpg",
+   "another player's last name",
+   "horn"
+  ],
+  [
+   "Gento with Leo Horn , Di Stefano (cropped).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Real Madrid op Spaanse Ambassade te Den Haag , Puskas en Spaanse Ambassadeur, Bestanddeelnr 918-1473.jpg",
+   "another player's last name",
+   "puskas"
+  ],
+  [
+   "V.l.n.r. Amancio, Miguel Muñoz (trainer), Gento, Bestanddeelnr 924-4486 (Gento cropped).jpg",
+   "another player's whole name",
+   "miguel munoz"
+  ],
+  [
+   "V.l.n.r. Amancio, Miguel Muñoz (trainer), Gento, Bestanddeelnr 924-4486.jpg",
+   "another player's whole name",
+   "miguel munoz"
+  ]
+ ],
+ "doubts": [
+  [
+   "Real Madrid (1966).jpg",
+   "its text names another player",
+   "\"jose araquistain\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gento (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gento_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Gento_%28cropped%29.jpg/500px-Gento_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 626,
+    "original": false
+   },
+   "original": {
+    "w": 545,
+    "h": 682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Gento_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 nl",
+   "author": "Rob Bogaerts for Anefo , [onbekend] / neg. stroken, 1945-1989, 2.24.01.05, item number 918-1565",
+   "date": "1965-09-08",
+   "object": "Gento (cropped)",
+   "desc": "Real Madrid player Francisco Gento dribbling the ball in a match vs. Dutch team Feyenoord.",
+   "cats": [
+    "1965 in the Netherlands",
+    "20th-century men of Spain",
+    "Association football players in 1965",
+    "Black and white photographs in the 1960s",
+    "Black and white photographs of Spain",
+    "Feyenoord v Real Madrid, 8 September 1965",
+    "Football photography by Jack de Nijs",
+    "Francisco Gento",
+    "Photographs by Jack de Nijs in Rotterdam (1965)",
+    "Real Madrid C.F. matches in UEFA Champions League"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Francisco Gento"
+    ]
+   ],
+   "photoKey": "gento",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Francisco Gento\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15",
+    "545 x 682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Paco Gento (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Paco_Gento_(cropped).png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Paco_Gento_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 458,
+    "h": 692,
+    "original": true
+   },
+   "original": {
+    "w": 458,
+    "h": 692,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Paco_Gento_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "NL-HaNA, ANEFO / neg. stroken, 1945-1989, 2.24.01.05, item number 920-7773",
+   "date": "1967-10-11",
+   "object": "Paco Gento (cropped)",
+   "desc": "Paco Gento (cropped)",
+   "cats": [
+    "1967 black and white photographs of people",
+    "Black and white photographs of Spain in the 1960s",
+    "Black and white photographs of association football",
+    "Black and white photographs of men smiling with teeth",
+    "Francisco Gento",
+    "October 1967 Spain photographs",
+    "Photographs by Ron Kroon",
+    "Real Madrid v Ajax, 11 October 1967",
+    "Sportspeople from Spain in 1967"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Francisco Gento"
+    ]
+   ],
+   "photoKey": "pacogento",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Francisco Gento\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1967, after he was 15",
+    "458 x 692: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Estadio Santiago Bernabéu, homenaje a Gento.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u,_homenaje_a_Gento.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Estadio_Santiago_Bernab%C3%A9u%2C_homenaje_a_Gento.jpg/500px-Estadio_Santiago_Bernab%C3%A9u%2C_homenaje_a_Gento.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 3120,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Estadio_Santiago_Bernab%C3%A9u%2C_homenaje_a_Gento.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Javi Rubi",
+   "date": "2022-01-23 16:11:42",
+   "object": "Estadio Santiago Bernabéu, homenaje a Gento",
+   "desc": "Homenaje a Paco Gento en el Santiago Bernabéu",
+   "cats": [
+    "Francisco Gento",
+    "Interior of Santiago Bernabéu Stadium"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Francisco Gento"
+    ]
+   ],
+   "photoKey": "estadiosantiagobernabeuhomenajeagento",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Francisco Gento\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4160 x 3120: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:15:16.220Z"
+}

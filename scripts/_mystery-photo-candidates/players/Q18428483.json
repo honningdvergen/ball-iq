@@ -1,0 +1,262 @@
+{
+ "id": "Q18428483",
+ "name": "Sofyan Amrabat",
+ "era": "playing now",
+ "rank": 1298,
+ "category": "Sofyan Amrabat",
+ "categoriesOnRecord": [
+  "Sofyan Amrabat"
+ ],
+ "p18": [
+  "Sofyan Amrabat Brazil V Morocco 13 June 2026-63.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 3,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sofyan Amrabat"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 28 (cropped).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 28.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 33 (cropped).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 33.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 03.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Martin Odegaard Sofyan Amrabat Morocco v Norway 7 June 2026-216.jpg",
+   "another player's whole name",
+   "martin odegaard"
+  ],
+  [
+   "Sofyan Amrabat vs Niger (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spain vs Morocco (11).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sofyan Amrabat Brazil V Morocco 13 June 2026-63.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sofyan_Amrabat_Brazil_V_Morocco_13_June_2026-63.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sofyan_Amrabat_Brazil_V_Morocco_13_June_2026-63.jpg/500px-Sofyan_Amrabat_Brazil_V_Morocco_13_June_2026-63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Sofyan_Amrabat_Brazil_V_Morocco_13_June_2026-63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 18:01:01",
+   "object": "Sofyan Amrabat Brazil V Morocco 13 June 2026-63",
+   "desc": "Sofyan Amrabat during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Ayoube Amaimouni",
+    "Sofyan Amrabat",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sofyan Amrabat"
+    ]
+   ],
+   "photoKey": "sofyanamrabatbrazilvmorocco13june202663",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sofyan Amrabat France v Morocco 9 July 2026-026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sofyan_Amrabat_France_v_Morocco_9_July_2026-026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Sofyan_Amrabat_France_v_Morocco_9_July_2026-026.jpg/500px-Sofyan_Amrabat_France_v_Morocco_9_July_2026-026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Sofyan_Amrabat_France_v_Morocco_9_July_2026-026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 15:31:15",
+   "object": "Sofyan Amrabat France v Morocco 9 July 2026-026",
+   "desc": "Sofyan Amrabat during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Sofyan Amrabat",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sofyan Amrabat"
+    ]
+   ],
+   "photoKey": "sofyanamrabatfrancevmorocco9july2026026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sofyan Amrabat\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sofyan Amrabat France v Morocco 9 July 2026-033.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sofyan_Amrabat_France_v_Morocco_9_July_2026-033.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Sofyan_Amrabat_France_v_Morocco_9_July_2026-033.jpg/500px-Sofyan_Amrabat_France_v_Morocco_9_July_2026-033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sofyan_Amrabat_France_v_Morocco_9_July_2026-033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 15:33:28",
+   "object": "Sofyan Amrabat France v Morocco 9 July 2026-033",
+   "desc": "Sofyan Amrabat during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Sofyan Amrabat",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sofyan Amrabat"
+    ]
+   ],
+   "photoKey": "sofyanamrabatfrancevmorocco9july2026033",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sofyan Amrabat\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Sofyan Amrabat France v Morocco 9 July 2026-194.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sofyan_Amrabat_France_v_Morocco_9_July_2026-194.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sofyan_Amrabat_France_v_Morocco_9_July_2026-194.jpg/500px-Sofyan_Amrabat_France_v_Morocco_9_July_2026-194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sofyan_Amrabat_France_v_Morocco_9_July_2026-194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 17:49:54",
+   "object": "Sofyan Amrabat France v Morocco 9 July 2026-194",
+   "desc": "Sofyan Amrabat during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Sofyan Amrabat",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sofyan Amrabat"
+    ]
+   ],
+   "photoKey": "sofyanamrabatfrancevmorocco9july2026194",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sofyan Amrabat\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:22:46.359Z"
+}

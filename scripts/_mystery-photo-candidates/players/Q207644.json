@@ -1,0 +1,289 @@
+{
+ "id": "Q207644",
+ "name": "Cuauhtémoc Blanco",
+ "era": "stopped in 2015 or later",
+ "rank": 1326,
+ "category": "Cuauhtémoc Blanco",
+ "categoriesOnRecord": [
+  "Cuauhtémoc Blanco"
+ ],
+ "p18": [
+  "Cuauhtémoc Blanco MORELOS (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 3,
+  "a relative": 1,
+  "description: another player's last name": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cuauhtémoc Blanco"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Xolos de Caliente y Tiburones del Veracruz.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Xolos vs dorados-13.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Cuauhtémoc Blanco Chicago Cinco de Mayo 2009.jpg",
+   "a relative",
+   "\"brother\""
+  ],
+  [
+   "Entrega de la Autopista Siglo XXI.jpg",
+   "description: another player's last name",
+   "enrique"
+  ],
+  [
+   "Modernización del Libramiento de Cuernavaca 1.jpg",
+   "description: another player's last name",
+   "enrique"
+  ],
+  [
+   "Modernización del Libramiento de Cuernavaca 2.jpg",
+   "description: another player's last name",
+   "enrique"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cuauhtémoc Blanco MORELOS (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuauht%C3%A9moc_Blanco_MORELOS_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Cuauht%C3%A9moc_Blanco_MORELOS_%28cropped%29.jpg/500px-Cuauht%C3%A9moc_Blanco_MORELOS_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 531,
+    "h": 708,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Cuauht%C3%A9moc_Blanco_MORELOS_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Sebastian Gom",
+   "date": "2024-01-02",
+   "object": "Cuauhtémoc Blanco MORELOS (cropped)",
+   "desc": "Cuauhtémoc Blanco",
+   "cats": [
+    "Cuauhtémoc Blanco"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Cuauhtémoc Blanco"
+    ]
+   ],
+   "photoKey": "cuauhtemocblancomorelos",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "531 x 708: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Cuauhtémoc Blanco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuauht%C3%A9moc_Blanco.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Cuauht%C3%A9moc_Blanco.jpg/500px-Cuauht%C3%A9moc_Blanco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 354,
+    "original": false
+   },
+   "original": {
+    "w": 2540,
+    "h": 1799,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Cuauht%C3%A9moc_Blanco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Hefebreo vivodefutbol.com",
+   "date": "2010-10-17",
+   "object": "Cuauhtémoc Blanco",
+   "desc": "Cuauhtémoc Blanco whit Irapuato in 2010",
+   "cats": [
+    "2010 in association football",
+    "Cuauhtémoc Blanco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cuauhtémoc Blanco"
+    ]
+   ],
+   "photoKey": "cuauhtemocblanco",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cuauhtémoc Blanco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "2540 x 1799: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Cuauhtémoc Blanco-Dorados.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuauht%C3%A9moc_Blanco-Dorados.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Cuauht%C3%A9moc_Blanco-Dorados.jpg/500px-Cuauht%C3%A9moc_Blanco-Dorados.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 830,
+    "original": false
+   },
+   "original": {
+    "w": 661,
+    "h": 1097,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Cuauht%C3%A9moc_Blanco-Dorados.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hefebreo",
+   "date": "2012-07-18",
+   "object": "Cuauhtémoc Blanco-Dorados",
+   "desc": "Mexican player Cuauhtémoc Blanco",
+   "cats": [
+    "Club Tijuana v Dorados de Sinaloa, 13 July 2012",
+    "Cuauhtémoc Blanco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cuauhtémoc Blanco"
+    ]
+   ],
+   "photoKey": "cuauhtemocblancodorados",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cuauhtémoc Blanco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "661 x 1097: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Cuauhtemoc Blanco 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuauhtemoc_Blanco_2.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Cuauhtemoc_Blanco_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 457,
+    "h": 686,
+    "original": true
+   },
+   "original": {
+    "w": 457,
+    "h": 686,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Cuauhtemoc_Blanco_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Original: Presidencia de la República Mexicana Derivative work: AntoFran",
+   "date": "2019-01-02 19:09:24",
+   "object": "Cuauhtemoc Blanco 2",
+   "desc": "Cuauhtemoc Blanco, presidente municipal de Cuernavaca, Morelos.",
+   "cats": [
+    "Cuauhtémoc Blanco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cuauhtémoc Blanco"
+    ]
+   ],
+   "photoKey": "cuauhtemocblanco2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cuauhtémoc Blanco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "457 x 686: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Cuauhtémoc Blanco MORELOS.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuauht%C3%A9moc_Blanco_MORELOS.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cuauht%C3%A9moc_Blanco_MORELOS.jpg/500px-Cuauht%C3%A9moc_Blanco_MORELOS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1151,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Cuauht%C3%A9moc_Blanco_MORELOS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Sebastian Gom",
+   "date": "2024-01-02",
+   "object": "Cuauhtémoc Blanco MORELOS",
+   "desc": "Cuauhtémoc Blanco",
+   "cats": [
+    "Cuauhtémoc Blanco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cuauhtémoc Blanco"
+    ]
+   ],
+   "photoKey": "cuauhtemocblancomorelos",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cuauhtémoc Blanco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1151 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:23:46.379Z"
+}

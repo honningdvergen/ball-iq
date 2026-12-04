@@ -1,0 +1,146 @@
+{
+ "id": "Q46679",
+ "name": "Idrissa Gueye",
+ "era": "stopped in 2015 or later",
+ "rank": 1168,
+ "category": "Idrissa Gueye",
+ "categoriesOnRecord": [
+  "Idrissa Gueye"
+ ],
+ "p18": [
+  "Idrissa Gueye (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 4,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 5,
+  "file name: a joining word": 1,
+  "a scene, by its name": 2,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 50
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Idrissa Gueye"
+   ],
+   "files": 73,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 73,
+ "someoneElse": [
+  [
+   "160430 Watford v Aston Villa-355 (26681544012).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-532 (26775352765).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-533 (26502533960).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "160430 Watford v Aston Villa-534 (26775343075).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Aurelien Tchouameni Ibrahim Mbaye France v Senegal 16 June 2026-457.jpg",
+   "another player's whole name",
+   "aurelien tchouameni"
+  ],
+  [
+   "Corchia, Eto'o, Gueye.JPG",
+   "another player's last name",
+   "corchia"
+  ],
+  [
+   "Entrée des équipes du Senegal et du Burkina.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Idrissa Gueye - Lens v PSG (10-09-2020).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lamine Camara Aurelien Tchouameni France v Senegal 16 June 2026-415.jpg",
+   "another player's whole name",
+   "lamine camara"
+  ],
+  [
+   "Lens - PSG (10-09-2020) 11.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - PSG (10-09-2020) 32.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - PSG (10-09-2020) 38.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Krasnodar-Lille (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-Lille_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Krasnodar-Lille_%281%29.jpg/500px-Krasnodar-Lille_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 465,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 497,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Krasnodar-Lille_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владислав Федченко",
+   "date": "2014-11-28 16:20:55",
+   "object": "Krasnodar-Lille (1)",
+   "desc": "Idrissa Gueye",
+   "cats": [
+    "Idrissa Gueye"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Idrissa Gueye"
+    ]
+   ],
+   "photoKey": "krasnodarlille1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Idrissa Gueye\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "534 x 497: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:16:50.320Z"
+}

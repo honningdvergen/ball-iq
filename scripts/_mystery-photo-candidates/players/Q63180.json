@@ -1,0 +1,230 @@
+{
+ "id": "Q63180",
+ "name": "Kamil Glik",
+ "era": "playing now",
+ "rank": 1063,
+ "category": "Kamil Glik",
+ "categoriesOnRecord": [
+  "Kamil Glik"
+ ],
+ "p18": [
+  "Kamil Glik 2018.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kamil Glik"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Poland vs Colombia 2018 World Cup 22 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Tosun's Back in match situation (2017).jpg",
+   "another player's last name",
+   "tosun"
+  ],
+  [
+   "Украина - Польша 0-1. 21 июня 2016 года — 692374 (Arkadiusz Milik).jpg",
+   "another player's whole name",
+   "arkadiusz milik"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kamil Glik 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kamil_Glik_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kamil_Glik_2018.jpg/500px-Kamil_Glik_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 761,
+    "original": false
+   },
+   "original": {
+    "w": 560,
+    "h": 852,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kamil_Glik_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-28",
+   "object": "Kamil Glik 2018",
+   "desc": "Polish footballer Kamil Glik on 28 June 2018, during the 2018 FIFA World Cup group stage match between Poland and Japan.",
+   "cats": [
+    "2018 FIFA World Cup Match 47, Japan v Poland",
+    "Kamil Glik"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kamil Glik"
+    ]
+   ],
+   "photoKey": "kamilglik2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "560 x 852: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Torino-Zenit (17).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Torino-Zenit_(17).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Torino-Zenit_%2817%29.jpg/500px-Torino-Zenit_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 601,
+    "original": false
+   },
+   "original": {
+    "w": 779,
+    "h": 936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Torino-Zenit_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-03-20 00:47:52",
+   "object": "Torino-Zenit (17)",
+   "desc": "20.03.15. Италия, Турин, «Стадио Олимпико». Лига Европы УЕФА, 1/8 финала, «Торино» — «Зенит». Kamil Glik",
+   "cats": [
+    "Kamil Glik"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kamil Glik"
+    ]
+   ],
+   "photoKey": "torinozenit17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kamil Glik\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "779 x 936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Zenit-Torino (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Torino_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Zenit-Torino_%289%29.jpg/500px-Zenit-Torino_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1007,
+    "original": false
+   },
+   "original": {
+    "w": 503,
+    "h": 1013,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Zenit-Torino_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-03-12 20:04:05",
+   "object": "Zenit-Torino (9)",
+   "desc": "Kamil Glik",
+   "cats": [
+    "Kamil Glik"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kamil Glik"
+    ]
+   ],
+   "photoKey": "zenittorino9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kamil Glik\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "503 x 1013: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "CSKA-Monaco (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Monaco_(3).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/CSKA-Monaco_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 440,
+    "h": 686,
+    "original": true
+   },
+   "original": {
+    "w": 440,
+    "h": 686,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/CSKA-Monaco_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-10-19 19:33:39",
+   "object": "CSKA-Monaco (3)",
+   "desc": "Kamil Glik",
+   "cats": [
+    "Kamil Glik"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kamil Glik"
+    ]
+   ],
+   "photoKey": "cskamonaco3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kamil Glik\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "440 x 686: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:11:54.090Z"
+}

@@ -1,0 +1,69 @@
+{
+ "id": "Q311739",
+ "name": "Leônidas",
+ "era": "everyone else",
+ "rank": 1201,
+ "category": "Leônidas da Silva",
+ "categoriesOnRecord": [
+  "Leônidas da Silva"
+ ],
+ "p18": [
+  "Leonidas dasilva.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "not a picture": 2,
+  "file name: a joining word": 1,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Leônidas da Silva"
+   ],
+   "files": 7,
+   "skipped": [
+    [
+     "Leônidas da Silva by year",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Brasil - Copa Rio Branco 1932.jpg",
+   "another player's last name",
+   "branco"
+  ],
+  [
+   "Diamante negro - leonidas da silva - museu do futebol.jpg",
+   "another player's last name",
+   "negro"
+  ],
+  [
+   "Memorial - leonidas da silva - 01.jpg",
+   "another player's last name",
+   "silva"
+  ],
+  [
+   "Píndaro e Leônidas da Silva, Fluminense X São Paulo (sem data).tiff",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Leonidas dasilva.jpg",
+   "another player's last name",
+   "dasilva"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:19:56.198Z"
+}

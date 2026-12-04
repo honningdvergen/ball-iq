@@ -1,0 +1,51 @@
+{
+ "id": "Q125063",
+ "name": "Paulo Silas",
+ "era": "everyone else",
+ "rank": 1547,
+ "category": "Paulo Silas",
+ "categoriesOnRecord": [
+  "Paulo Silas"
+ ],
+ "p18": [
+  "Paulo Silas.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paulo Silas"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Paulo Silas 2011 1.jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Paulo Silas 2011 2.jpg",
+   "description: another player's last name",
+   "arabi"
+  ],
+  [
+   "Paulo Silas.jpg",
+   "description: another player's last name",
+   "arabi"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:34:54.741Z"
+}

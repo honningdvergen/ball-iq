@@ -1,0 +1,42 @@
+{
+ "id": "Q552917",
+ "name": "Toninho Cerezo",
+ "era": "everyone else",
+ "rank": 1705,
+ "category": "Toninho Cerezo",
+ "categoriesOnRecord": [
+  "Toninho Cerezo"
+ ],
+ "p18": [
+  "Toninho cerezo in 1982.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "licence or author": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Toninho Cerezo"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Antônio Carlos Cerezo (Toninho Cerezo) 01.jpg",
+   "another player's last name",
+   "antonio"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:43:08.766Z"
+}

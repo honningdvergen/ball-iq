@@ -1,0 +1,386 @@
+{
+ "id": "Q558862",
+ "name": "Daigo Kobayashi",
+ "era": "stopped in 2015 or later",
+ "rank": 982,
+ "category": "Daigo Kobayashi",
+ "categoriesOnRecord": [
+  "Daigo Kobayashi"
+ ],
+ "p18": [
+  "Daigo Kobayashi 04.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daigo Kobayashi"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Pálmi and Daigo.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Daigo Kobayashi 04.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Daigo_Kobayashi_04.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Daigo_Kobayashi_04.JPG/500px-Daigo_Kobayashi_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1629,
+    "h": 2445,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Daigo_Kobayashi_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kjetil Ree",
+   "date": "2009-02-26",
+   "object": "Daigo Kobayashi 04",
+   "desc": "Japanese footballer Daigo Kobayashi .",
+   "cats": [
+    "Daigo Kobayashi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Daigo Kobayashi"
+    ]
+   ],
+   "photoKey": "daigokobayashi04",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1629 x 2445: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Daigo Kobayashi 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Daigo_Kobayashi_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Daigo_Kobayashi_01.JPG/500px-Daigo_Kobayashi_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1194,
+    "h": 1791,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Daigo_Kobayashi_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kjetil Ree",
+   "date": "2009-02-26",
+   "object": "Daigo Kobayashi 01",
+   "desc": "Japanese footballer Daigo Kobayashi .",
+   "cats": [
+    "Daigo Kobayashi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daigo Kobayashi"
+    ]
+   ],
+   "photoKey": "daigokobayashi01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daigo Kobayashi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1194 x 1791: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Daigo Kobayashi 08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daigo_Kobayashi_08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Daigo_Kobayashi_08.jpg/500px-Daigo_Kobayashi_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1520,
+    "h": 2280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Daigo_Kobayashi_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kjetil Ree",
+   "date": "2009-03-08",
+   "object": "Daigo Kobayashi 08",
+   "desc": "Japanese footballer Daigo Kobayashi .",
+   "cats": [
+    "Daigo Kobayashi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daigo Kobayashi"
+    ]
+   ],
+   "photoKey": "daigokobayashi08",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daigo Kobayashi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1520 x 2280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Daigo Kobayashi 03.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Daigo_Kobayashi_03.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Daigo_Kobayashi_03.JPG/500px-Daigo_Kobayashi_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 924,
+    "h": 1386,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Daigo_Kobayashi_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kjetil Ree",
+   "date": "2009-02-26",
+   "object": "Daigo Kobayashi 03",
+   "desc": "Japanese footballer Daigo Kobayashi .",
+   "cats": [
+    "Daigo Kobayashi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daigo Kobayashi"
+    ]
+   ],
+   "photoKey": "daigokobayashi03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daigo Kobayashi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "924 x 1386: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Daigo Kobayashi 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Daigo_Kobayashi_02.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Daigo_Kobayashi_02.JPG/500px-Daigo_Kobayashi_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2863,
+    "h": 1909,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Daigo_Kobayashi_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kjetil Ree",
+   "date": "2009-02-26",
+   "object": "Daigo Kobayashi 02",
+   "desc": "Japanese footballer Daigo Kobayashi .",
+   "cats": [
+    "Daigo Kobayashi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daigo Kobayashi"
+    ]
+   ],
+   "photoKey": "daigokobayashi02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daigo Kobayashi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2863 x 1909: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Daigo Kobayashi 05.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Daigo_Kobayashi_05.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Daigo_Kobayashi_05.JPG/500px-Daigo_Kobayashi_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Daigo_Kobayashi_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kjetil Ree",
+   "date": "2009-02-26",
+   "object": "Daigo Kobayashi 05",
+   "desc": "Japanese footballer Daigo Kobayashi .",
+   "cats": [
+    "Daigo Kobayashi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daigo Kobayashi"
+    ]
+   ],
+   "photoKey": "daigokobayashi05",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daigo Kobayashi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Daigo Kobayashi 06.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Daigo_Kobayashi_06.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Daigo_Kobayashi_06.JPG/500px-Daigo_Kobayashi_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Daigo_Kobayashi_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kjetil Ree",
+   "date": "2009-02-26",
+   "object": "Daigo Kobayashi 06",
+   "desc": "Japanese footballer Daigo Kobayashi .",
+   "cats": [
+    "Daigo Kobayashi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daigo Kobayashi"
+    ]
+   ],
+   "photoKey": "daigokobayashi06",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daigo Kobayashi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Daigo Kobayashi 07.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Daigo_Kobayashi_07.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Daigo_Kobayashi_07.JPG/500px-Daigo_Kobayashi_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Daigo_Kobayashi_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kjetil Ree",
+   "date": "2009-02-26",
+   "object": "Daigo Kobayashi 07",
+   "desc": "Japanese footballer Daigo Kobayashi .",
+   "cats": [
+    "Daigo Kobayashi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Daigo Kobayashi"
+    ]
+   ],
+   "photoKey": "daigokobayashi07",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Daigo Kobayashi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T16:08:50.003Z"
+}

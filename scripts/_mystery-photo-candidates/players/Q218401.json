@@ -1,0 +1,254 @@
+{
+ "id": "Q218401",
+ "name": "Roberto Soldado",
+ "era": "stopped in 2015 or later",
+ "rank": 1339,
+ "category": "Roberto Soldado",
+ "categoriesOnRecord": [
+  "Roberto Soldado"
+ ],
+ "p18": [
+  "Soldado Spain.png"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's last name": 7,
+  "not a picture": 1,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 5,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roberto Soldado"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Eriksen and Soldado.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Eriksen Spurs.jpg",
+   "another player's last name",
+   "eriksen"
+  ],
+  [
+   "Soldado valencia.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Soldado vs Juanfran.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Alvaro Arbeloa 2.jpg",
+   "another player's whole name",
+   "alvaro arbeloa"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Arturo Vidal, Raul Albiol, Francesc Fabregas and David Pizarro 1.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - David Pizarro, Raul Albiol, Javi Garcia, Arturo Vidal, Marcos Gonzalez and Roberto Soldado.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Javi Garcia, Alexis Sanchez and Roberto Soldado.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Marcos Gonzalez and Roberto Soldado.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Raul Abliol, Francesc Fabregas, David Pizarro and Gonzalo Jara.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Sergio Ramos 1.jpg",
+   "another player's whole name",
+   "sergio ramos"
+  ],
+  [
+   "Valencia CF - Español 2012 ^12 - Flickr - Víctor Gutiérrez Navarro.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Valencia CF - Español 2012 ^33 - Flickr - Víctor Gutiérrez Navarro.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Valencia CF - Español 2012 ^34 - Flickr - Víctor Gutiérrez Navarro.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Valencia CF - Español 2012 ^35 - Flickr - Víctor Gutiérrez Navarro.jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Valencia CF - Español 2012 ^36 - Flickr - Víctor Gutiérrez Navarro.jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Roberto Soldado (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roberto_Soldado_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Roberto_Soldado_%282%29.jpg/500px-Roberto_Soldado_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 954,
+    "original": false
+   },
+   "original": {
+    "w": 1063,
+    "h": 2028,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Roberto_Soldado_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2013-09-22 16:38",
+   "object": "Roberto Soldado (2)",
+   "desc": "Roberto Soldado playing for Tottenham Hotspur",
+   "cats": [
+    "Cardiff City v Tottenham Hotspur, 22 September 2013",
+    "Roberto Soldado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roberto Soldado"
+    ]
+   ],
+   "photoKey": "robertosoldado2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roberto Soldado\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1063 x 2028: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Soldado Spurs.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Soldado_Spurs.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Soldado_Spurs.jpg/500px-Soldado_Spurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 610,
+    "original": false
+   },
+   "original": {
+    "w": 1336,
+    "h": 1630,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Soldado_Spurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2013-09-22 16:04",
+   "object": "Soldado Spurs",
+   "desc": "Roberto Soldado playing for Tottenham Hotspur in 2013",
+   "cats": [
+    "Cardiff City v Tottenham Hotspur, 22 September 2013",
+    "Roberto Soldado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roberto Soldado"
+    ]
+   ],
+   "photoKey": "soldadospurs",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roberto Soldado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1336 x 1630: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Soldado capità.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Soldado_capit%C3%A0.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Soldado_capit%C3%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 428,
+    "h": 698,
+    "original": true
+   },
+   "original": {
+    "w": 428,
+    "h": 698,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Soldado_capit%C3%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "CarlosRM",
+   "date": "2011-08-27",
+   "object": "Soldado capità",
+   "desc": "El capità merengot Roberto Soldado",
+   "cats": [
+    "Roberto Soldado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roberto Soldado"
+    ]
+   ],
+   "photoKey": "soldadocapita",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roberto Soldado\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "428 x 698: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:25:28.416Z"
+}

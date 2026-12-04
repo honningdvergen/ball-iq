@@ -1,0 +1,52 @@
+{
+ "id": "Q311445",
+ "name": "Vavá",
+ "era": "everyone else",
+ "rank": 1200,
+ "category": "Vavá",
+ "categoriesOnRecord": [
+  "Vavá"
+ ],
+ "p18": [
+  "Vavá en 1962.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3,
+  "art, by its text or categories": 1,
+  "licence or author": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vavá"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Brazilian players Vavá, Gilmar, Garrincha and Moseir.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Brasil - 1958.jpg",
+   "its text names another player",
+   "\"vicente feola\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:19:52.225Z"
+}

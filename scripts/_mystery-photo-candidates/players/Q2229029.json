@@ -1,0 +1,42 @@
+{
+ "id": "Q2229029",
+ "name": "Hiromi Hara",
+ "era": "everyone else",
+ "rank": 1123,
+ "category": "Hiromi Hara",
+ "categoriesOnRecord": [
+  "Hiromi Hara"
+ ],
+ "p18": [
+  "Hiromi Hara 20140120.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hiromi Hara"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Hiromi Hara and Jōji Hisaeda 20140120.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:15:08.098Z"
+}

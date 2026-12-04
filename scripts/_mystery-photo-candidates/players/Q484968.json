@@ -1,0 +1,546 @@
+{
+ "id": "Q484968",
+ "name": "Louis Saha",
+ "era": "everyone else",
+ "rank": 1128,
+ "category": "Louis Saha",
+ "categoriesOnRecord": [
+  "Louis Saha"
+ ],
+ "p18": [
+  "Louis Saha (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "file name: a joining word": 2,
+  "also in another person's category": 1,
+  "description: another player's last name": 28,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 8,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Louis Saha"
+   ],
+   "files": 56,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 56,
+ "someoneElse": [
+  [
+   "Man U vs Spurs 2006, Jenas taking a corner kick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sylvain Distin Louis Saha vs ManU 2009.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Flickr - Ronnie Macdonald - Louis Saha makes his debut for Sunderland.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Martin O'Neill\")"
+  ],
+  [
+   "Louis Saha 2021 - Q&A SM7 9713 (51649369163).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2019 - Backstage - Day 1 SM0 9519 (49019407246).jpg",
+   "description: another player's last name",
+   "ronaldo"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM1 0354 (49024299896).jpg",
+   "description: another player's last name",
+   "simon"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM1 0365 (49023706618).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM1 0370 (49024432087).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM1 0392 (49023706053).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM1 0500 (49024224186).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM1 0505 (49024223276).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM2 8589 (49024510347).jpg",
+   "description: another player's last name",
+   "simon"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM2 8614 (49023703893).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM2 8644 (49024299541).jpg",
+   "description: another player's last name",
+   "simon"
+  ],
+  [
+   "2019 - PandaConf - Day 2 HM2 8647 (49023780803).jpg",
+   "description: another player's last name",
+   "simon"
+  ],
+  [
+   "2019 - SportsTrade - Day 1 SM5 8987 (49018789358).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Behind the scenes EN6 3156 (51648273722).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Behind the scenes EN6 3308 (51648286097).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Behind the scenes ENX 8358 (51649326633).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Behind the scenes SAM 5533 (51649959699).jpg",
+   "its text names another player",
+   "\"gaizka mendieta\""
+  ],
+  [
+   "2021 - Behind the scenes SAM 5545 (51648469132).jpg",
+   "its text names another player",
+   "\"gaizka mendieta\""
+  ],
+  [
+   "2021 - Behind the scenes SM0 3048 (51648311142).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Q&A SM0 3064 (51648310657).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Q&A SM7 9661 (51649142016).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Q&A SM7 9686 (51649998255).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Q&A SM7 9713 (51649369163).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Q&A SM7 9720 (51649141851).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - Q&A SM7 9741 (51648310612).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3319 (51649727009).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3321 (51649726374).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3324 (51649064956).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3330 (51649920355).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3339 (51649727024).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "2021 - SportsTrade EN6 3425 (51648236572).jpg",
+   "its text names another player",
+   "\"sol campbell\""
+  ],
+  [
+   "2021 - SportsTrade EN6 3436 (51649924055).jpg",
+   "its text names another player",
+   "\"sol campbell\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8450 (51649075096).jpg",
+   "its text names another player",
+   "\"sol campbell\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8452 (51648243022).jpg",
+   "its text names another player",
+   "\"sol campbell\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8454 (51649075021).jpg",
+   "its text names another player",
+   "\"sol campbell\""
+  ],
+  [
+   "2021 - SportsTrade ENX 8459 (51649736849).jpg",
+   "its text names another player",
+   "\"sol campbell\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Louis Saha (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Saha_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Louis_Saha_%28cropped%29.jpg/500px-Louis_Saha_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 697,
+    "original": false
+   },
+   "original": {
+    "w": 1782,
+    "h": 2485,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Louis_Saha_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Web Summit",
+   "date": "2015-11-03 11:41",
+   "object": "Louis Saha (cropped)",
+   "desc": "Sportsfile (Web Summit)",
+   "cats": [
+    "Louis Saha",
+    "Web Summit (2015)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Louis Saha"
+    ]
+   ],
+   "photoKey": "louissaha",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1782 x 2485: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Louis Saha.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Saha.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Louis_Saha.jpg/500px-Louis_Saha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 522,
+    "original": false
+   },
+   "original": {
+    "w": 2481,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Louis_Saha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Austin Osuide",
+   "date": "2006-12-09",
+   "object": "Louis Saha",
+   "desc": "Louis Saha playing for Manchester United F.C.",
+   "cats": [
+    "Louis Saha",
+    "Manchester United v Manchester City, 9 December 2006"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Louis Saha"
+    ]
+   ],
+   "photoKey": "louissaha",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Louis Saha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "2481 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Louis Saha - 53821556907 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Saha_-_53821556907_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Louis_Saha_-_53821556907_%28cropped%29.jpg/500px-Louis_Saha_-_53821556907_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 650,
+    "original": false
+   },
+   "original": {
+    "w": 2535,
+    "h": 3295,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Louis_Saha_-_53821556907_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-06-28 22:27:35",
+   "object": "Louis Saha - 53821556907 (cropped)",
+   "desc": "Taken at the Charity Football Match on 28 June 2024.",
+   "cats": [
+    "Charity Football Match, 28 June 2024",
+    "Louis Saha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Louis Saha"
+    ]
+   ],
+   "photoKey": "louissaha53821556907",
+   "photoNumber": "53821556907",
+   "passed": [
+    "in his own category \"Louis Saha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2535 x 3295: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Louis Saha, Everton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Saha,_Everton.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Louis_Saha%2C_Everton.jpg/500px-Louis_Saha%2C_Everton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 513,
+    "original": false
+   },
+   "original": {
+    "w": 779,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Louis_Saha%2C_Everton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick",
+   "date": "2009-04-24 15:51:26",
+   "object": "Louis Saha, Everton",
+   "desc": "Everton player Louis Saha, before a match against his former team Fulham",
+   "cats": [
+    "Louis Saha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Louis Saha"
+    ]
+   ],
+   "photoKey": "louissahaeverton",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Louis Saha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "779 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Louis Saha - 53821556907.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Saha_-_53821556907.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Louis_Saha_-_53821556907.jpg/500px-Louis_Saha_-_53821556907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2710,
+    "h": 4065,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Louis_Saha_-_53821556907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Chin Yu Chu",
+   "date": "2024-06-28 22:27:35",
+   "object": "Louis Saha - 53821556907",
+   "desc": "Taken at the Charity Football Match on 28 June 2024.",
+   "cats": [
+    "Charity Football Match, 28 June 2024",
+    "Louis Saha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Louis Saha"
+    ]
+   ],
+   "photoKey": "louissaha53821556907",
+   "photoNumber": "53821556907",
+   "passed": [
+    "in his own category \"Louis Saha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2710 x 4065: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Louis Saha Fulham.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Saha_Fulham.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Louis_Saha_Fulham.jpg/500px-Louis_Saha_Fulham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 358,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 573,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Louis_Saha_Fulham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "circa 2000 date QS:P,+2000-00-00T00:00:0",
+   "object": "Louis Saha Fulham",
+   "desc": "Louis Saha, just after signing for Fulham",
+   "cats": [
+    "Louis Saha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Louis Saha"
+    ]
+   ],
+   "photoKey": "louissahafulham",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Louis Saha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2000, after he was 15",
+    "800 x 573: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Louis Saha Sportsfile (Web Summit).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louis_Saha_Sportsfile_(Web_Summit).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Louis_Saha_Sportsfile_%28Web_Summit%29.jpg/500px-Louis_Saha_Sportsfile_%28Web_Summit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4928,
+    "h": 3280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Louis_Saha_Sportsfile_%28Web_Summit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Web Summit",
+   "date": "2015-11-03 11:41",
+   "object": "Louis Saha Sportsfile (Web Summit)",
+   "desc": "Sportsfile (Web Summit)",
+   "cats": [
+    "Louis Saha",
+    "Web Summit (2015)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Louis Saha"
+    ]
+   ],
+   "photoKey": "louissahasportsfilewebsummit",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Louis Saha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4928 x 3280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T16:15:26.270Z"
+}

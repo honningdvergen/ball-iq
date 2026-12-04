@@ -1,0 +1,95 @@
+{
+ "id": "Q2896171",
+ "name": "Benjamin Mendy",
+ "era": "playing now",
+ "rank": 1467,
+ "category": "Benjamin Mendy",
+ "categoriesOnRecord": [
+  "Benjamin Mendy"
+ ],
+ "p18": [
+  "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (057) (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 10,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Benjamin Mendy"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (003).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (008).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (032).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (033).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (057) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (057).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (062).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (088).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (089).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (091).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:29:48.521Z"
+}

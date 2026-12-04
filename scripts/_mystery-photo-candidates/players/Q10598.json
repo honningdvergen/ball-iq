@@ -1,0 +1,181 @@
+{
+ "id": "Q10598",
+ "name": "David James",
+ "era": "everyone else",
+ "rank": 1621,
+ "category": "David James (association football player)",
+ "categoriesOnRecord": [
+  "David James (association football player)"
+ ],
+ "p18": [
+  "DaJa.JPG"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "art, by its text or categories": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "David James (association football player)"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Jake Humphrey, Joey Barton, David James.jpg",
+   "another player's whole name",
+   "joey barton"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "DaJa.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:DaJa.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/DaJa.JPG/500px-DaJa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 503,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/DaJa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ilya Khokhlov",
+   "date": "10 October 2009",
+   "object": "DaJa",
+   "desc": "David James as a player of England national football team",
+   "cats": [
+    "2009-10-10 Ukraine vs England",
+    "Beards in the 21st century",
+    "Cornrows",
+    "David James (association football player)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "David James (association football player)"
+    ]
+   ],
+   "photoKey": "daja",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "503 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "David James warmup Wembley 2010 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_James_warmup_Wembley_2010_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/David_James_warmup_Wembley_2010_1.jpg/500px-David_James_warmup_Wembley_2010_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4416,
+    "h": 3312,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/David_James_warmup_Wembley_2010_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Glenn Merrett",
+   "date": "2010-05-15 14:13:58",
+   "object": "David James warmup Wembley 2010 1",
+   "desc": "Goalkeeper David James warming up before the 2010 FA Cup Final at Wembley Stadium between Portsmouth F.C. and Chelsea F.C.",
+   "cats": [
+    "David James (association football player)",
+    "FA Cup Final 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David James (association football player)"
+    ]
+   ],
+   "photoKey": "davidjameswarmupwembley20101",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David James (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4416 x 3312: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "David James warmup 2010 FA Cup Final 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:David_James_warmup_2010_FA_Cup_Final_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/David_James_warmup_2010_FA_Cup_Final_2.jpg/500px-David_James_warmup_2010_FA_Cup_Final_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4416,
+    "h": 3312,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/David_James_warmup_2010_FA_Cup_Final_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Glenn Merrett",
+   "date": "2010-05-15 14:13:54",
+   "object": "David James warmup 2010 FA Cup Final 2",
+   "desc": "David James of Portsmouth F.C.",
+   "cats": [
+    "David James (association football player)",
+    "FA Cup Final 2010",
+    "Sports warm-ups"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "David James (association football player)"
+    ]
+   ],
+   "photoKey": "davidjameswarmup2010facupfinal2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"David James (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4416 x 3312: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:37:38.769Z"
+}

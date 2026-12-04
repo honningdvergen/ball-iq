@@ -1,0 +1,180 @@
+{
+ "id": "Q311329",
+ "name": "Peter Odemwingie",
+ "era": "stopped in 2015 or later",
+ "rank": 1086,
+ "category": "Peter Odemwingie",
+ "categoriesOnRecord": [
+  "Peter Odemwingie"
+ ],
+ "p18": [
+  "1 peter odemwingie stoke 2015 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Peter Odemwingie"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Peter Odemwingie vs Arsenal (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Peter Odemwingie vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "1 peter odemwingie stoke 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_peter_odemwingie_stoke_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/1_peter_odemwingie_stoke_2015_%28cropped%29.jpg/500px-1_peter_odemwingie_stoke_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 1705,
+    "h": 2189,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/1_peter_odemwingie_stoke_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2015-07-18 19:41:04",
+   "object": "1 peter odemwingie stoke 2015 (cropped)",
+   "desc": "peter odemwingie stoke city fc barclays asia singapore 2015",
+   "cats": [
+    "Peter Odemwingie",
+    "Stoke City v Singapore Select XI, 18 July 2015"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Peter Odemwingie"
+    ]
+   ],
+   "photoKey": "1peterodemwingiestoke2015",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1705 x 2189: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "1 peter odemwingie stoke 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_peter_odemwingie_stoke_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/1_peter_odemwingie_stoke_2015.jpg/500px-1_peter_odemwingie_stoke_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 790,
+    "original": false
+   },
+   "original": {
+    "w": 2604,
+    "h": 4116,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/1_peter_odemwingie_stoke_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Chensiyuan",
+   "date": "2015-07-18 19:41:04",
+   "object": "1 peter odemwingie stoke 2015",
+   "desc": "peter odemwingie stoke city fc barclays asia singapore 2015",
+   "cats": [
+    "Peter Odemwingie",
+    "Stoke City v Singapore Select XI, 18 July 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Peter Odemwingie"
+    ]
+   ],
+   "photoKey": "1peterodemwingiestoke2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Peter Odemwingie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2604 x 4116: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Peter Odemwingie Cardiff 1314.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peter_Odemwingie_Cardiff_1314.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Peter_Odemwingie_Cardiff_1314.jpg/500px-Peter_Odemwingie_Cardiff_1314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 1763,
+    "h": 2385,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Peter_Odemwingie_Cardiff_1314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2013-09-22 16:25",
+   "object": "Peter Odemwingie Cardiff 1314",
+   "desc": "Peter Odemwingie playing for Cardiff City.",
+   "cats": [
+    "Peter Odemwingie"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Peter Odemwingie"
+    ]
+   ],
+   "photoKey": "peterodemwingiecardiff1314",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Peter Odemwingie\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1763 x 2385: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:13:08.085Z"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "Q483457",
+ "name": "Magno Alves",
+ "era": "stopped in 2015 or later",
+ "rank": 1718,
+ "category": "Magno Alves",
+ "categoriesOnRecord": [
+  "Magno Alves"
+ ],
+ "p18": [
+  "Magno Alves 2016.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Magno Alves"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "doubts": [
+  [
+   "Magno Alves 2016.jpg",
+   "description: another player's last name",
+   "mane"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Magno Alves na seleção.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Magno_Alves_na_sele%C3%A7%C3%A3o.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Magno_Alves_na_sele%C3%A7%C3%A3o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 450,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 450,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Magno_Alves_na_sele%C3%A7%C3%A3o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Joaobarros14",
+   "date": "2025-10-24",
+   "object": "Magno Alves na seleção",
+   "desc": "O atacante Magno Alves, ídolo de Fluminense e Ceará, com a camisa da seleção brasileira, pela Copa das Confederações de 2001",
+   "cats": [
+    "Magno Alves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Magno Alves"
+    ]
+   ],
+   "photoKey": "magnoalvesnaselecao",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Magno Alves\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "450 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:44:10.790Z"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "Q2522258",
+ "name": "Yasutaro Matsuki",
+ "era": "everyone else",
+ "rank": 1281,
+ "category": "Yasutaro Matsuki",
+ "categoriesOnRecord": [
+  "Yasutaro Matsuki"
+ ],
+ "p18": [
+  "Yasutaro Matsuki.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yasutaro Matsuki"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:22:22.294Z"
+}

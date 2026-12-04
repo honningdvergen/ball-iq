@@ -1,0 +1,112 @@
+{
+ "id": "Q1910",
+ "name": "Yohan Cabaye",
+ "era": "stopped in 2015 or later",
+ "rank": 1160,
+ "category": "Yohan Cabaye",
+ "categoriesOnRecord": [
+  "Yohan Cabaye"
+ ],
+ "p18": [
+  "Yohan Cabaye.JPG"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 5,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yohan Cabaye"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (48).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Chelsea FC v Paris Saint-Germain, 8 April 2014 (57).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Eric Dier of England and Yohan Cabaye of France (23100197722).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Raheem Sterling of England and Yohan Cabaye of France (23100213202).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Lille-Lyon 1.jpg",
+   "its text names another player",
+   "\"michel bastos\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yohan Cabaye 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yohan_Cabaye_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Yohan_Cabaye_2015.jpg/500px-Yohan_Cabaye_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 4928,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Yohan_Cabaye_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "@sebastian1906",
+   "date": "2015-09-27 20:00",
+   "object": "Yohan Cabaye 2015",
+   "desc": "French association footballer Yohan Cabaye celebrating his goal for London-based team Crystal Palace FC",
+   "cats": [
+    "Watford v Crystal Palace, 27 September 2015",
+    "Yohan Cabaye"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yohan Cabaye"
+    ]
+   ],
+   "photoKey": "yohancabaye2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yohan Cabaye\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4928 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:16:12.206Z"
+}

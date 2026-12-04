@@ -1,0 +1,79 @@
+{
+ "id": "Q204059",
+ "name": "Mateja Kežman",
+ "era": "everyone else",
+ "rank": 1516,
+ "category": "Mateja Kežman",
+ "categoriesOnRecord": [
+  "Mateja Kežman"
+ ],
+ "p18": [
+  "MatejaKezman.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mateja Kežman"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "MatejaKezman.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MatejaKezman.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/MatejaKezman.jpg/500px-MatejaKezman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/MatejaKezman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "psgmag.net",
+   "date": "2009-01-02",
+   "object": "MatejaKezman",
+   "desc": "Footballer Mateja Kežman.",
+   "cats": [
+    "Camp des Loges (Training ground)",
+    "Mateja Kežman"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mateja Kežman"
+    ]
+   ],
+   "photoKey": "matejakezman",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:32:24.608Z"
+}
