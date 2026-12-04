@@ -23,19 +23,119 @@
    "Nathan Ngoy USMNT v Belgium Mar 28 2026-190 (cropped).jpg",
    "its text names another player",
    "\"cristian roldan\""
+  ],
+  [
+   "Nathan Ngoy Belgium v USA 6 July 2026-138.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Nicolas Raskin\")"
+  ],
+  [
+   "Nathan Ngoy Belgium v USA 6 July 2026-139.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Charles De Ketelaere\")"
   ]
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nathan Ngoy Belgium v USA 6 July 2026-009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Ngoy_Belgium_v_USA_6_July_2026-009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Nathan_Ngoy_Belgium_v_USA_6_July_2026-009.jpg/500px-Nathan_Ngoy_Belgium_v_USA_6_July_2026-009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Nathan_Ngoy_Belgium_v_USA_6_July_2026-009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 19:18:05",
+   "object": "Nathan Ngoy Belgium v USA 6 July 2026-009",
+   "desc": "Nathan Ngoy during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Nathan Ngoy",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "nathanngoybelgiumvusa6july2026009",
+   "photoNumber": null,
+   "query": "nathan ngoy",
+   "passed": [
+    "found by a search of all of Commons for \"nathan ngoy\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nathan Ngoy Belgium v USA 6 July 2026-137.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Ngoy_Belgium_v_USA_6_July_2026-137.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nathan_Ngoy_Belgium_v_USA_6_July_2026-137.jpg/500px-Nathan_Ngoy_Belgium_v_USA_6_July_2026-137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Nathan_Ngoy_Belgium_v_USA_6_July_2026-137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-06 20:45:37",
+   "object": "Nathan Ngoy Belgium v USA 6 July 2026-137",
+   "desc": "Nathan Ngoy during Belgium v United States at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 94, United States v Belgium",
+    "Nathan Ngoy",
+    "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "nathanngoybelgiumvusa6july2026137",
+   "photoNumber": null,
+   "query": "nathan ngoy",
+   "passed": [
+    "found by a search of all of Commons for \"nathan ngoy\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-04T02:40:02.021Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T05:32:07.689Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"nathan ngoy\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "file name: another player's whole name": 8,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 2,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T07:22:59.144Z"
  }
 }

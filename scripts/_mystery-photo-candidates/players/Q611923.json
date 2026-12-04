@@ -37,17 +37,71 @@
    "luis"
   ]
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pizzi 2 Benfica-Zenit UCL201920.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pizzi_2_Benfica-Zenit_UCL201920.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pizzi_2_Benfica-Zenit_UCL201920.jpg/500px-Pizzi_2_Benfica-Zenit_UCL201920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 318,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 954,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Pizzi_2_Benfica-Zenit_UCL201920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Anton Zaitsev",
+   "date": "2019-12-10",
+   "object": "Pizzi 2 Benfica-Zenit UCL201920",
+   "desc": "Benfica-Zenit UEFA Champions League 2019/20 (10/12/2019)",
+   "cats": [
+    "Players of SL Benfica",
+    "SL Benfica v FC Zenit St. Petersburg, 10 December 2019"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "pizzi2benficazenitucl201920",
+   "photoNumber": null,
+   "query": "luis miguel afonso fernandes",
+   "passed": [
+    "found by a search of all of Commons for \"luis miguel afonso fernandes\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1500 x 954: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-04T02:33:08.606Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T05:30:23.424Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"pizzi\" filetype:bitmap filew:>499",
+   "\"luis miguel afonso fernandes\" filetype:bitmap filew:>499"
+  ],
+  "found": 202,
+  "removed": {
+   "file name: another player's last name": 14,
+   "file name: a joining word": 8,
+   "file name: another player's whole name": 3,
+   "already in his list, or already set aside there": 1,
+   "art, by its name": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 24,
+   "under 400 px, or very wide": 3,
+   "licence or author": 9,
+   "outside his category: his whole name not in its file name or title": 136,
+   "art, by its text or categories": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T07:21:20.097Z"
  }
 }
