@@ -77,4 +77,12 @@ describe('Mystery give up arms in place (crash session probe on iOS 214, 4 Dec 2
     const src = readFileSync(new URL('../../src/screens/MysteryPlayer.jsx', import.meta.url), 'utf8');
     expect(src).toMatch(/onClick=\{giveUp\} className=\{`mq-give[^\n]*\n\s*onPointerDown=\{\(e\) => e\.preventDefault\(\)\} onMouseDown=\{\(e\) => e\.preventDefault\(\)\}/);
   });
+  it('Mystery Race has its own Give up button and the same guard', () => {
+    const src = readFileSync(new URL('../../src/screens/MysteryRace.jsx', import.meta.url), 'utf8');
+    const at = src.indexOf('onClick={giveUp} className={`mq-give');
+    expect(at).toBeGreaterThan(0);
+    const tag = src.slice(at, src.indexOf('{t(armed', at));
+    expect(tag).toMatch(/onPointerDown=\{\(e\) => e\.preventDefault\(\)\}/);
+    expect(tag).toMatch(/onMouseDown=\{\(e\) => e\.preventDefault\(\)\}/);
+  });
 });

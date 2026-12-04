@@ -488,7 +488,11 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
       {rows.length === 0 && <p className="tt-rule mpr-first">{t("mq.rule")}</p>}
       {rows.length > 0 && guessList(true)}
       {rows.length > 0 && (
-        <button type="button" onClick={giveUp} className={`mq-give${armed ? " is-armed" : ""}`}>
+        <button type="button" onClick={giveUp} className={`mq-give${armed ? " is-armed" : ""}`}
+          // Arming must not take the focus from the guess box: the keyboard would
+          // drop, the page would jump, and the second tap would miss (as in
+          // Mystery Player, 4 Dec).
+          onPointerDown={(e) => e.preventDefault()} onMouseDown={(e) => e.preventDefault()}>
           {t(armed ? "mp.giveUpArmed" : "mp.giveUp")}
         </button>
       )}
