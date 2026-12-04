@@ -1,4 +1,7 @@
-# Ballpark (preview) to its score: three numbers, each "5", locked in.
+# Ballpark to its score: three numbers, each "5", locked in.
+# preview-build-only: Ballpark exists only in a VITE_BALLPARK_PREVIEW=1 build
+# (src/lib/ballparkPreview.js); a store build has no row, so run.sh skips this
+# flow unless PREVIEW=1.
 appId: app.balliq
 tags: [modes]
 ---

@@ -49,6 +49,7 @@ say "Ball IQ Maestro run, $PLATFORM, $(TZ=Europe/Oslo date '+%Y-%m-%d %H:%M Oslo
 for f in "${FLOWS[@]}"; do
   name=$(basename "$f" .yaml); mark="$OUT/.mark-$name"; touch "$mark"
   if [ "$PLATFORM" = ios ] && grep -q "android-only" "$f"; then say "  $name: skipped (Android only)"; continue; fi
+  if [ "${PREVIEW:-0}" != 1 ] && grep -q "preview-build-only" "$f"; then say "  $name: skipped (preview builds only; PREVIEW=1 to run)"; continue; fi
   [ "$PLATFORM" = android ] && "$ADB" logcat -b crash -c 2>/dev/null
   "$MAESTRO" "${DEV[@]}" test "$f" --format junit --output "$OUT/$name.xml" --debug-output "$OUT/$name" > "$OUT/$name.log" 2>&1
   code=$?
