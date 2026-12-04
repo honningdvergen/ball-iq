@@ -86,3 +86,16 @@ describe('Mystery give up arms in place (crash session probe on iOS 214, 4 Dec 2
     expect(tag).toMatch(/onMouseDown=\{\(e\) => e\.preventDefault\(\)\}/);
   });
 });
+
+describe('Android fixes from the crash pass on Android 78 (4 Dec 2026)', () => {
+  it('Give up blurs the guess box after arming, on Android only, in both Mystery screens', () => {
+    for (const f of ['MysteryPlayer.jsx', 'MysteryRace.jsx']) {
+      const src = readFileSync(new URL(`../../src/screens/${f}`, import.meta.url), 'utf8');
+      expect(src).toMatch(/set(GiveUp)?Armed\(true\);\s*\n\s*try \{ if \(\/Android\/i\.test\(navigator\.userAgent\)\) document\.activeElement\?\.blur\?\.\(\); \}/);
+    }
+  });
+  it('Draft hides its rolling title from screen readers until it lands', () => {
+    const src = readFileSync(new URL('../../src/screens/Draft.jsx', import.meta.url), 'utf8');
+    expect(src).toMatch(/<h2 className="dr-spin-club" aria-hidden=\{landed \? undefined : "true"\}>/);
+  });
+});
