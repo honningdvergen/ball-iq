@@ -6,6 +6,8 @@ import { LEAGUE_FACES } from "../lib/ballIqCard.js";
 import "../i18n/en.js";
 import { t as tNow, useT } from "../i18n/index.js";
 import BackArrow from "./BackArrow.jsx";
+import { Check, Dices, Search, X } from "lucide-react";
+import { QUIZ_TOPIC_ICONS } from "../lib/quizTopicMarks.js";
 
 // Moved out of App.jsx on 2026-10-16 with the club tables (see
 // src/data/clubPacks.js): both readers, the online lobby and local setup,
@@ -18,30 +20,32 @@ import BackArrow from "./BackArrow.jsx";
 // Tab split (Leagues · Clubs · Tournaments) per the design handoff; clubs
 // carry their real colours (same treatment as the Club Quiz picker).
 export const MP_TOPICS = {
-  mixed: { id: "mixed", label: "Mixed: all topics", icon: "🎲" },
+  mixed: { id: "mixed", label: "Mixed: all topics", Icon: Dices },
   // A league's short code on a disc in its colour (round 11), the way the
   // clubs show: the colour and code from LEAGUE_FACES, the ink from
   // crestPaint so 11px letters read at 4.5 to 1. The flags were emoji.
   // topicMeta hands the disc to the lobby's topic card too; local setup draws
   // its own flag image first, so it is unchanged.
   leagues: [
-    { id: "cat:PL", label: "Premier League", icon: "🏴󠁧󠁢󠁥󠁮󠁧󠁿" },
-    { id: "cat:LaLiga", label: "La Liga", icon: "🇪🇸" },
-    { id: "cat:SerieA", label: "Serie A", icon: "🇮🇹" },
-    { id: "cat:Bundesliga", label: "Bundesliga", icon: "🇩🇪" },
-    { id: "cat:Ligue1", label: "Ligue 1", icon: "🇫🇷" },
-    { id: "cat:SuperLig", label: "Süper Lig", icon: "🇹🇷" },
-    { id: "cat:Primeira", label: "Primeira Liga", icon: "🇵🇹" },
+    { id: "cat:PL", label: "Premier League" },
+    { id: "cat:LaLiga", label: "La Liga" },
+    { id: "cat:SerieA", label: "Serie A" },
+    { id: "cat:Bundesliga", label: "Bundesliga" },
+    { id: "cat:Ligue1", label: "Ligue 1" },
+    { id: "cat:SuperLig", label: "Süper Lig" },
+    { id: "cat:Primeira", label: "Primeira Liga" },
   ].map((it) => {
     const face = LEAGUE_FACES.find((l) => `cat:${l.cat}` === it.id);
     const paint = crestPaint(face.color);
     return { ...it, abbr: face.code, color: paint.bg, fg: paint.ink };
   }),
+  // A competition wears the same line icon as on the Quiz topic screen
+  // (round 11: the emoji are gone).
   tournaments: [
-    { id: "cat:UCL", label: "Champions League", icon: "⭐" },
-    { id: "cat:WorldCup", label: "International", icon: "🌍" },
-    { id: "cat:Euros", label: "Euros", icon: "🏆" },
-  ],
+    { id: "cat:UCL", label: "Champions League" },
+    { id: "cat:WorldCup", label: "International" },
+    { id: "cat:Euros", label: "Euros" },
+  ].map((it) => ({ ...it, Icon: QUIZ_TOPIC_ICONS[it.id.slice(4)] })),
   clubs: Object.entries(CLUB_PACK_TO_QB)
     .map(([key, name]) => {
       const color = CLUB_PACKS[key]?.color || null;
@@ -66,10 +70,10 @@ function topicLabel(it, t = tNow) {
 // + copy) for the topic cards (online lobby + local setup) and the picker's
 // Done bar. In the player's language: callers render under useT().
 export function topicMeta(packId, t = tNow) {
-  const mixed = { label: topicLabel(MP_TOPICS.mixed, t), icon: MP_TOPICS.mixed.icon, sub: t("tp.mixedSub") };
+  const mixed = { label: topicLabel(MP_TOPICS.mixed, t), Icon: MP_TOPICS.mixed.Icon, sub: t("tp.mixedSub") };
   if (!packId || packId === "mixed") return mixed;
   const comp = [...MP_TOPICS.leagues, ...MP_TOPICS.tournaments].find(x => x.id === packId);
-  if (comp) return { label: topicLabel(comp, t), icon: comp.icon, abbr: comp.abbr, color: comp.color, fg: comp.fg, sub: t("tp.compSub") };
+  if (comp) return { label: topicLabel(comp, t), Icon: comp.Icon, abbr: comp.abbr, color: comp.color, fg: comp.fg, sub: t("tp.compSub") };
   const club = MP_TOPICS.clubs.find(x => x.id === packId);
   if (club) return { label: club.label, abbr: club.abbr, color: club.color, fg: club.fg, sub: t("tp.clubSub") };
   return mixed;
@@ -113,11 +117,11 @@ export function TopicPickerSheet({ value, onDone, onClose }) {
       <div style={{flex:1,overflowY:"auto",WebkitOverflowScrolling:"touch",padding:"0 20px 20px"}}>
         <button onClick={() => setDraft("mixed")} style={{width:"100%",marginTop:14,borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)",textAlign:"left",cursor:"pointer",fontFamily:"inherit",display:"flex",alignItems:"center",gap:11,padding:"13px 15px",
           ...(draft === "mixed" ? {background:"rgba(88,204,2,0.1)",border:"1.5px solid rgba(88,204,2,0.55)"} : {background:"var(--s1)",border:"1px solid var(--border)"})}}>
-          <span style={{fontSize:19}}>🎲</span>
+          <Dices size={20} strokeWidth={2.1} aria-hidden="true" style={{color:draft === "mixed" ? "var(--grn-soft)" : "var(--t2)",flexShrink:0}} />
           <span style={{fontSize:14.5,fontWeight:draft === "mixed" ? 800 : 700,color:draft === "mixed" ? "var(--grn-soft)" : "var(--t1)"}}>{t("tp.mixed")}</span>
           <span style={{marginLeft:"auto",width:19,height:19,borderRadius:"50%",...(draft === "mixed"
-            ? {background:"var(--accent)",display:"inline-flex",alignItems:"center",justifyContent:"center",fontSize:11,color:"var(--grn-ink)",fontWeight:900}
-            : {border:"1.5px solid #3E4150"})}}>{draft === "mixed" ? "✓" : ""}</span>
+            ? {background:"var(--accent)",display:"inline-flex",alignItems:"center",justifyContent:"center",fontSize:11,color:"var(--grn-ink)",fontWeight:800}
+            : {border:"1.5px solid #3E4150"})}}>{draft === "mixed" && <Check size={12} strokeWidth={3} aria-hidden="true" />}</span>
         </button>
         <div style={{display:"flex",gap:6,marginTop:16,padding:4,borderRadius:14,background:"var(--s1)",border:"1px solid var(--border)"}}>
           {[{ id: "leagues", label: t("tp.leagues") }, { id: "clubs", label: t("tp.clubs") }, { id: "tournaments", label: t("tp.tournaments") }].map(tb => (
@@ -127,7 +131,7 @@ export function TopicPickerSheet({ value, onDone, onClose }) {
         </div>
         {allItems.length > 12 && (
           <div style={{position:"relative",marginTop:12}}>
-            <span aria-hidden="true" style={{position:"absolute",left:13,top:"50%",transform:"translateY(-50%)",fontSize:14,opacity:0.65,pointerEvents:"none"}}>🔍</span>
+            <Search size={16} strokeWidth={2.1} aria-hidden="true" style={{position:"absolute",left:13,top:"50%",transform:"translateY(-50%)",color:"var(--t3)",pointerEvents:"none"}} />
             <input
               value={q}
               onChange={(e) => setQ(e.target.value)}
@@ -139,7 +143,7 @@ export function TopicPickerSheet({ value, onDone, onClose }) {
             />
             {q && (
               <button onClick={() => setQ("")} aria-label={t("tp.clear")}
-                style={{position:"absolute",right:6,top:"50%",transform:"translateY(-50%)",width:30,height:30,borderRadius:9,background:"transparent",border:"none",color:"var(--t2)",fontSize:15,cursor:"pointer",fontFamily:"inherit"}}>✕</button>
+                style={{position:"absolute",right:6,top:"50%",transform:"translateY(-50%)",width:30,height:30,borderRadius:9,background:"transparent",border:"none",color:"var(--t2)",cursor:"pointer",fontFamily:"inherit",display:"grid",placeItems:"center",padding:0}}><X size={16} strokeWidth={2.2} aria-hidden="true" /></button>
             )}
           </div>
         )}
@@ -156,9 +160,9 @@ export function TopicPickerSheet({ value, onDone, onClose }) {
                 ...(sel ? {background:"rgba(88,204,2,0.1)",border:"1.5px solid rgba(88,204,2,0.55)"} : {background:"var(--s1)",border:"1px solid var(--border)"})}}>
                 <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",width:"100%"}}>
                   {it.abbr
-                    ? <span style={{width:34,height:34,borderRadius:10,background:it.color || (sel ? "rgba(88,204,2,0.14)" : "var(--s2)"),display:"inline-flex",alignItems:"center",justifyContent:"center",fontSize:11,fontWeight:900,letterSpacing:"0.04em",color:it.fg || (sel ? "var(--grn-soft)" : "var(--t1)"),boxShadow:[swatchEdge(it.color), it.color ? `0 2px 8px ${it.color}55` : ""].filter(Boolean).join(", ") || undefined}}>{it.abbr}</span>
-                    : <span style={{fontSize:24}}>{it.icon}</span>}
-                  {sel && <span style={{width:19,height:19,borderRadius:"50%",background:"var(--accent)",display:"inline-flex",alignItems:"center",justifyContent:"center",fontSize:11,color:"var(--grn-ink)",fontWeight:900}}>✓</span>}
+                    ? <span style={{width:34,height:34,borderRadius:10,background:it.color || (sel ? "rgba(88,204,2,0.14)" : "var(--s2)"),display:"inline-flex",alignItems:"center",justifyContent:"center",fontSize:11,fontWeight:800,letterSpacing:"0.04em",color:it.fg || (sel ? "var(--grn-soft)" : "var(--t1)"),boxShadow:[swatchEdge(it.color), it.color ? `0 2px 8px ${it.color}55` : ""].filter(Boolean).join(", ") || undefined}}>{it.abbr}</span>
+                    : <span aria-hidden="true" style={{width:34,height:34,borderRadius:10,background:sel ? "rgba(88,204,2,0.14)" : "var(--s2)",display:"inline-flex",alignItems:"center",justifyContent:"center",color:sel ? "var(--grn-soft)" : "var(--t2)"}}>{it.Icon && <it.Icon size={19} strokeWidth={2.1} />}</span>}
+                  {sel && <span style={{width:19,height:19,borderRadius:"50%",background:"var(--accent)",display:"inline-flex",alignItems:"center",justifyContent:"center",color:"var(--grn-ink)"}}><Check size={12} strokeWidth={3} aria-hidden="true" /></span>}
                 </div>
                 <span style={{fontSize:14.5,fontWeight:sel ? 800 : 700,color:sel ? "var(--grn-soft)" : "var(--t1)",marginTop:2}}>{topicLabel(it, t)}</span>
               </button>
