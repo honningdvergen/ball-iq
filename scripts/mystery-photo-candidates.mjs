@@ -1125,7 +1125,7 @@ if (PHASE === 'sheet') {
     const bm = src === path ? md : await sharp(src).metadata();
     const side = Math.round(k.s * bm.width), left = Math.round(k.x * bm.width), top = Math.round(k.y * bm.height);
     const buf = await sharp(src).rotate().extract({ left, top, width: Math.min(side, bm.width - left), height: Math.min(side, bm.height - top) }).resize(px, px).jpeg({ quality: 86 }).toBuffer();
-    return { src: `data:image/jpeg;base64,${buf.toString('base64')}`, whole: !!whole?.ok, px: Math.min(side, bm.width - left) };
+    return { src: `data:image/jpeg;base64,${buf.toString('base64')}`, whole: !!whole?.ok, px: Math.min(side, bm.width - left), k, face: whole?.ok ? { x: r.x, y: r.y, w: r.w, h: r.h } : c.cloud.face };
   };
   // SHEET_IDS (space or comma separated): only these players, e.g. one club's
   // squad; SHEET_OUT: the page's file name in WORK; SHEET_TITLE: its heading.
@@ -1173,6 +1173,13 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
   const sheetOut = `${WORK}/${process.env.SHEET_OUT || 'cloud-picks.html'}`;
   writeFileSync(sheetOut, process.env.REVIEW ? reviewPage(tops, { esc, m, card }) : html);
+  // With REVIEW, the review set beside it: per player the exact picture and
+  // crop the page shows, in the shape apply-mystery-photo-approvals.mjs reads.
+  if (process.env.REVIEW) {
+    const r4 = (v) => Math.round(v * 1e4) / 1e4;
+    const set = tops.map((x) => { const y = yearOf(x.c.date), born = byId.get(x.id)?.born; return { id: x.id, name: x.man.name, file: x.c.file, page: x.c.page, crop: { x: r4(x.k.x), y: r4(x.k.y), s: r4(x.k.s) }, face: { x: x.face.x, y: x.face.y, w: x.face.w, h: x.face.h }, how: x.c.how, names: !x.how, look: x.how || null, date: x.c.date || null, dateFits: y == null || !born ? null : y >= born + 15 && y <= 2026, wholeHead: x.whole }; });
+    writeFileSync(sheetOut.replace(/\.html$/, '-set.json'), JSON.stringify(set, null, 1) + '\n');
+  }
   console.log(`${sheetOut}: ${tops.length} at the top level, ${good.length} good, ${short.length} short of the bar, ${none.length} with nothing`);
 }
 
