@@ -3,8 +3,8 @@
  "on": "2026-12-04",
  "page": "https://claude.ai/artifact/BVsSGQJNaJMK3VHzUVAW5z (version 1)",
  "note": "Alex tapped Approve or Reject on each top-level frame; read back from the page database. review-set.json holds the exact file, crop and face box of each circle he saw (rebuilt and checked byte-identical to the page). decisions/ is in the shape scripts/apply-mystery-photo-approvals.mjs reads. Not yet in src/data.",
- "approved": 217,
- "rejected": 28,
+ "approved": 218,
+ "rejected": 27,
  "undecided": [],
  "rejectedList": [
   {
@@ -78,12 +78,6 @@
    "name": "Ferdi Kadıoğlu",
    "file": "Ferdi Kadıoğlu 2024.jpg",
    "why": "not top level"
-  },
-  {
-   "id": "Q26973015",
-   "name": "Brahim Díaz",
-   "file": "Brahim Diaz Morocco v Norway 7 June 2026-36 (cropped).jpg",
-   "why": "bad crop"
   },
   {
    "id": "Q27037962",
@@ -182,6 +176,12 @@
    "by": "Alex",
    "on": "2026-12-04",
    "about": "Mario Balotelli (Q129700), the frame on the review page"
+  },
+  {
+   "said": "yeah diaz candidate is good",
+   "by": "Alex",
+   "on": "2026-12-04",
+   "about": "Brahim Díaz (Q26973015): the next-best frame, Brahim Diaz Morocco v Norway 7 June 2026-36 (cropped 3-4).jpg, replaces the rejected Brahim Diaz Morocco v Norway 7 June 2026-36 (cropped).jpg (rejected: bad crop) in review-set.json"
   }
  ]
 }
