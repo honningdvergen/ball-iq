@@ -1143,6 +1143,8 @@ if (PHASE === 'sheet') {
     const pick = g || pool.filter((x) => !x.how).sort((a, b) => a.c.cloud.rank - b.c.cloud.rank)[0];
     if (pick) picks.push({ id, man, c: pick.c, how: pick.how, top: !!t, good: !!g }); else none.push(man);
   }
+  // REVIEW=1: only the top-level frames, as Alex's approve/reject page.
+  if (process.env.REVIEW) { const kept = picks.filter((x) => x.top); none.length = 0; picks.length = 0; picks.push(...kept); }
   measureHeads(picks.map((x) => thumbPath(x.id, x.c)));
   const tops = [], good = [], short = [];
   for (const x of picks) {
@@ -1170,7 +1172,7 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 <h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
   const sheetOut = `${WORK}/${process.env.SHEET_OUT || 'cloud-picks.html'}`;
-  writeFileSync(sheetOut, html);
+  writeFileSync(sheetOut, process.env.REVIEW ? reviewPage(tops, { esc, m, card }) : html);
   console.log(`${sheetOut}: ${tops.length} at the top level, ${good.length} good, ${short.length} short of the bar, ${none.length} with nothing`);
 }
 
@@ -1404,4 +1406,67 @@ function writeSummary() {
 if (PHASE === 'summary') {
   const s = writeSummary();
   console.log(`done ${s.done} of ${s.targets}; candidates min ${s.candidates.min} median ${s.candidates.median} max ${s.candidates.max} (total ${s.candidates.total}); with none: ${s.zero.length}; requests ${s.requests.lines}, 429s ${s.requests.s429}`);
+}
+
+// ── the approve/reject page (REVIEW=1 on the sheet phase) ───────────────────
+// Alex's verdicts are kept in the published page's shared store (collection
+// "verdicts", one document per player id: { v: 'yes' | 'no', file, why, at }),
+// which the session reads back; nothing here goes live by itself.
+function reviewPage(tops, { esc, m }) {
+  const groups = ERAS.map((e) => ({ e, xs: tops.filter((x) => x.man.era === e) })).filter((g) => g.xs.length);
+  const card = (x) => {
+    const notes = [x.how, topOld(x.c, x.man) ? `from ${yearOf(x.c.date) || 'no date'}: does he still look like this?` : ''].filter(Boolean);
+    return `<article class="c${x.how ? ' look' : ''}" data-id="${esc(x.id)}" data-file="${esc(x.c.file)}" data-name="${esc(x.man.name)}"><a href="${esc(x.c.page)}" target="_blank" rel="noopener" title="Open on Commons"><img loading="lazy" alt="${esc(x.man.name)}" src="${x.src}"></a><h3>${esc(x.man.name)}${isNow(x.man) ? '<span class="tag">now</span>' : ''}</h3><p class="meta">${yearOf(x.c.date) || 'undated'} · circle ${x.px} px · turn ${m(x.c).yaw}° · tilt ${m(x.c).pitch}° · sharp ${m(x.c).sharp} · face ${Math.round(facePxOrig(x.c))} px</p>${notes.map((n) => `<p class="f">${esc(n)}</p>`).join('')}<div class="b"><button class="yes" data-v="yes" type="button">Approve</button><button class="no" data-v="no" type="button">Reject</button></div><div class="why" hidden>${['not him', 'bad crop', 'looks too old', 'not top level', 'other'].map((w) => `<button type="button" data-why="${w}">${w}</button>`).join('')}</div></article>`;
+  };
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mystery photo review</title>
+<style>:root{--bg:#e7e4df;--ink:#121110;--panel:#fff;--mute:#5b5650;--line:#d3cec7;--brick:#c8371e;--ok:#1f7a3f;--okbg:#e3f1e7;--nobg:#f6e3df}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531;--ok:#5cc985;--okbg:#18301f;--nobg:#3a1d17;--brick:#ee6a50}}
+:root[data-theme=dark]{--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531;--ok:#5cc985;--okbg:#18301f;--nobg:#3a1d17;--brick:#ee6a50}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif;padding:0 max(4vw,16px,env(safe-area-inset-right,0px)) 48px max(4vw,16px,env(safe-area-inset-left,0px));overflow-x:clip}
+h1{font-size:28px;line-height:1.1;margin:24px 0 8px}h2{font-size:20px;margin:28px 0 10px}p.lead{max-width:72ch;color:var(--mute);margin:0 0 12px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.bar .n{font-variant-numeric:tabular-nums;font-weight:600}.bar .s{color:var(--mute);font-size:13px}.flt{display:flex;gap:6px;flex-wrap:wrap}
+.flt button,.why button{font:inherit;font-size:13px;padding:4px 10px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.c{background:var(--panel);border:2px solid var(--line);border-radius:6px;padding:8px;display:flex;flex-direction:column}.c.look{border-style:dashed;border-color:var(--brick)}
+.c img{width:100%;aspect-ratio:1;border-radius:50%;display:block}.c h3{font-size:14px;margin:6px 0 2px}.c .meta{font-size:11.5px;color:var(--mute);margin:0}.f{color:var(--brick);font-size:12px;margin:4px 0 0}
+.b{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:auto;padding-top:8px}.b button{font:inherit;font-size:14px;font-weight:600;min-height:40px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.c[data-v=yes]{border-color:var(--ok);background:var(--okbg)}.c[data-v=yes] .yes{background:var(--ok);color:#fff;border-color:var(--ok)}
+.c[data-v=no]{border-color:var(--brick);border-style:solid;background:var(--nobg)}.c[data-v=no] .no{background:var(--brick);color:#fff;border-color:var(--brick)}
+.why{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.why button{font-size:11.5px;padding:2px 8px}.why button[aria-pressed=true]{background:var(--brick);color:#fff;border-color:var(--brick)}
+.tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}
+.warn{color:var(--brick);font-weight:600}a{color:inherit}.hide{display:none}[hidden]{display:none!important}</style></head><body>
+<h1>Mystery photo review</h1>
+<p class="lead">${tops.length} players have a photo at your top level. Approve or reject each one; your choices save as you tap, and I read them back from here. Tap a face to open it on Commons. A dashed red border means the photo came from a second look (its file name does not spell out his name), so check it is him. A red year line on a current player means an older photo: does he still look like this? Nothing goes live until you approve it, and approved photos still go to the Mac's import with the exact crop you see.</p>
+<div class="bar"><span class="n" id="count">0 of ${tops.length} decided</span><span class="s" id="split"></span><span class="s" id="state">Connecting…</span><div class="flt" role="group" aria-label="Show"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="open" aria-pressed="false">Undecided</button><button type="button" data-f="yes" aria-pressed="false">Approved</button><button type="button" data-f="no" aria-pressed="false">Rejected</button></div></div>
+${groups.map((g) => `<section><h2>${esc(g.e)} (${g.xs.length})</h2><div class="g">${g.xs.map(card).join('')}</div></section>`).join('')}
+<script>
+(() => {
+  const cards = [...document.querySelectorAll('.c')], byId = new Map(cards.map((c) => [c.dataset.id, c]));
+  const state = document.getElementById('state'), count = document.getElementById('count'), split = document.getElementById('split');
+  let col = null, filter = 'all';
+  const paint = (c, d) => { const v = d && d.file === c.dataset.file ? d.v : ''; if (v) c.dataset.v = v; else delete c.dataset.v; const w = c.querySelector('.why'); w.hidden = v !== 'no'; w.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(!!d && v === 'no' && d.why === b.dataset.why))); };
+  const tally = () => { const y = cards.filter((c) => c.dataset.v === 'yes').length, n = cards.filter((c) => c.dataset.v === 'no').length; count.textContent = (y + n) + ' of ' + cards.length + ' decided'; split.textContent = y + ' approved · ' + n + ' rejected'; cards.forEach((c) => c.classList.toggle('hide', filter !== 'all' && (filter === 'open' ? !!c.dataset.v : c.dataset.v !== filter))); };
+  document.querySelector('.flt').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; filter = b.dataset.f; document.querySelectorAll('.flt button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); tally(); });
+  const save = async (c, data) => { const prev = { v: c.dataset.v }; try { await col.doc(c.dataset.id).set(data); state.textContent = 'Saved'; } catch (e) { state.textContent = 'Not saved: ' + ((e && e.code) || 'error'); state.className = 's warn'; if (prev.v) c.dataset.v = prev.v; else delete c.dataset.v; tally(); } };
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.b button, .why button'); if (!b) return; const c = b.closest('.c');
+    if (!col) { state.textContent = 'Not connected: choices cannot be saved here'; state.className = 's warn'; return; }
+    const now = new Date().toISOString();
+    if (b.dataset.why) { paint(c, { v: 'no', file: c.dataset.file, why: b.dataset.why }); save(c, { v: 'no', file: c.dataset.file, name: c.dataset.name, why: b.dataset.why, at: now }); return; }
+    const v = c.dataset.v === b.dataset.v ? null : b.dataset.v;
+    if (!v) { delete c.dataset.v; paint(c, null); tally(); col.doc(c.dataset.id).delete().then(() => { state.textContent = 'Saved'; }, () => { state.textContent = 'Not saved'; state.className = 's warn'; }); return; }
+    paint(c, { v, file: c.dataset.file }); tally(); save(c, { v, file: c.dataset.file, name: c.dataset.name, at: now });
+  });
+  const timer = setTimeout(() => { if (!col) { state.textContent = 'Could not connect: choices will not save'; state.className = 's warn'; } }, 10000);
+  (async () => {
+    const db = await window.claude?.use?.('db').catch(() => null);
+    if (!db) { clearTimeout(timer); state.textContent = 'Open this page signed in to claude.ai to save choices'; state.className = 's warn'; return; }
+    col = db.collection('verdicts');
+    col.onSnapshot((snap) => { clearTimeout(timer); state.textContent = 'Connected'; state.className = 's'; const seen = new Map(snap.docs.map((d) => [d.id, d.data()])); cards.forEach((c) => paint(c, seen.get(c.dataset.id))); tally(); }, (e) => { clearTimeout(timer); state.textContent = 'Connection lost: reload to keep saving'; state.className = 's warn'; });
+  })();
+  tally();
+})();
+</script></body></html>`;
 }
