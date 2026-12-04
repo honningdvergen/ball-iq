@@ -95,5 +95,15 @@
   "list": [],
   "at": "2026-12-04T12:24:44.586Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q28974034 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "it depicts another player too": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T23:20:07.347Z"
  }
 }

@@ -94,5 +94,27 @@
   "list": [],
   "at": "2026-12-04T12:23:24.932Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "SÉRIE A - PALMEIRAS 0 X 2 ATHLETICO PARANAENSE - 52192754408.jpg",
+   "depicts: description: another player's last name",
+   "fabio"
+  ],
+  [
+   "SÉRIE A - PALMEIRAS 0 X 2 ATHLETICO PARANAENSE - 52192754408 - Abner.jpg",
+   "depicts: description: another player's last name",
+   "fabio"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q66651898 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "description: another player's last name": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:19:30.260Z"
  }
 }
