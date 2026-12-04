@@ -245,7 +245,7 @@ const STEP2_EN = {
   'home.mp.invite': "Invite",
   'home.mp.inviteAria': "Create a room and invite mates",
   'home.league.title': "Mates’ league",
-  'home.league.sub': "Scored Monday to Sunday",
+  'home.league.sub': "Weekly · Monday to Sunday",
   'home.league.start': "Start",
   'home.rail.label': "Your stats",
   'home.rail.anonName': "Ball IQ Player",

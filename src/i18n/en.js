@@ -114,7 +114,7 @@ export default registerEnglish({
   'home.mp.invite': 'Invite',
   'home.mp.inviteAria': 'Create a room and invite mates',
   'home.league.title': 'Mates’ league',
-  'home.league.sub': 'Scored Monday to Sunday',
+  'home.league.sub': 'Weekly · Monday to Sunday',
   'home.league.start': 'Start',
   // Desktop right rail.
   'home.rail.label': 'Your stats',

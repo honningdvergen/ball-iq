@@ -102,7 +102,7 @@ export default {
   'home.pass.sub': 'Un móvil · de 2 a 6 jugadores',
   'home.league.title': 'Liga de colegas', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   // 1 Dec 2026. Not yet read by a native reviewer.
-  'home.league.sub': 'Puntúa de lunes a domingo',
+  'home.league.sub': 'Semanal · de lunes a domingo',
   'home.league.start': 'Crear',
   'home.rail.label': 'Tus estadísticas',
   'home.rail.anonName': 'Jugador de Ball IQ',

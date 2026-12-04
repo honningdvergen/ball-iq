@@ -75,10 +75,10 @@ describe('the all-done strip', () => {
 });
 
 describe('the league line', () => {
-  it('reads "Scored Monday to Sunday" (Alex, 30 Nov 2026: "Yes, league line")', () => {
+  it('reads "Weekly · Monday to Sunday" (Alex, 4 Dec 2026: "Yes, change it"; was "Scored Monday to Sunday" from 30 Nov), so at 320 with Larger Text it shows "Weekly" alone', () => {
     const en = read('src/i18n/en.js');
     const home = read('src/i18n/en.home.js');
-    for (const src of [en, home]) expect(src).toContain("'home.league.sub': 'Scored Monday to Sunday',");
+    for (const src of [en, home]) expect(src).toContain("'home.league.sub': 'Weekly · Monday to Sunday',");
     // One place prints it: the way in for a player in no league. A member's own row says other things.
     expect(read('src/components/LeagueStartRow.jsx')).toContain('{rowLine(t("home.league.sub"))}');
     expect(read('src/components/LeagueHomeCard.jsx')).not.toContain('home.league.sub');

@@ -102,7 +102,7 @@ export default {
   'home.pass.title': 'Pass and play',
   'home.pass.sub': 'One phone · 2 to 6 players',
   'home.league.title': 'Mates’ league',
-  'home.league.sub': 'Scored Monday to Sunday',
+  'home.league.sub': 'Weekly · Monday to Sunday',
   'home.league.start': 'Start',
   'home.rail.label': 'Your stats',
   'home.rail.anonName': 'Ball IQ Player',
