@@ -388,5 +388,22 @@
   },
   "added": 0,
   "at": "2026-12-04T07:36:06.733Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 39,
+  "removed": {
+   "already in his lists": 10,
+   "under 400 px, or very wide": 18,
+   "also in another person's category": 9,
+   "face: low face confidence": 1,
+   "face: no face": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:48:56.061Z",
+  "sharpFloor": 600
  }
 }

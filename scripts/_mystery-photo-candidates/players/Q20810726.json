@@ -832,5 +832,446 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:03.863Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 628,
+  "removed": {
+   "already in his lists": 117,
+   "also in another person's category": 156,
+   "under 400 px, or very wide": 120,
+   "a scene, by its text": 7,
+   "the same photograph twice": 1,
+   "face: profile: not facing the camera": 62,
+   "face: crop: tight": 5,
+   "not sharp enough (under 600)": 9,
+   "face: low face confidence": 16,
+   "face: more than one face": 58,
+   "face: no face": 43,
+   "face: crop: no room above the hair": 1,
+   "face: soft or blurred face": 18,
+   "face: offCentre": 3,
+   "face: a scene, not a portrait (\"Supporters\")": 1,
+   "face: lookingDown": 4,
+   "face: smallFace": 1,
+   "face: wide": 1
+  },
+  "measured": 227,
+  "kept": 5,
+  "list": [
+   {
+    "order": 15,
+    "file": "FC Liefering gegen TSV Hartberg (4. Mai 2018) 04.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_TSV_Hartberg_(4._Mai_2018)_04.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/FC_Liefering_gegen_TSV_Hartberg_%284._Mai_2018%29_04.jpg/500px-FC_Liefering_gegen_TSV_Hartberg_%284._Mai_2018%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 658,
+     "original": false
+    },
+    "original": {
+     "w": 2018,
+     "h": 2656,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/FC_Liefering_gegen_TSV_Hartberg_%284._Mai_2018%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2018-05-04 18:38:20",
+    "object": "FC Liefering gegen TSV Hartberg (4. Mai 2018) 04",
+    "desc": "Austria 2nd league league match",
+    "cats": [
+     "FC Liefering gegen TSV Hartberg (4. Mai 2018)",
+     "Patson Daka in 2018"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Patson Daka",
+      "Patson Daka in 2018"
+     ]
+    ],
+    "photoKey": "fclieferinggegentsvhartberg4mai201804",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Patson Daka in 2018\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2018, after he was 15",
+     "2018 x 2656: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 3,
+      "roll": 4,
+      "eyes": 2,
+      "noseOffset": 0.038,
+      "sharp": 1019,
+      "quality": null,
+      "lum": 153,
+      "faceShare": 0.57,
+      "pitch": 10,
+      "faces": 1,
+      "facePx": 285
+     },
+     "face": {
+      "x": 0.21120338141918182,
+      "y": 0.23720791935920715,
+      "w": 0.5701485872268677,
+      "h": 0.4332355558872223,
+      "conf": 0.84953373670578
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0198,
+      "s": 1,
+      "side": 2018,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 86,
+     "rank": 1
+    }
+   },
+   {
+    "order": 89,
+    "file": "FC Salzburg gegen Olympique Marseille (3. Mai 2018) 05.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Olympique_Marseille_(3._Mai_2018)_05.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/FC_Salzburg_gegen_Olympique_Marseille_%283._Mai_2018%29_05.jpg/500px-FC_Salzburg_gegen_Olympique_Marseille_%283._Mai_2018%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 648,
+     "original": false
+    },
+    "original": {
+     "w": 1829,
+     "h": 2372,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/FC_Salzburg_gegen_Olympique_Marseille_%283._Mai_2018%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2018-05-03 19:12:29",
+    "object": "FC Salzburg gegen Olympique Marseille (3. Mai 2018) 05",
+    "desc": "UEFA Euroleague Semifinals 2nd leg",
+    "cats": [
+     "FC Salzburg gegen Olympique Marseille (3. Mai 2018)",
+     "Patson Daka in 2018"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Patson Daka",
+      "Patson Daka in 2018"
+     ]
+    ],
+    "photoKey": "fcsalzburggegenolympiquemarseille3mai201805",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Patson Daka in 2018\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2018, after he was 15",
+     "1829 x 2372: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -10,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.081,
+      "sharp": 1192,
+      "quality": null,
+      "lum": 101,
+      "faceShare": 0.627,
+      "pitch": 5,
+      "faces": 1,
+      "facePx": 314
+     },
+     "face": {
+      "x": 0.13911506533622742,
+      "y": 0.28360068798065186,
+      "w": 0.6273653507232666,
+      "h": 0.4842855930328369,
+      "conf": 0.8634384870529175
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0797,
+      "s": 1,
+      "side": 1829,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 84,
+     "rank": 2
+    }
+   },
+   {
+    "order": 106,
+    "file": "FC Red Bull Salzburg gegen FK Jablonec 10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_FK_Jablonec_10.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/FC_Red_Bull_Salzburg_gegen_FK_Jablonec_10.jpg/500px-FC_Red_Bull_Salzburg_gegen_FK_Jablonec_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 416,
+     "original": false
+    },
+    "original": {
+     "w": 2675,
+     "h": 2228,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/FC_Red_Bull_Salzburg_gegen_FK_Jablonec_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2018-07-07 16:48:29",
+    "object": "FC Red Bull Salzburg gegen FK Jablonec 10",
+    "desc": "preseasonmatch 2018/19",
+    "cats": [
+     "FC Red Bull Salzburg gegen FK Jablonec (Testspiel 7. Juli 2018)",
+     "Patson Daka in 2018"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Patson Daka",
+      "Patson Daka in 2018"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegenfkjablonec10",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Patson Daka in 2018\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2018, after he was 15",
+     "2675 x 2228: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 3,
+      "roll": 12,
+      "eyes": 2,
+      "noseOffset": 0.029,
+      "sharp": 860,
+      "quality": null,
+      "lum": 136,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 120
+     },
+     "face": {
+      "x": 0.29641830921173096,
+      "y": 0.21913740038871765,
+      "w": 0.24058479070663452,
+      "h": 0.2891685664653778,
+      "conf": 0.9129533767700195
+     },
+     "crop": {
+      "x": 0.1246,
+      "y": 0,
+      "s": 0.5728,
+      "side": 1532,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 78,
+     "rank": 3
+    }
+   },
+   {
+    "order": 100,
+    "file": "Tag der offenen Tür 2018 FC Red Bull Salzburg 10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tag_der_offenen_T%C3%BCr_2018_FC_Red_Bull_Salzburg_10.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Tag_der_offenen_T%C3%BCr_2018_FC_Red_Bull_Salzburg_10.jpg/500px-Tag_der_offenen_T%C3%BCr_2018_FC_Red_Bull_Salzburg_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 464,
+     "original": false
+    },
+    "original": {
+     "w": 2409,
+     "h": 2237,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Tag_der_offenen_T%C3%BCr_2018_FC_Red_Bull_Salzburg_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2018-07-14 14:08:20",
+    "object": "Tag der offenen Tür 2018 FC Red Bull Salzburg 10",
+    "desc": "Open Day FC Red Bull Salzburg",
+    "cats": [
+     "Patson Daka in 2018",
+     "Tag der offenen Tür 2018 FC Red Bull Salzburg"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Patson Daka",
+      "Patson Daka in 2018"
+     ]
+    ],
+    "photoKey": "tagderoffenentur2018fcredbullsalzburg10",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Patson Daka in 2018\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2018, after he was 15",
+     "2409 x 2237: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 5,
+      "roll": 4,
+      "eyes": 2,
+      "noseOffset": 0.049,
+      "sharp": 784,
+      "quality": null,
+      "lum": 166,
+      "faceShare": 0.42,
+      "pitch": 13,
+      "faces": 1,
+      "facePx": 144
+     },
+     "face": {
+      "x": 0.38825762271881104,
+      "y": 0.17948171496391296,
+      "w": 0.28784531354904175,
+      "h": 0.3102354109287262,
+      "conf": 0.8527458310127258
+     },
+     "crop": {
+      "x": 0.1779,
+      "y": 0,
+      "s": 0.6853,
+      "side": 1651,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 74,
+     "rank": 4
+    }
+   },
+   {
+    "order": 32,
+    "file": "FC RB Salzburg gegen LASK (14. Februar 2020) 22.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_LASK_(14._Februar_2020)_22.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/FC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_22.jpg/500px-FC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 795,
+     "original": false
+    },
+    "original": {
+     "w": 2010,
+     "h": 3196,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/FC_RB_Salzburg_gegen_LASK_%2814._Februar_2020%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2020-02-14 18:55:39",
+    "object": "FC RB Salzburg gegen LASK (14. Februar 2020) 22",
+    "desc": "Österreichische Bundesliga 19. Runde",
+    "cats": [
+     "FC RB Salzburg gegen LASK (14. Februar 2020)",
+     "Patson Daka in 2020"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Patson Daka",
+      "Patson Daka in 2020"
+     ]
+    ],
+    "photoKey": "fcrbsalzburggegenlask14februar202022",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Patson Daka in 2020\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2020, after he was 15",
+     "2010 x 3196: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 14,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.131,
+      "sharp": 717,
+      "quality": null,
+      "lum": 103,
+      "faceShare": 0.42,
+      "pitch": -5,
+      "faces": 1,
+      "facePx": 119
+     },
+     "face": {
+      "x": 0.44997942447662354,
+      "y": 0.09431959688663483,
+      "w": 0.2382761836051941,
+      "h": 0.14982900023460388,
+      "conf": 0.9055595993995667
+     },
+     "crop": {
+      "x": 0.2568,
+      "y": 0,
+      "s": 0.5673,
+      "side": 1140,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 62,
+     "rank": 5
+    }
+   }
+  ],
+  "at": "2026-12-04T09:47:22.834Z",
+  "sharpFloor": 600
  }
 }

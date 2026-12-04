@@ -1603,5 +1603,21 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:13.768Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 82,
+  "removed": {
+   "already in his lists": 56,
+   "also in another person's category": 18,
+   "its text names another player": 4,
+   "under 400 px, or very wide": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:50:25.945Z",
+  "sharpFloor": 600
  }
 }
