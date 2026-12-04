@@ -116,7 +116,7 @@
      "noseOffset": 0.123,
      "sharp": 330,
      "quality": null,
-     "lum": 74,
+     "lum": 170,
      "faceShare": 0.421,
      "pitch": 8,
      "faces": 1,
@@ -252,7 +252,34 @@
     "2000 x 3000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.233,
+     "sharp": 609,
+     "quality": null,
+     "lum": 112,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 253
+    },
+    "face": {
+     "x": 0.12996834516525269,
+     "y": 0.21900691092014313,
+     "w": 0.5057768225669861,
+     "h": 0.33718764781951904,
+     "conf": 0.8470766544342041
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -292,7 +319,34 @@
     "2000 x 3000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.53,
+     "sharp": 1008,
+     "quality": null,
+     "lum": 102,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 169
+    },
+    "face": {
+     "x": 0.4893072843551636,
+     "y": 0.1611204743385315,
+     "w": 0.3377997875213623,
+     "h": 0.22518056631088257,
+     "conf": 0.8765234351158142
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
@@ -324,5 +378,15 @@
   "removed": {},
   "added": 2,
   "at": "2026-12-04T07:42:45.614Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:43:57.956Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Thomas Kraft 2011.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

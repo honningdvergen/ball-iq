@@ -69,7 +69,7 @@
      "noseOffset": 0.185,
      "sharp": 1226,
      "quality": null,
-     "lum": 115,
+     "lum": 90,
      "faceShare": 0.42,
      "pitch": 1,
      "faces": 1,
@@ -136,7 +136,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.32,
+     "sharp": 900,
+     "quality": null,
+     "lum": 115,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 200
+    },
+    "face": {
+     "x": 0.3805326819419861,
+     "y": 0.19775612652301788,
+     "w": 0.4004635214805603,
+     "h": 0.266984760761261,
+     "conf": 0.7124198079109192
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -178,7 +205,19 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 1,
@@ -213,5 +252,15 @@
   },
   "added": 2,
   "at": "2026-12-04T07:42:51.380Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:44:01.600Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Jackson Porozo Cote D'Ivoire v Ecuador 14 June 2026-35.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

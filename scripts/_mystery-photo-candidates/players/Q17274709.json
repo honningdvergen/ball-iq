@@ -1622,7 +1622,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.266,
+     "sharp": 1774,
+     "quality": null,
+     "lum": 167,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 138
+    },
+    "face": {
+     "x": 0.27434587478637695,
+     "y": 0.13201959431171417,
+     "w": 0.2765950560569763,
+     "h": 0.18437547981739044,
+     "conf": 0.8645176291465759
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 24,
@@ -1662,7 +1689,19 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 25,
@@ -1702,7 +1741,34 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -60,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.719,
+     "sharp": 89,
+     "quality": null,
+     "lum": 117,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.5187024474143982,
+     "y": 0.14517411589622498,
+     "w": 0.09368002414703369,
+     "h": 0.14063847064971924,
+     "conf": 0.8210462331771851
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 22,
@@ -1736,5 +1802,15 @@
   },
   "added": 3,
   "at": "2026-12-04T07:41:41.466Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:43:46.104Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 25,
+  "pass": 3,
+  "clean": 2,
+  "best": "Mike Maignan France v Senegal 16 June 2026-438.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

@@ -950,7 +950,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.258,
+     "sharp": 400,
+     "quality": null,
+     "lum": 117,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 55
+    },
+    "face": {
+     "x": 0.46325361728668213,
+     "y": 0.11153111606836319,
+     "w": 0.11091506481170654,
+     "h": 0.07390416413545609,
+     "conf": 0.8279222249984741
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 11,
@@ -985,5 +1012,15 @@
   },
   "added": 1,
   "at": "2026-12-04T07:42:28.414Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:43:53.116Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 12,
+  "pass": 6,
+  "clean": 6,
+  "best": "Manu Kone France v Norway 26 June 26-066 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

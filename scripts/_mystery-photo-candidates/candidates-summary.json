@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:43:17.638Z",
+ "generated": "2026-12-04T07:44:03.843Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 21602,
-  "ok": 21335,
+  "lines": 21612,
+  "ok": 21345,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1929,9 +1929,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1299,
-  "withCleanFrame": 423,
-  "withPassingFrame": 624,
+  "measuredPlayers": 1305,
+  "withCleanFrame": 429,
+  "withPassingFrame": 630,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -17620,7 +17620,9 @@
    "category": "Désiré Doué",
    "listed": 502,
    "candidates": 12,
-   "measuredOnMac": 11
+   "measuredOnMac": 11,
+   "cloudPass": 3,
+   "cloudClean": 3
   },
   {
    "id": "Q4754963",
@@ -17738,7 +17740,9 @@
    "category": "Mike Maignan",
    "listed": 42,
    "candidates": 25,
-   "measuredOnMac": 22
+   "measuredOnMac": 22,
+   "cloudPass": 3,
+   "cloudClean": 2
   },
   {
    "id": "Q17501875",
@@ -19128,7 +19132,9 @@
    "category": "Kouadio Manu Koné",
    "listed": 24,
    "candidates": 12,
-   "measuredOnMac": 11
+   "measuredOnMac": 11,
+   "cloudPass": 6,
+   "cloudClean": 6
   },
   {
    "id": "Q1355390",
@@ -20026,7 +20032,9 @@
    "category": "Thomas Kraft",
    "listed": 8,
    "candidates": 4,
-   "measuredOnMac": 2
+   "measuredOnMac": 2,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q107745867",
@@ -20228,7 +20236,9 @@
    "category": null,
    "listed": 1,
    "candidates": 3,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q69656941",
@@ -20610,7 +20620,9 @@
    "category": null,
    "listed": 1,
    "candidates": 2,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q195324",
