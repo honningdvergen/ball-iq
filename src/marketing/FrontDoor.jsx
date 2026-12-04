@@ -253,8 +253,9 @@ export default function FrontDoor() {
         {/* 0 · who we are, in one visible line, and the way to the app. The h1
             used to be screen-reader only, so nothing on the first screen said
             what Ball IQ is or that there is an app (website review, 15 Oct
-            2026). A phone gets its own store's badge, a computer both. The
-            green "Get app" pill in the phone header is the one loud button. */}
+            2026). A phone gets its own store's badge, a computer both. "Get app"
+            in the phone header is quiet text since 4 Dec 2026 (no call to
+            action in the header, DESIGN.md). */}
         <div className="fd-hero">
           <h1 className="fd-h1">Football quizzes for {CLUB_INDEX.length} clubs, and new puzzles every day</h1>
           <p className="fd-hero-sub">
@@ -305,8 +306,8 @@ export default function FrontDoor() {
                 now the app's own Footle mark — an F on the green tile, the same
                 one the app home draws. The worked example lives on the Footle
                 page itself. */}
-            {/* The next unplayed game is the one tinted Play; "Get app" keeps
-                the page's one solid button (calmer Home, 28 Oct 2026). */}
+            {/* The next unplayed game is the one tinted Play (calmer Home, 28 Oct
+                2026); "Get app" in the header is quiet text (4 Dec 2026). */}
             {dailies.map((d) => (
               <a key={d.k} className={`fd-card fd-daily${d.done ? ' is-done' : ''}${d.k === dailies.find((x) => !x.done)?.k ? ' is-next' : ''}`} href={d.href} onClick={() => go(`fd-today-${d.k}`, d.href)} style={{ '--mode': MODE_ACCENT[d.k === 'daily' ? 'daily7' : d.k] }}>
                 {d.k === 'footle' ? (

@@ -131,7 +131,8 @@ export function SiteHeader({ active = '', signedIn = false, onProfile } = {}) {
         </div>
         {signedIn ? <button type="button" className="fd-signin" onClick={onProfile}>{t('tab.profile')}</button> : <a className="fd-signin" href={PLAY}>{t('site.signIn')}</a>}
         {/* A phone has no room for the nav, and the app is the thing a phone
-            visitor can actually get: one small pill, /get picks their store. */}
+            visitor can actually get: quiet text (4 Dec 2026, it was a green
+            pill), /get picks their store. */}
         <a className="fd-head-app" href="/get?src=header-pill" onClick={() => go('fd-get-header-pill', '/get?src=header-pill')}>{t('site.getAppPill')}</a>
         <button ref={burgerRef} type="button" className="fd-burger" aria-label={menu ? t('site.closeMenu') : t('site.menu')} aria-expanded={menu} onClick={() => setMenu((m) => !m)}>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">{menu ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}</svg>

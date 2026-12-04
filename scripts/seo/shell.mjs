@@ -275,8 +275,8 @@ export const SHELL_CSS = `
    2026-09-15 by counting visible links, not by reading the rule. Scoped to 0,2,0 so it wins at
    desktop while the phone menu's ".fd-nav.is-open a{display:flex}" (0,2,1) still shows it. */
 .fd-nav .fd-nav-signin{display:none}
-  /* "Get the app": a menu entry wherever the nav folds into the burger, and a small
-     pill in the phone bar. Hidden on desktop, where /get would only open the web app. */
+  /* "Get the app": a menu entry wherever the nav folds into the burger, and quiet
+     text in the phone bar. Hidden on desktop, where /get would only open the web app. */
   .fd-nav .fd-nav-app,.fd-head-app{display:none}
   .fd-nav.is-open .fd-nav-app{color:var(--grn);font-weight:700}
   .fd-burger{display:none;flex:0 0 auto;width:44px;height:44px;border:0;background:none;color:var(--tx);cursor:pointer;border-radius:8px}
@@ -339,10 +339,11 @@ export const SHELL_CSS = `
     .fd-find-go{grid-column:2;grid-row:1 / span 2}
     .fd-nav.is-open{box-shadow:0 18px 40px rgba(0,0,0,.55)}
     .fd-signin{display:none}
-    .fd-head .fd-head-app{display:inline-flex;align-items:center;flex:0 0 auto;min-height:34px;padding:0 12px;border-radius:999px;background:var(--grn);color:var(--grn-ink);font-size:13px;font-weight:800;white-space:nowrap}
-    .fd-head-app:hover{text-decoration:none}
+    /* Quiet text, not a green pill (4 Dec 2026): KEEP IN STEP with front.css, which says why. */
+    .fd-head .fd-head-app{display:inline-flex;align-items:center;flex:0 0 auto;min-height:44px;padding:0;color:var(--tx3);font-size:13.5px;font-weight:600;white-space:nowrap}
+    .fd-head-app:hover{color:var(--tx);text-decoration:none}
     .fd-head-app{position:relative}
-    .fd-head-app::after{content:"";position:absolute;inset:-5px -2px}
+    .fd-head-app::after{content:"";position:absolute;inset:0 -6px}
     .fd-burger{display:grid;place-items:center}
     .fd-foot-in{grid-template-columns:repeat(2,minmax(0,1fr))}
     /* 36px rows. Direct children only: the store badges are links too. */
