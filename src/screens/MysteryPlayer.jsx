@@ -172,6 +172,25 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   // page would not scroll. See lib/useKeyboardAwareInput.js.
   const { inputRef, kbInset, keepInputVisible } = useKeyboardAwareInput();
   const done = won || gaveUp;
+  // ⚠️ THE FINISH SCROLLS AFTER THE RESULT IS DRAWN, NOT IN THE TAP (4 Dec 2026,
+  // the round 14 hunter's frame sampler). The tap swaps the long guess list for
+  // the shorter result card, and the page's scroll is clamped in that render.
+  // Started inside the tap, a smooth scrollIntoView was cancelled by the clamp
+  // in WebKit (Safari, the iOS app): the card stayed half above the screen,
+  // photo and name hidden (y -156 at 390 wide, the name at -289 at 320).
+  // Chromium carried on, so only iPhones saw it. The tap now asks for the
+  // scroll; this effect runs it two frames after the card is in.
+  const scrollToFinishRef = useRef(false);
+  useEffect(() => {
+    if (!done || !scrollToFinishRef.current) return undefined;
+    scrollToFinishRef.current = false;
+    let id = requestAnimationFrame(() => {
+      id = requestAnimationFrame(() => {
+        try { if (rootRef.current?.scrollIntoView) rootRef.current.scrollIntoView({ block: 'start', behavior: 'smooth' }); else window.scrollTo({ top: 0, behavior: 'smooth' }); } catch { /* old WebView */ }
+      });
+    });
+    return () => cancelAnimationFrame(id);
+  }, [done]);
   // Each guess inserts a row. Pull the field back into view rather than
   // dropping the keyboard — staying focused is what lets a player guess
   // repeatedly without re-tapping, which this mode depends on.
@@ -286,7 +305,7 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
     setGaveUp(true);
     // To the top of the game, not the page: on the static /mystery-player/ page
     // the game sits below the site's own header.
-    try { if (rootRef.current?.scrollIntoView) rootRef.current.scrollIntoView({ block: 'start', behavior: 'smooth' }); else window.scrollTo({ top: 0, behavior: 'smooth' }); } catch { /* old WebView */ }
+    scrollToFinishRef.current = true;
     persist({ won: false, gaveUp: true, guesses });
     // Same archive guard as the win path: replaying an old puzzle must never
     // touch today's habit metrics.
@@ -336,7 +355,7 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
       } else {
         try { window.dispatchEvent(new CustomEvent('biq:archive-completed', { detail: { game: 'mystery', ymd: dateToYMD(date) } })); } catch {}
       }
-      try { if (rootRef.current?.scrollIntoView) rootRef.current.scrollIntoView({ block: 'start', behavior: 'smooth' }); } catch { /* old WebView */ }
+      scrollToFinishRef.current = true;
     }
   };
 
