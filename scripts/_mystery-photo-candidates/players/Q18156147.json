@@ -29,17 +29,60 @@
  ],
  "capped": false,
  "listed": 3,
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pierluigi Gollini 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pierluigi_Gollini_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pierluigi_Gollini_2016.jpg/500px-Pierluigi_Gollini_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 1201,
+    "h": 1728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Pierluigi_Gollini_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2016-08-27 15:57",
+   "object": "Pierluigi Gollini 2016",
+   "desc": "DSC_5155",
+   "cats": [
+    "Players of Aston Villa FC"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "pierluigigollini2016",
+   "photoNumber": null,
+   "query": "pierluigi gollini",
+   "passed": [
+    "found by a search of all of Commons for \"pierluigi gollini\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1201 x 1728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-04T02:32:56.470Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T05:30:15.556Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"pierluigi gollini\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T07:11:56.001Z"
  }
 }
