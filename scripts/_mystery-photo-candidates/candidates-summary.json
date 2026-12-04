@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:28:23.171Z",
+ "generated": "2026-12-04T07:33:19.022Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -12,7 +12,7 @@
  "done": 1305,
  "notDone": [],
  "candidates": {
-  "total": 6464,
+  "total": 6479,
   "min": 0,
   "median": 3,
   "max": 126
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 21406,
-  "ok": 21139,
+  "lines": 21432,
+  "ok": 21165,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1929,9 +1929,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1305,
-  "withCleanFrame": 428,
-  "withPassingFrame": 630,
+  "measuredPlayers": 1298,
+  "withCleanFrame": 422,
+  "withPassingFrame": 623,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -5317,9 +5317,9 @@
   "kept": 9
  },
  "photographers": {
-  "looked": 280,
-  "withNew": 3,
-  "added": 9,
+  "looked": 372,
+  "withNew": 10,
+  "added": 24,
   "uploaders": [
    "Berlination",
    "Serg Stallone",
@@ -5871,10 +5871,8 @@
    "rank": 917,
    "category": "David Raya",
    "listed": 23,
-   "candidates": 7,
-   "measuredOnMac": 7,
-   "cloudPass": 2,
-   "cloudClean": 2
+   "candidates": 8,
+   "measuredOnMac": 7
   },
   {
    "id": "Q19948076",
@@ -6075,10 +6073,8 @@
    "rank": 1144,
    "category": "Victor Lindelöf",
    "listed": 194,
-   "candidates": 6,
-   "measuredOnMac": 6,
-   "cloudPass": 2,
-   "cloudClean": 1
+   "candidates": 8,
+   "measuredOnMac": 6
   },
   {
    "id": "Q6752290",
@@ -6099,10 +6095,8 @@
    "rank": 1151,
    "category": "Jonathan Tah",
    "listed": 39,
-   "candidates": 9,
-   "measuredOnMac": 9,
-   "cloudPass": 5,
-   "cloudClean": 3
+   "candidates": 12,
+   "measuredOnMac": 9
   },
   {
    "id": "Q16910257",
@@ -6147,10 +6141,8 @@
    "rank": 1158,
    "category": "Dayot Upamecano",
    "listed": 238,
-   "candidates": 17,
-   "measuredOnMac": 17,
-   "cloudPass": 6,
-   "cloudClean": 4
+   "candidates": 18,
+   "measuredOnMac": 17
   },
   {
    "id": "Q27990906",
@@ -6171,10 +6163,8 @@
    "rank": 1169,
    "category": "William Saliba",
    "listed": 44,
-   "candidates": 12,
-   "measuredOnMac": 12,
-   "cloudPass": 8,
-   "cloudClean": 7
+   "candidates": 17,
+   "measuredOnMac": 12
   },
   {
    "id": "Q339252",
@@ -6555,10 +6545,8 @@
    "rank": 1637,
    "category": "Rayan Cherki",
    "listed": 16,
-   "candidates": 7,
-   "measuredOnMac": 7,
-   "cloudPass": 2,
-   "cloudClean": 2
+   "candidates": 8,
+   "measuredOnMac": 7
   },
   {
    "id": "Q74548",
@@ -6723,10 +6711,8 @@
    "rank": 1753,
    "category": "Bradley Barcola",
    "listed": 502,
-   "candidates": 16,
-   "measuredOnMac": 16,
-   "cloudPass": 2,
-   "cloudClean": 0
+   "candidates": 18,
+   "measuredOnMac": 16
   },
   {
    "id": "Q110644260",
