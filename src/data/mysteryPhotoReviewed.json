@@ -11087,6 +11087,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q26973015": {
+      "file": "Brahim Diaz Morocco v Norway 7 June 2026-36 (cropped 3-4).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0993,
+        "s": 1
+      },
+      "face": {
+        "x": 0.17935016751289368,
+        "y": 0.29661738872528076,
+        "w": 0.6329288482666016,
+        "h": 0.47516781091690063
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-07 14:58:44",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q27049064": {
       "file": "João Felix 2019 (cropped).jpg",
       "crop": {
