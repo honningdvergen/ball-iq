@@ -2523,7 +2523,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                         The flags and the sparkle were emoji (round 11). The disc
                         is shorter than the two lines beside it: rows keep 63px. */}
                     {row.code
-                      ? <span aria-hidden="true" style={{...PICK_DISC,background:row.paint.bg,color:row.paint.ink,fontSize:11,fontWeight:800,letterSpacing:"0.02em",boxShadow:swatchEdge(row.paint.bg, PICK_SHEET_BG) || undefined}}>{row.code}</span>
+                      ? <span aria-hidden="true" style={{...PICK_DISC,background:row.paint.bg,color:row.paint.ink,fontSize:11,fontWeight:800,boxShadow:swatchEdge(row.paint.bg, PICK_SHEET_BG) || undefined}}>{row.code}</span>
                       : <span aria-hidden="true" style={{...PICK_DISC,background:"var(--s2)",color:"var(--t2)"}}><Sparkles size={18} strokeWidth={2.2} /></span>}
                     <span style={{flex:1,minWidth:0}}>
                       <span style={{display:"block",fontSize:15,fontWeight:700}}>{row.name}</span>
