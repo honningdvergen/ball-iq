@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:40:07.185Z",
+ "generated": "2026-12-04T07:40:51.200Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 21543,
-  "ok": 21276,
+  "lines": 21557,
+  "ok": 21290,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1929,9 +1929,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1298,
-  "withCleanFrame": 422,
-  "withPassingFrame": 623,
+  "measuredPlayers": 1305,
+  "withCleanFrame": 429,
+  "withPassingFrame": 630,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -7288,7 +7288,9 @@
    "category": "Piero Hincapié",
    "listed": 38,
    "candidates": 16,
-   "measuredOnMac": 12
+   "measuredOnMac": 12,
+   "cloudPass": 8,
+   "cloudClean": 4
   },
   {
    "id": "Q54060",
@@ -7970,7 +7972,9 @@
    "category": "Morgan Rogers",
    "listed": 19,
    "candidates": 11,
-   "measuredOnMac": 10
+   "measuredOnMac": 10,
+   "cloudPass": 5,
+   "cloudClean": 5
   },
   {
    "id": "Q65675442",
@@ -8592,7 +8596,9 @@
    "category": "Felix Nmecha",
    "listed": 37,
    "candidates": 7,
-   "measuredOnMac": 5
+   "measuredOnMac": 5,
+   "cloudPass": 5,
+   "cloudClean": 5
   },
   {
    "id": "Q61439485",
@@ -9682,7 +9688,9 @@
    "category": null,
    "listed": 1,
    "candidates": 2,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q51855361",
@@ -10424,7 +10432,9 @@
    "category": "Marin Pongracic",
    "listed": 1,
    "candidates": 3,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 3,
+   "cloudClean": 2
   },
   {
    "id": "Q29962926",
@@ -12870,7 +12880,9 @@
    "category": null,
    "listed": 1,
    "candidates": 2,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q114826394",
@@ -12940,7 +12952,9 @@
    "category": "Junior Alonso",
    "listed": 5,
    "candidates": 6,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 3,
+   "cloudClean": 3
   },
   {
    "id": "Q15917247",

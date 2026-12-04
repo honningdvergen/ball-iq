@@ -303,7 +303,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 20,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.176,
+     "sharp": 1242,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.454,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 227
+    },
+    "face": {
+     "x": 0.3013896942138672,
+     "y": 0.16526968777179718,
+     "w": 0.4542067050933838,
+     "h": 0.3027878403663635,
+     "conf": 0.8694102168083191
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3333,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 3
+   }
   },
   {
    "order": 5,
@@ -343,7 +381,19 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -383,7 +433,34 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.23,
+     "sharp": 180,
+     "quality": null,
+     "lum": 118,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.44798657298088074,
+     "y": 0.10751789808273315,
+     "w": 0.10614565014839172,
+     "h": 0.1593588888645172,
+     "conf": 0.9039576649665833
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
@@ -418,5 +495,15 @@
   },
   "added": 3,
   "at": "2026-12-04T07:38:29.621Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:40:50.982Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 3,
+  "clean": 3,
+  "best": "Junior Alonso France v Paraguay 4 July 2026-129 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
