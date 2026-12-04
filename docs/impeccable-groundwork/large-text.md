@@ -5,13 +5,13 @@ First written 2 December 2026 (commit bef5e237). Rewritten 4 December 2026, afte
 ## The short answer
 
 - **The app is built to hold the phone's Larger Text.** The 3 December fixes on Home, Multiplayer and Profile (commits 71606633 and 48c88bf3) and the round 11 fixes below treat Larger Text as reaching the page as `-webkit-text-size-adjust`, which grows the text and number line heights. The first version of this doc said the app almost certainly ignores Larger Text. That is no longer the working assumption.
-- **What still needs a phone.** Nothing in the repo sets `text-size-adjust` or a text zoom: there is no text-zoom plugin, no `-apple-system-body` font and no WebView text setting in `index.html`, `capacitor.config.json`, `ios/` or `android/` (searched 4 December 2026). So how much the installed app grows its text is still to be confirmed once on a phone: set Settings, Accessibility, Display and Text Size, Larger Text to a big size, then open the app. The fixes below hold either way, and change nothing at 100%.
+- **What still needs a phone.** Nothing in the repo sets `text-size-adjust` or a text zoom: there is no text-zoom plugin, no `-apple-system-body` font and no WebView text setting in `index.html`, `capacitor.config.json`, `ios/` or `android/` (searched 4 December 2026). So how much the installed app grows its text is still to be confirmed once on a phone: set Settings, Accessibility, Display and Text Size, Larger Text to a big size, then open the app. The fixes below hold either way. Some also change the screen at 100%, only where it was broken there too (the table says which).
 - **On the web, pinch-zoom and browser zoom work.** `index.html` sets no `maximum-scale`; the native shell adds it only while a text field has focus, to stop iOS zooming into the field (WCAG 1.4.4 keeps pinch-zoom on the web).
 - **The plugin route stays open.** Capacitor's `@capacitor/text-zoom` reads the phone's preferred size and applies it to the WebView. If the phone check shows the app does not grow, that is the way to turn it on, capped at 1.2 at first.
 
 ## The rules for every Larger Text fix
 
-Set by the design session for round 11 (4 December 2026):
+From the round 11 brief (4 December 2026):
 
 1. **A name wraps to two lines rather than being cut.** No ellipsis on a name. Where a name cannot fit two lines, it steps down a size, then it may break (FitName, `src/components/FitName.jsx`, does this in order).
 2. **A button sizes to its text.** A height that holds text is a minimum (`min-height`), never a fixed `height`.
@@ -40,9 +40,11 @@ Cut counts are from the probe, before and after, at 120% at 393 and 320.
 | Top 10 in turns | Every row's line box an em high, tails cut (10 at 393, 8 at 320; also g at 100% in WebKit) | Line height 1.25 in the same fixed rows (0 and 0) |
 | Draft pitch while drafting | Names one line at 11.5 with an ellipsis: 2 of 8 cut at 393, 4 at 320 and at 120%, and the pitch ran 47 past the screen at 320 and 120% | The finished pitch's rule: two lines at most with soft hyphens, every chip in a row as tall as the tallest (0 cut, the pitch inside the screen). A name under 9 letters breaks only where no size holds it whole |
 
+Also changed at 100%, because each was broken there too: the Top 10 in turns tails (in WebKit), the race's line under its title at 320, the Multiplayer names, the app bar's padding from 341 to 400 wide (signed in it was 6 too wide at 375), and the drafting pitch.
+
 ## Still open
 
-- The Mystery Player race's score strip scrolls sideways with three players, at 100% as at 120%. That is its design; the player who is up is kept in view. Whether it should wrap instead is the owner's call.
+- The Mystery Player race's score strip still runs past the right edge with three players, at 100% as at 120%: a sideways scroller by design, which scrolls to the player who is up (`src/screens/MysteryRace.jsx`, the effect after the comment "The player who is up keeps their chip in view"). Round 11 did not change it, and only Player 1's turn was captured. Whether it should wrap instead is the owner's call.
 - The race's prompt with a 16-letter player name is still cut at 320 with Larger Text: at 11 it needs 185 of 172.
 - In Spanish at 320 the race's title and the line under it take two lines each with Larger Text, and the line under it takes two at 100%: one line would need less than 11.
 - In the Multiplayer vs card, a name of 24 letters with no space breaks mid-word rather than going under 11, and with Larger Text at 393 Kristoffer Haugland-Johansen takes three lines at 11 (the floor) rather than two.
