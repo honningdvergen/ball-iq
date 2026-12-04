@@ -162,5 +162,104 @@
   },
   "added": 0,
   "at": "2026-12-04T07:36:20.066Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 22,
+  "removed": {
+   "already in his lists": 14,
+   "also in another person's category": 3,
+   "face: no face": 1,
+   "face: profile: not facing the camera": 2,
+   "face: low face confidence": 1
+  },
+  "measured": 5,
+  "kept": 1,
+  "list": [
+   {
+    "order": 3,
+    "file": "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 79 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_OSC_Lille_(Cl-Gruppenphase_29._September_2021)_79_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_79_%28cropped%29.jpg/500px-FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_79_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 675,
+     "original": false
+    },
+    "original": {
+     "w": 1101,
+     "h": 1486,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_79_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2021-09-29 19:42:50",
+    "object": "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 79 (cropped)",
+    "desc": "Championsleague",
+    "cats": [
+     "Amadou Onana",
+     "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021)"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Amadou Onana"
+     ]
+    ],
+    "photoKey": "fcsalzburggegenosclilleclgruppenphase29september202179",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Amadou Onana\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2021, after he was 15",
+     "1101 x 1486: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -17,
+      "roll": -19,
+      "eyes": 2,
+      "noseOffset": 0.166,
+      "sharp": 693,
+      "quality": null,
+      "lum": 109,
+      "faceShare": 0.42,
+      "pitch": 6,
+      "faces": 1,
+      "facePx": 61
+     },
+     "face": {
+      "x": 0.3301607370376587,
+      "y": 0.09150494635105133,
+      "w": 0.12244606018066406,
+      "h": 0.09067763388156891,
+      "conf": 0.8438554406166077
+     },
+     "crop": {
+      "x": 0.2636,
+      "y": 0.0175,
+      "s": 0.2915,
+      "side": 321,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 44,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T09:51:46.075Z",
+  "sharpFloor": 600
  }
 }

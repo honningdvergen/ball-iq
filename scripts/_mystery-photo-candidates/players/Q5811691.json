@@ -109,5 +109,20 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:22.894Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "already in his lists": 5,
+   "the same photograph twice": 1,
+   "not sharp enough (under 600)": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:52:40.206Z",
+  "sharpFloor": 600
  }
 }
