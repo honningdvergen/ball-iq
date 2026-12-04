@@ -111,5 +111,19 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"giovanni sio\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:25:53.144Z"
  }
 }

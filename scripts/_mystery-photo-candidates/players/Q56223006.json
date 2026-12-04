@@ -237,5 +237,29 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"carlos augusto\" filetype:bitmap filew:>499",
+   "\"carlos augusto zopolato neves\" filetype:bitmap filew:>499"
+  ],
+  "found": 202,
+  "removed": {
+   "file name: another player's last name": 83,
+   "file name: a joining word": 43,
+   "a scene, by its name": 2,
+   "already in his list, or already set aside there": 3,
+   "file name: another player's whole name": 1,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 55,
+   "outside his category: no date, or a date outside his playing years": 3,
+   "a scene, by its text": 3,
+   "art, by its text or categories": 5,
+   "licence or author": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:25:25.363Z"
  }
 }

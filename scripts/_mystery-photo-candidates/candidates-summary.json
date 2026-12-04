@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:20:38.268Z",
+ "generated": "2026-12-04T07:28:04.802Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -12,7 +12,7 @@
  "done": 1305,
  "notDone": [],
  "candidates": {
-  "total": 6457,
+  "total": 6464,
   "min": 0,
   "median": 3,
   "max": 126
@@ -1664,13 +1664,6 @@
    "why": "no file passes the text rules"
   },
   {
-   "id": "Q611923",
-   "name": "Pizzi",
-   "era": "playing now",
-   "rank": 5626,
-   "why": "no file passes the text rules"
-  },
-  {
    "id": "Q28968068",
    "name": "Mattia Zaccagni",
    "era": "playing now",
@@ -1725,13 +1718,6 @@
    "era": "playing now",
    "rank": 6330,
    "why": "no Commons category and no Wikidata image"
-  },
-  {
-   "id": "Q107094087",
-   "name": "Nathan Ngoy",
-   "era": "playing now",
-   "rank": 6338,
-   "why": "no file passes the text rules"
   },
   {
    "id": "Q5558146",
@@ -1910,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 21182,
-  "ok": 20915,
+  "lines": 21399,
+  "ok": 21132,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1943,9 +1929,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1305,
+  "measuredPlayers": 1301,
   "withCleanFrame": 427,
-  "withPassingFrame": 629,
+  "withPassingFrame": 628,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -5028,11 +5014,6 @@
     "candidates": 1
    },
    {
-    "id": "Q611923",
-    "name": "Pizzi",
-    "candidates": 0
-   },
-   {
     "id": "Q27881421",
     "name": "Riccardo Orsolini",
     "candidates": 2
@@ -5123,11 +5104,6 @@
     "candidates": 0
    },
    {
-    "id": "Q107094087",
-    "name": "Nathan Ngoy",
-    "candidates": 0
-   },
-   {
     "id": "Q19871936",
     "name": "Alfonso Pedraza",
     "candidates": 2
@@ -5146,11 +5122,6 @@
     "id": "Q28051511",
     "name": "Pietro Pellegri",
     "candidates": 0
-   },
-   {
-    "id": "Q56810114",
-    "name": "Nicolò Fagioli",
-    "candidates": 1
    },
    {
     "id": "Q4732",
@@ -5362,9 +5333,9 @@
   ]
  },
  "wider": {
-  "searched": 985,
-  "withNew": 52,
-  "added": 162
+  "searched": 1061,
+  "withNew": 56,
+  "added": 169
  },
  "players": [
   {
@@ -19942,10 +19913,8 @@
    "rank": 5626,
    "category": "Luís Miguel Afonso Fernandes",
    "listed": 5,
-   "candidates": 0,
-   "measuredOnMac": 0,
-   "cloudPass": 0,
-   "cloudClean": 0
+   "candidates": 1,
+   "measuredOnMac": 0
   },
   {
    "id": "Q27881421",
@@ -20302,10 +20271,8 @@
    "rank": 6338,
    "category": null,
    "listed": 1,
-   "candidates": 0,
-   "measuredOnMac": 0,
-   "cloudPass": 0,
-   "cloudClean": 0
+   "candidates": 2,
+   "measuredOnMac": 0
   },
   {
    "id": "Q108200391",
@@ -20410,10 +20377,8 @@
    "rank": 6785,
    "category": "Yann Aurel Bisseck",
    "listed": 6,
-   "candidates": 3,
-   "measuredOnMac": 3,
-   "cloudPass": 3,
-   "cloudClean": 0
+   "candidates": 4,
+   "measuredOnMac": 3
   },
   {
    "id": "Q56810114",
@@ -20422,10 +20387,8 @@
    "rank": 6803,
    "category": null,
    "listed": 1,
-   "candidates": 1,
-   "measuredOnMac": 1,
-   "cloudPass": 0,
-   "cloudClean": 0
+   "candidates": 4,
+   "measuredOnMac": 1
   },
   {
    "id": "Q60676459",
