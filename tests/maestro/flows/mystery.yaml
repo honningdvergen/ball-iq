@@ -9,16 +9,20 @@ tags: [daily]
     visible: "Guess a player"
     timeout: 20000
 - runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Harry Kane" } }
-- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Luka Modric" } }
 - runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Robert Lewandowski" } }
 - runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Cristiano Ronaldo" } }
-- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Erling Haaland" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Lionel Messi" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Mohamed Salah" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Kevin De Bruyne" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Kylian Mbappe" } }
+# Give up opens after five counted guesses (GIVE_UP_AFTER). Seven are sent: a
+# name missing from the day's pool does not count (4 Dec: Modric, Haaland).
 - scrollUntilVisible:
     element: "Give up and reveal"
     direction: DOWN
 - tapOn: "Give up and reveal"
 - tapOn: "Tap again to give up.*"
 - extendedWaitUntil:
-    visible: ".*Revealed after.*"
+    visible: ".*(Revealed after|Solved in).*"
     timeout: 20000
 - runFlow: ../subflows/assert-alive.yaml

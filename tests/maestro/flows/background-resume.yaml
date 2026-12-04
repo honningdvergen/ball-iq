@@ -13,5 +13,5 @@ tags: [shell]
 - launchApp: { appId: app.balliq, stopApp: false }
 # A cold start lands on Home (the quiz in progress shows as "Continue" there).
 - extendedWaitUntil: { visible: "Today.s puzzles", timeout: 30000 }
-- assertVisible: "Continue"
+- assertVisible: "Daily 7.*Continue.*"
 - runFlow: ../subflows/assert-alive.yaml
