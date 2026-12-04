@@ -91,17 +91,30 @@ export function enqueueScore(row) {
  */
 export async function saveScore(userId, row) {
   const withId = { ...row, id: row.id || uuid() };
-  if (!userId) { enqueueScore(withId); return { queued: true }; }
+  // ⚠️ QUEUED FIRST, THEN SENT (round 14 bad-connection hunt, 4 Dec 2026). It
+  // used to be queued only once the insert failed, and on a line that never
+  // answers the insert never fails: it hangs. A player who closed the app then
+  // lost the game for good. Now the row is in the outbox before the request
+  // goes, and leaves it once the server has it. The id keeps a flush that
+  // sends the same row at the same time from counting it twice (23505).
+  enqueueScore(withId);
+  if (!userId) return { queued: true };
   try {
     const { error } = await supabase.from('scores').insert({ ...withId, user_id: userId });
     // 23505 = the row is already there. A previous attempt DID land; treat the
-    // retry as the success it is rather than queueing a third copy.
-    if (error && error.code !== '23505') { enqueueScore(withId); return { queued: true, error }; }
+    // retry as the success it is.
+    if (error && error.code !== '23505') return { queued: true, error };
+    dropFromOutbox(withId.id);
     return { saved: true };
   } catch (e) {
-    enqueueScore(withId);
     return { queued: true, error: e };
   }
+}
+
+function dropFromOutbox(id) {
+  const rows = readOutbox();
+  const left = rows.filter((r) => r && r.id !== id);
+  if (left.length !== rows.length) writeOutbox(left);
 }
 
 /**
