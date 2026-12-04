@@ -124,5 +124,25 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pedro antonio pereira goncalves\" filetype:bitmap filew:>499",
+   "\"pedro goncalves\" filetype:bitmap filew:>499"
+  ],
+  "found": 201,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 127,
+   "file name: a joining word": 15,
+   "under 400 px, or very wide": 9,
+   "outside his category: his whole name not in its file name or title": 20,
+   "art, by its text or categories": 15,
+   "licence or author": 6,
+   "outside his category: no date, or a date outside his playing years": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T06:31:21.207Z"
  }
 }

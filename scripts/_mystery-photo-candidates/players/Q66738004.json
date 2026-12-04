@@ -84,18 +84,106 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Fabio Silva (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Fabio_Silva_%282%29.jpg/500px-Fabio_Silva_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 728,
+    "original": false
+   },
+   "original": {
+    "w": 1141,
+    "h": 1661,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Fabio_Silva_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bex Walton",
+   "date": "2021-08-07 12:34:40",
+   "object": "Fabio Silva (2)",
+   "desc": "Wolves vs Celta Vigo, preseason friendly, 7/8/21",
+   "cats": [
+    "Players of Wolverhampton Wanderers F.C.",
+    "Wolverhampton Wanderers v Celta Vigo, 7 August 2021"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "fabiosilva2",
+   "photoNumber": null,
+   "query": "fabio silva",
+   "passed": [
+    "found by a search of all of Commons for \"fabio silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1141 x 1661: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Fabio Silva (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fabio_Silva_%283%29.jpg/500px-Fabio_Silva_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1182,
+    "h": 1577,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Fabio_Silva_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bex Walton",
+   "date": "2021-08-07 12:34:40",
+   "object": "Fabio Silva (3)",
+   "desc": "Wolves vs Celta Vigo, preseason friendly, 7/8/21",
+   "cats": [
+    "Players of Wolverhampton Wanderers F.C.",
+    "Wolverhampton Wanderers v Celta Vigo, 7 August 2021"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "fabiosilva3",
+   "photoNumber": null,
+   "query": "fabio silva",
+   "passed": [
+    "found by a search of all of Commons for \"fabio silva\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1182 x 1577: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T23:58:02.768Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T04:41:28.086Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"fabio silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 4,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T06:28:53.031Z"
  }
 }
