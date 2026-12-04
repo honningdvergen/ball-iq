@@ -30,10 +30,8 @@
    chip that keeps its 65. */
 .mpr .mpr-sc { grid-template-columns: 28px minmax(0, 1fr); min-height: 65px; }
 .mpr .mpr-sc-t { gap: 2px; }
-/* The name is cut off only sideways. At a line of 1 the hidden overflow took
-   the tail off the y in "Player 1", and would take the top off an accented
-   capital. So its box is 3 taller each way, and takes the same 3 back. */
-.mpr .mpr-sc-t b { padding: 3px 0; margin: -3px 0; }
+/* The name is cut off only sideways: its box is 3 taller each way and takes
+   the same 3 back (top10Turns.css .tt-sc-t b, since 4 Dec 2026 for both modes). */
 /* At the left now, so the bump grows from the left. */
 .mpr .mpr-sc-n { align-self: flex-start; font-size: 20px; transform-origin: left center; }
 .mpr .mpr-sc-n.is-none { color: #5E6270; font-weight: 600; }
