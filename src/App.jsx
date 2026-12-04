@@ -2309,9 +2309,9 @@ const HelpScreen = React.memo(function HelpScreen({ onClose }) {
     }}>
       <div style={{
         position: "sticky", top: 0,
-        background: "rgba(11,12,16,0.95)",
-        backdropFilter: "blur(12px)",
-        WebkitBackdropFilter: "blur(12px)",
+        // Opaque, in the page colour, over its hairline: at 95% the big title
+        // scrolled under it showed through as a ghost (round 11, 4 Dec 2026).
+        background: "var(--bg)",
         borderBottom: "1px solid var(--border2)",
         // Phase 6a Item 1 followup: same safe-area-inset-top fix as
         // PrivacyScreen — back button hidden behind iOS notch in PWA
@@ -2387,9 +2387,9 @@ const KnownIssuesScreen = React.memo(function KnownIssuesScreen({ onClose }) {
     }}>
       <div style={{
         position: "sticky", top: 0,
-        background: "rgba(11,12,16,0.95)",
-        backdropFilter: "blur(12px)",
-        WebkitBackdropFilter: "blur(12px)",
+        // Opaque, in the page colour, over its hairline: at 95% the big title
+        // scrolled under it showed through as a ghost (round 11, 4 Dec 2026).
+        background: "var(--bg)",
         borderBottom: "1px solid var(--border2)",
         padding: "calc(14px + env(safe-area-inset-top, 0px)) 20px 14px",
         display: "flex", alignItems: "center", gap: 12,
