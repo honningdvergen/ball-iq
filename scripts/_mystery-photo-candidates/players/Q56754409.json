@@ -99,5 +99,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:42:49.659Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56754409 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T23:18:11.339Z"
  }
 }

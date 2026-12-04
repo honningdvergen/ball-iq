@@ -105,20 +105,177 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 2,
+   "file": "Finales CAN 2021 (17).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(17).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Finales_CAN_2021_%2817%29.jpg/500px-Finales_CAN_2021_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 765,
+    "h": 1076,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Finales_CAN_2021_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (17)",
+   "desc": "phases de match",
+   "cats": [
+    "Famara Diédhiou",
+    "Mohamed Abou Gabal",
+    "Number 16 on association football kits",
+    "Senegal vs. Egypt, 6 February 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202117",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "765 x 1076: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Attaque placée.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Attaque_plac%C3%A9e.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Attaque_plac%C3%A9e.jpg/500px-Attaque_plac%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Attaque_plac%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 20:06:42",
+   "object": "Attaque placée",
+   "desc": "le joueur sénégalais attaque",
+   "cats": [
+    "Carlos Akapo",
+    "Famara Diédhiou",
+    "Senegal vs. Equatorial Guinea, 30 January 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "attaqueplacee",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Dribble arrière.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dribble_arri%C3%A8re.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Dribble_arri%C3%A8re.jpg/500px-Dribble_arri%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Dribble_arri%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 20:06:41",
+   "object": "Dribble arrière",
+   "desc": "joueur guinéen dribble en arrière",
+   "cats": [
+    "Carlos Akapo",
+    "Famara Diédhiou",
+    "Senegal vs. Equatorial Guinea, 30 January 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "dribblearriere",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Finales CAN 2021 (16).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(16).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Finales_CAN_2021_%2816%29.jpg/500px-Finales_CAN_2021_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 371,
+    "original": false
+   },
+   "original": {
+    "w": 1466,
+    "h": 1087,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Finales_CAN_2021_%2816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (16)",
+   "desc": "phases de match",
+   "cats": [
+    "Famara Diédhiou",
+    "Mohamed Abou Gabal",
+    "Number 16 on association football kits",
+    "Number 19 on association football kits",
+    "Senegal vs. Egypt, 6 February 2022"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202116",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1466 x 1087: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T02:34:34.546Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:31:29.448Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -179,5 +336,24 @@
   "list": [],
   "at": "2026-12-04T12:21:05.305Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Finales CAN 2021 (62).jpg",
+   "depicts: also in a category of another player (\"Ismaïla Sarr\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17350546 filetype:bitmap filew:>499",
+  "found": 49,
+  "removed": {
+   "it depicts another player too": 39,
+   "already in his list, or already set aside there": 5,
+   "also in another person's category": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T23:17:58.208Z"
  }
 }

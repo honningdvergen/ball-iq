@@ -148,6 +148,11 @@
    "20141015 - PSG-Twente - PSG 01.jpg",
    "its text names another player",
    "\"caroline seger\""
+  ],
+  [
+   "FFWM2011 FRA-GER 20110705 imBorussiapark028.jpg",
+   "depicts: also in a category of another player (\"Inka Grings\")",
+   ""
   ]
  ],
  "candidates": [
@@ -380,20 +385,90 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "FFWM2011 FRA-GER 20110705 imBorussiapark003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FFWM2011_FRA-GER_20110705_imBorussiapark003.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/FFWM2011_FRA-GER_20110705_imBorussiapark003.jpg/500px-FFWM2011_FRA-GER_20110705_imBorussiapark003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 358,
+    "original": false
+   },
+   "original": {
+    "w": 3768,
+    "h": 2696,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/FFWM2011_FRA-GER_20110705_imBorussiapark003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "NatiSythen",
+   "date": "2011-07-05 19:04:34",
+   "object": "FFWM2011 FRA-GER 20110705 imBorussiapark003",
+   "desc": "WM Vorrundenspiel zwischen Frankreich und Deutschland am 5. Juli 2011 im Borussiapark in Mönchengladbach",
+   "cats": [
+    "Fatmire Bajramaj in 2011",
+    "France and Germany match at the FIFA Women's World Cup 2011-07-05"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ffwm2011frager20110705imborussiapark003",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3768 x 2696: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "FFWM2011 FRA-GER 20110705 imBorussiapark011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FFWM2011_FRA-GER_20110705_imBorussiapark011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/FFWM2011_FRA-GER_20110705_imBorussiapark011.jpg/500px-FFWM2011_FRA-GER_20110705_imBorussiapark011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 342,
+    "original": false
+   },
+   "original": {
+    "w": 3268,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/FFWM2011_FRA-GER_20110705_imBorussiapark011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "NatiSythen",
+   "date": "2011-07-05 19:12:45",
+   "object": "FFWM2011 FRA-GER 20110705 imBorussiapark011",
+   "desc": "WM Vorrundenspiel zwischen Frankreich und Deutschland am 5. Juli 2011 im Borussiapark in Mönchengladbach",
+   "cats": [
+    "Fatmire Bajramaj in 2011",
+    "France and Germany match at the FIFA Women's World Cup 2011-07-05"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ffwm2011frager20110705imborussiapark011",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3268 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-04T02:34:10.759Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:31:21.881Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -474,5 +549,19 @@
   "list": [],
   "at": "2026-12-04T12:20:42.573Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q77538 filetype:bitmap filew:>499",
+  "found": 30,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "it depicts another player too": 9,
+   "not a picture": 1,
+   "under 400 px, or very wide": 3,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T23:17:44.254Z"
  }
 }

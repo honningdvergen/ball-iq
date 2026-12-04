@@ -138,5 +138,13 @@
   },
   "added": 0,
   "at": "2026-12-04T07:42:50.170Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q60791524 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T23:18:15.301Z"
  }
 }

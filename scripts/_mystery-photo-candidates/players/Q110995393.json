@@ -74,5 +74,13 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:42:54.891Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q110995393 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T23:18:55.306Z"
  }
 }

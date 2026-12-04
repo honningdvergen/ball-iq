@@ -31,19 +31,90 @@
  ],
  "capped": false,
  "listed": 15,
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "BolognaCagliari CoppaItalia2223 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BolognaCagliari_CoppaItalia2223_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/BolognaCagliari_CoppaItalia2223_1.jpg/500px-BolognaCagliari_CoppaItalia2223_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 890,
+    "original": false
+   },
+   "original": {
+    "w": 1150,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/BolognaCagliari_CoppaItalia2223_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sandrino 14",
+   "date": "2022-10-20",
+   "object": "BolognaCagliari CoppaItalia2223 1",
+   "desc": "Riscaldamento del Cagliari Calcio nell'incontro di Coppa Italia contro il Bologna allo Stadio Dall'Ara (20/10/2022)",
+   "cats": [
+    "Gabriele Zappa",
+    "Gianluca Lapadula",
+    "Nunzio Lella"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bolognacagliaricoppaitalia22231",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1150 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "GianlucaLapadulaHotel.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GianlucaLapadulaHotel.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/GianlucaLapadulaHotel.jpg/500px-GianlucaLapadulaHotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 864,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 950,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/GianlucaLapadulaHotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Lamder",
+   "date": "2016-05-18",
+   "object": "GianlucaLapadulaHotel",
+   "desc": "Lapadula en 2016",
+   "cats": [
+    "Gianluca Lapadula"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gianlucalapadulahotel",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "550 x 950: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-04T02:40:22.130Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:32:26.341Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -105,5 +176,23 @@
   "list": [],
   "at": "2026-12-04T12:21:58.658Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Lapadula in acrobazia (cropped).jpg",
+   "depicts: also in a category of another player (\"Mattia Caldara\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q5558146 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T23:18:42.225Z"
  }
 }

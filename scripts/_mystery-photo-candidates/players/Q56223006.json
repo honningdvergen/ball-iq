@@ -305,5 +305,16 @@
   "list": [],
   "at": "2026-12-04T12:23:18.900Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56223006 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T23:19:24.201Z"
  }
 }
