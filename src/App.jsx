@@ -238,6 +238,7 @@ import { perfMark } from './lib/perf.js';
 import { IS_NATIVE } from './lib/platform.js';
 import { playSound, haptic } from './lib/feedback.js';
 import { loopEvent, isSyntheticTraffic } from './lib/funnel.js';
+import { safeBottom } from './lib/bottomBar.js';
 import { Confetti } from './components/Confetti.jsx';
 import BackArrow from "./components/BackArrow.jsx";
 perfMark('module-load: App.jsx parsed');
@@ -3075,6 +3076,61 @@ const OfflineBanner = React.memo(function OfflineBannerImpl({ tabBar = false }) 
     try { ro = new ResizeObserver(fit); ro.observe(el); } catch {}
     return () => { try { ro?.disconnect(); } catch {} root.style.removeProperty("--biq-notice-h"); };
   }, [online]);
+
+  // ⚠️ THE PILL MUST NOT SIT ON A SCREEN'S OWN BOTTOM BUTTON (4 Dec 2026). It is
+  // fixed 24px above the safe area at z-index 1300, and the quiz's Next, the
+  // Quiz screen's Start and pass and play's Start all live at the foot.
+  // Offline, a tap on Next hit the pill and the quiz did not move; at 320x568
+  // the whole button was covered. While the pill shows, it looks at what lies
+  // under its usual spot: if that is a button or link in the lower half of the
+  // screen, html.biq-offbar stands the pill, and any toast, 10 above that
+  // control's top. It asks the page, not a list of class names, so a screen
+  // redesigned later is still covered. A class of its own, so it cannot undo
+  // Footle's biq-bar (lib/bottomBar.js) when either goes away.
+  const visible = !online || showBackOnline;
+  useEffect(() => {
+    if (!visible) return undefined;
+    const root = document.documentElement;
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      let lift = 0;
+      try {
+        const pill = pillRef.current;
+        const h = window.innerHeight, w = window.innerWidth;
+        const ph = pill ? pill.offsetHeight : 44, pw = pill ? pill.offsetWidth : Math.min(w - 32, 320);
+        const bottom = h - safeBottom() - 24;          // the pill's usual spot
+        const left = (w - pw) / 2;
+        for (const x of [left + 12, w / 2, left + pw - 12]) {
+          for (const y of [bottom - ph + 6, bottom - 6]) {
+            const under = document.elementsFromPoint(x, y).find((el) => !pill || !pill.contains(el));
+            const ctl = under && under.closest('button, a[href], input, select, textarea, [role="button"]');
+            if (!ctl || (pill && pill.contains(ctl))) continue;
+            const top = ctl.getBoundingClientRect().top;
+            if (top > h / 2) lift = Math.max(lift, Math.round(h - top));
+          }
+        }
+      } catch { /* measuring must never break the banner */ }
+      root.classList.toggle("biq-offbar", lift > 0);
+      if (lift > 0) root.style.setProperty("--biq-offbar-h", `${lift}px`);
+      else root.style.removeProperty("--biq-offbar-h");
+    };
+    const soon = () => { if (!frame) frame = requestAnimationFrame(measure); };
+    measure();
+    // Screens change under the pill while it shows; a cheap poll catches a
+    // button arriving or leaving without watching the whole tree.
+    const id = setInterval(soon, 400);
+    window.addEventListener("resize", soon);
+    window.addEventListener("scroll", soon, { passive: true, capture: true });
+    return () => {
+      clearInterval(id);
+      if (frame) cancelAnimationFrame(frame);
+      window.removeEventListener("resize", soon);
+      window.removeEventListener("scroll", soon, { capture: true });
+      root.classList.remove("biq-offbar");
+      root.style.removeProperty("--biq-offbar-h");
+    };
+  }, [visible]);
 
   if (online && !showBackOnline) return null;
   return (
