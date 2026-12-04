@@ -1,0 +1,231 @@
+{
+ "by": "Alex",
+ "on": "2026-12-04",
+ "page": "https://claude.ai/artifact/XLqHcWiHtsyHAR3trLtBNa (version 1)",
+ "note": "Near-miss frames (just below the numeric top level). Alex tapped Approve or Reject; read back from the page database. review-set.json holds the exact file, crop and face box of each circle. decisions/ is in the shape scripts/apply-mystery-photo-approvals.mjs reads. Not yet in src/data.",
+ "approved": 62,
+ "rejected": 26,
+ "undecided": [],
+ "approvedList": [
+  "Piero Hincapié",
+  "David Møller Wolfe",
+  "David Beckham",
+  "John McGinn",
+  "Troy Deeney",
+  "Antonio Nusa",
+  "Federico Gatti",
+  "Joan Garcia",
+  "Rico Lewis",
+  "Jorrel Hato",
+  "Diego Gómez",
+  "Philipp Mwene",
+  "Pau Cubarsí",
+  "Assane Diao",
+  "Ibrahim Mbaye",
+  "Caleb Yirenkyi",
+  "Kerim Alajbegović",
+  "Jonathan Tah",
+  "Vincent Janssen",
+  "Roman Pavlyuchenko",
+  "Diego Maradona",
+  "Zinedine Zidane",
+  "Gheorghe Hagi",
+  "Kō Itakura",
+  "Giovani Lo Celso",
+  "Eden Hazard",
+  "Rúben Dias",
+  "Maximilian Mittelstädt",
+  "Amine Harit",
+  "Klara Bühl",
+  "Cristian Romero",
+  "Omar Marmoush",
+  "Derek Cornelius",
+  "Dominik Szoboszlai",
+  "Emanuel Pogatetz",
+  "Niclas Füllkrug",
+  "Yuji Nakazawa",
+  "Lloyd Kelly",
+  "Mattia De Sciglio",
+  "Juan Miranda",
+  "Johan Vásquez",
+  "Ronaldinho",
+  "Martin Erlić",
+  "Arjen Robben",
+  "Ridle Baku",
+  "Michael Agazzi",
+  "Aaron Wan-Bissaka",
+  "Liam Millar",
+  "Roger Ibañez",
+  "Tomoaki Makino",
+  "Jonathan David",
+  "Mohammed Kudus",
+  "Odilon Kossounou",
+  "Josip Stanišić",
+  "Luka Sučić",
+  "Martin Hinteregger",
+  "Nathan Patterson",
+  "Aleksandar Mitrovic",
+  "Nick Woltemade",
+  "Roberto Pereyra",
+  "Jule Brand",
+  "Ismael Saibari"
+ ],
+ "rejectedList": [
+  {
+   "id": "Q108106700",
+   "name": "Mathys Tel",
+   "file": "Quai 54 2024 (188).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q110644260",
+   "name": "Endrick",
+   "file": "Team Brazil at 2026 FIFA World Cup by YantsImages (Endrick).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q124086",
+   "name": "Wesley Sneijder",
+   "file": "Oranje uitgezwaaid - Sneijder.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q131466230",
+   "name": "Rio Ngumoha",
+   "file": "Rio Ngumoha 04012026 (6).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q134976",
+   "name": "Lukas Podolski",
+   "file": "Lukas Podolski, Germany national football team (01).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q14495103",
+   "name": "Kenny Tete",
+   "file": "Kenny Tete 24052026 (2).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q152871",
+   "name": "Karl-Heinz Rummenigge",
+   "file": "Karl-Heinz Rummenigge 2640.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q187989",
+   "name": "Leighton Baines",
+   "file": "Leighton Baines throw-in.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q189984",
+   "name": "Franco Baresi",
+   "file": "Franco Baresi 2012.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q2070900",
+   "name": "Benjamin Lecomte",
+   "file": "Benjamin Lecomte 04012026 (2).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q26220864",
+   "name": "Amadou Haidara",
+   "file": "FC Salzburg versusFC Viitorul Constanța (24. August 2017) 45.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q26250297",
+   "name": "Ryan Sessegnon",
+   "file": "Ryan Sessegnon 29122024.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q29566",
+   "name": "Michael Carrick",
+   "file": "Michael Carrick 12042025 (1) (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q33129609",
+   "name": "Brenden Aaronson",
+   "file": "Brenden Aaronson 13092025 (4).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q348266",
+   "name": "Younès Belhanda",
+   "file": "Younès Belhanda Temmuz 2021 (cropped).png",
+   "why": "not top level"
+  },
+  {
+   "id": "Q376183",
+   "name": "Ikechukwu Uche",
+   "file": "Ikechukwu Uche.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q38103648",
+   "name": "Abel Ruiz",
+   "file": "Abel Ruiz 2019.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q40352866",
+   "name": "Michaël Cuisance",
+   "file": "Cuisance 20250416.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q44464",
+   "name": "Rudi Völler",
+   "file": "Rudi-Voeller.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q4457",
+   "name": "Franz Beckenbauer",
+   "file": "Franz Beckenbauer 2006 06 17.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q44834",
+   "name": "Thomas Kraft",
+   "file": "Thomas Kraft 2011.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q47490408",
+   "name": "Cheick Doucouré",
+   "file": "Cheick Doucouré.jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q66586702",
+   "name": "Amine Adli",
+   "file": "Amine Adli 27122025 (3).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q73825355",
+   "name": "Destiny Udogie",
+   "file": "Norway Italy - June 2025 A 29 (cropped).jpg",
+   "why": "not top level"
+  },
+  {
+   "id": "Q828203",
+   "name": "Berti Vogts",
+   "file": "Berti Vogts 1 (cropped).JPG",
+   "why": "not top level"
+  },
+  {
+   "id": "Q99328435",
+   "name": "Amadou Onana",
+   "file": "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 79 (cropped).jpg",
+   "why": "not top level"
+  }
+ ]
+}
