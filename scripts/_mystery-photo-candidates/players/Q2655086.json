@@ -145,5 +145,16 @@
   "list": [],
   "at": "2026-12-04T08:52:25.909Z",
   "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2655086 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "it depicts another player too": 1,
+   "no date, or a date outside his playing years": 11
+  },
+  "added": 0,
+  "at": "2026-12-04T20:24:31.466Z"
  }
 }

@@ -175,5 +175,13 @@
   "list": [],
   "single": true,
   "at": "2026-12-03T20:34:57.497Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q27960175 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T20:23:46.521Z"
  }
 }

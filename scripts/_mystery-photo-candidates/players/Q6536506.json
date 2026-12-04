@@ -74,21 +74,190 @@
    "Lewis Dunk signing autograph 02032024 (2).jpg",
    "description: another player's last name",
    "march"
+  ],
+  [
+   "BHA v FC Nantes pre season 03 08 2018-113 (28916024307).jpg",
+   "depicts: also in a category of another player (\"Bernardo Fernandes da Silva Junior in 2018\")",
+   ""
+  ],
+  [
+   "BHA 5 v Espanyol 1 pre season 30 07 2022 52.jpg",
+   "depicts: also in a category of another player (\"Moisés Caicedo\")",
+   ""
+  ],
+  [
+   "BHA v FC Nantes pre season 03 08 2018-107 (43804399592).jpg",
+   "depicts: also in a category of another player (\"Bernardo Fernandes da Silva Junior in 2018\")",
+   ""
   ]
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "BHA v FC Nantes pre season 03 08 2018-322 (42044181000) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_v_FC_Nantes_pre_season_03_08_2018-322_(42044181000)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/BHA_v_FC_Nantes_pre_season_03_08_2018-322_%2842044181000%29_%28cropped%29.jpg/500px-BHA_v_FC_Nantes_pre_season_03_08_2018-322_%2842044181000%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1017,
+    "original": false
+   },
+   "original": {
+    "w": 1451,
+    "h": 2952,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/BHA_v_FC_Nantes_pre_season_03_08_2018-322_%2842044181000%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:44",
+   "object": "BHA v FC Nantes pre season 03 08 2018-322 (42044181000) (cropped)",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-322.jpg",
+   "cats": [
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018",
+    "Lewis Dunk"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bhavfcnantespreseason0308201832242044181000",
+   "photoNumber": "42044181000",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1451 x 2952: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/BHA_5_v_Espanyol_1_pre_season_30_07_2022_03.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 764,
+    "original": false
+   },
+   "original": {
+    "w": 2079,
+    "h": 3178,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/BHA_5_v_Espanyol_1_pre_season_30_07_2022_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 14:29:40",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 03",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Lewis Dunk"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason3007202203",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2079 x 3178: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 159.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_159.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/BHA_5_v_Espanyol_1_pre_season_30_07_2022_159.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 323,
+    "original": false
+   },
+   "original": {
+    "w": 4158,
+    "h": 2684,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/BHA_5_v_Espanyol_1_pre_season_30_07_2022_159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 16:45:35",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 159",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brian Oliván",
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Jeremy Sarmiento",
+    "Lewis Dunk",
+    "Luca Koleosho"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason30072022159",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4158 x 2684: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "BHA v FC Nantes pre season 03 08 2018-50 (43852460011).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_v_FC_Nantes_pre_season_03_08_2018-50_(43852460011).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/BHA_v_FC_Nantes_pre_season_03_08_2018-50_%2843852460011%29.jpg/500px-BHA_v_FC_Nantes_pre_season_03_08_2018-50_%2843852460011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 4590,
+    "h": 3432,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/BHA_v_FC_Nantes_pre_season_03_08_2018-50_%2843852460011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2018-08-03 19:21",
+   "object": "BHA v FC Nantes pre season 03 08 2018-50 (43852460011)",
+   "desc": "BHA v FC Nantes pre season 03 08 2018-50.jpg",
+   "cats": [
+    "Brighton & Hove Albion vs FC Nantes, 3 August 2018",
+    "Lewis Dunk"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bhavfcnantespreseason030820185043852460011",
+   "photoNumber": "43852460011",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4590 x 3432: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-03T18:47:13.744Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:47:44.810Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -177,5 +346,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:26:59.406Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6536506 filetype:bitmap filew:>499",
+  "found": 47,
+  "removed": {
+   "it depicts another player too": 36,
+   "already in his list, or already set aside there": 3,
+   "a scene, by its name": 1,
+   "also in another person's category": 3
+  },
+  "added": 4,
+  "at": "2026-12-04T20:24:37.524Z"
  }
 }

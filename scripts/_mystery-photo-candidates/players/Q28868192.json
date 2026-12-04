@@ -637,5 +637,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:27:15.533Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q28868192 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "no date, or a date outside his playing years": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T20:24:57.446Z"
  }
 }

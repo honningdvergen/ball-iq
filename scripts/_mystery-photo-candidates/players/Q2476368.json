@@ -1818,20 +1818,47 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 25,
+   "file": "Harry wilson 2021 youtube.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harry_wilson_2021_youtube.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Harry_wilson_2021_youtube.jpg/500px-Harry_wilson_2021_youtube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Harry_wilson_2021_youtube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Youtube",
+   "date": "2020-03-27",
+   "object": "Harry wilson 2021 youtube",
+   "desc": "Harry Wilson Quiz Youtube",
+   "cats": [],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "harrywilson2021youtube",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "700 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 24,
  "at": "2026-12-03T18:47:03.786Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:47:44.807Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 24,
-  "pass": 3,
-  "clean": 2,
-  "best": "Harry Wilson 04012026 (3).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -1865,5 +1892,16 @@
   },
   "added": 0,
   "at": "2026-12-04T07:35:55.013Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2476368 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "a scene, by its text": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:24:23.444Z"
  }
 }

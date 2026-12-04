@@ -648,5 +648,34 @@
   "list": [],
   "at": "2026-12-04T08:51:23.590Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Manchester United v Brentford, 28 July 2021 (33).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Brentford, 28 July 2021 (31).jpg",
+   "depicts: also in a category of another player (\"Donny van de Beek in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Everton, 7 August 2021 (13).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q30689579 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 2,
+   "description: another player's last name": 2,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:23:45.477Z"
  }
 }

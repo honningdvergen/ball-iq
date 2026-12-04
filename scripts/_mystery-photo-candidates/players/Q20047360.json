@@ -43,6 +43,11 @@
    "Joelinton 2021-08-07 1.jpg",
    "description: another player's last name",
    "james"
+  ],
+  [
+   "Newcastle United v Norwich City 2021-08-07 4.jpg",
+   "depicts: description: another player's last name",
+   "james"
   ]
  ],
  "candidates": [
@@ -196,20 +201,176 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "FC Red Bull Salzburg gegen SK Rapid Wien (13. Mai 2017) 38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_(13._Mai_2017)_38.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2813._Mai_2017%29_38.jpg/500px-FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2813._Mai_2017%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 477,
+    "original": false
+   },
+   "original": {
+    "w": 2782,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2813._Mai_2017%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-05-13 15:33:50",
+   "object": "FC Red Bull Salzburg gegen SK Rapid Wien (13. Mai 2017) 38",
+   "desc": "league match Austrian Bundesliga",
+   "cats": [
+    "FC Red Bull Salzburg gegen SK Rapid Wien (13. Mai 2017)",
+    "Joelinton"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenskrapidwien13mai201738",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2782 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "FC Red Bull Salzburg gegen SK Rapid Wien (4. März 2018) 47.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_(4._M%C3%A4rz_2018)_47.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%284._M%C3%A4rz_2018%29_47.jpg/500px-FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%284._M%C3%A4rz_2018%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 545,
+    "original": false
+   },
+   "original": {
+    "w": 1910,
+    "h": 2080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%284._M%C3%A4rz_2018%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-04 17:32:47",
+   "object": "FC Red Bull Salzburg gegen SK Rapid Wien (4. März 2018) 47",
+   "desc": "league match Austrian Bundesliga",
+   "cats": [
+    "FC Red Bull Salzburg gegen SK Rapid Wien (4. März 2018)",
+    "Joelinton"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenskrapidwien4marz201847",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1910 x 2080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "FC Red Bull Salzburg gegen SK Rapid Wien (10. September 2017) 20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_(10._September_2017)_20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2810._September_2017%29_20.jpg/500px-FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2810._September_2017%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 436,
+    "original": false
+   },
+   "original": {
+    "w": 1568,
+    "h": 1367,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2810._September_2017%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-10 16:39:54",
+   "object": "FC Red Bull Salzburg gegen SK Rapid Wien (10. September 2017) 20",
+   "desc": "Austrian Bundesliga league match",
+   "cats": [
+    "Alexander Walke in 2017",
+    "Dieter Muckenhammer in 2017",
+    "FC Red Bull Salzburg SK Rapid Wien (10. September 2017)",
+    "Joelinton",
+    "Louis Schaub in 2017",
+    "Veton Berisha"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenskrapidwien10september201720",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1568 x 1367: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "FC Red Bull Salzburg gegen SK Rapid Wien (10. September 2017) 23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_(10._September_2017)_23.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2810._September_2017%29_23.jpg/500px-FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2810._September_2017%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 395,
+    "original": false
+   },
+   "original": {
+    "w": 2900,
+    "h": 2291,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_%2810._September_2017%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-10 16:39:54",
+   "object": "FC Red Bull Salzburg gegen SK Rapid Wien (10. September 2017) 23",
+   "desc": "Austrian Bundesliga league match",
+   "cats": [
+    "Dieter Muckenhammer in 2017",
+    "FC Red Bull Salzburg SK Rapid Wien (10. September 2017)",
+    "Joelinton",
+    "Stefan Schwab in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenskrapidwien10september201723",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2900 x 2291: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-03T18:47:29.745Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:48:23.013Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 1,
-  "best": "Joelinton (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -289,5 +450,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:27:05.471Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q20047360 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "it depicts another player too": 3,
+   "already in his list, or already set aside there": 4,
+   "description: another player's last name": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T20:24:47.455Z"
  }
 }
