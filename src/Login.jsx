@@ -70,16 +70,27 @@ const LOGIN_CSS = `
 @media (prefers-reduced-motion: reduce) { .biql-glow, .biql-ball { animation:none !important; } }
 /* A NARROW, SHORT PHONE (30 Nov 2026). At 320x568 "Continue as guest" ended at 621
    and the terms at 670, so both needed a scroll. There the space over the buttons
-   is tighter: the logo is 56 and stands in the empty row between Close and
-   "Log in" (34 tall, taken back by the margin), and the gaps under it are less.
-   The words and their sizes are the same. !important, because the styles it
-   overrides are inline. */
+   is tighter: the logo is smaller and the gaps under it are less. The words and
+   their sizes are the same. !important, because the styles it overrides are
+   inline.
+   THE LOGO STAYS UNDER THE TOP ROW (round 13 bug hunt, 4 Dec 2026). It used to
+   be pulled up into the row between Close and "Log in" (a -34 margin), 8 from
+   the top of the screen, where it crowded both. It now starts under the row at
+   44, and the room-code button below keeps to one line (.biql-code), which pays
+   for the room: "Maybe later" still ends above the fold at 568. */
 @media (max-width: 374px) and (max-height: 639px) {
   .biql-panel { padding-top:max(env(safe-area-inset-top,0px),12px) !important; }
-  .biql-hero { margin-top:-34px; padding:0 0 12px !important; }
-  .biql-hero .biql-ball { width:56px !important; height:56px !important; border-radius:14px !important; }
-  .biql-hero .biql-wm { margin-top:10px !important; }
-  .biql-hero h1, .biql-hero p { margin-top:8px !important; }
+  .biql-hero { padding:6px 0 12px !important; }
+  .biql-hero .biql-ball { width:44px !important; height:44px !important; border-radius:11px !important; }
+  .biql-hero .biql-wm { margin-top:8px !important; }
+  .biql-hero h1, .biql-hero p { margin-top:6px !important; }
+}
+/* THE ROOM-CODE BUTTON IS ONE LINE, as its neighbours are (round 13 bug hunt,
+   4 Dec 2026). At 320 its words wrapped and the button stood 70 tall among 51s.
+   Under 375 wide it is set at 14 with 10 a side, which holds the English on one
+   line, and 16 above and below, so it stands 51 like the rest. */
+@media (max-width: 374px) {
+  .biql .biql-code { font-size:14px !important; padding:16px 10px !important; }
 }
 /* THE EMAIL VIEW, design batch 4 (Alex, 3 Dec 2026: "Yes, build sign-in").
    An error sits under the field it is about, and the field gets a red edge
@@ -554,7 +565,7 @@ export default function Login({ asOverlay = false, onClose, promptReason = null 
                     {joinErr && <div role="alert" style={{ fontSize: 12, lineHeight: 1.4, color: '#ff6b6b', textAlign: 'center' }}>{joinErr}</div>}
                   </div>
                 ) : (
-                  <button type="button" onClick={() => setJoinOpen(true)}
+                  <button type="button" className="biql-code" onClick={() => setJoinOpen(true)}
                     style={{ ...S.btnBase, gap: 8, padding: 15, marginTop: 2, border: `1px solid ${C.borderHi}`, background: C.card, color: C.t1, fontSize: 15 }}>
                     {t('au.haveCode')}
                   </button>

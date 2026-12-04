@@ -5256,7 +5256,7 @@ function AppInner() {
       // and Local were handed "hard" at the time and these three were missed.
       // So every player onboarded since has had a Survival that could not serve
       // a hard question, which is the exact harm 333d24b said it was removing.
-      if (m === "daily") { qs = await getDailyQs(); setActiveDailyDate(new Date()); }
+      if (m === "daily") { qs = await getDailyQs(); }
       else if (m === "survival") { qs = await getQs({ cat: "All", diff: "hard", n: 300, includeLegends: true }); }
       else if (m === "legends") { qs = await getQs({ cat: "Legends", diff: "hard", n: 10 }); }
       else if (m === "hotstreak") { qs = ((await getQs({ cat: "All", diff: "hard", n: 999 })) || []).filter(q => q.type !== "tf"); }
@@ -5314,6 +5314,12 @@ function AppInner() {
       else { qs = await getQs({ cat, diff: "hard", n: 10, ramp: true }); }
       // Given up on while it loaded (Try again started another, or Back to Home).
       if (my !== startTry.current.n) return;
+      // The day this Daily 7 is for, set only once the start is known to be
+      // live (round 13 bug hunt, 4 Dec 2026). It used to be set straight after
+      // the load, above the check: a start given up on that landed late, while
+      // a catch-up from History was being played, set today's date, and the
+      // catch-up's result was saved as today's.
+      if (m === "daily") setActiveDailyDate(new Date());
       // Sanity check: filter out undefined/malformed questions (T/F uses `s`, others use `q`)
       qs = (qs || []).filter(item => item && typeof item === "object" && (item.q || item.s));
       if (qs.length === 0) {
@@ -7458,7 +7464,11 @@ function AppInner() {
 
   // Below openFriendProfile on purpose — the listener calls it (E15).
   useEffect(() => {
-    const goHome = () => { setScreen("home"); setTab("home"); };
+    // The app's own go-home event (the slow-load note's Back to Home, a crash
+    // card's way out). It clears a past day as goHome does (round 13 bug hunt,
+    // 4 Dec 2026): it used to leave archiveDate set, so the next tap on Footle,
+    // Top 10 or Mystery on Home opened that past day, not today.
+    const goHome = () => { setArchiveDate(null); archiveFromTabRef.current = false; setScreen("home"); setTab("home"); };
     // Hard-gate dismissal ("Not now" on the online/friends wall) returns to the
     // tab the user was actually on. Home discarded their intent: they tapped
     // Create Room, got walled, and landed somewhere with no trace of the thing
