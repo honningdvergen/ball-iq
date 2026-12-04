@@ -117,7 +117,7 @@ export function hardStory(t, marks, levels) {
   return { hard, got, note };
 }
 
-export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, verdict, sub = null, xp = null, marks = null, shares = null, levels = null, note: hostNote = null, picture = null, action = null, head = true, badge = null, xpLine = true }) {
+export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, verdict, sub = null, xp = null, marks = null, shares = null, levels = null, note: hostNote = null, picture = null, action = null, head = true, badge = null, xpLine = true, kind = null }) {
   const t = useT();
   // A CLUB OR LEAGUE NAME HAS A LINE OF ITS OWN (3 Dec 2026, design review of batch 3). Beside
   // "balliq.app" at 320 with Larger Text, "Borussia Mönchengladbach" broke inside a word
@@ -165,7 +165,7 @@ export function ResultCard({ title, tag = null, score, scoreNode = null, outOf, 
   // down a size there (.is-close in the stylesheet). Every other row is as drawn.
   const close = Array.isArray(marks) && marks.some((_, i) => ringed(i) && ringed(i + 1));
   return (
-    <section className={head ? "rc" : "rc is-bare"} aria-label={score != null ? (outOf != null ? t("rc.aria", { title, score, total: outOf }) : `${title}: ${score}`) : title}>
+    <section className={`${head ? "rc" : "rc is-bare"}${kind ? ` is-${kind}` : ""}`} aria-label={score != null ? (outOf != null ? t("rc.aria", { title, score, total: outOf }) : `${title}: ${score}`) : title}>
       {head && (
         <div className="rc-eye">
           <span>{ownLine ? title : <>{badge}{tag ? `${title} · ${tag}` : title}</>}</span>

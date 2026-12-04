@@ -293,6 +293,8 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
     );
     return {
       picture,
+      // Footle's own card rules (footle.css, .rc.is-footle): the score centred over the grid.
+      kind: "footle",
       title: "Footle", tag: t("game.no", { n: getFootleNumber(date) }),
       score: won ? state.guesses.length : null, outOf: 6,
       verdict: won ? footleWinWord(state.guesses.length) : full,
