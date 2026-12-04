@@ -1,0 +1,119 @@
+{
+ "id": "Q35851317",
+ "name": "Lloyd Kelly",
+ "era": "playing now",
+ "rank": 6774,
+ "category": "Lloyd Kelly",
+ "categoriesOnRecord": [
+  "Lloyd Kelly"
+ ],
+ "p18": [
+  "Lloyd Kelly 2020.png"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lloyd Kelly"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Lloyd Kelly 2020.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Lloyd_Kelly_2020.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Lloyd_Kelly_2020.png/500px-Lloyd_Kelly_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 524,
+    "original": false
+   },
+   "original": {
+    "w": 1030,
+    "h": 1079,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Lloyd_Kelly_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2020-11-10",
+   "object": "Lloyd Kelly 2020",
+   "desc": "Lloyd Kelly in 2020",
+   "cats": [
+    "Lloyd Kelly"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lloyd Kelly"
+    ]
+   ],
+   "photoKey": "lloydkelly2020",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1030 x 1079: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Lloyd Casius Kelly.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lloyd_Casius_Kelly.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Lloyd_Casius_Kelly.jpg/500px-Lloyd_Casius_Kelly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 472,
+    "original": false
+   },
+   "original": {
+    "w": 1240,
+    "h": 1170,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Lloyd_Casius_Kelly.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "AFC Bournemouth",
+   "date": "2020-11-11",
+   "object": "Lloyd Casius Kelly",
+   "desc": "Il calciatore inglese Lloyd Kelly nel 2020 durante il suo periodo di permanenza all'AFC Bournemouth",
+   "cats": [
+    "Lloyd Kelly"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lloyd Kelly"
+    ]
+   ],
+   "photoKey": "lloydcasiuskelly",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lloyd Kelly\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1240 x 1170: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:40:34.036Z"
+}

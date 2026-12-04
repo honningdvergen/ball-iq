@@ -1,0 +1,35 @@
+{
+ "id": "Q28051511",
+ "name": "Pietro Pellegri",
+ "era": "playing now",
+ "rank": 6765,
+ "category": "Pietro Pellegri",
+ "categoriesOnRecord": [
+  "Pietro Pellegri"
+ ],
+ "p18": [
+  "RB Salzburg gegen AS Monaco (Testspiel, 3. Juli 2021) 48 (cropped).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pietro Pellegri"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:40:30.024Z"
+}
