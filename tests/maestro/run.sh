@@ -46,8 +46,16 @@ elif [ "$PLATFORM" = android ]; then
   "$ADB" get-state >/dev/null 2>&1 || { echo "no emulator or device"; exit 2; }
   "$ADB" install -r "$TARGET" >/dev/null || { echo "install failed"; exit 2; }
   DEV=()
+  # No "isn't responding" boxes on the emulator: on 4 Dec 2026 the emulator's
+  # own launcher stalled and its box covered Skip on every flow, 16 false
+  # FAILs. Hiding them hides our app's ANR box too, so an ANR of ours is
+  # read from the system log below instead and counts as a crash.
+  "$ADB" shell settings put global hide_error_dialogs 1 >/dev/null 2>&1
   alive() { [ -n "$("$ADB" shell pidof $APP_ID 2>/dev/null | tr -d '\r')" ]; }
-  crashes_since() { "$ADB" logcat -d -b crash 2>/dev/null | grep -A20 "FATAL EXCEPTION" | grep -B2 -A20 "Process: $APP_ID" ; }
+  crashes_since() {
+    "$ADB" logcat -d -b crash 2>/dev/null | grep -A20 "FATAL EXCEPTION" | grep -B2 -A20 "Process: $APP_ID"
+    "$ADB" logcat -d -b system 2>/dev/null | grep -A6 "ANR in $APP_ID"
+  }
 else
   echo "ios or android"; exit 2
 fi
@@ -57,7 +65,7 @@ for f in "${FLOWS[@]}"; do
   name=$(basename "$f" .yaml); mark="$OUT/.mark-$name"; touch "$mark"
   if [ "$PLATFORM" = ios ] && grep -q "android-only" "$f"; then say "  $name: skipped (Android only)"; continue; fi
   if [ "${PREVIEW:-0}" != 1 ] && grep -q "preview-build-only" "$f"; then say "  $name: skipped (preview builds only; PREVIEW=1 to run)"; continue; fi
-  [ "$PLATFORM" = android ] && "$ADB" logcat -b crash -c 2>/dev/null
+  [ "$PLATFORM" = android ] && "$ADB" logcat -b crash -b system -c 2>/dev/null
   abs="$(cd "$(dirname "$f")" && pwd)/$(basename "$f")"
   rec=""
   if [ "$PLATFORM" = ios ] && [ "${FILM:-1}" = 1 ]; then
@@ -83,7 +91,7 @@ done
 if [ "$PLATFORM" = android ]; then
   # The store crash path: allowed notifications, register(), a token, a cold restart.
   say "  push-register: running"
-  "$ADB" logcat -b crash -c 2>/dev/null
+  "$ADB" logcat -b crash -b system -c 2>/dev/null
   "$ADB" shell pm clear $APP_ID >/dev/null
   "$ADB" shell pm grant $APP_ID android.permission.POST_NOTIFICATIONS 2>/dev/null
   "$ADB" shell am start -a android.intent.action.VIEW -d "app.balliq://test-device" $APP_ID >/dev/null
