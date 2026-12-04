@@ -52,7 +52,7 @@ describe('the all-done strip', () => {
     expect(g).toContain('aria-label="5/5 done, open History">5/5 done');
     expect(g).toContain('<div class="dds-chips is-lines">');
     expect(chips(g).map((c) => c[0])).toEqual(['Footle', 'Daily 7', 'Trail', 'Top 10', 'Mystery']);
-    expect(chips(g)[4][1]).toBe('Today&#x27;s Mystery Player: done — review');
+    expect(chips(g)[4][1]).toBe('Today&#x27;s Mystery Player: done. Review');
   });
   it('four keep the one line and their own title', () => {
     const g = G('all four done (the done strip)');

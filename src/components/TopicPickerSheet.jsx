@@ -17,7 +17,7 @@ import BackArrow from "./BackArrow.jsx";
 // Tab split (Leagues · Clubs · Tournaments) per the design handoff; clubs
 // carry their real colours (same treatment as the Club Quiz picker).
 export const MP_TOPICS = {
-  mixed: { id: "mixed", label: "Mixed — all topics", icon: "🎲" },
+  mixed: { id: "mixed", label: "Mixed: all topics", icon: "🎲" },
   leagues: [
     { id: "cat:PL", label: "Premier League", icon: "🏴󠁧󠁢󠁥󠁮󠁧󠁿" },
     { id: "cat:LaLiga", label: "La Liga", icon: "🇪🇸" },

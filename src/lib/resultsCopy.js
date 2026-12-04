@@ -9,7 +9,7 @@
 // d7.s<band> keys in i18n/en.js, the same English as this table (which the
 // share card keeps).
 const DAILY_TIERS = [
-  { emoji: "🏆", headline: "Perfect run!",        sub: "All seven correct — flawless." },
+  { emoji: "🏆", headline: "Perfect run!",        sub: "All seven correct. Flawless." },
   { emoji: "🌟", headline: "Excellent!",          sub: "One of those days where it just clicks." },
   { emoji: "⚽", headline: "Solid challenge.",    sub: "Some tough ones in there today." },
   { emoji: "📈", headline: "Keep going.",         sub: "Tomorrow's another chance to climb." },

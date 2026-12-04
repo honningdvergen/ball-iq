@@ -364,6 +364,11 @@ const { formatAsOf } = await import('../../src/lib/top10.js');
 // rule, exact: '>From the archive<' becomes '>Mon 19 Oct, from the archive<' (the board's day, 19 Oct
 // 2026 under this file's clock, in the app's short day style). The golden re-serialises byte for byte,
 // and each old entry rewritten by the rule equals its new render byte for byte.
+// INTENDED CHANGE, 4 Dec 2026 (round 11: no long dash in English copy). 16 of 72 entries moved,
+// the Footle boards (the Enter key name, the screen reader line) and the Trail, Mystery and archive lines, and only those. The rule, exact: each en.js key whose value lost its spaced long dash
+// has its old template (placeholders captured as printed) rewritten to its new one, React-escaped.
+// The golden was proven to re-serialise byte for byte first, and the old golden rewritten by that
+// rule equals the new render byte for byte. Script: r11c/golden.py in the round 11 scratchpad.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-games.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 const html2 = (node) => renderToStaticMarkup(React.createElement(React.Fragment, null, node));
@@ -473,7 +478,7 @@ describe('English that only appears after a tap or is built from parts', () => {
   });
   it('the quiz engine’s after-the-answer strings and the quit sheet', () => {
     expect(html(rich(t('quiz.leaveBody'), { score: React.createElement('strong', null, 3), n: React.createElement('strong', null, 5) })))
-      .toBe('<strong>3</strong> right from <strong>5</strong> answered — that&#x27;s lost if you quit.');
+      .toBe('<strong>3</strong> right from <strong>5</strong> answered. That&#x27;s lost if you quit.');
     expect(t('quiz.secsLeft', { n: 10 })).toBe('10 seconds left');
     expect(t('quiz.secsLeft', { n: 5 })).toBe('5 seconds left');
     expect([t('quiz.right'), t('quiz.timesUp'), t('quiz.wrong'), t('quiz.why')]).toEqual(['✓ Correct!', "Time's up", '✗ Incorrect', 'Why?']);
@@ -481,14 +486,14 @@ describe('English that only appears after a tap or is built from parts', () => {
       .toEqual(['Next →', 'Results →', 'Leave this quiz?', 'Your progress will be lost.', 'Keep playing', 'Quit']);
     expect(t('quiz.inARow', { n: 3 })).toBe('3 in a row');
     expect([t('quiz.surv1'), t('quiz.surv2'), t('quiz.surv5'), t('quiz.surv10'), t('quiz.newPb')]).toEqual(['First one!', 'Keep going!', 'On fire!', 'Unstoppable!', 'New best']);
-    expect([t('report.sending'), t('report.done')]).toEqual(['Sending…', '✓ Reported — thanks']);
+    expect([t('report.sending'), t('report.done')]).toEqual(['Sending…', '✓ Reported. Thanks']);
   });
   it('Footle’s rich reveal line keeps its markup', () => {
     const name = React.createElement(React.Fragment, null, 'Harry ', React.createElement('strong', null, 'Kane'));
     expect(html(rich(t('footle.answerWas'), { name }))).toBe('The answer was Harry <strong>Kane</strong>');
     expect(t('footle.hardOn')).toBe('Hard mode: on');
     expect(t('footle.srGuess', { n: 2, parts: 'K correct spot' }) + ` ${t('footle.srSolved', { a: 'KANE' })}`)
-      .toBe('Guess 2 of 6: K correct spot. Solved — the answer is KANE.');
+      .toBe('Guess 2 of 6: K correct spot. Solved. The answer is KANE.');
   });
   it('Top 10’s pick lines and Mystery’s errors and trend', () => {
     expect(t('top10.near', { note: '11th, 150 goals' })).toBe('So close: 11th, 150 goals. No life lost.');
@@ -504,7 +509,7 @@ describe('English that only appears after a tap or is built from parts', () => {
     expect(app).toContain('survival: { titleKey:"home.mode.survival", stepKey:"help.survival" },');
     expect(app).toContain('{t("help.gotIt")}');
     expect(en['home.mode.survival']).toBe('Survival');
-    expect([1, 2, 3, 4, 5].map((i) => t(`help.footle.${i}`))).toEqual(["Guess the name today's footballer goes by — usually a surname, sometimes a one-name legend", 'Green = right letter, right spot', 'Yellow = right letter, wrong spot', 'Grey = not in the name at all', '6 guesses, new player at midnight']);
+    expect([1, 2, 3, 4, 5].map((i) => t(`help.footle.${i}`))).toEqual(["Guess the name today's footballer goes by. It's usually a surname, sometimes a one-name legend", 'Green = right letter, right spot', 'Yellow = right letter, wrong spot', 'Grey = not in the name at all', '6 guesses, new player at midnight']);
   });
 });
 

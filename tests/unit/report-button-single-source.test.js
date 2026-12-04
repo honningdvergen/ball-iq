@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
  *     onReport({...});       // fire and forget
  *     setReported(true);     // …and claim success in the same tick
  *
- * so every one of them flipped to "✓ Reported — thanks" the instant it was
+ * so every one of them flipped to "✓ Reported. Thanks" the instant it was
  * tapped: while the reason sheet was still open and unanswered, and before the
  * RPC had run. If the send then failed, the button went on saying it worked.
  * `supabase.rpc()` RESOLVES on error rather than rejecting, so "it did not
@@ -46,12 +46,12 @@ const FILES = walk(SRC).map((path) => ({
 
 describe('the report button is a single source of truth', () => {
   it('only one file renders the success label', () => {
-    // Mutation check: putting "✓ Reported — thanks" back into App.jsx fails this.
+    // Mutation check: putting "✓ Reported. Thanks" back into App.jsx fails this.
     // Since i18n step 3 the words live in the English table (report.done) and
     // ReportButton is the one component that prints that key.
     // Code only: ReportButton's doc comment quotes the old string on purpose.
     const code = (s) => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');
-    const owners = FILES.filter((f) => code(f.code).includes('Reported — thanks')).map((f) => f.path);
+    const owners = FILES.filter((f) => code(f.code).includes('Reported. Thanks')).map((f) => f.path);
     expect(
       owners,
       '\n  Exactly one component may claim a report succeeded.\n' +

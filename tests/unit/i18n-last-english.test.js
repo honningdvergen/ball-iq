@@ -109,7 +109,7 @@ const OLD = {
       : won ? `🏆 Just won an online match${oppBit} on ${APP}! Think you can take me?`
         : `⚔️ Just went down${oppBit} on ${APP} — rematch incoming. Join us!`;
   },
-  email: (correct, a) => (correct ? `✓ ${a} — correct. Here's today's Daily 7` : `✗ It was ${a} — today's seven are waiting`),
+  email: (correct, a) => (correct ? `✓ ${a} is correct. Here's today's Daily 7` : `✗ It was ${a}. Today's seven are waiting`),
 };
 // The site's own call for shareCard's line (App.jsx), mirrored: the source check below holds App.jsx to it.
 const NEW_LINE = (type, data, link) => {
@@ -263,7 +263,7 @@ describe('the screens and sheets', () => {
     const res = html(React.createElement(LocalResults, { result, onHome: noop, onRetry: noop, onChange: noop, onShare: noop }));
     for (const s of ['>Ana wins<', '>3 points against 1<', 'Play again<', '>Change topic or mode<', '>Final table<', '>3 right<', '>Share score<', 'aria-label="Back to Home"', '>Classic · Everything<']) expect(res, s).toContain(s);
     const pick = html(React.createElement(TopicPickerSheet, { value: 'cat:WorldCup', onDone: noop, onClose: noop }));
-    for (const s of ['>Topics<', '>Leagues<', '>Tournaments<', '>International<', '>Euros<', '>Done — International<']) expect(pick, s).toContain(s);
+    for (const s of ['>Topics<', '>Leagues<', '>Tournaments<', '>International<', '>Euros<', '>Done: International<']) expect(pick, s).toContain(s);
     expect(topicMeta('cat:Euros')).toMatchObject({ label: 'Euros', sub: 'Competition pack' });
   });
   it('local play in Spanish', async () => {
@@ -280,7 +280,7 @@ describe('the screens and sheets', () => {
     const lp = read('src/screens/LocalPlay.jsx');
     for (const lit of ['>Local Multiplayer<', '"Go back"', "'s turn", 'Answer locked in', 'Nobody Survives', "It's a tie", 'Elimination order', 'Play again', 'Share score', 'Back to Home', 'Loading questions', 'CAT_LABELS[']) expect(lp, lit).not.toContain(lit);
     const tp = read('src/components/TopicPickerSheet.jsx');
-    for (const lit of ['>Topics<', '"Done — Mixed, all topics"', 'aria-label="Back"', '"Clear search"', '"Questions from every topic"']) expect(tp, lit).not.toContain(lit);
+    for (const lit of ['>Topics<', '"Done: Mixed, all topics"', 'aria-label="Back"', '"Clear search"', '"Questions from every topic"']) expect(tp, lit).not.toContain(lit);
   });
   it('the banners, how-to sheets and the share-name sheet in App.jsx print through t()', () => {
     const app = read('src/App.jsx');

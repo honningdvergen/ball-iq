@@ -71,7 +71,7 @@ test('Home → Footle → board renders', async ({ page, context }) => {
   await home(page);
   await page.locator('.todays-seven-secondary').filter({ hasText: /Footle/ }).first().click();
   // The board is a grid of tiles plus the on-screen keyboard's ENTER key
-  // (aria-label "Enter key — submit guess", class .wd-key-enter).
+  // (aria-label "Enter key. Submit guess", class .wd-key-enter).
   await expect(page.locator('.wd-key-enter').first()).toBeVisible({ timeout: 15000 });
   expect(errs).toEqual([]);
 });

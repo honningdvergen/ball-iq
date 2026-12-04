@@ -584,6 +584,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // becomes the same with the div's style 'margin-top:18px;display:flex;flex-direction:column;
 // align-items:center;gap:4px' and the button's 'background:none;'. The golden re-serialises byte for
 // byte, and the old entry rewritten by the rule equals the new render byte for byte.
+// INTENDED CHANGE, 4 Dec 2026 (round 11: no long dash in English copy). 39 of 96 entries moved,
+// the results, history, profile, friend, settings, Daily 7 and True or False panels that print one of those strings, and only those. The rule, exact: each en.js key whose value lost its spaced long dash
+// has its old template (placeholders captured as printed) rewritten to its new one, React-escaped.
+// The golden was proven to re-serialise byte for byte first, and the old golden rewritten by that
+// rule equals the new render byte for byte. Script: r11c/golden.py in the round 11 scratchpad.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
@@ -705,15 +710,15 @@ describe('English that only appears after a tap or is built from parts', () => {
   it('the toasts and the sheets a tap opens', () => {
     expect(t('pf.newReq', { name: 'Sam' })).toBe('📩 New mate request from Sam'); // "mate", not "friend", since round 7 (3 Dec 2026)
     expect(t('pf.reqSent', { name: 'Sam' })).toBe('Mate request sent to Sam ✉️');
-    expect(t('st.signOutBody', { app: 'Ball IQ' })).toBe('Sign out of your Ball IQ account on this device? Your progress stays synced — sign back in any time to pick up where you left off.');
+    expect(t('st.signOutBody', { app: 'Ball IQ' })).toBe('Sign out of your Ball IQ account on this device? Your progress stays synced. Sign back in any time to pick up where you left off.');
     expect(t('ob.wrong', { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] })).toBe("It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!");
     expect(t('dd.shieldsAria', { count: 1 })).toBe('1 streak shield banked: each covers one missed day');
     expect(t('dd.shieldsAria', { count: 2 })).toBe('2 streak shields banked: each covers one missed day');
     expect(t('dd.today', { g: 'Top 10' }) + ' / ' + t('dd.contToday', { g: 'Footle' })).toBe("Today's Top 10 / Continue today's Footle");
     expect(`Non-League · 120 XP${t('dd.toNext', { n: 180, name: 'Championship' })}`).toBe('Non-League · 120 XP · 180 to Championship');
     expect(t('hi.gapN', { a: 'Oct 12', b: 'Oct 17', n: 6 })).toBe('6 days off');
-    expect(t('pf.badgeAria', { name: 'Scholar', s: t('pf.locked') })).toBe('Scholar — locked. Tap for details.');
-    expect(t('cf.prov', { c: 'International', r: 61, n: 4, min: 10 })).toBe('International 61, provisional — 4 of 10 answered');
+    expect(t('pf.badgeAria', { name: 'Scholar', s: t('pf.locked') })).toBe('Scholar, locked. Tap for details.');
+    expect(t('cf.prov', { c: 'International', r: 61, n: 4, min: 10 })).toBe('International 61, provisional. 4 of 10 answered');
   });
 });
 

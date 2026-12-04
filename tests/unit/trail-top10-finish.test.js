@@ -183,7 +183,7 @@ describe('Transfer Trail: the career is on the card', () => {
     expect(html).not.toContain('rc-xp');
     expect(html).toContain('<div class="rc-hero"><div class="rc-num"><b>3</b><span>/4</span></div>');   // no XP, so the hero is not footed
     expect(html).toContain('<span class="rc-answer-n">Zinedine Zidane</span>');
-    expect(text(html)).toContain('An old puzzle');
+    expect(text(html)).toContain('This is an old puzzle');
     expect(html).not.toContain('dd-list');
   });
   it('the static page pays no XP and has the Trail\'s own streak; with nowhere to go back to there is no pill', () => {
@@ -338,7 +338,7 @@ describe('Top 10: the ten are on the card, in one column', () => {
     expect(html).not.toContain('No. ');
     expect(html).toContain('<b>7</b><span>/10</span>');
     expect(html).toContain('<ol class="rc-ten"');
-    expect(text(html)).toContain('An old puzzle');
+    expect(text(html)).toContain('This is an old puzzle');
     expect(html).not.toContain('dd-list');
     expect(html).toContain('Share my 7/10');
   });
