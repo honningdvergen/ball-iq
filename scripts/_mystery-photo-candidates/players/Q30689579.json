@@ -104,7 +104,7 @@
      "noseOffset": 0.363,
      "sharp": 95,
      "quality": null,
-     "lum": 118,
+     "lum": 88,
      "pitch": 21,
      "faces": 1,
      "facePx": 108
@@ -539,7 +539,34 @@
     "1068 x 712: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 836,
+     "quality": null,
+     "lum": 62,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.3442917764186859,
+     "y": 0.26227203011512756,
+     "w": 0.115456223487854,
+     "h": 0.17333495616912842,
+     "conf": 0.7092275023460388
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 6,
@@ -564,5 +591,15 @@
   },
   "added": 1,
   "at": "2026-12-04T06:00:27.090Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:08:24.929Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 2,
+  "clean": 0,
+  "best": "Daniel James 13092025 (5).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

@@ -138,7 +138,19 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -180,7 +192,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 23,
+     "quality": null,
+     "lum": 109,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 46
+    },
+    "face": {
+     "x": 0.6524496674537659,
+     "y": 0.18619118630886078,
+     "w": 0.09198403358459473,
+     "h": 0.0612923800945282,
+     "conf": 0.7081225514411926
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 1,
@@ -198,5 +237,15 @@
   },
   "added": 2,
   "at": "2026-12-04T05:55:58.318Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:08:21.071Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-17 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
