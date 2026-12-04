@@ -144,6 +144,66 @@
    "2019-05-18 Fußball, Frauen, UEFA Women's Champions League, Olympique Lyonnais - FC Barcelona StP 1065 LR10 by Stepro.jpg",
    "description: another player's last name",
    "maria"
+  ],
+  [
+   "Deportivo Abanca - FC Barcelona 118.jpg",
+   "depicts: also in a category of another player (\"Caroline Graham Hansen\")",
+   ""
+  ],
+  [
+   "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 143.jpg",
+   "depicts: also in a category of another player (\"Patricia Guijarro\")",
+   ""
+  ],
+  [
+   "Deportivo Abanca - FC Barcelona 116.jpg",
+   "depicts: also in a category of another player (\"Alexia Putellas in 2024\")",
+   ""
+  ],
+  [
+   "Ada Colau rep les jugadores del Barça femení després de proclamar-se campiones d’Europa 14.jpg",
+   "depicts: also in a category of another player (\"Alexia Putellas in 2023\")",
+   ""
+  ],
+  [
+   "Brann - Barça Femení CG3A7251.jpg",
+   "depicts: also in a category of another player (\"Salma Paralluelo\")",
+   ""
+  ],
+  [
+   "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 170.jpg",
+   "depicts: also in a category of another player (\"Ona Batlle\")",
+   ""
+  ],
+  [
+   "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 120.jpg",
+   "depicts: also in a category of another player (\"Patricia Guijarro\")",
+   ""
+  ],
+  [
+   "Deportivo Abanca - FC Barcelona 117.jpg",
+   "depicts: also in a category of another player (\"Caroline Graham Hansen\")",
+   ""
+  ],
+  [
+   "Brann - Barça Femení CG3A7258.jpg",
+   "depicts: also in a category of another player (\"Salma Paralluelo\")",
+   ""
+  ],
+  [
+   "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 97.jpg",
+   "depicts: also in a category of another player (\"Alexia Putellas in 2024\")",
+   ""
+  ],
+  [
+   "Barcelona femení Medalla d'Honor del Parlament de Catalunya 12.jpg",
+   "depicts: also in a category of another player (\"Caroline Graham Hansen\")",
+   ""
+  ],
+  [
+   "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 96.jpg",
+   "depicts: also in a category of another player (\"Alexia Putellas in 2024\")",
+   ""
   ]
  ],
  "candidates": [
@@ -1528,18 +1588,1137 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 21,
+   "file": "CHEBAR.png",
+   "page": "https://commons.wikimedia.org/wiki/File:CHEBAR.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/CHEBAR.png/500px-CHEBAR.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 368,
+    "original": false
+   },
+   "original": {
+    "w": 1974,
+    "h": 1452,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/CHEBAR.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "LHC88",
+   "date": "2025-04-27",
+   "object": "CHEBAR",
+   "desc": "Chelsea v FC Barcelona UWCL semifinal at Stamford Bridge on April 27, 2025.",
+   "cats": [
+    "Aitana Bonmatí in 2025",
+    "Chelsea FCW vs FC Barcelona, 27 April 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chebar",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1974 x 1452: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 207 (cropped - Missipo).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_207_(cropped_-_Missipo).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_207_%28cropped_-_Missipo%29.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_207_%28cropped_-_Missipo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 1275,
+    "h": 1769,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_207_%28cropped_-_Missipo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 20:36:46",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 207 (cropped - Missipo)",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Kassandra Missipo",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa2025207missipo",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1275 x 1769: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Wandeler Vallotto wall.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Wandeler_Vallotto_wall.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Wandeler_Vallotto_wall.png/500px-Wandeler_Vallotto_wall.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 374,
+    "original": false
+   },
+   "original": {
+    "w": 2058,
+    "h": 1538,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Wandeler_Vallotto_wall.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "LHC88",
+   "date": "2025-07-18",
+   "object": "Wandeler Vallotto wall",
+   "desc": "Euro 2025 game between Spain and Switzerland in Bern on July 18, 2025.",
+   "cats": [
+    "Spain 2-0 Switzerland, 18 July 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "wandelervallottowall",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2058 x 1538: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "FCB v Real Sociedad - DSC 1370b (51262555856).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FCB_v_Real_Sociedad_-_DSC_1370b_(51262555856).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/FCB_v_Real_Sociedad_-_DSC_1370b_%2851262555856%29.jpg/500px-FCB_v_Real_Sociedad_-_DSC_1370b_%2851262555856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1832,
+    "h": 2748,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/FCB_v_Real_Sociedad_-_DSC_1370b_%2851262555856%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2021-06-20 17:32",
+   "object": "FCB v Real Sociedad - DSC 1370b (51262555856)",
+   "desc": "Partit del Real Sociedad contra el FC Barcelona de la Primera Divisió Espanyola de Futbol Femenina, disputat el 20 de juny de 2021",
+   "cats": [
+    "Aitana Bonmatí in 2021",
+    "Real Sociedad vs FC Barcelona, 20 June 2021"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcbvrealsociedaddsc1370b51262555856",
+   "photoNumber": "51262555856",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1832 x 2748: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "FCB v Real Sociedad - DSC 1493b (51263300194).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FCB_v_Real_Sociedad_-_DSC_1493b_(51263300194).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/FCB_v_Real_Sociedad_-_DSC_1493b_%2851263300194%29.jpg/500px-FCB_v_Real_Sociedad_-_DSC_1493b_%2851263300194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1614,
+    "h": 2420,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/FCB_v_Real_Sociedad_-_DSC_1493b_%2851263300194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2021-06-20 18:40",
+   "object": "FCB v Real Sociedad - DSC 1493b (51263300194)",
+   "desc": "Partit del Real Sociedad contra el FC Barcelona de la Primera Divisió Espanyola de Futbol Femenina, disputat el 20 de juny de 2021",
+   "cats": [
+    "Aitana Bonmatí in 2021",
+    "Real Sociedad vs FC Barcelona, 20 June 2021",
+    "Sanni Franssi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcbvrealsociedaddsc1493b51263300194",
+   "photoNumber": "51263300194",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1614 x 2420: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Brann - Barça Femení CG3A5805.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5805.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5805.jpg/500px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2227,
+    "h": 1485,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MichaelEmilio",
+   "date": "2024-03-20",
+   "object": "Brann - Barça Femení CG3A5805",
+   "desc": "Aitana escalfant abans d'un partit amb el FC Barcelona, març de 2024",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "SK Brann Kvinner v FC Barcelona Femení, 20 March 2024"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "brannbarcafemenicg3a5805",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2227 x 1485: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Brann - Barça Femení CG3A5882.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5882.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5882.jpg/500px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4636,
+    "h": 3090,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5882.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MichaelEmilio",
+   "date": "2024-03-20 20:44:48",
+   "object": "Brann - Barça Femení CG3A5882",
+   "desc": "Aitana escalfant abans d'un partit amb el FC Barcelona, març de 2024",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "SK Brann Kvinner v FC Barcelona Femení, 20 March 2024"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "brannbarcafemenicg3a5882",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4636 x 3090: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "FCB v Real Sociedad - DSC 1356 (51262555956).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FCB_v_Real_Sociedad_-_DSC_1356_(51262555956).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/FCB_v_Real_Sociedad_-_DSC_1356_%2851262555956%29.jpg/500px-FCB_v_Real_Sociedad_-_DSC_1356_%2851262555956%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 2777,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/FCB_v_Real_Sociedad_-_DSC_1356_%2851262555956%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2021-06-20 17:30",
+   "object": "FCB v Real Sociedad - DSC 1356 (51262555956)",
+   "desc": "Partit del Real Sociedad contra el FC Barcelona de la Primera Divisió Espanyola de Futbol Femenina, disputat el 20 de juny de 2021",
+   "cats": [
+    "Aitana Bonmatí in 2021",
+    "Elena Contreras Patiño",
+    "Real Sociedad vs FC Barcelona, 20 June 2021"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcbvrealsociedaddsc135651262555956",
+   "photoNumber": "51262555956",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2777 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "FCB v Real Sociedad - DSC 1415 (51263301079).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FCB_v_Real_Sociedad_-_DSC_1415_(51263301079).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FCB_v_Real_Sociedad_-_DSC_1415_%2851263301079%29.jpg/500px-FCB_v_Real_Sociedad_-_DSC_1415_%2851263301079%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 361,
+    "original": false
+   },
+   "original": {
+    "w": 2773,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/FCB_v_Real_Sociedad_-_DSC_1415_%2851263301079%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2021-06-20 17:42",
+   "object": "FCB v Real Sociedad - DSC 1415 (51263301079)",
+   "desc": "Partit del Real Sociedad contra el FC Barcelona de la Primera Divisió Espanyola de Futbol Femenina, disputat el 20 de juny de 2021",
+   "cats": [
+    "Aitana Bonmatí in 2021",
+    "Bruna Vilamala i Costa",
+    "Itxaso Uriarte",
+    "Real Sociedad vs FC Barcelona, 20 June 2021",
+    "Vicky Losada"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcbvrealsociedaddsc141551263301079",
+   "photoNumber": "51263301079",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2773 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Sydney sharing a secret.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Sydney_sharing_a_secret.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Sydney_sharing_a_secret.png/500px-Sydney_sharing_a_secret.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 2060,
+    "h": 1512,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Sydney_sharing_a_secret.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "LHC88",
+   "date": "2025-07-18",
+   "object": "Sydney sharing a secret",
+   "desc": "Euro 2025 game between Spain and Switzerland in Bern on July 18, 2025.",
+   "cats": [
+    "Spain 2-0 Switzerland, 18 July 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sydneysharingasecret",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2060 x 1512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Creus de Sant Jordi 2024 (23-12-2024) - 0.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Creus_de_Sant_Jordi_2024_(23-12-2024)_-_0.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Creus_de_Sant_Jordi_2024_%2823-12-2024%29_-_0.jpg/500px-Creus_de_Sant_Jordi_2024_%2823-12-2024%29_-_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Creus_de_Sant_Jordi_2024_%2823-12-2024%29_-_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Government of Catalonia",
+   "date": "Published on 23 December 2024",
+   "object": "Creus de Sant Jordi 2024 (23-12-2024) - 0",
+   "desc": "Creus de Sant Jordi 2024",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Clara Segura",
+    "Creu de Sant Jordi",
+    "Eduard Fernández (actor)",
+    "Eudald Carbonell i Roura",
+    "Images from Generalitat de Catalunya Press Room in December 2024",
+    "Josep-Lluís Carod-Rovira",
+    "Pepa Plana",
+    "Salvador Illa in 2024",
+    "Àngels Barceló"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "creusdesantjordi2024231220240",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 118.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_118.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_118.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 19:46:10",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 118",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Athenea del Castillo",
+    "Kassandra Missipo",
+    "Laura Deloose",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa2025118",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 119.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_119.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_119.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 19:46:32",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 119",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa2025119",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "FCB v Real Sociedad - DSC 1492 (51263300234).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FCB_v_Real_Sociedad_-_DSC_1492_(51263300234).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/FCB_v_Real_Sociedad_-_DSC_1492_%2851263300234%29.jpg/500px-FCB_v_Real_Sociedad_-_DSC_1492_%2851263300234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/FCB_v_Real_Sociedad_-_DSC_1492_%2851263300234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2021-06-20 18:40",
+   "object": "FCB v Real Sociedad - DSC 1492 (51263300234)",
+   "desc": "Partit del Real Sociedad contra el FC Barcelona de la Primera Divisió Espanyola de Futbol Femenina, disputat el 20 de juny de 2021",
+   "cats": [
+    "Aitana Bonmatí in 2021",
+    "Amaiur Sarriegi",
+    "Real Sociedad vs FC Barcelona, 20 June 2021",
+    "Sanni Franssi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcbvrealsociedaddsc149251263300234",
+   "photoNumber": "51263300234",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3000 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 171.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_171.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_171.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 20:18:53",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 171",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Kassandra Missipo",
+    "Oihane Hernández",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa2025171",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "FCB v Real Sociedad - DSC 1494 (51262753658).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FCB_v_Real_Sociedad_-_DSC_1494_(51262753658).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/FCB_v_Real_Sociedad_-_DSC_1494_%2851262753658%29.jpg/500px-FCB_v_Real_Sociedad_-_DSC_1494_%2851262753658%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 2777,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/FCB_v_Real_Sociedad_-_DSC_1494_%2851262753658%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2021-06-20 18:40",
+   "object": "FCB v Real Sociedad - DSC 1494 (51262753658)",
+   "desc": "Partit del Real Sociedad contra el FC Barcelona de la Primera Divisió Espanyola de Futbol Femenina, disputat el 20 de juny de 2021",
+   "cats": [
+    "Aitana Bonmatí in 2021",
+    "Real Sociedad vs FC Barcelona, 20 June 2021",
+    "Sanni Franssi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcbvrealsociedaddsc149451262753658",
+   "photoNumber": "51262753658",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2777 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 172.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_172.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_172.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_172.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 20:18:54",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 172",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Oihane Hernández",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa2025172",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 38,
+   "file": "FCB v Real Sociedad - DSC 1495 (51262752623).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FCB_v_Real_Sociedad_-_DSC_1495_(51262752623).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/FCB_v_Real_Sociedad_-_DSC_1495_%2851262752623%29.jpg/500px-FCB_v_Real_Sociedad_-_DSC_1495_%2851262752623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 2781,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/FCB_v_Real_Sociedad_-_DSC_1495_%2851262752623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2021-06-20 18:40",
+   "object": "FCB v Real Sociedad - DSC 1495 (51262752623)",
+   "desc": "Partit del Real Sociedad contra el FC Barcelona de la Primera Divisió Espanyola de Futbol Femenina, disputat el 20 de juny de 2021",
+   "cats": [
+    "Aitana Bonmatí in 2021",
+    "Real Sociedad vs FC Barcelona, 20 June 2021",
+    "Sanni Franssi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcbvrealsociedaddsc149551262752623",
+   "photoNumber": "51262752623",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2781 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 39,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 207.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_207.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_207.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 20:36:46",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 207",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Kassandra Missipo",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa2025207",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 40,
+   "file": "FCB v Real Sociedad - DSC 1496 (51263597770).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FCB_v_Real_Sociedad_-_DSC_1496_(51263597770).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/FCB_v_Real_Sociedad_-_DSC_1496_%2851263597770%29.jpg/500px-FCB_v_Real_Sociedad_-_DSC_1496_%2851263597770%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 2781,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/FCB_v_Real_Sociedad_-_DSC_1496_%2851263597770%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2021-06-20 18:40",
+   "object": "FCB v Real Sociedad - DSC 1496 (51263597770)",
+   "desc": "Partit del Real Sociedad contra el FC Barcelona de la Primera Divisió Espanyola de Futbol Femenina, disputat el 20 de juny de 2021",
+   "cats": [
+    "Aitana Bonmatí in 2021",
+    "Real Sociedad vs FC Barcelona, 20 June 2021",
+    "Sanni Franssi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcbvrealsociedaddsc149651263597770",
+   "photoNumber": "51263597770",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2781 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 41,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_22.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 19:07:51",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 22",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Kassandra Missipo",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa202522",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 42,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 51.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_51.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_51.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 19:16:54",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 51",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Lisa Lichtfus",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa202551",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 43,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 74.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_74.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_74.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_74.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_74.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 19:26:41",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 74",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Kassandra Missipo",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa202574",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 44,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 75.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_75.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_75.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_75.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_75.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 19:26:41",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 75",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Kassandra Missipo",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa202575",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 45,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 93.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_93.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_93.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 19:38:17",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 93",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Lisa Lichtfus",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa202593",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 46,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 94.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_94.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_94.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 19:38:17",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 94",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Laura Deloose",
+    "Lisa Lichtfus",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa202594",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 47,
+   "file": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 95.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor,_clasificatorio_Eurocopa_2025_95.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_95.jpg/500px-Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 5794,
+    "h": 3868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Partido_Espa%C3%B1a_-_B%C3%A9lxica_en_Riazor%2C_clasificatorio_Eurocopa_2025_95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-07-16 19:38:18",
+   "object": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025 95",
+   "desc": "Partido España - Bélxica en Riazor, clasificatorio Eurocopa 2025",
+   "cats": [
+    "Aitana Bonmatí in 2024",
+    "Kassandra Missipo",
+    "Laura Deloose",
+    "Lisa Lichtfus",
+    "Spain - Belgium, 2024-07-16"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidoespanabelxicaenriazorclasificatorioeurocopa202595",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5794 x 3868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 20,
  "at": "2026-12-04T16:10:40.585Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:59:32.119Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 19,
-  "pass": 4,
-  "clean": 2,
-  "best": "2019-05-18 Fußball, Frauen, UEFA Women's Champions League, Olympique Lyonnais - FC Barcelona StP 1145 LR10 by Stepro (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q27995553 filetype:bitmap filew:>499",
+  "found": 120,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "it depicts another player too": 44,
+   "a scene, by its name": 8,
+   "the same photograph twice": 2,
+   "also in another person's category": 12,
+   "a scene, by its text": 1
+  },
+  "added": 27,
+  "at": "2026-12-04T21:56:53.812Z"
  }
 }

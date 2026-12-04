@@ -1210,18 +1210,137 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 15,
+   "file": "Zenit-Sevilla (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Sevilla_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Zenit-Sevilla_%287%29.jpg/500px-Zenit-Sevilla_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Zenit-Sevilla_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-04-23 22:17:36",
+   "object": "Zenit-Sevilla (7)",
+   "desc": "23.04.2015. Россия, Санкт-Петербург, стадион «Петровский». Лига Европы УЕФА 1/4 финала, «Зенит» — «Севилья». На снимке в синей форме: Саломон Рондон, нападающий ФК «Зенит».",
+   "cats": [
+    "José Salomón Rondón"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zenitsevilla7",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "800 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Zenit-Sevilla (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit-Sevilla_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Zenit-Sevilla_%285%29.jpg/500px-Zenit-Sevilla_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 765,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Zenit-Sevilla_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-04-23 23:41:52",
+   "object": "Zenit-Sevilla (5)",
+   "desc": "23.04.2015. Ðîññèÿ, Ñàíêò-Ïåòåðáóðã, ñòàäèîí «Ïåòðîâñêèé». Ëèãà Åâðîïû ÓÅÔÀ 1/4 ôèíàëà, «Çåíèò» — «Ñåâèëüÿ». Íà ñíèìêå â ñèíåé ôîðìå: Ñàëîìîí Ðîíäîí, íàïàäàþùèé ÔÊ «Çåíèò».",
+   "cats": [
+    "José Salomón Rondón"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zenitsevilla5",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "765 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Torino-Zenit (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Torino-Zenit_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Torino-Zenit_%2810%29.jpg/500px-Torino-Zenit_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 733,
+    "h": 1100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Torino-Zenit_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-03-20 00:59:13",
+   "object": "Torino-Zenit (10)",
+   "desc": "20.03.15. Италия, Турин, «Стадио Олимпико». Лига Европы УЕФА, 1/8 финала, «Торино» — «Зенит».",
+   "cats": [
+    "José Salomón Rondón"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "torinozenit10",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "733 x 1100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 14,
  "at": "2026-12-04T16:13:50.396Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:06:01.808Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 13,
-  "pass": 2,
-  "clean": 0,
-  "best": "Rondon laspalmas.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q357613 filetype:bitmap filew:>499",
+  "found": 86,
+  "removed": {
+   "already in his list, or already set aside there": 66,
+   "it depicts another player too": 16,
+   "under 400 px, or very wide": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:01:15.785Z"
  }
 }

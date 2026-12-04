@@ -941,18 +941,99 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 12,
+   "file": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 42 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_Olympique_Marseille_(3._Mai_2018)_42_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_42_%28cropped%29.jpg/500px-FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_42_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1333,
+    "original": false
+   },
+   "original": {
+    "w": 711,
+    "h": 1896,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_42_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-05-03 21:35:55",
+   "object": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 42 (cropped)",
+   "desc": "UEFA Euroleague semifinal 2nd leg",
+   "cats": [
+    "FC Salzburg gegen Olympique Marseille (3. Mai 2018)",
+    "Luiz Gustavo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgversusolympiquemarseille3mai201842",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "711 x 1896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_Olympique_Marseille_(3._Mai_2018)_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_05.jpg/500px-FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 458,
+    "original": false
+   },
+   "original": {
+    "w": 2260,
+    "h": 2071,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/FC_Salzburg_versus_Olympique_Marseille_%283._Mai_2018%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-05-03 21:35:55",
+   "object": "FC Salzburg versus Olympique Marseille (3. Mai 2018) 05",
+   "desc": "UEFA Euroleague semifinal 2nd leg",
+   "cats": [
+    "FC Salzburg gegen Olympique Marseille (3. Mai 2018)",
+    "Luiz Gustavo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgversusolympiquemarseille3mai201805",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2260 x 2071: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 11,
  "at": "2026-12-04T16:13:00.299Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:04:35.744Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 11,
-  "pass": 3,
-  "clean": 3,
-  "best": "20141118 AUTBRA 5085.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q329451 filetype:bitmap filew:>499",
+  "found": 51,
+  "removed": {
+   "it depicts another player too": 14,
+   "already in his list, or already set aside there": 35
+  },
+  "added": 2,
+  "at": "2026-12-04T22:00:07.769Z"
  }
 }

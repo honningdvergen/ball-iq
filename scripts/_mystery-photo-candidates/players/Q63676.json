@@ -59,6 +59,41 @@
    "FredyMontero Arne Friedrich.JPG",
    "description: another player's last name",
    "montero"
+  ],
+  [
+   "Pressekonferenz Tag der Legenden 2014 (48).jpg",
+   "depicts: description: another player's last name",
+   "royal"
+  ],
+  [
+   "Pressekonferenz Tag der Legenden 2014 (46).jpg",
+   "depicts: description: another player's last name",
+   "royal"
+  ],
+  [
+   "Pressekonferenz Tag der Legenden 2014 (49).jpg",
+   "depicts: description: another player's last name",
+   "royal"
+  ],
+  [
+   "Pressekonferenz Tag der Legenden 2014 (43).jpg",
+   "depicts: description: another player's last name",
+   "royal"
+  ],
+  [
+   "Pressekonferenz Tag der Legenden 2014 (47).jpg",
+   "depicts: description: another player's last name",
+   "royal"
+  ],
+  [
+   "Pressekonferenz Tag der Legenden 2014 (45).jpg",
+   "depicts: description: another player's last name",
+   "royal"
+  ],
+  [
+   "Pressekonferenz Tag der Legenden 2014 (50).jpg",
+   "depicts: description: another player's last name",
+   "royal"
   ]
  ],
  "candidates": [
@@ -961,5 +996,20 @@
   "clean": 3,
   "best": "2016-12-06 Arne Friedrich auf dem CDU Parteitag by OlafKosinsky BT0A4851.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q63676 filetype:bitmap filew:>499",
+  "found": 82,
+  "removed": {
+   "it depicts another player too": 21,
+   "already in his list, or already set aside there": 15,
+   "description: another player's last name": 7,
+   "no date, or a date outside his playing years": 36,
+   "under 400 px, or very wide": 1,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:58:46.027Z"
  }
 }

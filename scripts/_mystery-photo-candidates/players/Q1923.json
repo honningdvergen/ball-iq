@@ -44,6 +44,11 @@
    "Jérémy Ménez (11-03-2012).JPG",
    "description: another player's last name",
    "march"
+  ],
+  [
+   "Jéreme Ménez 3.jpg",
+   "depicts: also in a category of another player (\"Sergio Ramos in 2012\")",
+   ""
   ]
  ],
  "candidates": [
@@ -245,18 +250,183 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "MenezMilan (cropped) - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MenezMilan_(cropped)_-_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/MenezMilan_%28cropped%29_-_2.jpg/500px-MenezMilan_%28cropped%29_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 619,
+    "original": false
+   },
+   "original": {
+    "w": 1408,
+    "h": 1744,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/MenezMilan_%28cropped%29_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Original: Tommaso Fornoni / Derivative work: Danyele",
+   "date": "Taken on 27 January 2015, 22:26:40",
+   "object": "MenezMilan (cropped) - 2",
+   "desc": "J. Menez in Milan-Lazio di Coppa Italia 2015",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Coppa Italia 2015-01-27 AC Milan v SS Lazio",
+    "Fly Emirates",
+    "Jérémy Ménez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "menezmilan2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1408 x 1744: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "MenezMilan (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MenezMilan_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/MenezMilan_%28cropped%29.jpg/500px-MenezMilan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 597,
+    "original": false
+   },
+   "original": {
+    "w": 2665,
+    "h": 3184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/MenezMilan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Original: Tommaso Fornoni / Derivative work: Danyele",
+   "date": "Taken on 27 January 2015, 22:26:40",
+   "object": "MenezMilan (cropped)",
+   "desc": "J. Menez in Milan-Lazio di Coppa Italia 2015",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Coppa Italia 2015-01-27 AC Milan v SS Lazio",
+    "Fly Emirates",
+    "Jérémy Ménez",
+    "People with Adidas association football shoes"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "menezmilan",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2665 x 3184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "PSG Reims 2074.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:PSG_Reims_2074.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/PSG_Reims_2074.JPG/500px-PSG_Reims_2074.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 664,
+    "original": false
+   },
+   "original": {
+    "w": 859,
+    "h": 1141,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/PSG_Reims_2074.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "G.Garitan",
+   "date": "2013-03-07",
+   "object": "PSG Reims 2074",
+   "desc": "Les joueurs du PSG en déplacment à Reims sortent de leur hôtel .",
+   "cats": [
+    "Jérémy Ménez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "psgreims2074",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "859 x 1141: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "PSG Reims 2078.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:PSG_Reims_2078.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/PSG_Reims_2078.JPG/500px-PSG_Reims_2078.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 783,
+    "h": 994,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/PSG_Reims_2078.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "G.Garitan",
+   "date": "2013-03-07",
+   "object": "PSG Reims 2078",
+   "desc": "Les joueurs du PSG en déplacment à Reims sortent de leur hôtel .",
+   "cats": [
+    "Jérémy Ménez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "psgreims2078",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "783 x 994: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T16:10:48.061Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:59:41.900Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q1923 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "also in another person's category": 1,
+   "the same photograph twice": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T21:57:03.766Z"
  }
 }

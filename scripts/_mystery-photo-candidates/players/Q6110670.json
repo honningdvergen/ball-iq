@@ -244,6 +244,41 @@
    "2022 FIFA World Cup Match 24, Argentina v Mexico - 02.jpg",
    "its text names another player",
    "\"alexis vega\""
+  ],
+  [
+   "Audi quattro-Cup (11-07-2015) 48.JPG",
+   "depicts: also in a category of another player (\"Levin Öztunali\")",
+   ""
+  ],
+  [
+   "Audi quattro-Cup (11-07-2015) 01.JPG",
+   "depicts: also in a category of another player (\"Zakaria Bakkali\")",
+   ""
+  ],
+  [
+   "Audi quattro-Cup (11-07-2015) 44.JPG",
+   "depicts: also in a category of another player (\"Santi Mina\")",
+   ""
+  ],
+  [
+   "Audi quattro-Cup (11-07-2015) 34.JPG",
+   "depicts: also in a category of another player (\"Theodor Gebre Selassie\")",
+   ""
+  ],
+  [
+   "Audi quattro-Cup (11. Juli 2015) 48.JPG",
+   "depicts: also in a category of another player (\"Theodor Gebre Selassie\")",
+   ""
+  ],
+  [
+   "2022 FIFA World Cup Match 24, Argentina v Mexico - 01.jpg",
+   "depicts: its text names another player",
+   "luis chavez"
+  ],
+  [
+   "Audi quattro-Cup (11-07-2015) 41.JPG",
+   "depicts: also in a category of another player (\"Santi Mina\")",
+   ""
   ]
  ],
  "candidates": [
@@ -1370,5 +1405,20 @@
   "clean": 2,
   "best": "Rodrigo De Paul NYCFC Miami 24 Sep 2025-018.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6110670 filetype:bitmap filew:>499",
+  "found": 40,
+  "removed": {
+   "already in his list, or already set aside there": 27,
+   "it depicts another player too": 2,
+   "a scene, by its name": 2,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 6,
+   "its text names another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:56:17.735Z"
  }
 }

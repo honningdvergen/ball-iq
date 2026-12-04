@@ -3523,5 +3523,15 @@
   "clean": 3,
   "best": "Raúl Jiménez 21032026 (5).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1925465 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 14
+  },
+  "added": 0,
+  "at": "2026-12-04T21:54:44.931Z"
  }
 }
