@@ -25,12 +25,15 @@ const state = new Map(); // url -> { n: failures so far, good: an address that w
 const SPEC = /import\(\s*(["'`])([^"'`]+)\1\s*\)/;
 const importUrl = (url) => import(/* @vite-ignore */ url);
 
-export function retryImport(load, base, importer = importUrl) {
-  let url = null;
+const urlOf = (load, base) => {
   try {
     const m = SPEC.exec(String(load));
-    if (m) url = new URL(m[2], base).href;
-  } catch { url = null; }
+    return m ? new URL(m[2], base).href : null;
+  } catch { return null; }
+};
+
+export function retryImport(load, base, importer = importUrl) {
+  const url = urlOf(load, base);
   const s = (url && state.get(url)) || { n: 0, good: null };
   const addr = s.good || (s.n ? `${url}${url.includes('?') ? '&' : '?'}r=${s.n}` : null);
   const attempt = addr ? importer(addr) : load();
@@ -41,4 +44,18 @@ export function retryImport(load, base, importer = importUrl) {
     if (url) state.set(url, { n: s.n + 1, good: null });
     throw err;
   });
+}
+
+// A LOAD THAT NEITHER ANSWERS NOR FAILS (round 11, 4 Dec 2026). On hotel or
+// in-flight Wi-Fi a request can hang for good. Asking again at the same address
+// joins the hung request, so "Try again" on the slow start did nothing. This
+// treats the hung load as failed: the next call asks at a new address, a real
+// request. An address that has already worked is left alone.
+export function abandonImport(load, base) {
+  const url = urlOf(load, base);
+  if (!url) return false;
+  const s = state.get(url) || { n: 0, good: null };
+  if (s.good) return false;
+  state.set(url, { n: s.n + 1, good: null });
+  return true;
 }

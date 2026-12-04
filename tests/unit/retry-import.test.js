@@ -2,7 +2,7 @@
 // request at a new address (WebKit remembers a failed module file for the
 // life of the page; seen 2 Dec 2026 on a club tap). 3 Dec 2026.
 import { describe, it, expect, vi } from 'vitest';
-import { retryImport } from '../../src/lib/retryImport.js';
+import { retryImport, abandonImport } from '../../src/lib/retryImport.js';
 
 const BASE = 'https://balliq.test/assets/GameRoot-abc.js';
 // A load as the build writes it: Vite's preload wrapper round the hashed import.
@@ -67,5 +67,31 @@ describe('retryImport', () => {
     await expect(retryImport(load, BASE, importer)).rejects.toThrow('no');
     expect(load).toHaveBeenCalledTimes(2);
     expect(importer).not.toHaveBeenCalled();
+  });
+
+  // Round 11, 4 Dec 2026: "Try again" on a quiz start that hangs. A hung
+  // request never fails, so without this the next call would join it.
+  it('a load given up on is asked for again at a new address', async () => {
+    const hung = new Promise(() => {});
+    const impl = vi.fn(() => hung);
+    const importer = vi.fn(async () => ({ QB: [1] }));
+    const load = built('questions-E5.js', impl);
+    retryImport(load, BASE, importer); // never answers
+    expect(abandonImport(load, BASE)).toBe(true);
+    await expect(retryImport(load, BASE, importer)).resolves.toEqual({ QB: [1] });
+    expect(importer).toHaveBeenLastCalledWith('https://balliq.test/assets/questions-E5.js?r=1');
+    expect(impl).toHaveBeenCalledTimes(1);
+  });
+
+  it('an address that has worked is not given up on; a load with no file name is left alone', async () => {
+    const impl = vi.fn(async () => { throw new TypeError('Importing a module script failed.'); });
+    const importer = vi.fn(async () => ({ ok: 1 }));
+    const load = built('questionConflicts-F6.js', impl);
+    await expect(retryImport(load, BASE, importer)).rejects.toThrow();
+    await expect(retryImport(load, BASE, importer)).resolves.toEqual({ ok: 1 });
+    expect(abandonImport(load, BASE)).toBe(false);
+    await expect(retryImport(load, BASE, importer)).resolves.toEqual({ ok: 1 });
+    expect(importer).toHaveBeenLastCalledWith('https://balliq.test/assets/questionConflicts-F6.js?r=1');
+    expect(abandonImport(async () => ({}), BASE)).toBe(false);
   });
 });

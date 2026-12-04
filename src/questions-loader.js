@@ -43,7 +43,7 @@
 // question. Do not sort it: the Daily 7 shuffles by array position.
 import { loadClubData } from './lib/clubData.js';
 import { loadSpanishQuestionsCapped, indexEnglishBank, registerBankLoader } from './i18n/questionText.js';
-import { retryImport } from './lib/retryImport.js';
+import { retryImport, abandonImport } from './lib/retryImport.js';
 
 let idxCache = null;
 let idxInFlight = null;
@@ -70,6 +70,9 @@ export function prefetchQuestionIndex() {
 
 let cache = null;
 let inFlight = null;
+// The two files a hung load is asked for again (restartQuestionLoad below).
+const loadBank = () => import('./questions.js');
+const loadConflicts = () => import('./questionConflicts.js');
 
 export function loadQuestions() {
   if (cache) return Promise.resolve(cache);
@@ -106,7 +109,10 @@ export function loadQuestions() {
   // ⚠️ retryImport, not a bare import(): a file that failed once is asked for
   // again at a new address, or WebKit fails the next tap with no request
   // (lib/retryImport.js).
-  inFlight = Promise.all([retryImport(() => import('./questions.js'), import.meta.url), retryImport(() => import('./questionConflicts.js'), import.meta.url), loadClubData(), loadSpanishQuestionsCapped()]).then(([mod, conflicts]) => {
+  const mine = Promise.all([retryImport(loadBank, import.meta.url), retryImport(loadConflicts, import.meta.url), loadClubData(), loadSpanishQuestionsCapped()]).then(([mod, conflicts]) => {
+    // A load given up on (restartQuestionLoad) can still land after the one
+    // that replaced it: the bank is made once, by whichever lands first.
+    if (cache) return cache;
     const QB = mod.QB;
     const TF_STATEMENTS = mod.TF_STATEMENTS;
     const conflictsWith = conflicts.conflictsWith;
@@ -127,13 +133,27 @@ export function loadQuestions() {
 
     cache = { QB, TF_STATEMENTS, QB_CHAOS, conflictsWith };
     indexEnglishBank(cache);
-    inFlight = null;  // free the promise reference once resolved
+    if (inFlight === mine) inFlight = null;  // free the promise reference once resolved
     return cache;
   }).catch((err) => {
-    inFlight = null;  // allow retry on next call
+    if (inFlight === mine) inFlight = null;  // allow retry on next call
     throw err;
   });
+  inFlight = mine;
   return inFlight;
+}
+
+// "Try again" on a quiz start that has been loading too long (App.jsx,
+// ScreenLoading's onRetry; round 11, 4 Dec 2026). A request that hangs never
+// fails, so the next loadQuestions() would join it. This lets go of it: the
+// next call asks for the bank again at a new address (lib/retryImport.js).
+// Nothing to do once the bank is here or when no load is running.
+export function restartQuestionLoad() {
+  if (cache || !inFlight) return false;
+  abandonImport(loadBank, import.meta.url);
+  abandonImport(loadConflicts, import.meta.url);
+  inFlight = null;
+  return true;
 }
 
 // The Spanish answer review finds id-less records in the English bank.
