@@ -47,6 +47,16 @@
    "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03) 57.jpg",
    "its text names another player",
    "\"martin zubimendi\""
+  ],
+  [
+   "Real Sociedad - Red Bull Salzburgo 84 (26433570428).jpg",
+   "depicts: also in a category of another player (\"Xaver Schlager in 2018\")",
+   ""
+  ],
+  [
+   "Real Sociedad - Red Bull Salzburgo 83 (26433570988).jpg",
+   "depicts: also in a category of another player (\"Mikel Oyarzabal\")",
+   ""
   ]
  ],
  "candidates": [
@@ -97,20 +107,50 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 2,
+   "file": "Real Sociedad - Red Bull Salzburgo 170 (40306037311).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_170_(40306037311).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Real_Sociedad_-_Red_Bull_Salzburgo_170_%2840306037311%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_170_%2840306037311%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Real_Sociedad_-_Red_Bull_Salzburgo_170_%2840306037311%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 19:49",
+   "object": "Real Sociedad - Red Bull Salzburgo 170 (40306037311)",
+   "desc": "170",
+   "cats": [
+    "Igor Zubeldia",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo17040306037311",
+   "photoNumber": "40306037311",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T23:57:14.882Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:40:34.224Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -186,5 +226,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:30:37.204Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q23907908 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "it depicts another player too": 6,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:58:17.224Z"
  }
 }

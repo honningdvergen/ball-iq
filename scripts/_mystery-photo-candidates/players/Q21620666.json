@@ -184,21 +184,315 @@
    "Tosin Adarabioyo 02032024.jpg",
    "description: another player's last name",
    "march"
+  ],
+  [
+   "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 66.jpg",
+   "depicts: also in a category of another player (\"Amadou Haidara in 2017\")",
+   ""
+  ],
+  [
+   "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 69.jpg",
+   "depicts: also in a category of another player (\"Brahim Díaz\")",
+   ""
   ]
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Manchester_City_FC_(U19_8._Februar_2017)_38.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_38.jpg/500px-FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 1984,
+    "h": 2067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 18:46:43",
+   "object": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 38",
+   "desc": "UEFA Youth League olay off match",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Hannes Wolf (footballer, born 1999) in 2017",
+    "Kristo Tohver",
+    "Mërgim Berisha in 2017",
+    "Number 10 on sportswear",
+    "Tosin Adarabioyo in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenmanchestercityfcu198februar201738",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1984 x 2067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 45.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Manchester_City_FC_(U19_8._Februar_2017)_45.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_45.jpg/500px-FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 591,
+    "original": false
+   },
+   "original": {
+    "w": 1869,
+    "h": 2211,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/FC_Salzburg_gegen_Manchester_City_FC_%28U19_8._Februar_2017%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 18:46:43",
+   "object": "FC Salzburg gegen Manchester City FC (U19 8. Februar 2017) 45",
+   "desc": "UEFA Youth League olay off match",
+   "cats": [
+    "Cameron Humphreys",
+    "Edward Albert Francis",
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Tosin Adarabioyo in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenmanchestercityfcu198februar201745",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1869 x 2211: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 58.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(_8._Februar_2017)_58.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_58.jpg/500px-UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 691,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 2072,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 19:48:18",
+   "object": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 58",
+   "desc": "Uefa Youth league Play off match",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Oliver Filip in 2017",
+    "Tosin Adarabioyo in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uefayouthleaguefcsalzburggegenmanchestercityfc8februar201758",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1500 x 2072: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 63.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(_8._Februar_2017)_63.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_63.jpg/500px-UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 1068,
+    "h": 1486,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 19:48:18",
+   "object": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 63",
+   "desc": "Uefa Youth league Play off match",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Hannes Wolf (footballer, born 1999) in 2017",
+    "Tosin Adarabioyo in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uefayouthleaguefcsalzburggegenmanchestercityfc8februar201763",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1068 x 1486: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 64.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(_8._Februar_2017)_64.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_64.jpg/500px-UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 351,
+    "original": false
+   },
+   "original": {
+    "w": 1771,
+    "h": 1243,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_64.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 19:48:18",
+   "object": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 64",
+   "desc": "Uefa Youth league Play off match",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Hannes Wolf (footballer, born 1999) in 2017",
+    "Tosin Adarabioyo in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uefayouthleaguefcsalzburggegenmanchestercityfc8februar201764",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1771 x 1243: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 70.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(_8._Februar_2017)_70.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_70.jpg/500px-UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 444,
+    "original": false
+   },
+   "original": {
+    "w": 2108,
+    "h": 1873,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 19:48:18",
+   "object": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 70",
+   "desc": "Uefa Youth league Play off match",
+   "cats": [
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Igor dos Santos de Paulo in 2017",
+    "Tosin Adarabioyo in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uefayouthleaguefcsalzburggegenmanchestercityfc8februar201770",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2108 x 1873: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 74.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(_8._Februar_2017)_74.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_74.jpg/500px-UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_74.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 396,
+    "original": false
+   },
+   "original": {
+    "w": 2941,
+    "h": 2328,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_74.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-02-08 19:48:18",
+   "object": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 74",
+   "desc": "Uefa Youth league Play off match",
+   "cats": [
+    "Demeaco Duhaney",
+    "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+    "Igor dos Santos de Paulo in 2017",
+    "Luca Meisl in 2017",
+    "Tosin Adarabioyo in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uefayouthleaguefcsalzburggegenmanchestercityfc8februar201774",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2941 x 2328: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-03T23:44:34.645Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:14:06.308Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -365,5 +659,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:28:47.580Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q21620666 filetype:bitmap filew:>499",
+  "found": 38,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "it depicts another player too": 7,
+   "also in another person's category": 2
+  },
+  "added": 7,
+  "at": "2026-12-04T20:50:51.151Z"
  }
 }

@@ -83,6 +83,11 @@
    "Spain U18 - 2015 SBS Cup.jpg",
    "its text names another player",
    "\"mikel oyarzabal\""
+  ],
+  [
+   "Manchester United v Manchester City, October 2016 (23).JPG",
+   "depicts: also in a category of another player (\"Aleksandar Kolarov\")",
+   ""
   ]
  ],
  "candidates": [
@@ -318,5 +323,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:28:41.420Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19968626 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:50:37.152Z"
  }
 }

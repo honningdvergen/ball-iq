@@ -417,5 +417,19 @@
   "list": [],
   "at": "2026-12-04T09:55:11.931Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q107766903 filetype:bitmap filew:>499",
+  "found": 33,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "a scene, by its name": 10,
+   "it depicts another player too": 8,
+   "under 400 px, or very wide": 2,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:51:51.204Z"
  }
 }

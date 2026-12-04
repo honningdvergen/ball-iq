@@ -249,5 +249,34 @@
   "list": [],
   "at": "2026-12-04T10:50:32.124Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC Salzburg gegen Celtic Glasgow 25.JPG",
+   "depicts: also in a category of another player (\"Christoph Leitgeb in 2014\")",
+   ""
+  ],
+  [
+   "FC RBS gegen Celtic Glasgow 21.JPG",
+   "depicts: also in a category of another player (\"Aleksandar Tonev\")",
+   ""
+  ],
+  [
+   "FC Salzburg gegen Celtic Glasgow 29.JPG",
+   "depicts: also in a category of another player (\"Craig Gordon\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1728973 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "it depicts another player too": 5,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:56:53.205Z"
  }
 }

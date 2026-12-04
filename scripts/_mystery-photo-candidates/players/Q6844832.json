@@ -108,5 +108,23 @@
   "list": [],
   "at": "2026-12-04T10:57:48.721Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "MiguelTraucoFlamengo2018.jpg",
+   "depicts: description: another player's last name",
+   "george"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6844832 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:01:13.220Z"
  }
 }

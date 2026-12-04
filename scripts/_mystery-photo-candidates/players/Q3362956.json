@@ -143,5 +143,22 @@
   "list": [],
   "at": "2026-12-04T10:57:44.693Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Mac sonuclari.jpg",
+   "depicts: also in a category of another player (\"Alexander Merkel\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3362956 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:01:07.213Z"
  }
 }

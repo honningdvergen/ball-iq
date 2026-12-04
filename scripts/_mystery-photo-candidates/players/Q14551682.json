@@ -236,5 +236,40 @@
   "list": [],
   "at": "2026-12-04T10:51:15.149Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "20161011 U21 AUT GER 9309 (cropped).jpg",
+   "depicts: description: another player's last name",
+   "under"
+  ],
+  [
+   "20161011 U21 AUT GER 9610.jpg",
+   "depicts: also in a category of another player (\"Valentino Lazaro in 2016\")",
+   ""
+  ],
+  [
+   "20161011 U21 AUT GER 9309.jpg",
+   "depicts: description: another player's last name",
+   "under"
+  ],
+  [
+   "20161011 U21 AUT GER 9539.jpg",
+   "depicts: description: another player's last name",
+   "under"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q14551682 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1,
+   "description: another player's last name": 3,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:57:29.229Z"
  }
 }

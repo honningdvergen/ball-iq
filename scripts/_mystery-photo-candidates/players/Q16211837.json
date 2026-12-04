@@ -218,20 +218,58 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "FC Salzburg FK Roter Stern Belgrad 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_FK_Roter_Stern_Belgrad_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/FC_Salzburg_FK_Roter_Stern_Belgrad_04.jpg/500px-FC_Salzburg_FK_Roter_Stern_Belgrad_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 483,
+    "original": false
+   },
+   "original": {
+    "w": 2256,
+    "h": 2180,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/FC_Salzburg_FK_Roter_Stern_Belgrad_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-08-29 19:06:25",
+   "object": "FC Salzburg FK Roter Stern Belgrad 04",
+   "desc": "CL play off 2nd leg",
+   "cats": [
+    "Branko Jovičić",
+    "Dušan Jovančić",
+    "FC Salzburg gegen FK Roter Stern Belgrad (CL PLay off 29. August 2018)",
+    "Marko Gobeljić in 2018",
+    "Milan Jevtović",
+    "Nikola Stojiljković",
+    "Slavoljub Srnić",
+    "Srđan Babić",
+    "Veljko Simić",
+    "Zoran Popović"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgfkrotersternbelgrad04",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2256 x 2180: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-03T23:59:12.808Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:43:04.306Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -288,5 +326,15 @@
   "list": [],
   "at": "2026-12-04T10:55:06.469Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16211837 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T20:59:49.206Z"
  }
 }

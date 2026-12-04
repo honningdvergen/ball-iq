@@ -93,6 +93,31 @@
    "Jeremy Toljan.jpg",
    "description: another player's last name",
    "mane"
+  ],
+  [
+   "20161011 U21 AUT GER 9411.jpg",
+   "depicts: description: another player's last name",
+   "under"
+  ],
+  [
+   "20161011 U21 AUT GER 9945.jpg",
+   "depicts: description: another player's last name",
+   "under"
+  ],
+  [
+   "20161011 U21 AUT GER 9653.jpg",
+   "depicts: description: another player's last name",
+   "under"
+  ],
+  [
+   "Portugal x Alemanha - Futebol masculino - Olimpíadas Rio 2016 (28927078486).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ],
+  [
+   "20161011 U21 AUT GER 9302.jpg",
+   "depicts: description: another player's last name",
+   "under"
   ]
  ],
  "candidates": [
@@ -305,5 +330,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:30:23.153Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3177357 filetype:bitmap filew:>499",
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "it depicts another player too": 2,
+   "description: another player's last name": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T20:56:59.273Z"
  }
 }

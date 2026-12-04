@@ -155,20 +155,170 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "Bettinelli, Fulham FC (15388848990).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bettinelli,_Fulham_FC_(15388848990).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Bettinelli%2C_Fulham_FC_%2815388848990%29.jpg/500px-Bettinelli%2C_Fulham_FC_%2815388848990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4031,
+    "h": 3021,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Bettinelli%2C_Fulham_FC_%2815388848990%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2014-10-18 02:28",
+   "object": "Bettinelli, Fulham FC (15388848990)",
+   "desc": "Bettinelli, Fulham FC",
+   "cats": [
+    "Fulham FC v Norwich City FC, 18 October 2014",
+    "Marcus Bettinelli"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bettinellifulhamfc15388848990",
+   "photoNumber": "15388848990",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4031 x 3021: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Bettinelli, Fulham FC (15552204606).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bettinelli,_Fulham_FC_(15552204606).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bettinelli%2C_Fulham_FC_%2815552204606%29.jpg/500px-Bettinelli%2C_Fulham_FC_%2815552204606%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 328,
+    "original": false
+   },
+   "original": {
+    "w": 4126,
+    "h": 2705,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bettinelli%2C_Fulham_FC_%2815552204606%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2014-10-18 02:48",
+   "object": "Bettinelli, Fulham FC (15552204606)",
+   "desc": "Bettinelli, Fulham FC",
+   "cats": [
+    "Fulham FC v Norwich City FC, 18 October 2014",
+    "Marcus Bettinelli"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bettinellifulhamfc15552204606",
+   "photoNumber": "15552204606",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4126 x 2705: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Norwich v Fulham FC (2014) (15390399910).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_v_Fulham_FC_(2014)_(15390399910).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Norwich_v_Fulham_FC_%282014%29_%2815390399910%29.jpg/500px-Norwich_v_Fulham_FC_%282014%29_%2815390399910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 317,
+    "original": false
+   },
+   "original": {
+    "w": 4928,
+    "h": 3120,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Norwich_v_Fulham_FC_%282014%29_%2815390399910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2014-10-18 03:26",
+   "object": "Norwich v Fulham FC (2014) (15390399910)",
+   "desc": "Norwich v Fulham FC (2014)",
+   "cats": [
+    "Fulham FC v Norwich City FC, 18 October 2014",
+    "Marcus Bettinelli"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwichvfulhamfc201415390399910",
+   "photoNumber": "15390399910",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4928 x 3120: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2018 EFL Championship play-off Final DSC00292 (42555112141).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_EFL_Championship_play-off_Final_DSC00292_(42555112141).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2018_EFL_Championship_play-off_Final_DSC00292_%2842555112141%29.jpg/500px-2018_EFL_Championship_play-off_Final_DSC00292_%2842555112141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/2018_EFL_Championship_play-off_Final_DSC00292_%2842555112141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2018-05-26 18:17",
+   "object": "2018 EFL Championship play-off Final DSC00292 (42555112141)",
+   "desc": "DSC00292",
+   "cats": [
+    "2018 Football League Championship play-off Final",
+    "Marcus Bettinelli"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2018eflchampionshipplayofffinaldsc0029242555112141",
+   "photoNumber": "42555112141",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-04T00:02:36.913Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:51:16.550Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -224,5 +374,15 @@
   "list": [],
   "at": "2026-12-04T11:01:16.870Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16200385 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T21:02:29.253Z"
  }
 }

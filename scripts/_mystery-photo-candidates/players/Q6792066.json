@@ -58,6 +58,11 @@
    "Matz Sels USMNT v Belgium Mar 28 2026-12.jpg",
    "description: another player's last name",
    "march"
+  ],
+  [
+   "FC Red Bull Salzburg gegen RSC Anderlecht (Testspiel 7. Juli 2017) 40.jpg",
+   "depicts: also in a category of another player (\"Andreas Ulmer in 2017\")",
+   ""
   ]
  ],
  "candidates": [
@@ -667,5 +672,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:29:11.329Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6792066 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:52:31.152Z"
  }
 }

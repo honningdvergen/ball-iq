@@ -114,5 +114,29 @@
   "list": [],
   "at": "2026-12-04T09:56:59.976Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "UEFA Euro League FC Salzburg gegen Villarreal 33.JPG",
+   "depicts: also in a category of another player (\"Luciano Vietto\")",
+   ""
+  ],
+  [
+   "UEFA Euro League FC Salzburg gegen Villarreal 08.JPG",
+   "depicts: also in a category of another player (\"Marcel Sabitzer in 2015\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1153411 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "it depicts another player too": 3,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:52:45.153Z"
  }
 }

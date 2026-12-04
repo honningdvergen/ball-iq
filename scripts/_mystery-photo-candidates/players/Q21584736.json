@@ -63,6 +63,11 @@
    "Umar Sadiq Rio 2016.jpg",
    "description: another player's last name",
    "paulo"
+  ],
+  [
+   "Seleção masculina Alemã de futebol vence a Nigéria (28948928522).jpg",
+   "depicts: description: another player's last name",
+   "paulo"
   ]
  ],
  "candidates": [
@@ -242,5 +247,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:28:43.171Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q21584736 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 3,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:50:43.138Z"
  }
 }

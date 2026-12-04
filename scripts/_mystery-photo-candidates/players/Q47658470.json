@@ -475,5 +475,16 @@
   "list": [],
   "at": "2026-12-04T09:53:57.960Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q47658470 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "a scene, by its name": 2,
+   "it depicts another player too": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:50:58.293Z"
  }
 }

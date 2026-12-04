@@ -80,5 +80,13 @@
   },
   "added": 0,
   "at": "2026-12-04T07:37:58.860Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q285986 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:01:46.328Z"
  }
 }

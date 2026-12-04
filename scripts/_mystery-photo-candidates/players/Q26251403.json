@@ -49,6 +49,11 @@
    "James Justin 2022.jpg",
    "description: another player's last name",
    "trafford"
+  ],
+  [
+   "Manchester United v Leicester City, 2 April 2022 (21).jpg",
+   "depicts: also in a category of another player (\"Raphaël Varane in 2022\")",
+   ""
   ]
  ],
  "candidates": [
@@ -285,5 +290,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:30:43.739Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q26251403 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:58:23.203Z"
  }
 }

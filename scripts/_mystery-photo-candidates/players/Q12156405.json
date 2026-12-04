@@ -166,5 +166,28 @@
   "list": [],
   "at": "2026-12-04T10:58:04.665Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "ECUADOR-HONDURAS (21261756845) (cropped).jpg",
+   "depicts: description: another player's last name",
+   "cesar"
+  ],
+  [
+   "ECUADOR-HONDURAS (21261756845).jpg",
+   "depicts: description: another player's last name",
+   "cesar"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q12156405 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "description: another player's last name": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:01:39.243Z"
  }
 }

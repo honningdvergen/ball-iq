@@ -1006,5 +1006,13 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:30:47.462Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q60147292 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T20:58:38.307Z"
  }
 }

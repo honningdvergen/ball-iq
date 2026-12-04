@@ -733,20 +733,91 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 9,
+   "file": "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 89.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_OSC_Lille_(Cl-Gruppenphase_29._September_2021)_89.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_89.jpg/500px-FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 512,
+    "original": false
+   },
+   "original": {
+    "w": 3524,
+    "h": 3609,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-09-29 19:42:50",
+   "object": "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 89",
+   "desc": "Championsleague",
+   "cats": [
+    "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021)",
+    "Junior Adamu in 2021",
+    "Sven Botman"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenosclilleclgruppenphase29september202189",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3524 x 3609: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 73.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_OSC_Lille_(Cl-Gruppenphase_29._September_2021)_73.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_73.jpg/500px-FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_73.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 439,
+    "original": false
+   },
+   "original": {
+    "w": 3724,
+    "h": 3272,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/FC_Salzburg_gegen_OSC_Lille_%28Cl-Gruppenphase_29._September_2021%29_73.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-09-29 19:42:50",
+   "object": "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 73",
+   "desc": "Championsleague",
+   "cats": [
+    "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021)",
+    "Sven Botman"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenosclilleclgruppenphase29september202173",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3724 x 3272: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 8,
  "at": "2026-12-03T23:44:52.820Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:14:44.665Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 8,
-  "pass": 1,
-  "clean": 1,
-  "best": "Sven Botman 24052026 (5).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -806,5 +877,29 @@
   "list": [],
   "at": "2026-12-04T09:54:10.062Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 81.jpg",
+   "depicts: also in a category of another player (\"Benjamin Šeško in 2021\")",
+   ""
+  ],
+  [
+   "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 83.jpg",
+   "depicts: also in a category of another player (\"Benjamin Šeško in 2021\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56183905 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "it depicts another player too": 3,
+   "already in his list, or already set aside there": 4,
+   "also in another person's category": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T20:51:05.240Z"
  }
 }

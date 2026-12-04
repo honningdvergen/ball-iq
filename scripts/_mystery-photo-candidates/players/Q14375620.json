@@ -99,5 +99,38 @@
   "list": [],
   "at": "2026-12-04T10:54:50.204Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Audi quattro-Cup (11-07-2015) 36.JPG",
+   "depicts: description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Audi quattro-Cup (11. Juli 2015) 45.JPG",
+   "depicts: also in a category of another player (\"Santi Mina\")",
+   ""
+  ],
+  [
+   "Audi quattro-Cup (11-07-2015) 39.JPG",
+   "depicts: also in a category of another player (\"Nuno Espírito Santo\")",
+   ""
+  ],
+  [
+   "Audi quattro-Cup (11. Juli 2015) 46.JPG",
+   "depicts: also in a category of another player (\"Santi Mina\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q14375620 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "description: another player's last name": 1,
+   "also in another person's category": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:59:31.219Z"
  }
 }

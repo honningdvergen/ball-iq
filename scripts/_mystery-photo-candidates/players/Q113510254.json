@@ -290,6 +290,16 @@
    "Chemsdine Talbi during Moroccan national anthem against Paraguay (cropped).jpg",
    "also in another person's category",
    "also in a category of another player (\"Bilal El Khannouss\")"
+  ],
+  [
+   "Moroccan national team warming up against Paraguay.jpg",
+   "depicts: also in a category of another player (\"Achraf Hakimi in 2026\")",
+   ""
+  ],
+  [
+   "Chemsdine Talbi warming up with Morocco (cropped).jpg",
+   "depicts: description: another player's last name",
+   "march"
   ]
  ],
  "wider": {
@@ -371,5 +381,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:31:31.553Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q113510254 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "it depicts another player too": 9,
+   "already in his list, or already set aside there": 9,
+   "also in another person's category": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:01:45.285Z"
  }
 }

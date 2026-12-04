@@ -402,20 +402,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 6,
+   "file": "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 95.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_VfL_Wolfsburg_(CL-Gruppenphase_20._Oktober_2021)_95.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_95.jpg/500px-FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1996,
+    "h": 1334,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/FC_Salzburg_gegen_VfL_Wolfsburg_%28CL-Gruppenphase_20._Oktober_2021%29_95.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-10-20 19:18:16",
+   "object": "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 95",
+   "desc": "3. Runde Gruppenphase 2021/22",
+   "cats": [
+    "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021)",
+    "Lukas Nmecha"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenvflwolfsburgclgruppenphase20oktober202195",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1996 x 1334: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T00:00:54.907Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:49:58.013Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 5,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -474,5 +504,29 @@
   "list": [],
   "at": "2026-12-04T10:57:11.267Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 73.jpg",
+   "depicts: also in a category of another player (\"Aster Vranckx\")",
+   ""
+  ],
+  [
+   "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 105.jpg",
+   "depicts: also in a category of another player (\"Maximilian Wöber in 2021\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q39082413 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "it depicts another player too": 5,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:00:51.244Z"
  }
 }

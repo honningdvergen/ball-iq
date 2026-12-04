@@ -976,20 +976,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 14,
+   "file": "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021) 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liverpool_FC_gegen_1._FSV_Mainz_05_(Testspiel_23._Juli_2021)_10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_10.jpg/500px-Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 2229,
+    "h": 2643,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-23 17:43:42",
+   "object": "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021) 10",
+   "desc": "Testspiel in Grödig",
+   "cats": [
+    "Caoimhín Kelleher",
+    "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "liverpoolfcgegen1fsvmainz05testspiel23juli202110",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2229 x 2643: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 13,
  "at": "2026-12-03T23:45:14.724Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:15:36.461Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 13,
-  "pass": 3,
-  "clean": 2,
-  "best": "Caoimhín Kelleher 02082025 (3).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -1050,5 +1080,13 @@
   "list": [],
   "at": "2026-12-04T09:54:44.286Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q64627435 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {},
+  "added": 1,
+  "at": "2026-12-04T20:51:29.139Z"
  }
 }

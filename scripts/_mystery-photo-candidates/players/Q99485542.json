@@ -1401,20 +1401,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Palermo FC v Manchester City FC, 9 August 2025 - 41.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Palermo_FC_v_Manchester_City_FC,_9_August_2025_-_41.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Palermo_FC_v_Manchester_City_FC%2C_9_August_2025_-_41.jpg/500px-Palermo_FC_v_Manchester_City_FC%2C_9_August_2025_-_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1082,
+    "original": false
+   },
+   "original": {
+    "w": 1848,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Palermo_FC_v_Manchester_City_FC%2C_9_August_2025_-_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2025-08-09 22:25:20",
+   "object": "Palermo FC v Manchester City FC, 9 August 2025 - 41",
+   "desc": "Scorcio della gara di Anglo-Palermitan Thropy tra Palermo FC e Manchester City FC , disputata il 9 agosto 2025 allo stadio Renzo Barbera",
+   "cats": [
+    "Palermo FC v Manchester City FC, 9 August 2025",
+    "Savinho in 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "palermofcvmanchestercityfc9august202541",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1848 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T00:01:26.812Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:50:44.518Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -1470,5 +1500,15 @@
   "list": [],
   "at": "2026-12-04T10:58:00.965Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q99485542 filetype:bitmap filew:>499",
+  "found": 255,
+  "removed": {
+   "already in his list, or already set aside there": 254
+  },
+  "added": 1,
+  "at": "2026-12-04T21:01:33.221Z"
  }
 }

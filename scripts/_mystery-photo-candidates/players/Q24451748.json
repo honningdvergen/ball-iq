@@ -68,6 +68,16 @@
    "Reinildo Mandava 2022.jpeg",
    "description: another player's last name",
    "trafford"
+  ],
+  [
+   "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 87.jpg",
+   "depicts: also in a category of another player (\"Benjamin Šeško in 2021\")",
+   ""
+  ],
+  [
+   "FC Salzburg gegen OSC Lille (Cl-Gruppenphase 29. September 2021) 86.jpg",
+   "depicts: also in a category of another player (\"Benjamin Šeško in 2021\")",
+   ""
   ]
  ],
  "candidates": [
@@ -668,5 +678,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:28:55.486Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q24451748 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:51:59.187Z"
  }
 }

@@ -112,5 +112,28 @@
   "list": [],
   "at": "2026-12-04T09:54:54.134Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0019.jpg",
+   "depicts: also in a category of another player (\"Daiya Maekawa\")",
+   ""
+  ],
+  [
+   "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0020.jpg",
+   "depicts: also in a category of another player (\"Daiya Maekawa\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q67498669 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 3,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:51:41.209Z"
  }
 }

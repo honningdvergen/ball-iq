@@ -117,6 +117,36 @@
    "Abdul Fatawu 7 England v Ghana at 2026 Fifa World Cup by YantsImages 01.jpg",
    "also in another person's category",
    "also in a category of another player (\"Djed Spence\")"
+  ],
+  [
+   "Leicester City Players 23082025 (6).jpg",
+   "depicts: also in a category of another player (\"Jannik Vestergaard\")",
+   ""
+  ],
+  [
+   "Leicester City Players 23082025 (8).jpg",
+   "depicts: also in a category of another player (\"Jannik Vestergaard\")",
+   ""
+  ],
+  [
+   "Leicester City Training 23082025 (14).jpg",
+   "depicts: also in a category of another player (\"Asmir Begović\")",
+   ""
+  ],
+  [
+   "Leicester City Players 23082025 (5).jpg",
+   "depicts: also in a category of another player (\"Jannik Vestergaard\")",
+   ""
+  ],
+  [
+   "Leicester City Players 23082025 (9).jpg",
+   "depicts: also in a category of another player (\"Jordan Ayew\")",
+   ""
+  ],
+  [
+   "Leicester City Players 23082025 (7).jpg",
+   "depicts: also in a category of another player (\"Jordan Ayew\")",
+   ""
   ]
  ],
  "candidates": [
@@ -900,5 +930,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:30:29.524Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q105812639 filetype:bitmap filew:>499",
+  "found": 42,
+  "removed": {
+   "already in his list, or already set aside there": 28,
+   "it depicts another player too": 1,
+   "under 400 px, or very wide": 5,
+   "also in another person's category": 6,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:57:07.243Z"
  }
 }

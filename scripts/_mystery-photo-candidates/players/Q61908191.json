@@ -187,5 +187,27 @@
   "list": [],
   "at": "2026-12-04T10:56:54.702Z",
   "sharpFloor": 300
+ },
+ "doubts": [
+  [
+   "Manchester United v Brentford, 28 July 2021 (22).jpg",
+   "depicts: also in a category of another player (\"Donny van de Beek in 2021\")",
+   ""
+  ],
+  [
+   "Manchester United v Brentford, 28 July 2021 (20).jpg",
+   "depicts: also in a category of another player (\"Aaron Wan-Bissaka in 2021\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q61908191 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:00:23.221Z"
  }
 }

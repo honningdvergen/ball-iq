@@ -234,20 +234,51 @@
     "score": 32,
     "rank": 2
    }
+  },
+  {
+   "order": 3,
+   "file": "Joueur de l’Algérie et la Mauritanie 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joueur_de_l%E2%80%99Alg%C3%A9rie_et_la_Mauritanie_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Joueur_de_l%E2%80%99Alg%C3%A9rie_et_la_Mauritanie_01.jpg/500px-Joueur_de_l%E2%80%99Alg%C3%A9rie_et_la_Mauritanie_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5760,
+    "h": 3840,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Joueur_de_l%E2%80%99Alg%C3%A9rie_et_la_Mauritanie_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Anneprudence",
+   "date": "2024-01-23 21:23:38",
+   "object": "Joueur de l’Algérie et la Mauritanie 01",
+   "desc": "Joueur de l’Algérie et de la Mauritanie pendant la CAN 2024",
+   "cats": [
+    "Club Wikimedia Yamoussoukro in 2024",
+    "WikiCan Yamoussoukro",
+    "Wikimedia Côte d'Ivoire in 2024"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "joueurdelalgerieetlamauritanie01",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "5760 x 3840: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-03T23:50:36.073Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:28:33.422Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 2,
-  "clean": 0,
-  "best": "Rayan Aït-Nouri playing for Algeria in 2024 (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -328,5 +359,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:29:59.161Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q50825738 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 4
+  },
+  "added": 1,
+  "at": "2026-12-04T20:55:11.193Z"
  }
 }

@@ -260,20 +260,132 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A36.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_A36.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A36.jpg/500px-Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 563,
+    "original": false
+   },
+   "original": {
+    "w": 2987,
+    "h": 3361,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-08-28 18:15:57",
+   "object": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A36",
+   "desc": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025",
+   "cats": [
+    "Daniel Muñoz Mejía",
+    "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fredrikstadfotballklubbvcrystalpalacefc28august2025a36",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2987 x 3361: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_A38.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A38.jpg/500px-Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5987,
+    "h": 3991,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_A38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-08-28 18:17:47",
+   "object": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A38",
+   "desc": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025",
+   "cats": [
+    "Daniel Muñoz Mejía",
+    "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fredrikstadfotballklubbvcrystalpalacefc28august2025a38",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5987 x 3991: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fredrikstad_Fotballklubb_v_Crystal_Palace_FC,_28_August_2025_B31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B31.jpg/500px-Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6493,
+    "h": 4328,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Fredrikstad_Fotballklubb_v_Crystal_Palace_FC%2C_28_August_2025_B31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "MichaelEmilio",
+   "date": "2025-08-28 18:57:53",
+   "object": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B31",
+   "desc": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A01.jpg",
+   "cats": [
+    "Daniel Muñoz Mejía",
+    "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025",
+    "Sportspeople with tattoos",
+    "Topless men with tattoos"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fredrikstadfotballklubbvcrystalpalacefc28august2025b31",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "6493 x 4328: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-03T23:45:00.615Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:14:50.549Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 1,
-  "clean": 0,
-  "best": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B27 (Daniel Muñoz).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -341,5 +453,29 @@
   "list": [],
   "at": "2026-12-04T09:54:28.165Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Crystal Palace FA Cup winners.jpg",
+   "depicts: also in a category of another player (\"Ben Chilwell\")",
+   ""
+  ],
+  [
+   "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 B27.jpg",
+   "depicts: also in a category of another player (\"Daichi Kamada\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56703599 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 3,
+   "also in another person's category": 2
+  },
+  "added": 3,
+  "at": "2026-12-04T20:51:17.202Z"
  }
 }
