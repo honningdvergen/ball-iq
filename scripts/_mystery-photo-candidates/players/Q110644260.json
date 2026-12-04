@@ -252,9 +252,57 @@
     "600 x 803: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -21,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.178,
+     "sharp": 817,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 116
+    },
+    "face": {
+     "x": 0.41736316680908203,
+     "y": 0.15701614320278168,
+     "w": 0.23220086097717285,
+     "h": 0.17354176938533783,
+     "conf": 0.8266055583953857
+    },
+    "crop": {
+     "x": 0.2989,
+     "y": 0.0155,
+     "s": 0.5529,
+     "side": 332,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-03T17:55:46.325Z"
+ "at": "2026-12-03T17:55:46.325Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:06:40.142Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Team Brazil at 2026 FIFA World Cup by YantsImages (Endrick).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
