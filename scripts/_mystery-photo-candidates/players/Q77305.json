@@ -1,0 +1,56 @@
+{
+ "id": "Q77305",
+ "name": "Guido Buchwald",
+ "era": "everyone else",
+ "rank": 744,
+ "category": "Guido Buchwald",
+ "categoriesOnRecord": [
+  "Guido Buchwald"
+ ],
+ "p18": [
+  "6309Guido Buchwald.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Guido Buchwald"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Beckenbauer Loew Buchwald Bierhoff 2014 2 amk.jpg",
+   "another player's last name",
+   "beckenbauer"
+  ],
+  [
+   "Beckenbauer Loew Buchwald Bierhoff 2014 amk.jpg",
+   "another player's last name",
+   "beckenbauer"
+  ]
+ ],
+ "doubts": [
+  [
+   "Guido Buchwald full.jpg",
+   "its text names another player",
+   "\"holger osieck\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:53:35.105Z"
+}

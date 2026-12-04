@@ -1,0 +1,342 @@
+{
+ "id": "Q185650",
+ "name": "Nigel de Jong",
+ "era": "stopped in 2015 or later",
+ "rank": 728,
+ "category": "Nigel de Jong",
+ "categoriesOnRecord": [
+  "Nigel de Jong"
+ ],
+ "p18": [
+  "Nigel de Jong 2011 (2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 4,
+  "its text names another player": 2,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nigel de Jong"
+   ],
+   "files": 29,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 29,
+ "someoneElse": [
+  [
+   "Man City warmup Barry Vieira Johnson DeJong.jpg",
+   "another player's last name",
+   "barry"
+  ],
+  [
+   "Robin van Persie scored his first goal against Galatasaray (Intercontinental Derby - November 2016) - Pic1.png",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Robin van Persie scored his first goal against Galatasaray (Intercontinental Derby - November 2016) - Pic2.png",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Robin van Persie scored his second goal against Galatasaray (Intercontinental Derby - November 2016).png",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Sneijder, Robben and de Jong Netherlands-Germany Euro 2012.JPG",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Final Netherlands team.JPG",
+   "its text names another player",
+   "\"gregory van der wiel\""
+  ],
+  [
+   "NED-DEN Euro 2012 (17).jpg",
+   "its text names another player",
+   "\"dennis rommedahl\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nigel de Jong 2011 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_de_Jong_2011_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nigel_de_Jong_2011_%282%29.jpg/500px-Nigel_de_Jong_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 322,
+    "original": false
+   },
+   "original": {
+    "w": 2134,
+    "h": 1373,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nigel_de_Jong_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "ING Nederland",
+   "date": "2011-11-07 19:31:57",
+   "object": "Nigel de Jong 2011 (2)",
+   "desc": "Nigel de Jong at a training session of the Netherlands national team on 7 November 2011.",
+   "cats": [
+    "Nigel de Jong"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejong20112",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2134 x 1373: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nigel de Jong 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_de_Jong_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Nigel_de_Jong_2011.jpg/500px-Nigel_de_Jong_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 1067,
+    "h": 1506,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Nigel_de_Jong_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "ING Nederland",
+   "date": "2011-11-07 19:31:57",
+   "object": "Nigel de Jong 2011",
+   "desc": "Nigel de Jong at a training session of the Netherlands national team on 7 November 2011.",
+   "cats": [
+    "Nigel de Jong"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejong2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1067 x 1506: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nigel De Jong (15300279239).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_De_Jong_(15300279239).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nigel_De_Jong_%2815300279239%29.jpg/500px-Nigel_De_Jong_%2815300279239%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Nigel_De_Jong_%2815300279239%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kathi Rudminat",
+   "date": "2014-10-09 12:54",
+   "object": "Nigel De Jong (15300279239)",
+   "desc": "IMG_9343",
+   "cats": [
+    "Netherlands national football team training, 9 October 2014",
+    "Nigel de Jong"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejong15300279239",
+   "photoNumber": "15300279239",
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3456 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Cafe de Sport.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Cafe_de_Sport.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cafe_de_Sport.JPG/500px-Cafe_de_Sport.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Cafe_de_Sport.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fastprint",
+   "date": "2005-10-23",
+   "object": "Cafe de Sport",
+   "desc": "Jack Spijkerman, Humberto Tan, Nigel de Jong en Henk Spaan voorafgaand aan een uitzending van Cafe de Sport in Studio 1 op het Mediapark",
+   "cats": [
+    "Humberto Tan",
+    "Jack Spijkerman",
+    "Nigel de Jong",
+    "Sports television programmes",
+    "Tien (televisiezender)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "cafedesport",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "1280 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nigel de Jong Vancouver Whitecaps-Manchester City.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_de_Jong_Vancouver_Whitecaps-Manchester_City.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Nigel_de_Jong_Vancouver_Whitecaps-Manchester_City.jpg/500px-Nigel_de_Jong_Vancouver_Whitecaps-Manchester_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Nigel_de_Jong_Vancouver_Whitecaps-Manchester_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Matt Boulton (Mafue)",
+   "date": "2012-11-11 15:08:13",
+   "object": "Nigel de Jong Vancouver Whitecaps-Manchester City",
+   "desc": "Nigel de Jong with the ball in friendly game Vancouver Whitecaps-Manchester City",
+   "cats": [
+    "Nigel de Jong"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejongvancouverwhitecapsmanchestercity",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1024 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Nigel de Jong.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nigel_de_Jong.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Nigel_de_Jong.jpg/500px-Nigel_de_Jong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Nigel_de_Jong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Nigel de Jong",
+   "desc": "Nigel de Jong",
+   "cats": [
+    "Nigel de Jong"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nigel de Jong"
+    ]
+   ],
+   "photoKey": "nigeldejong",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nigel de Jong\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T15:52:23.135Z"
+}

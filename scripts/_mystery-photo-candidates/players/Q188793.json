@@ -1,0 +1,162 @@
+{
+ "id": "Q188793",
+ "name": "Joan Capdevila",
+ "era": "stopped in 2015 or later",
+ "rank": 730,
+ "category": "Joan Capdevila",
+ "categoriesOnRecord": [
+  "Joan Capdevila"
+ ],
+ "p18": [
+  "Joan Capdevila 2010.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joan Capdevila"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "2010 FIFA World Cup Spain with cup.JPG",
+   "a joining word",
+   "with"
+  ],
+  [
+   "El Vila-real celebrant un gol.jpg",
+   "another player's last name",
+   "vila"
+  ],
+  [
+   "Getafe CF - Pedro León y Joan Capdevilla.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Joan Capdevila & Ramilton do Rosario Rambe 2013 Catalonia.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mailo da Cruz & Joan Capdevila 2013 Catalonia.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Messi Alves.jpg",
+   "another player's last name",
+   "messi"
+  ],
+  [
+   "Messi vs Villarreal 2009.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joan Capdevila 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joan_Capdevila_2010.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Joan_Capdevila_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 684,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 684,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Joan_Capdevila_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2010",
+   "object": "Joan Capdevila 2010",
+   "desc": "Joan Capdevila in 2010",
+   "cats": [
+    "Joan Capdevila"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joan Capdevila"
+    ]
+   ],
+   "photoKey": "joancapdevila2010",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "500 x 684: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Joan Capdevila 2013 Catalonia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joan_Capdevila_2013_Catalonia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Joan_Capdevila_2013_Catalonia.jpg/500px-Joan_Capdevila_2013_Catalonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 2215,
+    "h": 3409,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Joan_Capdevila_2013_Catalonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Xavier Rondón Medina",
+   "date": "2013-01-02 19:26:58",
+   "object": "Joan Capdevila 2013 Catalonia",
+   "desc": "Joan Capdevila during friendly match Catalonia vs. Nigeria",
+   "cats": [
+    "Catalonia - Nigeria, 2 Jan 2013",
+    "Joan Capdevila"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joan Capdevila"
+    ]
+   ],
+   "photoKey": "joancapdevila2013catalonia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joan Capdevila\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2215 x 3409: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:52:31.055Z"
+}

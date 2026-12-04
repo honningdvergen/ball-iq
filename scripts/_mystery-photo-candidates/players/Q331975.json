@@ -1,0 +1,48 @@
+{
+ "id": "Q331975",
+ "name": "Naohiro Takahara",
+ "era": "stopped in 2015 or later",
+ "rank": 736,
+ "category": "Naohiro Takahara",
+ "categoriesOnRecord": [
+  "Naohiro Takahara"
+ ],
+ "p18": [
+  "Takahara Naohiro, Omiya vs Shimizu 2012 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Naohiro Takahara"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Ito and Takahara, Omiya vs Shimizu 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Takahara Naohiro, Omiya vs Shimizu 2012 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T15:53:07.057Z"
+}

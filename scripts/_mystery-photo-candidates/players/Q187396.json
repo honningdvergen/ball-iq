@@ -1,0 +1,124 @@
+{
+ "id": "Q187396",
+ "name": "Eiður Guðjohnsen",
+ "era": "stopped in 2015 or later",
+ "rank": 729,
+ "category": "Eiður Guðjohnsen",
+ "categoriesOnRecord": [
+  "Eiður Guðjohnsen"
+ ],
+ "p18": [
+  "Eiður Guðjohnsen 2018.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "a scene, by its text": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Eiður Guðjohnsen"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Eiður Guðjohnsen 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ei%C3%B0ur_Gu%C3%B0johnsen_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ei%C3%B0ur_Gu%C3%B0johnsen_2018.jpg/500px-Ei%C3%B0ur_Gu%C3%B0johnsen_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 1195,
+    "h": 1195,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ei%C3%B0ur_Gu%C3%B0johnsen_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-04-01",
+   "object": "Eiður Guðjohnsen 2018",
+   "desc": "Eiður Guðjohnsen being interviewed during a game between FC Rostov and PFC CSKA Moscow.",
+   "cats": [
+    "Eiður Guðjohnsen"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Eiður Guðjohnsen"
+    ]
+   ],
+   "photoKey": "eidurgudjohnsen2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1195 x 1195: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Eidur Gudjohnsen 10mar2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eidur_Gudjohnsen_10mar2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Eidur_Gudjohnsen_10mar2007.jpg/500px-Eidur_Gudjohnsen_10mar2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 654,
+    "h": 872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Eidur_Gudjohnsen_10mar2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5 es",
+   "author": "Darz Mol",
+   "date": "2007-03-10",
+   "object": "Eidur Gudjohnsen 10mar2007",
+   "desc": "Eiður Guðjohnsen , Futbol Club Barcelona 's player, during the match FC Barcelona-Real Madrid.",
+   "cats": [
+    "Eiður Guðjohnsen",
+    "Players of FC Barcelona 2006/2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Eiður Guðjohnsen"
+    ]
+   ],
+   "photoKey": "eidurgudjohnsen10mar2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Eiður Guðjohnsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "654 x 872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T15:52:27.089Z"
+}

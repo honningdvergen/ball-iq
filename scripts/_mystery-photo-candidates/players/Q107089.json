@@ -1,0 +1,424 @@
+{
+ "id": "Q107089",
+ "name": "Robert Enke",
+ "era": "everyone else",
+ "rank": 745,
+ "category": "Robert Enke",
+ "categoriesOnRecord": [
+  "Robert Enke"
+ ],
+ "p18": [
+  "Robert Enke 3.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1,
+  "description: another player's last name": 1,
+  "licence or author": 2,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Robert Enke"
+   ],
+   "files": 15,
+   "skipped": [
+    [
+     "Robert-Enke-Stiftung",
+     "its title is about something else"
+    ],
+    [
+     "Robert-Enke-Straße (Hannover)",
+     "its title could be a namesake"
+    ],
+    [
+     "Trauerfeier Robert Enke 15.11.2009",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "doubts": [
+  [
+   "Robert Enke 4.JPG",
+   "its text names another player",
+   "\"jiri stajner\""
+  ],
+  [
+   "Robert Enke Trauerstelle.jpg",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Robert Enke 3.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Enke_3.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Robert_Enke_3.JPG/500px-Robert_Enke_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 664,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Robert_Enke_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original by User:Ina96",
+   "date": "2008-04-26",
+   "object": "Robert Enke 3",
+   "desc": "Robert Enke before a match for Hannover 96 .",
+   "cats": [
+    "2008 in Hannover",
+    "April 2008 in Lower Saxony",
+    "Association football players in 2008",
+    "People of Germany in 2008",
+    "Robert Enke"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenke3",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "664 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Robert Enke 4 (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Enke_4_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Robert_Enke_4_%28cropped%29.JPG/500px-Robert_Enke_4_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 700,
+    "original": false
+   },
+   "original": {
+    "w": 1225,
+    "h": 1715,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Robert_Enke_4_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original: Yülli Derivative work: Danyele",
+   "date": "Taken on 20 March 2009",
+   "object": "Robert Enke 4 (cropped)",
+   "desc": "Robert Enke beim Training auf dem Trainingsgelände in Hannover .",
+   "cats": [
+    "Association football players in 2009",
+    "People of Germany in 2009",
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenke4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1225 x 1715: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Robert Enke 2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Enke_2.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Robert_Enke_2.JPG/500px-Robert_Enke_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 664,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Robert_Enke_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "user:Ina96 , edited by Yülli",
+   "date": "2008-04-26",
+   "object": "Robert Enke 2",
+   "desc": "Robert Enke Robert Enke vor dem Heimspiel von Hannover 96 (Überarbeitete Version)",
+   "cats": [
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenke2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "664 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Robert enkeP1000141.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_enkeP1000141.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Robert_enkeP1000141.JPG/500px-Robert_enkeP1000141.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 840,
+    "h": 1185,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Robert_enkeP1000141.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ina96",
+   "date": "2008-04-26",
+   "object": "Robert enkeP1000141",
+   "desc": "Robert Enke vor dem Heimspiel von Hannover 96",
+   "cats": [
+    "2008 in Hannover",
+    "April 2008 in Lower Saxony",
+    "Association football players in 2008",
+    "People of Germany in 2008",
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenkep1000141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "840 x 1185: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Grabstein Enke Empede.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grabstein_Enke_Empede.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Grabstein_Enke_Empede.jpg/500px-Grabstein_Enke_Empede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 596,
+    "original": false
+   },
+   "original": {
+    "w": 934,
+    "h": 1113,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Grabstein_Enke_Empede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Empedebild",
+   "date": "2014-10",
+   "object": "Grabstein Enke Empede",
+   "desc": "Grabstätte von Robert Enke in Empede",
+   "cats": [
+    "Empede",
+    "Gravestones in Lower Saxony",
+    "Gravestones to sportspeople",
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "grabsteinenkeempede",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "934 x 1113: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Enke Traueraktion erster Todestag.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enke_Traueraktion_erster_Todestag.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Enke_Traueraktion_erster_Todestag.jpg/500px-Enke_Traueraktion_erster_Todestag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 896,
+    "h": 672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Enke_Traueraktion_erster_Todestag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Nifoto",
+   "date": "2010-11",
+   "object": "Enke Traueraktion erster Todestag",
+   "desc": "Traueraktion am ersten Todestag für den Fussballspieler Robert Enke",
+   "cats": [
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "enketraueraktionerstertodestag",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "896 x 672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Robert-Enke-Strasse.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert-Enke-Strasse.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Robert-Enke-Strasse.png/500px-Robert-Enke-Strasse.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 798,
+    "h": 526,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Robert-Enke-Strasse.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "© OpenStreetMap und Mitarbeiter",
+   "date": "2011-01-18",
+   "object": "Robert-Enke-Strasse",
+   "desc": "Robert-Enke-Strasse",
+   "cats": [
+    "Robert-Enke-Straße (Hannover)",
+    "Robert Enke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenkestrasse",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "798 x 526: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Robert Enke 5.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Robert_Enke_5.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Robert_Enke_5.JPG/500px-Robert_Enke_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 401,
+    "original": false
+   },
+   "original": {
+    "w": 1615,
+    "h": 1294,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Robert_Enke_5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Yülli",
+   "date": "Taken on 28 February 2009",
+   "object": "Robert Enke 5",
+   "desc": "Robert Enke bei einem Bundesliga-Spiel",
+   "cats": [
+    "Association football players in 2009",
+    "Robert Enke",
+    "Sportspeople from Germany in 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Robert Enke"
+    ]
+   ],
+   "photoKey": "robertenke5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Robert Enke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1615 x 1294: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T15:53:39.168Z"
+}
