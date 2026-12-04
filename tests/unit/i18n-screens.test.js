@@ -589,6 +589,12 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // has its old template (placeholders captured as printed) rewritten to its new one, React-escaped.
 // The golden was proven to re-serialise byte for byte first, and the old golden rewritten by that
 // rule equals the new render byte for byte. Script: r11c/golden.py in the round 11 scratchpad.
+// INTENDED CHANGE, 4 Dec 2026 (round 11: no emoji printed on screen). Two entries moved, "true or
+// false: perfect 10" and "friend: the menu", and only those. The rules, exact: "🎯 Perfect round"
+// loses its emoji; the menu's "🚩 Report" and "⛔ Block" rows become display:flex;align-items:center;
+// gap:10px and draw lucide's flag and ban at 18 (stroke 2.2, aria-hidden, flex-shrink:0) before
+// the plain word. The old golden rewritten by them equals the new render byte for byte. Script:
+// r11c/golden.py in the round 11 scratchpad.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
@@ -708,8 +714,8 @@ describe('English that only appears after a tap or is built from parts', () => {
     expect(reportLabel('Career')).toBe('Career looks wrong? Tell us');
   });
   it('the toasts and the sheets a tap opens', () => {
-    expect(t('pf.newReq', { name: 'Sam' })).toBe('📩 New mate request from Sam'); // "mate", not "friend", since round 7 (3 Dec 2026)
-    expect(t('pf.reqSent', { name: 'Sam' })).toBe('Mate request sent to Sam ✉️');
+    expect(t('pf.newReq', { name: 'Sam' })).toBe('New mate request from Sam'); // "mate", not "friend", since round 7 (3 Dec 2026)
+    expect(t('pf.reqSent', { name: 'Sam' })).toBe('Mate request sent to Sam');
     expect(t('st.signOutBody', { app: 'Ball IQ' })).toBe('Sign out of your Ball IQ account on this device? Your progress stays synced. Sign back in any time to pick up where you left off.');
     expect(t('ob.wrong', { a: ONBOARD_SAMPLE.o[ONBOARD_SAMPLE.a] })).toBe("It’s Cristiano Ronaldo, the all-time record holder. You’ll pick these up fast!");
     expect(t('dd.shieldsAria', { count: 1 })).toBe('1 streak shield banked: each covers one missed day');

@@ -18,7 +18,7 @@ import { maybeRequestReview } from '../lib/review.js';
 import { ProfilePic } from '../components/ProfilePic.jsx';
 import { FitName } from '../components/FitName.jsx';
 import { ordinalText } from '../i18n/names.js';
-import { CalendarDays, Check, Crown, Dices, DoorOpen, Equal, Flag, Gamepad2, Link2, Medal, Pencil, Share, Skull, Swords, Target, Trophy, UserPlus, Zap } from 'lucide-react';
+import { CalendarDays, Check, Crown, Dices, DoorOpen, Equal, Flag, Gamepad2, KeyRound, Link2, Medal, Pencil, Share, Skull, Swords, Target, Trophy, UserPlus, Zap } from 'lucide-react';
 // The invite and result share texts are in the sharer's language (i18n step
 // 6), and since step 7 the whole lobby, game and podium (the mp.* keys; each
 // component subscribes with useT and prints through tNow). The questions are
@@ -238,9 +238,9 @@ function OnlineEntry({ onBack, onLobbyEnter, defaultName, defaultAvatar, autoJoi
             className="btn"
             onClick={() => { setError(""); setShowCodeInput(true); }}
             disabled={busy}
-            style={{ width: "100%", background: "var(--s2)", border: "1px solid var(--border2)", color: "var(--text)" }}
+            style={{ width: "100%", display: "flex", alignItems: "center", justifyContent: "center", background: "var(--s2)", border: "1px solid var(--border2)", color: "var(--text)" }}
           >
-            {tNow("mp.joinWithCode")}
+            <KeyRound size={18} strokeWidth={2.2} aria-hidden="true" style={{ marginRight: 7 }} />{tNow("mp.joinWithCode")}
           </button>
         ) : (
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>

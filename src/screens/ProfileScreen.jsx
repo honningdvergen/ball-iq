@@ -78,7 +78,7 @@ function accuracyLabel(card, stats) {
   const a = stats?.totalAnswered || 0, c = stats?.totalCorrect || 0;
   return (a > 0 && c <= a) ? `${Math.round(100 * c / a)}%` : "—";
 }
-import { Pencil, Milestone, Medal, CircleCheck, Search, Flag, Flame, CalendarCheck, Zap, Brain, Star, Gem, Heart, GraduationCap, Repeat, Crown, Globe, Trophy, Shirt, Lock, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, ChevronRight, ArrowLeft, Plus, Award, Shield, Share, BarChart3, ScrollText } from 'lucide-react';
+import { Ban, Pencil, Milestone, Medal, CircleCheck, Search, Flag, Flame, CalendarCheck, Zap, Brain, Star, Gem, Heart, GraduationCap, Repeat, Crown, Globe, Trophy, Shirt, Lock, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, ChevronRight, ArrowLeft, Plus, Award, Shield, Share, BarChart3, ScrollText } from 'lucide-react';
 import { avatarColour } from '../lib/avatarColour.js';
 import { currentAvatarId } from '../lib/currentAvatar.js';
 // lift() exists because a dark brand colour at low alpha on a dark card is
@@ -1019,13 +1019,13 @@ function FriendProfileScreenImpl({ friendId, onBack, onChallenge, onToast }) {
             <button
               type="button"
               onClick={() => { setMenuOpen(false); setReportOpen(true); }}
-              style={{display:"block",width:"100%",padding:"16px",background:"transparent",border:"none",color:"var(--t1)",fontSize:16,fontWeight:600,textAlign:"left",cursor:"pointer",borderRadius:10}}
-            >{t("pf.report")}</button>
+              style={{display:"flex",alignItems:"center",gap:10,width:"100%",padding:"16px",background:"transparent",border:"none",color:"var(--t1)",fontSize:16,fontWeight:600,textAlign:"left",cursor:"pointer",borderRadius:10}}
+            ><Flag size={18} strokeWidth={2.2} aria-hidden="true" style={{flexShrink:0}} />{t("pf.report")}</button>
             <button
               type="button"
               onClick={() => { setMenuOpen(false); setBlockConfirmOpen(true); }}
-              style={{display:"block",width:"100%",padding:"16px",background:"transparent",border:"none",color:"#ff6b6b",fontSize:16,fontWeight:600,textAlign:"left",cursor:"pointer",borderRadius:10}}
-            >{t("pf.block")}</button>
+              style={{display:"flex",alignItems:"center",gap:10,width:"100%",padding:"16px",background:"transparent",border:"none",color:"#ff6b6b",fontSize:16,fontWeight:600,textAlign:"left",cursor:"pointer",borderRadius:10}}
+            ><Ban size={18} strokeWidth={2.2} aria-hidden="true" style={{flexShrink:0}} />{t("pf.block")}</button>
             <button
               type="button"
               onClick={() => setMenuOpen(false)}
