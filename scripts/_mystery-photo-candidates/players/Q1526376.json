@@ -172,5 +172,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:39:30.375Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 13,
+   "also in another person's category": 3
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:23:46.579Z",
+  "sharpFloor": 600
  }
 }
