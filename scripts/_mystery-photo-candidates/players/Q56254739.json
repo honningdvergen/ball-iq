@@ -116,7 +116,34 @@
     "3239 x 3866: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.217,
+     "sharp": 111,
+     "quality": null,
+     "lum": 132,
+     "pitch": -6,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.3206483721733093,
+     "y": 0.0954604223370552,
+     "w": 0.24739062786102295,
+     "h": 0.2071843147277832,
+     "conf": 0.8193761706352234
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -160,7 +187,45 @@
     "2113 x 3278: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.016,
+     "sharp": 180,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 116
+    },
+    "face": {
+     "x": 0.5352389216423035,
+     "y": 0.10061439871788025,
+     "w": 0.23276203870773315,
+     "h": 0.14995312690734863,
+     "conf": 0.7750709056854248
+    },
+    "crop": {
+     "x": 0.3768,
+     "y": 0,
+     "s": 0.5542,
+     "side": 1171,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -204,9 +269,46 @@
     "2745 x 3357: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -37,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.357,
+     "sharp": 1121,
+     "quality": null,
+     "lum": 129,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.2765789330005646,
+     "y": 0.11748670786619186,
+     "w": 0.28222283720970154,
+     "h": 0.23100686073303223,
+     "conf": 0.8958369493484497
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T17:49:03.078Z"
+ "at": "2026-12-03T17:49:03.078Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T02:55:48.234Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Hidemasa Morita 17102026 (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
