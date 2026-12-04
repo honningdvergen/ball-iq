@@ -125,9 +125,11 @@
 .dr-slot.is-on { height: auto; min-height: 32px; padding: 2px 1px; }
 .dr-slot.is-on b { font-size: 12px; white-space: normal; overflow: visible; text-overflow: clip; text-align: center; overflow-wrap: normal; word-break: normal; -webkit-hyphens: manual; hyphens: manual; max-width: 100%; }
 /* A name under 9 letters stays whole while a smaller size can hold it: Pitch
-   (Draft.jsx) adds .is-brk, and the soft hyphens back, only where none can. */
-.dr:not(.is-done) .dr-slot.is-on b .dr-whole { -webkit-hyphens: none; hyphens: none; }
-.dr:not(.is-done) .dr-slot.is-on b.is-brk .dr-whole { -webkit-hyphens: manual; hyphens: manual; }
+   (Draft.jsx) adds .is-brk, and shows the name with its soft hyphens, only where
+   none can. The finished pitch always shows the soft one, as before. */
+.dr-slot.is-on b .dr-nm.is-whole { display: none; }
+.dr:not(.is-done) .dr-slot.is-on b:not(.is-brk) .dr-nm.is-whole { display: inline; }
+.dr:not(.is-done) .dr-slot.is-on b:not(.is-brk) .dr-nm.is-soft { display: none; }
 .dr.is-done .dr-pitch-row { gap: 4px; }
 .dr.is-done .dr-slot { padding: 0 3px; }
 /* Where the spin landed. */
