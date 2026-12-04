@@ -8,6 +8,12 @@
 //     markup the same scenarios produced on main before step 3 (d5d4cbc7). Do
 //     not regenerate the golden to make this pass: a diff here IS an English
 //     regression.
+//     INTENDED CHANGE, 4 Dec 2026, later (Alex playing 213: no way out of a Transfer Trail
+//     he could not solve). An open Trail gains a "Give up and reveal" button right after
+//     its Skip button. Only the five open "trail: ..." entries moved; the golden was edited
+//     by inserting exactly that button after the Skip button, and the result equals the new
+//     render byte for byte (proved first, scratchpad golden214.py).
+//
 //     INTENDED CHANGE, 4 Dec 2026 (Alex on the finished Footle card: the score sits
 //     centred over the grid). Footle's result card gains the class is-footle, so its
 //     section reads class="rc is-bare is-footle". Only the five Footle cards moved;

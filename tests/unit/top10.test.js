@@ -657,7 +657,7 @@ describe('Transfer Trail keeps the keyboard up between guesses (Alex\'s recordin
   const trail = read('screens/TransferTrail.jsx');
   it('a suggestion and Skip all refuse the focus change, as Top 10 does', () => {
     const keep = /onPointerDown=\{\(e\) => e\.preventDefault\(\)\} onMouseDown=\{\(e\) => e\.preventDefault\(\)\}/g;
-    expect((trail.match(keep) || []).length).toBe(2); // the Guess button is gone (13 Oct)
+    expect((trail.match(keep) || []).length).toBe(3); // the Guess button is gone (13 Oct); Give up joined Skip (4 Dec)
     for (const who of [/submit\(false, p\.name\)\}\s*onPointerDown/, /submit\(true\)\}\s*onPointerDown/]) expect(trail).toMatch(who);
   });
   it('a guess is a player, never loose text: "zzz" costs nothing', () => {

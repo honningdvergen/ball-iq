@@ -120,6 +120,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
   const [attempts, setAttempts] = useState(() => savedAtMount.current.attempts || []);
   const [entry, setEntry] = useState("");
   const [shake, setShake] = useState(false);
+  const [giveUpArmed, setGiveUpArmed] = useState(false);
 
   const won = attempts.some((a) => !a.skipped && guessMatchesPlayer(a.text, player));
   const misses = attempts.filter((a) => a.skipped || !guessMatchesPlayer(a.text, player)).length;
@@ -220,6 +221,25 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
     if (hit) { haptic("hardCorrect"); playSound("correct"); }
     else { haptic("wrong"); playSound("wrong"); setShake(true); setTimeout(() => setShake(false), 420); }
   }, [done, entry, player, misses]);
+
+  // GIVE UP (Alex, playing 213 on 4 Dec: "i was completely clueless on which
+  // player it was"). Two taps, as in Mystery Player and Top 10. It spends the
+  // guesses that are left as skips, so the day ends on the same lost finish as
+  // a fifth miss: the same save, share, streak and reveal, nothing new to sync.
+  useEffect(() => {
+    if (!giveUpArmed) return undefined;
+    const id = setTimeout(() => setGiveUpArmed(false), 4000);
+    return () => clearTimeout(id);
+  }, [giveUpArmed]);
+  const giveUp = useCallback(() => {
+    if (done) return;
+    if (!giveUpArmed) { setGiveUpArmed(true); return; }
+    setGiveUpArmed(false);
+    try { document.activeElement?.blur?.(); } catch {}
+    const left = Math.max(0, TRAIL_MAX_ATTEMPTS - misses);
+    setAttempts((a) => [...a, ...Array.from({ length: left }, () => ({ text: "", skipped: true }))]);
+    setEntry("");
+  }, [done, giveUpArmed, misses]);
 
   /* Name autocomplete, same ranker as Mystery Player (lib/playerSearch.js).
      Alex, after playing: "players type the first letter or two like mystery
@@ -640,6 +660,13 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
                      borderRadius: 11, padding: "10px", color: "var(--t2)", fontSize: 13, fontWeight: 700,
                      fontFamily: "inherit", cursor: "pointer" }}>
             {t("trail.skip")}
+          </button>
+          <button type="button" onClick={giveUp} className={`trail-give${giveUpArmed ? " is-armed" : ""}`}
+            onPointerDown={(e) => e.preventDefault()} onMouseDown={(e) => e.preventDefault()}
+            style={{ display: "block", margin: "10px auto 0", minHeight: 44, padding: "8px 12px", border: 0, background: "none",
+                     cursor: "pointer", fontFamily: "inherit", fontSize: 13.5, fontWeight: giveUpArmed ? 700 : 500,
+                     color: giveUpArmed ? "var(--t1)" : "var(--t3)", textDecoration: "underline", textUnderlineOffset: 3 }}>
+            {t(giveUpArmed ? "mp.giveUpArmed" : "mp.giveUp")}
           </button>
         </>
       )}
