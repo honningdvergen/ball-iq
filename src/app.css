@@ -3323,7 +3323,9 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
   .hab-store:hover { border-color: #3E4150; transform: translateY(-1px); }
   .hab-store svg { flex: 0 0 auto; }
   .hab-store-txt { display: flex; flex-direction: column; line-height: 1.1; text-align: left; }
-  .hab-store-ey { font-size: 10px; color: var(--t2); }
+  /* 12, the type floor (4 Dec 2026, round 11); its line box held at the 11 the 10px line
+     had in .hab-store-txt's line-height 1.1, so the badge keeps its height. */
+  .hab-store-ey { font-size: 12px; line-height: 11px; color: var(--t2); }
   .hab-store-nm { font-size: 16px; font-weight: 700; }
   .hab-soon { font-size: 12.5px; font-weight: 600; color: var(--t3); }
 
