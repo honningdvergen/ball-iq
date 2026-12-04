@@ -330,7 +330,12 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
 
   const giveUp = () => {
     if (game.over) return;
-    if (!armed) { setArmed(true); return; }
+    // Android: arm, then let the keyboard go (see giveUp in MysteryPlayer.jsx).
+    if (!armed) {
+      setArmed(true);
+      try { if (/Android/i.test(navigator.userAgent)) document.activeElement?.blur?.(); } catch { /* fine */ }
+      return;
+    }
     try { document.activeElement?.blur?.(); } catch { /* fine */ }
     setGame(giveUpRace(gameRef.current));
     try { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); } catch { /* old engines */ }

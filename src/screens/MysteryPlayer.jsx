@@ -301,7 +301,18 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
   // left at the bottom of their guess list (play-test, 14 Oct 2026).
   const giveUp = () => {
     if (done) return;
-    if (!giveUpArmed) { setGiveUpArmed(true); return; }
+    // ⚠️ ANDROID: arm, then let the keyboard go (crash hunter on Android 78,
+    // 4 Dec 2026). The press keeps focus (preventDefault), but Android's
+    // WebView then scrolls the still-focused guess box back into view, 1831px
+    // to 76 in 50ms, and the armed line is off screen. A blur in this click
+    // (never on the press: the button moves before the finger lifts) closes
+    // the keyboard and the line stays on screen. iOS keeps focus: there the
+    // blur itself was the jump.
+    if (!giveUpArmed) {
+      setGiveUpArmed(true);
+      try { if (/Android/i.test(navigator.userAgent)) document.activeElement?.blur?.(); } catch { /* fine */ }
+      return;
+    }
     setGaveUp(true);
     // To the top of the game, not the page: on the static /mystery-player/ page
     // the game sits below the site's own header.
