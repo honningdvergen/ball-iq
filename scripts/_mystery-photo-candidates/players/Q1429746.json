@@ -919,5 +919,20 @@
   "clean": 3,
   "best": "Florian Kainz (SK Sturm Graz) - Austria U-21 (02).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"florian kainz\" filetype:bitmap filew:>499"
+  ],
+  "found": 85,
+  "removed": {
+   "already in his list, or already set aside there": 45,
+   "a scene, by its name": 7,
+   "under 400 px, or very wide": 17,
+   "outside his category: his whole name not in its file name or title": 16
+  },
+  "added": 0,
+  "at": "2026-12-04T06:32:35.049Z"
  }
 }

@@ -901,5 +901,25 @@
   "clean": 1,
   "best": "Đorđe Petrović 09052026 (1).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dorde petrovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 93,
+  "removed": {
+   "file name: another player's last name": 5,
+   "file name: a joining word": 6,
+   "shown for another player": 5,
+   "art, by its name": 4,
+   "already in his list, or already set aside there": 18,
+   "outside his category: his whole name not in its file name or title": 31,
+   "art, by its text or categories": 13,
+   "licence or author": 9,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:32:23.086Z"
  }
 }
