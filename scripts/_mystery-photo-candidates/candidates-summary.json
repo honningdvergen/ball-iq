@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T04:23:16.888Z",
+ "generated": "2026-12-04T04:35:04.830Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1931,8 +1931,8 @@
   }
  ],
  "requests": {
-  "lines": 16802,
-  "ok": 16535,
+  "lines": 17010,
+  "ok": 16743,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1964,9 +1964,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 720,
-  "withCleanFrame": 265,
-  "withPassingFrame": 385,
+  "measuredPlayers": 778,
+  "withCleanFrame": 282,
+  "withPassingFrame": 415,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -2831,6 +2831,146 @@
    {
     "id": "Q108649714",
     "name": "Roméo Lavia",
+    "candidates": 1
+   },
+   {
+    "id": "Q121422889",
+    "name": "Víctor Muñoz",
+    "candidates": 1
+   },
+   {
+    "id": "Q319890",
+    "name": "Pablo Piatti",
+    "candidates": 1
+   },
+   {
+    "id": "Q313786",
+    "name": "Fran Mérida",
+    "candidates": 1
+   },
+   {
+    "id": "Q649788",
+    "name": "Juanmi Jiménez",
+    "candidates": 0
+   },
+   {
+    "id": "Q3898288",
+    "name": "Pavel Kadeřábek",
+    "candidates": 5
+   },
+   {
+    "id": "Q4118260",
+    "name": "Yuri Berchiche",
+    "candidates": 2
+   },
+   {
+    "id": "Q6792066",
+    "name": "Matz Sels",
+    "candidates": 8
+   },
+   {
+    "id": "Q16234741",
+    "name": "Lee Jae-sung",
+    "candidates": 0
+   },
+   {
+    "id": "Q1153411",
+    "name": "Mateo Musacchio",
+    "candidates": 0
+   },
+   {
+    "id": "Q29962926",
+    "name": "Boubacar Kamara",
+    "candidates": 1
+   },
+   {
+    "id": "Q47067481",
+    "name": "Ermedin Demirović",
+    "candidates": 0
+   },
+   {
+    "id": "Q65205090",
+    "name": "Ilaix Moriba",
+    "candidates": 0
+   },
+   {
+    "id": "Q76460067",
+    "name": "Arnau Francisco Tenas Bazan",
+    "candidates": 1
+   },
+   {
+    "id": "Q114924158",
+    "name": "Pablo Barrios",
+    "candidates": 0
+   },
+   {
+    "id": "Q118472572",
+    "name": "Marc Guiu Paz",
+    "candidates": 0
+   },
+   {
+    "id": "Q125376751",
+    "name": "Johan Manzambi",
+    "candidates": 0
+   },
+   {
+    "id": "Q159123",
+    "name": "Nils Petersen",
+    "candidates": 1
+   },
+   {
+    "id": "Q554513",
+    "name": "Patrick Herrmann",
+    "candidates": 0
+   },
+   {
+    "id": "Q41800131",
+    "name": "Omar Alderete",
+    "candidates": 8
+   },
+   {
+    "id": "Q42213208",
+    "name": "Francis Uzoho",
+    "candidates": 1
+   },
+   {
+    "id": "Q48568974",
+    "name": "Junior Firpo",
+    "candidates": 1
+   },
+   {
+    "id": "Q55761514",
+    "name": "Morten Hjulmand",
+    "candidates": 1
+   },
+   {
+    "id": "Q58767078",
+    "name": "Mats Wieffer",
+    "candidates": 0
+   },
+   {
+    "id": "Q64010197",
+    "name": "Nicolas Seiwald",
+    "candidates": 0
+   },
+   {
+    "id": "Q2066714",
+    "name": "Pedro Obiang",
+    "candidates": 1
+   },
+   {
+    "id": "Q2336888",
+    "name": "Stefan Lainer",
+    "candidates": 3
+   },
+   {
+    "id": "Q98872225",
+    "name": "Fran García",
+    "candidates": 0
+   },
+   {
+    "id": "Q27729",
+    "name": "Álvaro González Soberón",
     "candidates": 1
    },
    {
@@ -8539,7 +8679,9 @@
    "category": "Chadi Riad",
    "listed": 12,
    "candidates": 5,
-   "measuredOnMac": 5
+   "measuredOnMac": 5,
+   "cloudPass": 2,
+   "cloudClean": 2
   },
   {
    "id": "Q121422889",
@@ -8549,7 +8691,9 @@
    "category": null,
    "listed": 1,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q319890",
@@ -8559,7 +8703,9 @@
    "category": "Pablo Piatti",
    "listed": 11,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q313786",
@@ -8569,7 +8715,9 @@
    "category": "Fran Mérida",
    "listed": 3,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q314661",
@@ -8579,7 +8727,9 @@
    "category": "Jaroslav Drobný (footballer)",
    "listed": 3,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q440277",
@@ -8589,7 +8739,9 @@
    "category": "Carlos Augusto Zambrano",
    "listed": 8,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q86312",
@@ -8599,7 +8751,9 @@
    "category": "Rani Khedira",
    "listed": 11,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q649788",
@@ -8609,7 +8763,9 @@
    "category": "Juanmi",
    "listed": 35,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q720879",
@@ -8619,7 +8775,9 @@
    "category": "Ibrahima Traoré",
    "listed": 7,
    "candidates": 6,
-   "measuredOnMac": 6
+   "measuredOnMac": 6,
+   "cloudPass": 2,
+   "cloudClean": 0
   },
   {
    "id": "Q3898288",
@@ -8629,7 +8787,9 @@
    "category": "Pavel Kadeřábek",
    "listed": 9,
    "candidates": 5,
-   "measuredOnMac": 5
+   "measuredOnMac": 5,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q4118260",
@@ -8639,7 +8799,9 @@
    "category": "Yuri Berchiche",
    "listed": 28,
    "candidates": 2,
-   "measuredOnMac": 2
+   "measuredOnMac": 2,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q6792066",
@@ -8649,7 +8811,9 @@
    "category": "Matz Sels",
    "listed": 17,
    "candidates": 8,
-   "measuredOnMac": 8
+   "measuredOnMac": 8,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q16234741",
@@ -8659,7 +8823,9 @@
    "category": "Lee Jae-sung",
    "listed": 24,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q16236700",
@@ -8669,7 +8835,9 @@
    "category": "Ryan Christie",
    "listed": 40,
    "candidates": 14,
-   "measuredOnMac": 14
+   "measuredOnMac": 14,
+   "cloudPass": 3,
+   "cloudClean": 1
   },
   {
    "id": "Q1153411",
@@ -8679,7 +8847,9 @@
    "category": "Mateo Musacchio",
    "listed": 17,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q26220864",
@@ -8689,7 +8859,9 @@
    "category": "Amadou Haidara",
    "listed": 656,
    "candidates": 2,
-   "measuredOnMac": 2
+   "measuredOnMac": 2,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q22910803",
@@ -8699,7 +8871,9 @@
    "category": "Kōki Machida",
    "listed": 7,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 2,
+   "cloudClean": 0
   },
   {
    "id": "Q27974879",
@@ -8709,7 +8883,9 @@
    "category": "Harvey Barnes",
    "listed": 46,
    "candidates": 11,
-   "measuredOnMac": 11
+   "measuredOnMac": 11,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q28147578",
@@ -8719,7 +8895,9 @@
    "category": "Morgan Gibbs-White",
    "listed": 21,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q29427316",
@@ -8729,7 +8907,9 @@
    "category": "Marin Pongracic",
    "listed": 1,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q29962926",
@@ -8739,7 +8919,9 @@
    "category": "Boubacar Kamara",
    "listed": 10,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q35778151",
@@ -8749,7 +8931,9 @@
    "category": "Antonee Robinson",
    "listed": 123,
    "candidates": 23,
-   "measuredOnMac": 23
+   "measuredOnMac": 23,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q47067481",
@@ -8759,7 +8943,9 @@
    "category": null,
    "listed": 0,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q47088780",
@@ -8769,7 +8955,9 @@
    "category": "Jaka Bijol",
    "listed": 13,
    "candidates": 6,
-   "measuredOnMac": 6
+   "measuredOnMac": 6,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q65205090",
@@ -8779,7 +8967,9 @@
    "category": "Ilaix Moriba",
    "listed": 104,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q65948595",
@@ -8789,7 +8979,9 @@
    "category": "Amar Dedic",
    "listed": 494,
    "candidates": 7,
-   "measuredOnMac": 7
+   "measuredOnMac": 7,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q68676722",
@@ -8799,7 +8991,9 @@
    "category": "Angelo Stiller",
    "listed": 9,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 3,
+   "cloudClean": 2
   },
   {
    "id": "Q76460067",
@@ -8809,7 +9003,9 @@
    "category": "Arnau Tenas",
    "listed": 71,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q114924158",
@@ -8819,7 +9015,9 @@
    "category": "Pablo Barrios (footballer)",
    "listed": 1,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q115978703",
@@ -8829,7 +9027,9 @@
    "category": "Diego Alexander Gómez Amarilla",
    "listed": 39,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q105955374",
@@ -8839,7 +9039,9 @@
    "category": "Bilal El Khannouss",
    "listed": 23,
    "candidates": 4,
-   "measuredOnMac": 4
+   "measuredOnMac": 4,
+   "cloudPass": 2,
+   "cloudClean": 1
   },
   {
    "id": "Q118472572",
@@ -8849,7 +9051,9 @@
    "category": "Marc Guiu",
    "listed": 13,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q125376751",
@@ -8859,7 +9063,9 @@
    "category": null,
    "listed": 0,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q80236",
@@ -8869,7 +9075,9 @@
    "category": "Robin Knoche",
    "listed": 8,
    "candidates": 4,
-   "measuredOnMac": 4
+   "measuredOnMac": 4,
+   "cloudPass": 2,
+   "cloudClean": 1
   },
   {
    "id": "Q159123",
@@ -8879,7 +9087,9 @@
    "category": "Nils Petersen",
    "listed": 14,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q17496370",
@@ -8889,7 +9099,9 @@
    "category": "Lewis Cook",
    "listed": 23,
    "candidates": 10,
-   "measuredOnMac": 10
+   "measuredOnMac": 10,
+   "cloudPass": 6,
+   "cloudClean": 2
   },
   {
    "id": "Q18128628",
@@ -8899,7 +9111,9 @@
    "category": "Matt Targett (footballer)",
    "listed": 20,
    "candidates": 2,
-   "measuredOnMac": 2
+   "measuredOnMac": 2,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q554513",
@@ -8909,7 +9123,9 @@
    "category": "Patrick Herrmann",
    "listed": 4,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q19594166",
@@ -8919,7 +9135,9 @@
    "category": "Saša Lukić",
    "listed": 76,
    "candidates": 17,
-   "measuredOnMac": 17
+   "measuredOnMac": 17,
+   "cloudPass": 6,
+   "cloudClean": 0
   },
   {
    "id": "Q23771427",
@@ -8929,7 +9147,9 @@
    "category": "Dávid Hancko",
    "listed": 3,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q27037962",
@@ -8939,7 +9159,9 @@
    "category": "Cucho Hernández",
    "listed": 8,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 3,
+   "cloudClean": 2
   },
   {
    "id": "Q27518278",
@@ -8949,7 +9171,9 @@
    "category": "Joey Veerman",
    "listed": 6,
    "candidates": 4,
-   "measuredOnMac": 4
+   "measuredOnMac": 4,
+   "cloudPass": 2,
+   "cloudClean": 1
   },
   {
    "id": "Q41800131",
@@ -8959,7 +9183,9 @@
    "category": "Omar Alderete",
    "listed": 10,
    "candidates": 8,
-   "measuredOnMac": 8
+   "measuredOnMac": 8,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q42213208",
@@ -8969,7 +9195,9 @@
    "category": "Francis Uzoho",
    "listed": 6,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q48568974",
@@ -8979,7 +9207,9 @@
    "category": null,
    "listed": 2,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q50825738",
@@ -8989,7 +9219,9 @@
    "category": "Rayan Aït-Nouri",
    "listed": 14,
    "candidates": 2,
-   "measuredOnMac": 2
+   "measuredOnMac": 2,
+   "cloudPass": 2,
+   "cloudClean": 0
   },
   {
    "id": "Q55761514",
@@ -8999,7 +9231,9 @@
    "category": "Morten Hjulmand",
    "listed": 15,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q58767078",
@@ -9009,7 +9243,9 @@
    "category": "Mats Wieffer",
    "listed": 3,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q64010197",
@@ -9019,7 +9255,9 @@
    "category": "Nicolas Seiwald",
    "listed": 465,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q2066714",
@@ -9029,7 +9267,9 @@
    "category": "Pedro Obiang",
    "listed": 10,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q2336602",
@@ -9039,7 +9279,9 @@
    "category": "Stefan Ilsanker",
    "listed": 1114,
    "candidates": 15,
-   "measuredOnMac": 15
+   "measuredOnMac": 15,
+   "cloudPass": 4,
+   "cloudClean": 3
   },
   {
    "id": "Q2336888",
@@ -9049,7 +9291,9 @@
    "category": "Stefan Lainer",
    "listed": 1062,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q509422",
@@ -9059,7 +9303,9 @@
    "category": "Leon Balogun",
    "listed": 16,
    "candidates": 3,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q29963119",
@@ -9069,7 +9315,9 @@
    "category": "Alex Král",
    "listed": 30,
    "candidates": 15,
-   "measuredOnMac": 15
+   "measuredOnMac": 15,
+   "cloudPass": 4,
+   "cloudClean": 3
   },
   {
    "id": "Q85928265",
@@ -9079,7 +9327,9 @@
    "category": "Maxim De Cuyper",
    "listed": 25,
    "candidates": 5,
-   "measuredOnMac": 5
+   "measuredOnMac": 5,
+   "cloudPass": 3,
+   "cloudClean": 2
   },
   {
    "id": "Q98872225",
@@ -9089,7 +9339,9 @@
    "category": null,
    "listed": 0,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q10725",
@@ -9099,7 +9351,9 @@
    "category": "Troy Deeney",
    "listed": 28,
    "candidates": 5,
-   "measuredOnMac": 5
+   "measuredOnMac": 5,
+   "cloudPass": 2,
+   "cloudClean": 2
   },
   {
    "id": "Q27729",
@@ -9109,7 +9363,9 @@
    "category": "Álvaro González Soberón",
    "listed": 7,
    "candidates": 1,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q59065",
