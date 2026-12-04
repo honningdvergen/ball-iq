@@ -99,9 +99,59 @@
     "515 x 727: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.017,
+     "sharp": 278,
+     "quality": null,
+     "lum": 133,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 208
+    },
+    "face": {
+     "x": 0.2991703152656555,
+     "y": 0.23118634521961212,
+     "w": 0.4166651964187622,
+     "h": 0.29498904943466187,
+     "conf": 0.9159705638885498
+    },
+    "crop": {
+     "x": 0.0079,
+     "y": 0,
+     "s": 0.9921,
+     "side": 511,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 39,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T15:58:35.150Z"
+ "at": "2026-12-04T15:58:35.150Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:15:09.416Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Carlos Marchena 2010.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

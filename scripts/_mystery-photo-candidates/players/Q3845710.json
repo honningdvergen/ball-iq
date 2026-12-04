@@ -193,7 +193,11 @@
     "480 x 623: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 2,
@@ -236,7 +240,47 @@
     "580 x 976: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.143,
+     "sharp": 934,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 106
+    },
+    "face": {
+     "x": 0.44397997856140137,
+     "y": 0.09809701889753342,
+     "w": 0.21278375387191772,
+     "h": 0.12648946046829224,
+     "conf": 0.8183507919311523
+    },
+    "crop": {
+     "x": 0.2664,
+     "y": 0,
+     "s": 0.5066,
+     "side": 294,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -281,9 +325,31 @@
     "701 x 1000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T15:57:05.286Z"
+ "at": "2026-12-04T15:57:05.286Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:12:19.446Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Marcelo Brozović 2021.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

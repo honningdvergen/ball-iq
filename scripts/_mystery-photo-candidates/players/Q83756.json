@@ -100,7 +100,34 @@
     "2367 x 3551: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -30,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.245,
+     "sharp": 1612,
+     "quality": null,
+     "lum": 122,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 244
+    },
+    "face": {
+     "x": 0.15801507234573364,
+     "y": 0.25902312994003296,
+     "w": 0.48760801553726196,
+     "h": 0.3250272870063782,
+     "conf": 0.7531926035881042
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -144,7 +171,45 @@
     "2288 x 3431: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -18,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 1031,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.492,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 246
+    },
+    "face": {
+     "x": 0.19641143083572388,
+     "y": 0.263872891664505,
+     "w": 0.49217885732650757,
+     "h": 0.3281128704547882,
+     "conf": 0.8024752140045166
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0535,
+     "s": 1,
+     "side": 2288,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -188,7 +253,47 @@
     "805 x 597: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.014,
+     "sharp": 411,
+     "quality": null,
+     "lum": 109,
+     "faceShare": 0.42,
+     "pitch": -9,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.3858168125152588,
+     "y": 0.20560333132743835,
+     "w": 0.21436333656311035,
+     "h": 0.28890305757522583,
+     "conf": 0.8194958567619324
+    },
+    "crop": {
+     "x": 0.2374,
+     "y": 0,
+     "s": 0.5104,
+     "side": 411,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 2
+   }
   },
   {
    "order": 4,
@@ -231,9 +336,46 @@
     "1248 x 1780: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 13,
+     "eyes": 2,
+     "noseOffset": 0.039,
+     "sharp": 244,
+     "quality": null,
+     "lum": 123,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 374
+    },
+    "face": {
+     "x": 0.05346430838108063,
+     "y": 0.30287617444992065,
+     "w": 0.7475157380104065,
+     "h": 0.5242983102798462,
+     "conf": 0.7678808569908142
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T16:01:53.853Z"
+ "at": "2026-12-04T16:01:53.853Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:17:27.950Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Wes Brown - 53690807519.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

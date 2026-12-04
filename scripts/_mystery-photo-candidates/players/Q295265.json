@@ -116,7 +116,34 @@
     "548 x 786: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 502,
+     "quality": null,
+     "lum": 135,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 358
+    },
+    "face": {
+     "x": 0.15941208600997925,
+     "y": 0.28334277868270874,
+     "w": 0.7160047888755798,
+     "h": 0.4994032382965088,
+     "conf": 0.824501633644104
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -161,9 +188,59 @@
     "2654 x 3304: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0,
+     "sharp": 621,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.3241356611251831,
+     "y": 0.3082832992076874,
+     "w": 0.18332576751708984,
+     "h": 0.14733022451400757,
+     "conf": 0.8541160821914673
+    },
+    "crop": {
+     "x": 0.1962,
+     "y": 0.1882,
+     "s": 0.4365,
+     "side": 1158,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T16:02:37.948Z"
+ "at": "2026-12-04T16:02:37.948Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:17:57.850Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Aankomst elftal van Barcelona op Schiphol, De ex-Hongaar Sándor Kocsis, Bestanddeelnr 911-5238.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
