@@ -57,5 +57,15 @@
  ],
  "candidates": [],
  "measuredOnMac": 0,
- "at": "2026-12-04T02:43:25.136Z"
+ "at": "2026-12-04T02:43:25.136Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:36:39.357Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 0,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:36:34.531Z",
+ "generated": "2026-12-04T05:36:39.559Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1964,9 +1964,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1302,
+  "measuredPlayers": 1305,
   "withCleanFrame": 423,
-  "withPassingFrame": 623,
+  "withPassingFrame": 624,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -5362,6 +5362,16 @@
     "id": "Q37893002",
     "name": "Matteo Gabbia",
     "candidates": 1
+   },
+   {
+    "id": "Q59649459",
+    "name": "Lucas Beltrán",
+    "candidates": 0
+   },
+   {
+    "id": "Q68110291",
+    "name": "Salis Abdul Samed",
+    "candidates": 0
    }
   ]
  },
@@ -21035,7 +21045,9 @@
    "category": "Maxence Caqueret",
    "listed": 5,
    "candidates": 2,
-   "measuredOnMac": 2
+   "measuredOnMac": 2,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q59649459",
@@ -21045,7 +21057,9 @@
    "category": null,
    "listed": 1,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q68110291",
@@ -21055,7 +21069,9 @@
    "category": "Salis Abdul Samed",
    "listed": 5,
    "candidates": 0,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   }
  ]
 }
