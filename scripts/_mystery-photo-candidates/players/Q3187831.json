@@ -240,5 +240,106 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:35:15.216Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 5,
+   "face: no face": 5,
+   "face: profile: not facing the camera": 1,
+   "face: soft or blurred face": 1
+  },
+  "measured": 8,
+  "kept": 1,
+  "list": [
+   {
+    "order": 3,
+    "file": "Real Valladolid - FC Barcelona, 2018-08-25 (14).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Real_Valladolid_-_FC_Barcelona,_2018-08-25_(14).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Real_Valladolid_-_FC_Barcelona%2C_2018-08-25_%2814%29.jpg/500px-Real_Valladolid_-_FC_Barcelona%2C_2018-08-25_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 391,
+     "original": false
+    },
+    "original": {
+     "w": 940,
+     "h": 735,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Real_Valladolid_-_FC_Barcelona%2C_2018-08-25_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "www.realvalladolid.es",
+    "date": "2018-08-25 23:00:00",
+    "object": "Real Valladolid - FC Barcelona, 2018-08-25 (14)",
+    "desc": "Real Valladolid - F. C. Barcelona, 2nd fixture of the 2018-19 La Liga, August 25, 2018.",
+    "cats": [
+     "Jordi Masip",
+     "People hugging people",
+     "Photographs of people hugging",
+     "Real Valladolid-FC Barcelona, 2018-08-25"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Jordi Masip"
+     ]
+    ],
+    "photoKey": "realvalladolidfcbarcelona2018082514",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Jordi Masip\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2018, after he was 15",
+     "940 x 735: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 4,
+      "roll": 19,
+      "eyes": 2,
+      "noseOffset": 0.045,
+      "sharp": 1499,
+      "quality": null,
+      "lum": 121,
+      "faceShare": 0.42,
+      "pitch": 0,
+      "faces": 1,
+      "facePx": 95
+     },
+     "face": {
+      "x": 0.5169966816902161,
+      "y": 0.14183132350444794,
+      "w": 0.19061803817749023,
+      "h": 0.24375565350055695,
+      "conf": 0.8771803975105286
+     },
+     "crop": {
+      "x": 0.3789,
+      "y": 0,
+      "s": 0.4539,
+      "side": 427,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 71,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T08:45:22.319Z",
+  "sharpFloor": 600
  }
 }
