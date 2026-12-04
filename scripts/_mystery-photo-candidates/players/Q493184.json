@@ -367,5 +367,18 @@
   "clean": 1,
   "best": "Chelsea Ladies 1 Notts County Ladies 0 (19588375493) (2).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ji so yun\" filetype:bitmap filew:>499"
+  ],
+  "found": 32,
+  "removed": {
+   "already in his list, or already set aside there": 26,
+   "outside his category: his whole name not in its file name or title": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T06:43:32.234Z"
  }
 }
