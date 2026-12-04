@@ -351,18 +351,102 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "Brian Brobbey 05092026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brian_Brobbey_05092026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Brian_Brobbey_05092026_%283%29.jpg/500px-Brian_Brobbey_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 748,
+    "original": false
+   },
+   "original": {
+    "w": 1900,
+    "h": 2842,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Brian_Brobbey_05092026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 17:39:02",
+   "object": "Brian Brobbey 05092026 (3)",
+   "desc": "after the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "brianbrobbey050920263",
+   "photoNumber": null,
+   "query": "brian brobbey",
+   "passed": [
+    "found by a search of all of Commons for \"brian brobbey\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1900 x 2842: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Brian Brobbey 05092026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brian_Brobbey_05092026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Brian_Brobbey_05092026_%282%29.jpg/500px-Brian_Brobbey_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Brian_Brobbey_05092026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 15:28:17",
+   "object": "Brian Brobbey 05092026 (2)",
+   "desc": "Brian Brobbey during the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "brianbrobbey050920262",
+   "photoNumber": null,
+   "query": "brian brobbey",
+   "passed": [
+    "found by a search of all of Commons for \"brian brobbey\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-03T18:42:22.574Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T03:46:22.883Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 1,
-  "clean": 0,
-  "best": "GAE - Ajax - 53464014017 (Brian Brobbey).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"brian brobbey\" filetype:bitmap filew:>499"
+  ],
+  "found": 50,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "outside his category: his whole name not in its file name or title": 34,
+   "under 400 px, or very wide": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T06:00:42.861Z"
  }
 }

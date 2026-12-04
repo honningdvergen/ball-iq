@@ -323,5 +323,17 @@
   "clean": 2,
   "best": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (2).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"adam hlozek\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 12
+  },
+  "added": 0,
+  "at": "2026-12-04T06:00:44.053Z"
  }
 }
