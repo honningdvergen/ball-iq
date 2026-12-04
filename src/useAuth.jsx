@@ -1135,7 +1135,10 @@ export function AuthProvider({ children }) {
           console.log('[OAuth] Browser.open threw', e?.message)
           // The player's words, never the plugin's English (lib/serverErrors.js; round 11).
           logServerError('signin', e)
-          return { error: { message: t(serverErrorKey('signin', e)), code: 'signin_browser' } }
+          // `key` lets the sign-in screen print these words instead of its general "Couldn't sign
+          // in with Apple" (round 13: the screen dropped them for that line).
+          const key = serverErrorKey('signin', e)
+          return { error: { message: t(key), code: 'signin_browser', key } }
         }
       }
       // Session arrives asynchronously when the callback URL fires.
