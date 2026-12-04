@@ -8408,6 +8408,9 @@ function AppInner() {
             dailyHistory={dailyHistory}
             loginStreak={loginStreak}
             onBack={() => setScreen("home")}
+            nextUp={dailyDoneServices.nextUp}
+            todayKeys={dailyDoneServices.day.keys}
+            onWeek={() => { setScreen("home"); setTab("daily"); }}
           />
         )}
         {!inGame && screen === "friend-profile" && viewingFriendId && (

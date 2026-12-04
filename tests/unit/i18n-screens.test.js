@@ -580,6 +580,15 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // they do not have). The rule, exact: the whole About-card <button ...aria-label="Rate Ball IQ on
 // ..."> with its star icon and "Rate" label is removed. Nine Settings entries; the tests render
 // as the web, so every one loses it.
+// INTENDED CHANGE, 2026-12-04 (round 11, item 7: the score-only Daily 7 review gets a next step;
+// Alex said yes on the round 10 page). One entry, "review: daily 7, nothing recorded". Its foot is a
+// column now: a green pill for the next daily not yet played today, or the week, then Back to Home as
+// quiet text. The scenario passes no list of today's games, so it draws Back to Home alone. The rule,
+// exact: '<div style="margin-top:18px;display:flex;justify-content:center"><button type="button"
+// class="rf-pill" style="height:40px;padding:0 22px;border-radius:999px;border:0;background:var(--s2);'
+// becomes the same with the div's style 'margin-top:18px;display:flex;flex-direction:column;
+// align-items:center;gap:4px' and the button's 'background:none;'. The golden re-serialises byte for
+// byte, and the old entry rewritten by the rule equals the new render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

@@ -2589,4 +2589,7 @@ export default registerEnglish({
   // The notice pill after the self-heal's reload put the player back on Home (3 Dec 2026, round 9):
   // a screen they opened failed to load its file. Printed by App.jsx.
   'ap.healNote': 'That screen didn’t load. Try it again.',
+  // The score-only Daily 7 review's green pill (round 11, 4 Dec 2026): the next daily not yet played today, or the week.
+  'rw.playToday': 'Play today’s {g}',
+  'rw.week': 'See your week',
 });

@@ -1288,4 +1288,7 @@ export const STEP7_EN = {
   'mp.beforeLeft_other': '{n} points before they went',
   // The notice pill after the self-heal's reload (3 Dec 2026, round 9).
   'ap.healNote': 'That screen didn’t load. Try it again.',
+  // The score-only review's green pill (round 11, 4 Dec 2026).
+  'rw.playToday': 'Play today’s {g}',
+  'rw.week': 'See your week',
 };
