@@ -165,5 +165,106 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:37:08.646Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 46,
+  "removed": {
+   "already in his lists": 2,
+   "shown for another player": 1,
+   "also in another person's category": 27,
+   "under 400 px, or very wide": 5,
+   "face: lookingDown": 4,
+   "face: more than one face": 5,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 11,
+  "kept": 1,
+  "list": [
+   {
+    "order": 5,
+    "file": "Quai 54 2024 (188).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Quai_54_2024_(188).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Quai_54_2024_%28188%29.jpg/500px-Quai_54_2024_%28188%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 667,
+     "original": false
+    },
+    "original": {
+     "w": 3000,
+     "h": 4000,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Quai_54_2024_%28188%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Like tears in rain",
+    "date": "2024-06-23 14:11:44",
+    "object": "Quai 54 2024 (188)",
+    "desc": "Edition 2024 du Quai 54.",
+    "cats": [
+     "Mathys Tel",
+     "Quai 54 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Mathys Tel"
+     ]
+    ],
+    "photoKey": "quai542024188",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Mathys Tel\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "3000 x 4000: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -10,
+      "roll": 3,
+      "eyes": 2,
+      "noseOffset": 0.085,
+      "sharp": 734,
+      "quality": null,
+      "lum": 108,
+      "faceShare": 0.42,
+      "pitch": 4,
+      "faces": 1,
+      "facePx": 52
+     },
+     "face": {
+      "x": 0.3996698260307312,
+      "y": 0.2548048496246338,
+      "w": 0.10350620746612549,
+      "h": 0.07754141092300415,
+      "conf": 0.8779303431510925
+     },
+     "crop": {
+      "x": 0.3376,
+      "y": 0.1915,
+      "s": 0.2464,
+      "side": 739,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 61,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T10:49:18.477Z",
+  "sharpFloor": 600
  }
 }

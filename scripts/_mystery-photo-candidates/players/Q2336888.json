@@ -1430,5 +1430,445 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:54.906Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 1062,
+  "removed": {
+   "already in his lists": 211,
+   "also in another person's category": 270,
+   "under 400 px, or very wide": 216,
+   "description: another player's last name": 4,
+   "a scene, by its text": 9,
+   "its text names another player": 6,
+   "face: profile: not facing the camera": 138,
+   "face: no face": 64,
+   "face: wide, lookingDown": 1,
+   "face: a scene, not a portrait (\"Supporters\")": 2,
+   "face: soft or blurred face": 36,
+   "face: offCentre, lookingDown": 1,
+   "face: more than one face": 65,
+   "face: lookingDown": 12,
+   "face: low face confidence": 14,
+   "not sharp enough (under 600)": 7,
+   "face: offCentre": 1
+  },
+  "measured": 346,
+  "kept": 5,
+  "list": [
+   {
+    "order": 344,
+    "file": "FC Red Bull Salzburg gegen Grazer AK (2025-08-09 Bundesliga Zweite Runde) 84.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Grazer_AK_(2025-08-09_Bundesliga_Zweite_Runde)_84.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_84.jpg/500px-FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 436,
+     "original": false
+    },
+    "original": {
+     "w": 4113,
+     "h": 3586,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "Werner100359",
+    "date": "2025-08-09 20:03:52",
+    "object": "FC Red Bull Salzburg gegen Grazer AK (2025-08-09 Bundesliga Zweite Runde) 84",
+    "desc": "Österreichische Bundesliga 2. Runde 50",
+    "cats": [
+     "FC Red Bull Salzburg gegen Grazer AK (2025-08-09)",
+     "Stefan Lainer in 2025"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2025"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegengrazerak20250809bundesligazweiterunde84",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2025\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2025, after he was 15",
+     "4113 x 3586: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 5,
+      "roll": -5,
+      "eyes": 2,
+      "noseOffset": 0.05,
+      "sharp": 880,
+      "quality": null,
+      "lum": 136,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 155
+     },
+     "face": {
+      "x": 0.2210245579481125,
+      "y": 0.2222856730222702,
+      "w": 0.3091633915901184,
+      "h": 0.3545362949371338,
+      "conf": 0.8563892245292664
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 0.7361,
+      "side": 3028,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 85,
+     "rank": 1
+    }
+   },
+   {
+    "order": 154,
+    "file": "SK Vorwärts Steyr gegen FC Red Bull Salzburg (Cup Erste Runde) 02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SK_Vorw%C3%A4rts_Steyr_gegen_FC_Red_Bull_Salzburg_(Cup_Erste_Runde)_02.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/SK_Vorw%C3%A4rts_Steyr_gegen_FC_Red_Bull_Salzburg_%28Cup_Erste_Runde%29_02.jpg/500px-SK_Vorw%C3%A4rts_Steyr_gegen_FC_Red_Bull_Salzburg_%28Cup_Erste_Runde%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 458,
+     "original": false
+    },
+    "original": {
+     "w": 2715,
+     "h": 2485,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/SK_Vorw%C3%A4rts_Steyr_gegen_FC_Red_Bull_Salzburg_%28Cup_Erste_Runde%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2016-07-15 20:10:32",
+    "object": "SK Vorwärts Steyr gegen FC Red Bull Salzburg (Cup Erste Runde) 02",
+    "desc": "Austrian Cup 1st round",
+    "cats": [
+     "SK Vorwärts Steyr gegen FC Red Bull Salzburg (ÖFB-Cup)",
+     "Stefan Lainer in 2016"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2016"
+     ]
+    ],
+    "photoKey": "skvorwartssteyrgegenfcredbullsalzburgcupersterunde02",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2016\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2016, after he was 15",
+     "2715 x 2485: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 7,
+      "roll": 4,
+      "eyes": 2,
+      "noseOffset": 0.072,
+      "sharp": 1260,
+      "quality": null,
+      "lum": 110,
+      "faceShare": 0.42,
+      "pitch": 14,
+      "faces": 1,
+      "facePx": 134
+     },
+     "face": {
+      "x": 0.3804910182952881,
+      "y": 0.1963639259338379,
+      "w": 0.2675783634185791,
+      "h": 0.2921370267868042,
+      "conf": 0.8313305974006653
+     },
+     "crop": {
+      "x": 0.1785,
+      "y": 0,
+      "s": 0.6371,
+      "side": 1730,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 77,
+     "rank": 2
+    }
+   },
+   {
+    "order": 78,
+    "file": "FC Red Bull Salzburg gegen Grazer AK (2025-08-09 Bundesliga Zweite Runde) 11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Grazer_AK_(2025-08-09_Bundesliga_Zweite_Runde)_11.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_11.jpg/500px-FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 480,
+     "original": false
+    },
+    "original": {
+     "w": 3222,
+     "h": 3090,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/FC_Red_Bull_Salzburg_gegen_Grazer_AK_%282025-08-09_Bundesliga_Zweite_Runde%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "Werner100359",
+    "date": "2025-08-09 20:03:52",
+    "object": "FC Red Bull Salzburg gegen Grazer AK (2025-08-09 Bundesliga Zweite Runde) 11",
+    "desc": "Österreichische Bundesliga 2. Runde 50",
+    "cats": [
+     "FC Red Bull Salzburg gegen Grazer AK (2025-08-09)",
+     "Stefan Lainer in 2025"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2025"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegengrazerak20250809bundesligazweiterunde11",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2025\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2025, after he was 15",
+     "3222 x 3090: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -19,
+      "roll": -8,
+      "eyes": 2,
+      "noseOffset": 0.174,
+      "sharp": 668,
+      "quality": null,
+      "lum": 129,
+      "faceShare": 0.42,
+      "pitch": 0,
+      "faces": 1,
+      "facePx": 181
+     },
+     "face": {
+      "x": 0.2389621138572693,
+      "y": 0.22833217680454254,
+      "w": 0.361721396446228,
+      "h": 0.37666386365890503,
+      "conf": 0.882807195186615
+     },
+     "crop": {
+      "x": 0.0471,
+      "y": 0,
+      "s": 0.8612,
+      "side": 2775,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 63,
+     "rank": 3
+    }
+   },
+   {
+    "order": 179,
+    "file": "FC Red Bull Salzburg gegen SV Ried (29. April 2017) 06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(29._April_2017)_06.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/FC_Red_Bull_Salzburg_gegen_SV_Ried_%2829._April_2017%29_06.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%2829._April_2017%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1008,
+     "original": false
+    },
+    "original": {
+     "w": 996,
+     "h": 2008,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/FC_Red_Bull_Salzburg_gegen_SV_Ried_%2829._April_2017%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2017-04-29 18:29:04",
+    "object": "FC Red Bull Salzburg gegen SV Ried (29. April 2017) 06",
+    "desc": "league match Austrian Bundesliga",
+    "cats": [
+     "FC Red Bull Salzburg gegen SV Ried (29. April 2017)",
+     "Stefan Lainer in 2017"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2017"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegensvried29april201706",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2017\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2017, after he was 15",
+     "996 x 2008: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 20,
+      "roll": -11,
+      "eyes": 2,
+      "noseOffset": 0.154,
+      "sharp": 688,
+      "quality": null,
+      "lum": 123,
+      "faceShare": 0.42,
+      "pitch": -5,
+      "faces": 1,
+      "facePx": 111
+     },
+     "face": {
+      "x": 0.21970629692077637,
+      "y": 0.09714764356613159,
+      "w": 0.22141492366790771,
+      "h": 0.10988277196884155,
+      "conf": 0.6799592971801758
+     },
+     "crop": {
+      "x": 0.0294,
+      "y": 0.0076,
+      "s": 0.5272,
+      "side": 525,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 46,
+     "rank": 4
+    }
+   },
+   {
+    "order": 316,
+    "file": "FC Red Bull Salzburg versus SK Sturm Graz (10. März 2019) 15.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_versus_SK_Sturm_Graz_(10._M%C3%A4rz_2019)_15.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/FC_Red_Bull_Salzburg_versus_SK_Sturm_Graz_%2810._M%C3%A4rz_2019%29_15.jpg/500px-FC_Red_Bull_Salzburg_versus_SK_Sturm_Graz_%2810._M%C3%A4rz_2019%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1213,
+     "original": false
+    },
+    "original": {
+     "w": 976,
+     "h": 2367,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/FC_Red_Bull_Salzburg_versus_SK_Sturm_Graz_%2810._M%C3%A4rz_2019%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2019-03-10 18:37:44",
+    "object": "FC Red Bull Salzburg versus SK Sturm Graz (10. März 2019) 15",
+    "desc": "League match Austrian Bundesliga 21st round",
+    "cats": [
+     "FC Red Bull Salzburg gegen SK Sturm Graz (10. März 2019)",
+     "Stefan Lainer in 2019"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Lainer",
+      "Stefan Lainer in 2019"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburgversussksturmgraz10marz201915",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Lainer in 2019\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2019, after he was 15",
+     "976 x 2367: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 11,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.108,
+      "sharp": 637,
+      "quality": null,
+      "lum": 131,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 112
+     },
+     "face": {
+      "x": 0.5295448303222656,
+      "y": 0.06519044935703278,
+      "w": 0.2241833209991455,
+      "h": 0.09238830208778381,
+      "conf": 0.8701053857803345
+     },
+     "crop": {
+      "x": 0.3525,
+      "y": 0,
+      "s": 0.5338,
+      "side": 521,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 46,
+     "rank": 5
+    }
+   }
+  ],
+  "at": "2026-12-04T10:48:16.496Z",
+  "sharpFloor": 600
  }
 }
