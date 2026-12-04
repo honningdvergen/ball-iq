@@ -51,7 +51,7 @@ import { syncWidget } from './lib/widgetBridge.js';
 import { computeCard, CARD_TIERS, recordAnswers, cardDelta, storeCardDelta, drainPendingRounds } from './lib/ballIqCard.js';
 // The club tables are LAZY (src/data/clubPacks.js); this is the only way in.
 import { loadClubData, useClubData } from './lib/clubData.js';
-import { retryImport } from './lib/retryImport.js';
+import { retryImport, abandonImport } from './lib/retryImport.js';
 import { CLUB_INDEX } from './marketing/clubIndex.js';
 import { liveStreak, localDayNow, needsTodayCredit, owedStreakDays, shieldsAvailable, tickOwedStreak, tickStreakLocally } from './lib/streak.js';
 import { isNetFail, markSyncOwed } from './lib/syncOwed.js';
@@ -725,9 +725,11 @@ async function getDailyQsForDate(date) {
   // the top of the file: it moved to lib/dailyDraw.js so it stops riding into
   // the eager Home chunk via lib/quiz.js. Both awaits resolve in parallel and
   // the draw cannot run without QB anyway.
+  // retryImport, so Try again on a start that hangs here asks again at a new
+  // address (restartDailyDrawLoad below; round 14, 4 Dec 2026).
   const [{ QB }, { pickDailyQuestions }] = await Promise.all([
     loadQuestions(),
-    import('./lib/dailyDraw.js'),
+    retryImport(() => import('./lib/dailyDraw.js'), import.meta.url),
   ]);
   // Selection lives in src/lib/quiz.js — pure and tested. It must depend on the
   // date and nothing else (the Daily 7 feeds /c/ challenge links and an OG card),
@@ -755,7 +757,11 @@ async function getDailyQsForDate(date) {
     return { ...q, o: sh.map(i => q.o[i]), a: sh.indexOf(q.a), _histKey: histKey };
   });
 }
-function getDailyQs() { return getDailyQsForDate(new Date()); }  // returns Promise (delegates to async)
+function getDailyQs() { return getDailyQsForDate(new Date()); }
+// "Try again" on a Daily 7 start that hangs: a plain import that never answers
+// held every later start too. Same address as the import above.
+const loadDailyDraw = () => import('./lib/dailyDraw.js');
+function restartDailyDrawLoad() { try { abandonImport(loadDailyDraw, import.meta.url); } catch { /* the next start asks as before */ } }  // returns Promise (delegates to async)
 
 
 
@@ -3839,6 +3845,9 @@ function AppInner() {
   // Home on a slow start move `n` on, so the start they replaced cannot open
   // its quiz or drop the overlay when its load finally lands.
   const startTry = useRef({ n: 0, again: null });
+  // Try again on a club or league start calls the launcher's latest copy.
+  const launchClubRef = useRef(null);
+  const launchLeagueRef = useRef(null);
   const [result, setResult] = useState(null);
   const [wrongAnswers, setWrongAnswers] = useState([]);
   const [dailyReviewState, setDailyReviewState] = useState(null);
@@ -5410,10 +5419,20 @@ function AppInner() {
   // Launch a specific club's quiz directly (the Quiz picker, the all-clubs
   // screen and ?club= links). Prefers our verified, hint-bearing QB questions.
   const launchClubQuiz = useCallback(async (clubKey) => {
+    // ⚠️ THE SAME "Getting your questions" OVERLAY A HOME START SHOWS. A club
+    // start whose question file hung showed nothing at all: the tap seemed
+    // dead, a second tap joined the same hung load, and it never came back
+    // (round 14 bad-connection hunt, 4 Dec 2026). The overlay waits before it
+    // shows, so a normal start looks as it did; a slow one gets Try again
+    // and Back to Home (startTry, as in startMode).
+    setStartingQuiz(true);
+    const my = ++startTry.current.n;
+    startTry.current.again = () => launchClubRef.current?.(clubKey);
     try {
       // Lazy tables: in hand already unless this is the very first tap of a
       // cold boot on a slow line (App.jsx starts the load at module eval).
       const { CLUB_PACKS, CLUB_PACK_TO_QB } = await loadClubData();
+      if (my !== startTry.current.n) return; // given up on (Try again, Back to Home)
       const pack = CLUB_PACKS[clubKey];
       if (!pack) return;
       haptic("soft");
@@ -5426,6 +5445,7 @@ function AppInner() {
       if (qbName) {
         try {
           const { QB, conflictsWith } = await loadQuestions();
+          if (my !== startTry.current.n) return;
           // ⚠️ THE CLUB DRAW BYPASSES getQs, so the retired-tag filter there does
           // not reach it — 26 of the summer-2026 rows still carry a `club`.
           // The second implementation of the same rule, applied at the same time.
@@ -5501,6 +5521,7 @@ function AppInner() {
       // server answering 404). The loaders now ask again at a new address
       // (lib/retryImport.js, 3 Dec 2026), so a second tap is a real request;
       // the words still promise nothing, as the file may still be away.
+      if (my !== startTry.current.n) return;
       if (!qs.length) { showToast(tl(loadFailed ? "ts.clubLoadFail" : "ts.noClubQs"), loadFailed ? 4200 : undefined, loadFailed ? "fail" : null); return; }
       setActiveLeague(null);
       setActiveClub(clubKey);
@@ -5508,19 +5529,28 @@ function AppInner() {
       setQuestions(qs);
       setScreen("quiz");
     } catch (e) {
+      if (my !== startTry.current.n) return; // a start given up on: the newer one speaks
       showToast(tl("ts.clubFail"));
+    } finally {
+      if (my === startTry.current.n) setStartingQuiz(false);
     }
   }, [showToast]);
+  launchClubRef.current = launchClubQuiz;
 
   // Launch a single-competition quiz from the league picker. Questions keep
   // their real `cat` (unlike club quiz's cat:"ClubQuiz" re-tag), so each
   // answer feeds the matching competition rating on the Ball IQ card.
   const launchLeagueQuiz = useCallback(async (catKey) => {
+    const lg = LEAGUE_QUIZ_BY_CAT[catKey];
+    if (!lg) return;
+    // The same overlay as a club start (see launchClubQuiz above).
+    setStartingQuiz(true);
+    const my = ++startTry.current.n;
+    startTry.current.again = () => launchLeagueRef.current?.(catKey);
     try {
-      const lg = LEAGUE_QUIZ_BY_CAT[catKey];
-      if (!lg) return;
       haptic("soft");
       const { QB, conflictsWith } = await loadQuestions();
+      if (my !== startTry.current.n) return; // given up on (Try again, Back to Home)
       // Retired packs withheld here too — the league draw bypasses getQs, and
       // the summer-2026 rows carry real cats (Transfers, WorldCup, Managers…).
       const pool = QB.filter(q => q && q.cat === catKey && q.type === "mcq" && Array.isArray(q.o)
@@ -5552,9 +5582,13 @@ function AppInner() {
       setQuestions(qs);
       setScreen("quiz");
     } catch (e) {
+      if (my !== startTry.current.n) return; // a start given up on: the newer one speaks
       showToast(tl("ts.leagueFail"));
+    } finally {
+      if (my === startTry.current.n) setStartingQuiz(false);
     }
   }, [showToast]);
+  launchLeagueRef.current = launchLeagueQuiz;
   // The profile card's Play button, per face. Most faces are a league quiz;
   // CLUBS is the one with none (its rating is built from the club packs), and
   // handing "Clubs" to launchLeagueQuiz returned silently: Alex tapped Play
@@ -7823,7 +7857,7 @@ function AppInner() {
         {startingQuiz && (
           <div className="starting-quiz" role="status" aria-live="polite">
             <ScreenLoading label="Getting your questions"
-              onRetry={() => { const again = startTry.current.again; restartQuestionLoad(); again?.(); }}
+              onRetry={() => { const again = startTry.current.again; restartQuestionLoad(); restartDailyDrawLoad(); again?.(); }}
               onExit={() => { startTry.current.n++; setStartingQuiz(false); try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ } }} />
           </div>
         )}
