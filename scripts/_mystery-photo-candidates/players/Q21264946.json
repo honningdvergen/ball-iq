@@ -282,5 +282,23 @@
   "clean": 1,
   "best": "Mathias Jensen 27122025 (2).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mathias jensen\" filetype:bitmap filew:>499"
+  ],
+  "found": 38,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "file name: a joining word": 1,
+   "not a picture": 1,
+   "a scene, by its text": 4,
+   "outside his category: his whole name not in its file name or title": 9,
+   "under 400 px, or very wide": 4,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:07:30.901Z"
  }
 }
