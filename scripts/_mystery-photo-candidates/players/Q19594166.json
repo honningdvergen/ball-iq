@@ -1401,5 +1401,22 @@
   "clean": 0,
   "best": "Saša Lukić 20042025 (6).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"sasa lukic\" filetype:bitmap filew:>499"
+  ],
+  "found": 75,
+  "removed": {
+   "a scene, by its name": 2,
+   "already in his list, or already set aside there": 35,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 32,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:19:47.047Z"
  }
 }

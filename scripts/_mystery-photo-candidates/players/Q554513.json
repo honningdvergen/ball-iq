@@ -58,5 +58,31 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Patrick Herrmann (cropped).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Patrick Herrmann (footballer, born 1988)\")"
+  ],
+  [
+   "Patrick Herrmann.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Patrick Herrmann (footballer, born 1988)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"patrick herrmann\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 1,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:19:34.977Z"
  }
 }
