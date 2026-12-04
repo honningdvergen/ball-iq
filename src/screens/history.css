@@ -78,10 +78,10 @@
 .hs .hs-sq span.is-on{background:var(--accent);}
 .hs .hs-sq span.is-late{opacity:0.55;}
 .hs .hs-sq span.is-due{background:none;box-shadow:inset 0 0 0 1.5px var(--gold);}
-.hs .hs-ends{display:flex;justify-content:space-between;margin-top:10px;font-size:11px;line-height:1;font-weight:500;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.hs .hs-ends{display:flex;justify-content:space-between;margin-top:9px;font-size:12px;line-height:1;font-weight:500;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 
 /* ── "RECENT DAYS", alone on its line: 20 under the card before it, 10 over its own. */
-.hs .home-section-title{display:block;margin:20px 4px 10px;padding:0;font-size:11px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.hs .home-section-title{display:block;margin:20px 4px 9px;padding:0;font-size:12px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 
 /* ── The days: ONE card, a hairline between rows (inside the row's own height). */
 .hs .gp-list.hs-list{margin-top:0;padding:0 var(--hs-pad);}
@@ -103,7 +103,7 @@
 .hs .hs-c > *{flex:none;}
 /* A score: the number in white, its "/7" or "/10" small and grey beside it. */
 .hs .hs-c > b{font-size:16px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums;color:var(--t1);-webkit-text-fill-color:var(--t1);}
-.hs .hs-c > i{font-style:normal;font-size:11px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.hs .hs-c > i{font-style:normal;font-size:12px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 /* Solved: the green tick. Not solved: the red cross. Started and never finished: a small grey
    dot. Not played: a short grey dash. Not a game that day: nothing. */
 .hs .hs-c > svg,.hs .hs-c > u,.hs .hs-c > s,.hs .hs-c > .hs-tile{align-self:center;}
@@ -130,7 +130,7 @@
 .hs .hs-play:focus-visible span{box-shadow:0 0 0 2px var(--mode);}
 /* A run of days with nothing played: one quiet line, 34 high. A new player's last line, under
    Today: a little larger, 48 high. */
-.hs .hs-gap{position:relative;display:grid;place-items:center;height:34px;font-size:11px;line-height:1;font-weight:500;font-variant-numeric:tabular-nums;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.hs .hs-gap{position:relative;display:grid;place-items:center;height:34px;font-size:12px;line-height:1;font-weight:500;font-variant-numeric:tabular-nums;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 .hs .hs-gap.hs-first{height:48px;font-size:13.5px;text-align:center;}
 
 /* FIVE COLUMNS: Mystery Player after Top 10 (1 Dec 2026, DailyScreen.jsx listCols; Alex, 30 Nov:
