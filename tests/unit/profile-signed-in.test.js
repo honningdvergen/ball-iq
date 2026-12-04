@@ -79,8 +79,10 @@ describe('what a signed-in player sees on a phone', () => {
     // rated player, the higher total score first.
     expect(text(mates)).toMatch(/\|1\|Alex\|\d+\|2\|Jo\|–\|3\|Sam Lee\|–\|4\|Add a mate\|1 request waiting\|Invite\|/);
     expect((mates.match(/class="sp-mate is-me"/g) || []).length).toBe(1);
-    // A mate's row is a button that opens their profile; the player's own row is not.
-    expect(mates).toContain('<button type="button" class="sp-mate" aria-label="View Jo&#x27;s profile">');
+    // A mate's row is a button that opens their profile; the player's own row is not. Since
+    // 4 Dec 2026 (round 11) it is named by what it prints, with no aria-label (WCAG 2.5.3).
+    expect(mates).toContain('<button type="button" class="sp-mate">');
+    expect(mates).not.toContain('class="sp-mate" aria-label=');
     // Alone and nothing loaded yet: the player's row with no place printed, and the seat.
     const solo = alone.slice(alone.indexOf('sp-mates'), alone.indexOf('>Next up<'));
     expect(text(solo)).toMatch(/^[^|]*\|Alex\|–\|Add a mate\|Invite\|/);

@@ -246,7 +246,6 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
           return (
             <Row key={r.abbr} type={pickable ? "button" : undefined} className={pickable ? "bq-pick" : undefined}
               onClick={pickable ? onPickLeague : undefined}
-              aria-label={pickable ? t("cf.change", { c: compName(r) }) : undefined}
               style={{
               display: "flex", alignItems: "center", gap: k("var(--bq-face-rg, 9px)", long ? "var(--bq-rg-long, var(--bq-rg, 9px))" : "var(--bq-rg, 9px)"),
               /* Fixed height for the reason the old chips had one: nothing in
@@ -264,7 +263,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
             }}>
               <span aria-hidden="true" style={{ width: 8, height: 8, borderRadius: "50%", flexShrink: 0, background: lift(r.color) }} />
               <span style={{ flex: 1, minWidth: 0, fontSize: lab.size, fontWeight: k(800, 700), letterSpacing: lab.tracking, color: pal.text, opacity: k(0.72, 0.62), overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-                {r.abbr}{pickable ? <span aria-hidden="true" style={{ opacity: 0.55, marginLeft: k(5, "var(--bq-chev, 5px)"), fontWeight: 900 }}>›</span> : null}
+                {r.abbr}{pickable ? <span role="img" aria-label={t("cf.change", { c: compName(r) })} style={{ opacity: 0.55, marginLeft: k(5, "var(--bq-chev, 5px)"), fontWeight: 900 }}>›</span> : null}
               </span>
               {has ? (
                 <span style={{ fontSize: k(21, 16), fontWeight: k(900, 800), color: r.rating === best ? pal.accent : pal.text, opacity: r.rating === best ? 1 : k(0.92, 1), fontVariantNumeric: "tabular-nums" }}>{r.rating}</span>

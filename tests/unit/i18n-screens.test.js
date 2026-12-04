@@ -602,6 +602,13 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // LEAGUE_FACES colour, with swatchEdge's faint ring on the two dark ones (EPL, L1); Automatic gets
 // lucide's sparkles at 18 on var(--s2) in var(--t2). The old golden rewritten by it equals the new
 // render byte for byte.
+// INTENDED CHANGE, 4 Dec 2026 (round 11: Profile controls named by their printed words; axe
+// label-content-name-mismatch, serious, WCAG 2.5.3). 14 entries moved, the Profile pages that draw
+// the name button, a mate's row or the card's league row, and only those. The rules, exact: the
+// name button loses its aria-label ("Set your name" is what it prints; with a name printed, the
+// pencil becomes role="img" named "Edit your name" in place of aria-hidden); a mate's row loses
+// "View <name>'s profile"; the card's league row loses its label and its chevron, aria-hidden
+// before, carries it as role="img". The old golden rewritten by them equals the new render.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
