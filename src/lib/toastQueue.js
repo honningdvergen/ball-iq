@@ -54,7 +54,10 @@ export function createToastQueue({ show, hide, now = () => Date.now(), setT = se
         current.payload = payload;
         current.startedAt = now();
         show(kind, payload);
-        arm(current.startedAt + duration);
+        // A streak toast already waiting keeps its cut: the new plain toast
+        // gets CUT_SHORT_MS to be read, not its full time (round 13).
+        const streakWaits = kind === 'plain' && waiting.some((w) => w.kind === 'streak');
+        arm(current.startedAt + (streakWaits ? Math.min(duration, CUT_SHORT_MS) : duration));
         return;
       }
       wait(item);
