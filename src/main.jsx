@@ -224,6 +224,23 @@ try {
       // that works for one that may not come back. A background warm-up that
       // fails in a tunnel used to do exactly that, mid-game.
       if (typeof navigator !== 'undefined' && navigator.onLine === false) return
+      // ⚠️ NOT IN THE MIDDLE OF A ROUND. A background warm-up chunk that failed
+      // on a bad connection (still "online") reloaded the page mid-quiz: the
+      // round was thrown away and the player landed on Home with no word why
+      // (round 14 hunt, 4 Dec 2026, WebKit and Chromium). The round's own code
+      // is already loaded, so nothing the player is doing needs this reload. It
+      // returns BEFORE the ten-minute guard is spent, so the next failure after
+      // the round still heals.
+      // App.jsx sets in-focused-play on body for every game screen, but it goes
+      // on as soon as the screen is chosen, BEFORE that screen's own file has
+      // arrived. When it is that file that failed (a stale deploy), the screen
+      // shows a loader or the snag card, a .state-area, and no round is running:
+      // that case still heals, as it always did (checked against the old build:
+      // a 404 on Footle's file reloads and recovers, both builds).
+      try {
+        const b = document.body
+        if (b && b.classList.contains('in-focused-play') && !document.querySelector('.state-area')) return
+      } catch { /* heal as before */ }
       // One auto-reload per ten minutes. It was one per session, for ever: a
       // tab kept open across two deploys healed the first and dead-ended on
       // the second. And no working guard means no reload at all: with storage
