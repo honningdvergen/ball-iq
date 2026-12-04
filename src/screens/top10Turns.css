@@ -34,6 +34,12 @@
 .tt-sc.is-out .pp-disc, .tt-sc.is-out .tt-stk, .tt-sc.is-out .tt-sc-n { opacity: .6; }
 .tt-sc-t { min-width: 0; display: flex; flex-direction: column; gap: 7px; }
 .tt-sc-t b { font: 700 15px/1 var(--font); color: var(--t1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* The name is cut off only sideways. At a line of 1 the hidden overflow took
+   the tail off the y in "Player 1" (worst with the phone's Larger Text, where
+   the glyphs outgrow the box), and would take the top off an accented capital.
+   So its box is 3 taller each way, and takes the same 3 back: the chip keeps
+   its height (the race's rule, moved here from mysteryRace.css on 4 Dec 2026). */
+.tt-sc-t b { padding: 3px 0; margin: -3px 0; }
 /* A NAME IN A CHIP IS NEVER CUT (3 Dec 2026, round 7: "Jugador 1" lost its end
    at 375 and 320, every name at large text). Measured (lib/fitNames.js
    fitChipNames): a name that fits keeps today's chip. If one does not, every
@@ -92,7 +98,7 @@
 /* A right name: a tick, the name, its number. */
 .tt-ok { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--grn-ink); display: grid; place-items: center; font-style: normal; transition: opacity .2s; }
 .tt-ok svg { display: block; }
-.tt-say b { flex: 1; min-width: 0; font: 700 17px/1 var(--font); color: var(--t1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tt-say b { flex: 1; min-width: 0; font: 700 17px/1.25 var(--font); color: var(--t1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tt-say i { flex: none; font: 700 13.5px/1 var(--font); font-style: normal; color: var(--pc); font-variant-numeric: tabular-nums; transition: opacity .2s; }
 .tt-say i.is-quiet { font-weight: 500; color: var(--t2); }
 .tt-fld.is-fly .tt-ok, .tt-fld.is-fly .tt-say i { opacity: 0; }
@@ -134,7 +140,13 @@
 .tt-r { display: flex; align-items: center; gap: 12px; height: var(--tt-row); padding: 0 14px; transition: background-color .7s ease; }
 .tt-r + .tt-r { box-shadow: inset 0 1px 0 rgba(255,255,255,.07); }
 .tt-r u { flex: none; width: 26px; height: 26px; border-radius: 8px; background: var(--s2); color: var(--t2); display: grid; place-items: center; font: 700 13.5px/1 var(--font); text-decoration: none; font-variant-numeric: tabular-nums; transition: background-color .3s, color .3s; }
-.tt-r b { flex: 1; min-width: 0; font: 600 16px/1 var(--font); color: var(--t1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: opacity .13s; }
+/* A row's name or figure is one line in a box that fits its glyphs (1.25, 4 Dec
+   2026): at a line of 1 the box was an em high, so the hidden overflow took the
+   tails off g and y at 100% in WebKit and more so with the phone's Larger Text.
+   The row is a fixed 46 and the line is centred in it, so nothing moves. The
+   field's name (.tt-say b) takes the same 1.25, so a name flying from the field
+   lands where its row draws it. */
+.tt-r b { flex: 1; min-width: 0; font: 600 16px/1.25 var(--font); color: var(--t1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: opacity .13s; }
 .tt-r b.q { font-weight: 500; color: var(--t3); }
 /* EVERY ROW ONE HEIGHT, NO NAME CUT (3 Dec 2026, round 7; Alex: "i hate when
    lines have different spacing, 8 is bigger than 7 and 9"). One size per
