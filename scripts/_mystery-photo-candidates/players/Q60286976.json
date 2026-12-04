@@ -931,5 +931,109 @@
   "list": [],
   "at": "2026-12-04T09:51:14.175Z",
   "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "the same photograph twice": 1
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Maxence Lacroix France v Norway 26 June 26-031 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Maxence_Lacroix_France_v_Norway_26_June_26-031_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Maxence_Lacroix_France_v_Norway_26_June_26-031_%28cropped%29.jpg/500px-Maxence_Lacroix_France_v_Norway_26_June_26-031_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 750,
+     "original": false
+    },
+    "original": {
+     "w": 2420,
+     "h": 3628,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Maxence_Lacroix_France_v_Norway_26_June_26-031_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "date": "2026-06-26 14:52:15",
+    "object": "Maxence Lacroix France v Norway 26 June 26-031 (cropped)",
+    "desc": "Maxence Lacroix during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+    "cats": [
+     "2026 FIFA World Cup Match 61, Norway v France",
+     "Kouadio Manu Koné",
+     "Maxence Lacroix",
+     "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "maxencelacroixfrancevnorway26june26031",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: also in another person's category (also in a category of another player (\"Kouadio Manu Koné\")); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "2420 x 3628: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -3,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.041,
+      "sharp": 1710,
+      "quality": null,
+      "lum": 173,
+      "faceShare": 0.484,
+      "pitch": 8,
+      "faces": 1,
+      "facePx": 242
+     },
+     "face": {
+      "x": 0.2440548539161682,
+      "y": 0.15211854875087738,
+      "w": 0.4841843843460083,
+      "h": 0.32283157110214233,
+      "conf": 0.7731063961982727
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 2420,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 88,
+     "rank": 1
+    },
+    "setAside": "also in another person's category (also in a category of another player (\"Kouadio Manu Koné\"))"
+   }
+  ],
+  "at": "2026-12-04T11:28:09.550Z"
  }
 }

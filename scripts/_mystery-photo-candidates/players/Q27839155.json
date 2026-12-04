@@ -275,5 +275,106 @@
   "list": [],
   "at": "2026-12-04T09:50:56.102Z",
   "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "face: more than one face": 1
+  },
+  "measured": 2,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Ben White 2023 cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ben_White_2023_cropped.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ben_White_2023_cropped.jpg/500px-Ben_White_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 750,
+     "original": false
+    },
+    "original": {
+     "w": 720,
+     "h": 1080,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ben_White_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Daxipedia",
+    "date": "2023-11-18 17:38:30",
+    "object": "Ben White 2023 cropped",
+    "desc": "Top 14 2023-2024 ‒ 18 November 2023, Stade Marcel-Michelin . Match between: ASM Clermont Auvergne ‒ RC Toulon",
+    "cats": [
+     "Ben White (rugby union player)"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "benwhite2023",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: also in another person's category (also in a namesake's category (\"Ben White (rugby union player)\")); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2023, after he was 15",
+     "720 x 1080: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -5,
+      "roll": 4,
+      "eyes": 2,
+      "noseOffset": 0.064,
+      "sharp": 12736,
+      "quality": null,
+      "lum": 141,
+      "faceShare": 0.42,
+      "pitch": 1,
+      "faces": 1,
+      "facePx": 128
+     },
+     "face": {
+      "x": 0.40205252170562744,
+      "y": 0.1751575469970703,
+      "w": 0.25531625747680664,
+      "h": 0.17019575834274292,
+      "conf": 0.8962565064430237
+     },
+     "crop": {
+      "x": 0.2376,
+      "y": 0.0363,
+      "s": 0.6079,
+      "side": 438,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 69,
+     "rank": 1
+    },
+    "setAside": "also in another person's category (also in a namesake's category (\"Ben White (rugby union player)\"))"
+   }
+  ],
+  "at": "2026-12-04T11:28:05.587Z"
  }
 }
