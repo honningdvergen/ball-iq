@@ -71,7 +71,34 @@
     "2536 x 3676: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.317,
+     "sharp": 520,
+     "quality": null,
+     "lum": 50,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 181
+    },
+    "face": {
+     "x": 0.22317038476467133,
+     "y": 0.15663333237171173,
+     "w": 0.36262255907058716,
+     "h": 0.2500969171524048,
+     "conf": 0.8121381998062134
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -114,7 +141,34 @@
     "3456 x 5184: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.311,
+     "sharp": 566,
+     "quality": null,
+     "lum": 51,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 128
+    },
+    "face": {
+     "x": 0.4297269582748413,
+     "y": 0.32020002603530884,
+     "w": 0.2567272186279297,
+     "h": 0.17115280032157898,
+     "conf": 0.8831865191459656
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -157,9 +211,59 @@
     "1936 x 1296: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 817,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 85
+    },
+    "face": {
+     "x": 0.4362289309501648,
+     "y": 0.23182755708694458,
+     "w": 0.1690545678138733,
+     "h": 0.2523646056652069,
+     "conf": 0.9702451825141907
+    },
+    "crop": {
+     "x": 0.3185,
+     "y": 0.0258,
+     "s": 0.4025,
+     "side": 779,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 64,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T23:46:26.762Z"
+ "at": "2026-12-03T23:46:26.762Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:23:35.553Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Trainingseinheit auf Schalke – Carlos Zambrano.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
