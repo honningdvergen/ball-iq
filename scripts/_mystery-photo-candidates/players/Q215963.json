@@ -126,9 +126,60 @@
     "648 x 798: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.137,
+     "sharp": 866,
+     "quality": null,
+     "lum": 71,
+     "faceShare": 0.42,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 201
+    },
+    "face": {
+     "x": 0.3396665155887604,
+     "y": 0.17103439569473267,
+     "w": 0.40240851044654846,
+     "h": 0.3265516459941864,
+     "conf": 0.7052736282348633
+    },
+    "crop": {
+     "x": 0.0419,
+     "y": 0,
+     "s": 0.9581,
+     "side": 621,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 23,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T16:32:20.620Z"
+ "at": "2026-12-04T16:32:20.620Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:34:28.102Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Zubizarreta exposure (2013).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

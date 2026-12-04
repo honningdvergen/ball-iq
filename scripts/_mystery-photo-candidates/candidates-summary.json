@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:48:08.833Z",
+ "generated": "2026-12-04T18:43:31.019Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 32326,
-  "ok": 32030,
+  "lines": 33988,
+  "ok": 33681,
   "s429": 11,
   "s503": 37,
   "noAnswer": 0
@@ -1929,9 +1929,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1302,
-  "withCleanFrame": 428,
-  "withPassingFrame": 627,
+  "measuredPlayers": 1305,
+  "withCleanFrame": 429,
+  "withPassingFrame": 630,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -5404,7 +5404,9 @@
    "category": "Harry Maguire",
    "listed": 178,
    "candidates": 8,
-   "measuredOnMac": 7
+   "measuredOnMac": 7,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q59306386",
@@ -13958,7 +13960,9 @@
    "category": "Thomas Müller",
    "listed": 140,
    "candidates": 45,
-   "measuredOnMac": 36
+   "measuredOnMac": 36,
+   "cloudPass": 4,
+   "cloudClean": 1
   },
   {
    "id": "Q184586",
@@ -15264,7 +15268,9 @@
    "category": "Timo Werner",
    "listed": 124,
    "candidates": 33,
-   "measuredOnMac": 19
+   "measuredOnMac": 19,
+   "cloudPass": 3,
+   "cloudClean": 0
   },
   {
    "id": "Q76089",

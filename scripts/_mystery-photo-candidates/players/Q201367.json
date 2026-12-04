@@ -125,7 +125,11 @@
     "437 x 656: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 2,
@@ -168,7 +172,34 @@
     "4644 x 3060: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -52,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.493,
+     "sharp": 92,
+     "quality": null,
+     "lum": 125,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.3094969391822815,
+     "y": 0.24748936295509338,
+     "w": 0.09449988603591919,
+     "h": 0.1436079740524292,
+     "conf": 0.935033917427063
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -213,7 +244,48 @@
     "743 x 660: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.188,
+     "sharp": 212,
+     "quality": null,
+     "lum": 85,
+     "faceShare": 0.42,
+     "pitch": 28,
+     "faces": 1,
+     "facePx": 54
+    },
+    "face": {
+     "x": 0.5143551826477051,
+     "y": 0.09974440187215805,
+     "w": 0.10801231861114502,
+     "h": 0.12164286524057388,
+     "conf": 0.7161580920219421
+    },
+    "crop": {
+     "x": 0.42,
+     "y": 0.0006,
+     "s": 0.2572,
+     "side": 191,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 5,
+    "rank": 1
+   }
   },
   {
    "order": 4,
@@ -256,9 +328,46 @@
     "700 x 525: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 25,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.22,
+     "sharp": 718,
+     "quality": null,
+     "lum": 172,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 218
+    },
+    "face": {
+     "x": 0.37207871675491333,
+     "y": 0.283253014087677,
+     "w": 0.43550246953964233,
+     "h": 0.5806522369384766,
+     "conf": 0.9389533400535583
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T16:32:36.694Z"
+ "at": "2026-12-04T16:32:36.694Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:34:52.329Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Van der Wiel Ajax.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
