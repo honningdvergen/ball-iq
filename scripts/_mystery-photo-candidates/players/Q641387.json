@@ -79,9 +79,57 @@
     "761 x 913: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 20,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.192,
+     "sharp": 212,
+     "quality": null,
+     "lum": 138,
+     "faceShare": 0.466,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 233
+    },
+    "face": {
+     "x": 0.3051261305809021,
+     "y": 0.19789300858974457,
+     "w": 0.46575355529785156,
+     "h": 0.3881635069847107,
+     "conf": 0.8538353443145752
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 761,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 36,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-03T23:55:30.807Z"
+ "at": "2026-12-03T23:55:30.807Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:38:12.223Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Raul de Tomas 2019.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

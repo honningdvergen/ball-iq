@@ -134,7 +134,47 @@
     "892 x 1071: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 292,
+     "quality": null,
+     "lum": 88,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 160
+    },
+    "face": {
+     "x": 0.3508480191230774,
+     "y": 0.15063831210136414,
+     "w": 0.32043659687042236,
+     "h": 0.26704296469688416,
+     "conf": 0.9347440600395203
+    },
+    "crop": {
+     "x": 0.1295,
+     "y": 0,
+     "s": 0.7629,
+     "side": 681,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -178,7 +218,34 @@
     "3157 x 3705: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 31,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.198,
+     "sharp": 98,
+     "quality": null,
+     "lum": 115,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 156
+    },
+    "face": {
+     "x": 0.4433446526527405,
+     "y": 0.1805640459060669,
+     "w": 0.31186819076538086,
+     "h": 0.26574277877807617,
+     "conf": 0.8130202293395996
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -222,7 +289,34 @@
     "3106 x 3866: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 36,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.282,
+     "sharp": 88,
+     "quality": null,
+     "lum": 118,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 100
+    },
+    "face": {
+     "x": 0.4800662100315094,
+     "y": 0.11073309183120728,
+     "w": 0.20084795355796814,
+     "h": 0.1614454984664917,
+     "conf": 0.8546831011772156
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -266,7 +360,34 @@
     "2453 x 3206: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.232,
+     "sharp": 109,
+     "quality": null,
+     "lum": 110,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 126
+    },
+    "face": {
+     "x": 0.456778347492218,
+     "y": 0.11798010021448135,
+     "w": 0.2524455189704895,
+     "h": 0.1932702362537384,
+     "conf": 0.8618804216384888
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 5,
@@ -309,7 +430,34 @@
     "879 x 1079: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.325,
+     "sharp": 311,
+     "quality": null,
+     "lum": 81,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 222
+    },
+    "face": {
+     "x": 0.1260584145784378,
+     "y": 0.2248535007238388,
+     "w": 0.4436454772949219,
+     "h": 0.36128681898117065,
+     "conf": 0.9412005543708801
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -353,7 +501,19 @@
     "4896 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 7,
@@ -397,9 +557,46 @@
     "5184 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 56,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.491,
+     "sharp": 480,
+     "quality": null,
+     "lum": 121,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 91
+    },
+    "face": {
+     "x": 0.5667086839675903,
+     "y": 0.3936406672000885,
+     "w": 0.18165040016174316,
+     "h": 0.27281245589256287,
+     "conf": 0.6568208932876587
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 7,
- "at": "2026-12-03T23:55:22.780Z"
+ "at": "2026-12-03T23:55:22.780Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:38:08.310Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 1,
+  "clean": 0,
+  "best": "David Brooks in 2024.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
