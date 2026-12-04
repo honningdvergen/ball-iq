@@ -865,7 +865,45 @@
     "629 x 830: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -12,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.106,
+     "sharp": 481,
+     "quality": null,
+     "lum": 182,
+     "faceShare": 0.592,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 296
+    },
+    "face": {
+     "x": 0.15081967413425446,
+     "y": 0.2583942711353302,
+     "w": 0.5920478105545044,
+     "h": 0.4487437903881073,
+     "conf": 0.9218899011611938
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0478,
+     "s": 1,
+     "side": 629,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -909,7 +947,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.242,
+     "sharp": 1830,
+     "quality": null,
+     "lum": 148,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 144
+    },
+    "face": {
+     "x": 0.32826071977615356,
+     "y": 0.1497431993484497,
+     "w": 0.28888678550720215,
+     "h": 0.1925947666168213,
+     "conf": 0.7897720336914062
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -952,7 +1017,19 @@
     "629 x 905: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -996,9 +1073,46 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 61,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.497,
+     "sharp": 46,
+     "quality": null,
+     "lum": 126,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 34
+    },
+    "face": {
+     "x": 0.4372375011444092,
+     "y": 0.16719725728034973,
+     "w": 0.06879156827926636,
+     "h": 0.10328096151351929,
+     "conf": 0.7371845841407776
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T17:57:37.337Z"
+ "at": "2026-12-03T17:57:37.337Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:13:14.002Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Goncalo Ramos 2020.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
