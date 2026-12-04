@@ -114,7 +114,7 @@ function ScoreCell({ state, text, theme, w = COL_W }) {
   return (
     <span style={base} aria-hidden="true">
       {state === "win"
-        ? <span style={{ display: "inline-flex", alignItems: "center", gap: 3, padding: "3px 8px", borderRadius: 999, background: theme.chipBg, fontFamily: MONO, fontSize: 11.5, fontWeight: 800, color: theme.fg, fontVariantNumeric: "tabular-nums" }}>{text}</span>
+        ? <span style={{ display: "inline-flex", alignItems: "center", gap: 3, padding: "3px 8px", borderRadius: 999, background: theme.chipBg, fontFamily: MONO, fontSize: 12, lineHeight: "14px", fontWeight: 800, color: theme.fg, fontVariantNumeric: "tabular-nums" }}>{text}</span>
         : state === "miss"
         ? <span style={{ display: "inline-flex", color: "#FF6B6B" }} aria-label={t("gc.missed")}><X size={14} strokeWidth={2.6} /></span>
         : state === "open"
@@ -150,7 +150,7 @@ function ReplayCell({ w, theme, label, onTap }) {
       <button onClick={onTap} aria-label={label} title={label}
         style={{ display: "inline-flex", alignItems: "center", justifyContent: "center",
           height: 26, padding: "0 8px", borderRadius: 999, background: theme.btnBg,
-          border: theme.btnBd, fontSize: 11.5, fontWeight: 800, color: theme.fg,
+          border: theme.btnBd, fontSize: 12, fontWeight: 800, color: theme.fg,
           letterSpacing: 0.1, cursor: "pointer", fontFamily: "inherit", lineHeight: 1 }}>{t("common.play")}</button>
     </span>
   );
@@ -1296,7 +1296,7 @@ function DailyTabScreenImpl({ profile, xp, shieldCount, dailyHistory, startMode,
                               style={{ display: "flex", alignItems: "center", borderRadius: 13, background: "var(--s1)", border: "1px solid var(--border)", padding: "11px 16px" }}>
                               <div style={{ flex: 1, minWidth: 0 }}>
                                 <span style={{ fontSize: 13.5, fontWeight: 700, color: "var(--t1)" }}>{m.dateLabel}</span>{" "}
-                                <span style={{ fontSize: 11, color: "var(--t3)" }}>{m.dateSub}</span>
+                                <span style={{ fontSize: 12, color: "var(--t3)" }}>{m.dateSub}</span>
                               </div>
                               {cells.map(c => (
                                 c.key === "daily7" && catchUp ? (
