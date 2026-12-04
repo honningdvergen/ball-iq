@@ -445,5 +445,19 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"arnau francisco tenas bazan\" filetype:bitmap filew:>499",
+   "\"arnau tenas\" filetype:bitmap filew:>499"
+  ],
+  "found": 70,
+  "removed": {
+   "already in his list, or already set aside there": 69,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:18:54.948Z"
  }
 }

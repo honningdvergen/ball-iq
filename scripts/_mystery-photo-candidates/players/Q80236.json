@@ -348,5 +348,18 @@
   "clean": 1,
   "best": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro-2.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"robin knoche\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "a scene, by its name": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:19:22.208Z"
  }
 }

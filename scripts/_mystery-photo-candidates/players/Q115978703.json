@@ -423,18 +423,153 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Diego Gomez France v Paraguay 4 July 2026-141 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Gomez_France_v_Paraguay_4_July_2026-141_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Diego_Gomez_France_v_Paraguay_4_July_2026-141_%28cropped%29.jpg/500px-Diego_Gomez_France_v_Paraguay_4_July_2026-141_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 898,
+    "original": false
+   },
+   "original": {
+    "w": 1774,
+    "h": 3186,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Diego_Gomez_France_v_Paraguay_4_July_2026-141_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:10:13",
+   "object": "Diego Gomez France v Paraguay 4 July 2026-141 (cropped)",
+   "desc": "Diego Gomez during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "diegogomezfrancevparaguay4july2026141",
+   "photoNumber": null,
+   "query": "diego alexander gomez amarilla",
+   "passed": [
+    "found by a search of all of Commons for \"diego alexander gomez amarilla\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1774 x 3186: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Diego Gomez France v Paraguay 4 July 2026-147.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Gomez_France_v_Paraguay_4_July_2026-147.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Diego_Gomez_France_v_Paraguay_4_July_2026-147.jpg/500px-Diego_Gomez_France_v_Paraguay_4_July_2026-147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Diego_Gomez_France_v_Paraguay_4_July_2026-147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:22:16",
+   "object": "Diego Gomez France v Paraguay 4 July 2026-147",
+   "desc": "Diego Gomez during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "diegogomezfrancevparaguay4july2026147",
+   "photoNumber": null,
+   "query": "diego alexander gomez amarilla",
+   "passed": [
+    "found by a search of all of Commons for \"diego alexander gomez amarilla\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Diego Gomez France v Paraguay 4 July 2026-152.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Diego_Gomez_France_v_Paraguay_4_July_2026-152.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Diego_Gomez_France_v_Paraguay_4_July_2026-152.jpg/500px-Diego_Gomez_France_v_Paraguay_4_July_2026-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Diego_Gomez_France_v_Paraguay_4_July_2026-152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 18:24:54",
+   "object": "Diego Gomez France v Paraguay 4 July 2026-152",
+   "desc": "Diego Gomez during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "diegogomezfrancevparaguay4july2026152",
+   "photoNumber": null,
+   "query": "diego alexander gomez amarilla",
+   "passed": [
+    "found by a search of all of Commons for \"diego alexander gomez amarilla\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-03T23:49:36.062Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T04:26:43.533Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 1,
-  "clean": 0,
-  "best": "Diego Gomez France v Paraguay 4 July 2026-024.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"diego gomez\" filetype:bitmap filew:>499",
+   "\"diego alexander gomez amarilla\" filetype:bitmap filew:>499"
+  ],
+  "found": 116,
+  "removed": {
+   "already in his list, or already set aside there": 38,
+   "file name: another player's whole name": 3,
+   "file name: another player's last name": 22,
+   "file name: a joining word": 7,
+   "art, by its name": 2,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 25,
+   "outside his category: no date, or a date outside his playing years": 3,
+   "the same photograph twice": 1,
+   "art, by its text or categories": 6,
+   "under 400 px, or very wide": 3,
+   "licence or author": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T06:19:15.216Z"
  }
 }
