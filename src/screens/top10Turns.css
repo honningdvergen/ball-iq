@@ -38,7 +38,7 @@
    the tail off the y in "Player 1" (worst with the phone's Larger Text, where
    the glyphs outgrow the box), and would take the top off an accented capital.
    So its box is 3 taller each way, and takes the same 3 back: the chip keeps
-   its height (the race's rule, moved here from mysteryRace.css on 4 Dec 2026). */
+   its height (the race's own rule in mysteryRace.css, here too since 4 Dec 2026). */
 .tt-sc-t b { padding: 3px 0; margin: -3px 0; }
 /* A NAME IN A CHIP IS NEVER CUT (3 Dec 2026, round 7: "Jugador 1" lost its end
    at 375 and 320, every name at large text). Measured (lib/fitNames.js
