@@ -1,0 +1,34 @@
+{
+ "id": "Q211151",
+ "name": "Stephen Appiah",
+ "era": "everyone else",
+ "rank": 1918,
+ "category": "Stephen Appiah",
+ "categoriesOnRecord": [
+  "Stephen Appiah"
+ ],
+ "p18": [
+  "StephenAppiah.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stephen Appiah"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:00:31.595Z"
+}
