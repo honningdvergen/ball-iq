@@ -365,11 +365,19 @@ function DraftInfo({ onClose }) {
   );
 }
 
-// A word under 9 letters with soft hyphens in it (lib/draftNames.js), in a span
-// of its own, so the drafting pitch can keep it whole (draft.css .dr-whole).
+// A name with a word under 9 letters that has soft hyphens in it (lib/draftNames.js)
+// is drawn twice, one shown at a time (draft.css .dr-nm): with that word whole,
+// and as it was. The drafting pitch shows the whole one unless no size fits it
+// (Pitch adds .is-brk). Not CSS hyphens on the word: WebKit did not lay a name
+// out again when its word's hyphens changed after the first layout.
 const SOFT = "\u00AD";
-const keepShortWhole = (label) => label.split(/(\s+|-)/).map((p, i) =>
-  (p.includes(SOFT) && [...p].length - p.split(SOFT).length + 1 < 9 ? <span key={i} className="dr-whole">{p}</span> : p));
+const isShortSoft = (p) => p.includes(SOFT) && [...p].length - p.split(SOFT).length + 1 < 9;
+const keepShortWhole = (label) => {
+  const parts = label.split(/(\s+|-)/);
+  if (!parts.some(isShortSoft)) return label;
+  const whole = parts.map((p) => (isShortSoft(p) ? p.split(SOFT).join("") : p)).join("");
+  return <><span className="dr-nm is-whole">{whole}</span><span className="dr-nm is-soft">{label}</span></>;
+};
 
 // The eleven so far, attack at the top. A place lights up when it is filled;
 // the man being considered shows where he would go. Each man stands on his own
