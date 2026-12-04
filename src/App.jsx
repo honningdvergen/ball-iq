@@ -7464,7 +7464,11 @@ function AppInner() {
 
   // Below openFriendProfile on purpose — the listener calls it (E15).
   useEffect(() => {
-    const goHome = () => { setScreen("home"); setTab("home"); };
+    // The app's own go-home event (the slow-load note's Back to Home, a crash
+    // card's way out). It clears a past day as goHome does (round 13 bug hunt,
+    // 4 Dec 2026): it used to leave archiveDate set, so the next tap on Footle,
+    // Top 10 or Mystery on Home opened that past day, not today.
+    const goHome = () => { setArchiveDate(null); archiveFromTabRef.current = false; setScreen("home"); setTab("home"); };
     // Hard-gate dismissal ("Not now" on the online/friends wall) returns to the
     // tab the user was actually on. Home discarded their intent: they tapped
     // Create Room, got walled, and landed somewhere with no trace of the thing
