@@ -16,6 +16,9 @@
 //        hero, list  the thumbnail width that gives the 104 / 52 crop 3x its
 //            display size, or 0 when the picture cannot serve that size
 //        a, l, pg  author, licence, Commons page (the "Photo credits" sheet)
+//        f   our own copy's file name in public/mystery-faces/ (hostedFile()
+//            in lib/photoCrop.js); run scripts/host-mystery-photos.mjs next
+//            to make any copy that is missing
 //
 // ⚠️ THE GATE. An id is written only if it is on the reviewed list AND the
 // picture and crop the owner approved are still exactly what the picks file
@@ -33,3 +36,4 @@ const { out, dropped } = leanPhotos(picks, reviewed);
 writeFileSync('src/data/mysteryPhotoLean.json', JSON.stringify(out));
 console.log(`photos written: ${Object.keys(out).length} (reviewed: ${Object.keys(reviewed).length})`);
 if (dropped.length) console.log(`reviewed but changed since, NOT written: ${dropped.join(', ')}`);
+console.log('next: node scripts/host-mystery-photos.mjs (our own copy of any new photo; the tests fail without it)');

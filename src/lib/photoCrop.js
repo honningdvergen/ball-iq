@@ -125,13 +125,50 @@ export function leanPhotos(picks, reviewed) {
   for (const [id, entry] of Object.entries(reviewed || {})) {
     const v = approvedPick(id, entry, picks);
     if (!v || !(v.crop?.srcW?.list > 0)) { dropped.push(id); continue; }
-    out[id] = {
+    const e = {
       u: v.url, w: v.w, h: v.h, x: v.crop.x, y: v.crop.y, s: v.crop.s,
       hero: v.crop.srcW.hero || 0, list: v.crop.srcW.list || 0,
       a: v.author, l: v.licence, pg: v.page,
     };
+    e.f = hostedFile(id, e);
+    out[id] = e;
   }
   return { out, dropped };
+}
+
+// ── Our own copy (4 Dec 2026) ───────────────────────────────────────────────
+// Every approved photo is ALSO served from Ball IQ's own hosting: the crop cut
+// out once, square, as webp, in public/mystery-faces/ (scripts/host-mystery-
+// photos.mjs). Vercel serves it on the web and the same file is inside the
+// iOS and Android apps, so a face no longer depends on Wikimedia being fast,
+// or not rate-limiting the phone's address (it answers uncached thumbnails
+// with 429 to busy shared addresses). The Commons thumbnail stays as the
+// fallback when our copy fails, then the shirt. Credits still name the
+// original Commons file (a, l, pg are untouched).
+
+/** The folder under public/ (and the native web copy) that holds the copies. */
+export const HOSTED_DIR = 'mystery-faces';
+
+/** Our copy's side in pixels: three times the finish's 104, or the list's 52 for a picture that cannot serve 104. */
+export function hostedPx(entry) {
+  return entry?.hero > 0 ? HERO_PX * DENSITY : LIST_PX * DENSITY;
+}
+
+/** 32-bit FNV-1a as 8 hex digits: a short, stable name for a picture and its crop. */
+function fnv1a(str) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+  return (h >>> 0).toString(16).padStart(8, '0');
+}
+
+/**
+ * Our copy's file name for one lean entry. It hashes the Commons file, the
+ * crop and the size, so a re-approved picture or crop gets a NEW name and an
+ * old copy can never be shown in its place (and the name can be cached forever).
+ */
+export function hostedFile(id, entry) {
+  const base = String(entry?.u || '').split(/[?#]/)[0];
+  return `${id}-${fnv1a(`${base}|${entry?.x}|${entry?.y}|${entry?.s}|${hostedPx(entry)}`)}.webp`;
 }
 
 /**
@@ -164,7 +201,8 @@ export function cropStyle(crop, img, px) {
  * finish), from the lean photo file's entry: the thumbnail to fetch and the
  * <img>'s box inside the round frame. null when there is no entry or the
  * picture cannot serve that size at three times its pixels (then the screen
- * draws the shirt in a ring).
+ * draws the shirt in a ring). With our own copy (`f`), `src` is that copy and
+ * `fallback` is the Commons thumbnail with its own box, tried when ours fails.
  */
 export function photoView(entry, px) {
   if (!entry || !(entry.w > 0) || !(entry.s > 0)) return null;
@@ -172,5 +210,8 @@ export function photoView(entry, px) {
   if (!(srcW > 0)) return null;
   const src = commonsThumb(entry.u, srcW, entry.w);
   if (!src) return null;
-  return { src, box: cropStyle({ x: entry.x, y: entry.y, s: entry.s }, { w: entry.w, h: entry.h }, px) };
+  const commons = { src, box: cropStyle({ x: entry.x, y: entry.y, s: entry.s }, { w: entry.w, h: entry.h }, px) };
+  if (!entry.f) return commons;
+  // Our copy is already the crop, square: it fills the round frame exactly.
+  return { src: `/${HOSTED_DIR}/${entry.f}`, box: { width: px, height: px, left: 0, top: 0 }, fallback: commons };
 }
