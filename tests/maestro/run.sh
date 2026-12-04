@@ -65,7 +65,7 @@ for f in "${FLOWS[@]}"; do
     sleep 2
   fi
   # takeScreenshot lands under the debug output; it is copied to shots/ below.
-  (cd "$OUT/shots" && "$MAESTRO" "${DEV[@]}" test "$abs" --format junit --output "$OUT/$name.xml" --debug-output "$OUT/$name") > "$OUT/$name.log" 2>&1
+  (cd "$OUT/shots" && "$MAESTRO" ${DEV[@]+"${DEV[@]}"} test "$abs" --format junit --output "$OUT/$name.xml" --debug-output "$OUT/$name") > "$OUT/$name.log" 2>&1
   code=$?
   [ -n "$rec" ] && { kill -INT "$rec" 2>/dev/null; wait "$rec" 2>/dev/null; }
   find "$OUT/$name" -path "*takeScreenshot/*.png" -exec cp {} "$OUT/shots/" \; 2>/dev/null
