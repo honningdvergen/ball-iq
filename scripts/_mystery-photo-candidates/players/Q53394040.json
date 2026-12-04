@@ -592,5 +592,24 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:42:26.947Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 22,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 5,
+   "face: low face confidence": 1,
+   "face: profile: not facing the camera": 1,
+   "face: more than one face": 1,
+   "face: no face": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:14:18.510Z",
+  "sharpFloor": 600
  }
 }
