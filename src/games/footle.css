@@ -101,38 +101,16 @@ body.biq-web.in-focused-play .wd-grid{--wd-chrome:474px;}
      repo has shipped an unreachable ENTER twice already from exactly that. */
   .wd-grid{--wd-tile-cap:clamp(26px, calc((100dvh - var(--wd-chrome) - var(--biq-consent-h, 0px) - var(--wd-inapp-h, 0px)) / 6), var(--wd-tile-max));}
 }
-/* margin:0 — the 14px that used to sit here was ADDED to .wd-screen's own
-   14px flex gap, so the finished board floated 28pt above the result card. */
-/* ⚠️ A FINISHED BOARD IS CAPPED BY HEIGHT, NOT JUST WIDTH — the tiles are
-   square, so a width-only cap makes the board TALLER the SHORTER the answer.
-   With max-width:310px alone: 8 letters -> 240pt, 7 -> 273, 6 -> 318 and
-   5 -> 381. Measured on a 375x812 phone, an 8-letter day already left the
-   Share button 31px below the fold; a 5-letter day would put it ~110px under.
-   That is the same trap as [[feedback_square_tile_two_axis_constraint]], which
-   shipped an unreachable ENTER twice — a square element capped on one axis is
-   capped on both, and the SHORT answer is the tall case.
-   --wd-ended-chrome is what sits around the grid once the game is over:
-   header + result card + the DailyDone panel down to the share button.
-   (Since 12 Oct 2026 Share is the panel's second row, not its last, so this
-   620 is now generous: ended tiles could be larger. Left alone until the
-   shared finish screen is built; re-measure then.)
-   MEASURED, not guessed: 587px on a 375x812 phone for the worst case (a new
-   player with all three other dailies still open). 620 leaves the grid a
-   225px budget, i.e. a 32px tile — which is what keeps a FIVE-letter board
-   (the tall one) from pushing Share off screen. Re-measure if the panel
-   grows: the number is a budget, not a constant of nature. */
-.wd-grid.wd-grid--ended{flex:0 0 auto;gap:4px;padding:4px 0;margin:0;--wd-ended-chrome:620px;}
-/* ⚠️ FLOOR 38px, AND THE CONSENT BAR IS NOT SUBTRACTED (Alex, 2026-10-02, from
-   Instagram's in-app browser: "much nicer and less compact in the app").
-   The budget above assumed a full-height phone. Instagram's webview is ~700px
-   tall and the consent bar (deferred to exactly this moment since 09-23) is
-   ~250px, so (100dvh - 620 - consent) / 6 went NEGATIVE: the board collapsed
-   to its old 22px floor — a postage stamp with empty margins — and Share was
-   under the bar anyway, so the shrink bought nothing. 38px is what the same
-   rule yields on an 852px phone, i.e. what the native app shows. The bar is an
-   overlay on a page that scrolls; a finished board must not resize under it. */
-.wd-grid.wd-grid--ended .wd-row{gap:4px;max-width:min(310px,100%,calc(var(--wd-cols) * clamp(38px, calc((100dvh - var(--wd-ended-chrome)) / 6), 52px) + (var(--wd-cols) - 1) * 4px));}
-.wd-grid.wd-grid--ended .wd-tile{font-size:clamp(16px,5.2vw,24px);}
+/* ⚠️ THE ENDED BOARD KEEPS ITS PLAYING GEOMETRY (4 Dec 2026). Until today
+   .wd-grid--ended re-sized the board at the last ENTER (flex 0 0 auto, gap 4,
+   rows capped at 38-52px) while the last row was still turning: Alex saw the
+   grid jump on iOS 214. That rule dates from before 24 Nov, when the finished
+   board stayed on screen over the result card and had to leave Share room.
+   Since then the board is removed when the result is up (`revealed`), and its
+   played rows reappear on the card (FootballWordle.jsx, the morph in
+   useLayoutEffect), so the board must not move at all between the last ENTER
+   and the reveal: the card's grid starts exactly where the board's rows were.
+   The class stays as a hook (tests, the keyboard fade) and changes no size. */
 .wd-row{display:grid;grid-template-columns:repeat(var(--wd-cols),minmax(0,1fr));gap:6px;width:100%;max-width:calc(var(--wd-cols) * var(--wd-tile-cap, 64px) + (var(--wd-cols) - 1) * 6px);margin-left:auto;margin-right:auto;}
 /* ⚠️ line-height:1 KEEPS A LETTERED TILE SQUARE (small-phone pass, 26 Oct
    2026). aspect-ratio yields to content height, and the tile inherited the
@@ -208,6 +186,11 @@ body.biq-web.in-focused-play .wd-grid{--wd-chrome:474px;}
    stated physical limit, not a taste call. Keys at 390px: 33.6 -> 32.4px. */
 .wd-keyboard{display:flex;flex-direction:column;gap:6px;padding:2px 0 4px;margin-top:auto;margin-inline:-14px;}
 .wd-keyboard{--kb-gap:6px;--kb-key:calc((100% - 9 * var(--kb-gap)) / 10);}
+/* The game is over but the last row is still turning: the keyboard and the
+   slot keep their room (the board is centred in it, FootballWordle.jsx) and
+   only fade, so the board does not move before the result card takes over. */
+.wd-keyboard.is-done{opacity:0;pointer-events:none;transition:opacity .2s ease-out;}
+.wd-slot.is-done{visibility:hidden;}
 .wd-kb-row{display:flex;justify-content:center;gap:var(--kb-gap);}
 .wd-key{position:relative;flex:0 0 var(--kb-key,auto);min-width:0;height:56px;display:flex;align-items:center;justify-content:center;background:var(--s3);color:var(--text);border:none;border-radius:6px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;text-transform:uppercase;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:background 0.12s,transform 0.05s;padding:0;}
 .wd-key::after{content:"";position:absolute;inset:-3px -3px;border-radius:8px;}

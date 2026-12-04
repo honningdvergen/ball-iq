@@ -11,7 +11,7 @@
 // Storage is the same key on both hosts (biq_wordle_<date>), so a guest who
 // plays on the website and later opens the app on the same phone finds today
 // already played — one puzzle, one record.
-import React, { useState, useRef, useEffect, useCallback, useMemo } from 'react';
+import React, { useState, useRef, useEffect, useLayoutEffect, useCallback, useMemo } from 'react';
 import ChallengeBanner from "../components/ChallengeBanner.jsx";
 import InAppStrip, { useInAppStrip } from "../components/InAppStrip.jsx";
 import {
@@ -315,6 +315,118 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
   })();
   // The result is up: the last row has turned and the card is drawn.
   const over = state.status !== "playing" && revealed;
+  // ⚠️ THE PLAYED ROWS ARE NEVER REPLACED, THEY MOVE (4 Dec 2026). Alex on iOS
+  // 214: "the grid jumped from small to big as you revealed the answer". The
+  // board was removed and the card drawn in one frame with the same rows
+  // bigger. Now, on the card's first frame (before paint), the card is moved
+  // and scaled so its grid sits exactly on the board's rows and is clipped to
+  // that grid; then the transform and the clip ease out together, so the rows
+  // grow into their place and the green card unfolds around them (420ms, the
+  // impeccable animate pass, ~/ball-iq-audit/2026-12-04/footle-finish-motion-brief.md).
+  // Only a finish played now: a reopened result has no measured board and is
+  // simply there. Reduced motion: no movement and no fade, the card is just
+  // there in place of the board. The card's own
+  // rc-in entrance is switched off for this arrival, or the two would fight.
+  const gridRef = useRef(null);
+  const screenRef = useRef(null);
+  const morphFromRef = useRef(null);
+  const morphRafRef = useRef(0);
+  useEffect(() => () => cancelAnimationFrame(morphRafRef.current), []);
+  useLayoutEffect(() => {
+    const from = morphFromRef.current;
+    morphFromRef.current = null;
+    if (!over || !from) return;
+    const card = screenRef.current && screenRef.current.querySelector("section.rc.is-footle");
+    const grid = card && card.querySelector(".wd-cg");
+    if (!card || !grid || typeof card.animate !== "function") return;
+    try {
+      card.style.animation = "none";
+      const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      // Reduced motion: the card is simply there in the commit that removes the
+      // board. A fade from 0 left WebKit a frame or two with neither the rows
+      // nor the card while the animation was pending (motion review, 4 Dec).
+      if (reduce) return;
+      const c = card.getBoundingClientRect(), g = grid.getBoundingClientRect();
+      if (!g.width || !from.width) return;
+      const k = from.width / g.width;
+      const ox = g.left - c.left, oy = g.top - c.top;
+      const r = Math.round(8 / k);
+      const pose = {
+        transform: `translate(${from.left - g.left}px, ${from.top - g.top}px) scale(${k})`,
+        clipPath: `inset(${oy}px ${c.right - g.right}px ${c.bottom - g.bottom}px ${ox}px round ${r}px)`,
+      };
+      // THE LETTERS GROW WITH THE TILES. The card's letters are 44% of its tile,
+      // smaller than the board's, so at frame zero they dropped a fifth in one
+      // frame (motion review, 4 Dec). Each letter starts at the board's size, in
+      // the card's scaled units, and eases to its own over the same 420ms.
+      const tiles = from.font ? Array.from(grid.querySelectorAll(".wd-ct")) : [];
+      const own = tiles.length ? parseFloat(getComputedStyle(tiles[0]).fontSize) || 0 : 0;
+      const letter = own && Math.abs(from.font / k - own) > 0.5 ? `${from.font / k}px` : null;
+      // ⚠️ HOLD THE START POSE, THEN START THE CLOCK. The frame that draws the
+      // card is a long one (the whole finish panel mounts in it, 90 to 220ms in
+      // WebKit), and an animation created here ran its clock through it: the
+      // first painted frame was already 85 to 99% of the way (per-frame trace,
+      // 4 Dec). So the start pose is set inline now, painted as the first frame
+      // (it looks exactly like the board), and the 420ms starts two frames later.
+      card.style.transformOrigin = `${ox}px ${oy}px`;
+      card.style.transform = pose.transform;
+      card.style.clipPath = pose.clipPath;
+      if (letter) tiles.forEach((el) => { el.style.fontSize = letter; });
+      const ease = "cubic-bezier(0.16, 1, 0.3, 1)";
+      const clear = () => { card.style.transform = ""; card.style.clipPath = ""; card.style.transformOrigin = ""; tiles.forEach((el) => { el.style.fontSize = ""; }); };
+      // The morph keeps its own clock: each frame moves it on by the frame's
+      // time, but never by more than 20ms. A busy frame (the finish panel, the
+      // confetti, a slow phone) then costs a little time instead of a jump: on
+      // the WAAPI clock a long frame skipped the morph from its start pose to
+      // nearly the end (motion review, 4 Dec, 393pt). The clip-path is drawn
+      // on the main thread anyway, so stepping it by hand costs nothing.
+      const run = (anims) => {
+        const rate = Number(window.__biqMotionRate) || 1; // film scripts slow it; 1 in the app
+        anims.forEach((a) => a.pause());
+        let at = 0, prev = 0;
+        const step = (now) => {
+          at += prev ? Math.min(now - prev, 20) * rate : 0;
+          prev = now;
+          if (at >= 420) { anims.forEach((a) => { try { a.finish(); } catch {} }); return; }
+          anims.forEach((a) => { a.currentTime = at; });
+          morphRafRef.current = requestAnimationFrame(step);
+        };
+        morphRafRef.current = requestAnimationFrame(step);
+      };
+      const go = () => { try {
+        const anim = card.animate([
+          pose,
+          // The end clip stands outside the card at the sides and below, so its
+          // shadow is back by the last frame; at the TOP it ends on the card's own
+          // edge, so the edge only ever moves up (an outside top let it overshoot
+          // and settle back down, over the header at 320: motion review, 4 Dec).
+          { transform: "none", clipPath: "inset(0px -64px -64px -64px round 26px)" },
+        ], { duration: 420, easing: ease });
+        const anims = [anim];
+        if (letter) tiles.forEach((el) => { anims.push(el.animate([{ fontSize: letter }, { fontSize: `${own}px` }], { duration: 420, easing: ease })); el.style.fontSize = ""; });
+        card.style.transform = "";
+        card.style.clipPath = "";
+        const done = () => { card.style.transformOrigin = ""; };
+        anim.onfinish = done; anim.oncancel = done;
+        run(anims);
+      } catch { clear(); /* never leave the card in its start pose */ } };
+      // Start on the first quiet frame: the finish panel and the confetti keep
+      // the main thread busy for a few frames after the card is drawn, and a
+      // clip-path animation is drawn on the main thread, so started in a busy
+      // stretch it skipped from the start pose to nearly the end (trace, 4 Dec).
+      // Wait for two frames under 40ms apart, at most 250ms, holding the start
+      // pose, which looks exactly like the board (the capped clock above
+      // covers any busy frame after that).
+      const t0 = performance.now();
+      let last = 0;
+      const wait = (now) => {
+        if ((last && now - last < 40) || now - t0 > 250) { go(); return; }
+        last = now;
+        morphRafRef.current = requestAnimationFrame(wait);
+      };
+      morphRafRef.current = requestAnimationFrame(wait);
+    } catch { /* an old WebView without clip-path animation: the card is already in place */ }
+  }, [over]);
   // The app's one streak; on the static page, where there is none, Footle's own.
   const finishStreak = dailyDone?.streak || { count: state.status === "won" ? computeFootleStreak(date) : 0, label: t("dd.l.footle") };
 
@@ -439,7 +551,19 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
     ));
     if (newStatus !== "playing") {
       setRevealed(false);
-      timeoutsRef.current.push(setTimeout(() => setRevealed(true), answer.length * WORDLE_FLIP_MS + 200));
+      timeoutsRef.current.push(setTimeout(() => {
+        // The board's played rows, measured while they are still on screen:
+        // the result card's grid starts exactly on this rect (the morph below).
+        try {
+          const played = gridRef.current ? Array.from(gridRef.current.querySelectorAll(".wd-row")).slice(0, newGuesses.length) : [];
+          if (played.length) {
+            const a = played[0].getBoundingClientRect(), b = played[played.length - 1].getBoundingClientRect();
+            const tile = played[0].firstElementChild;
+            morphFromRef.current = { left: a.left, top: a.top, width: a.width, height: b.bottom - a.top, font: tile ? parseFloat(getComputedStyle(tile).fontSize) || 0 : 0 };
+          }
+        } catch { /* no measure, no morph: the card simply arrives */ }
+        setRevealed(true);
+      }, answer.length * WORDLE_FLIP_MS + 200));
       // Win/loss feedback at the moment of truth (scan #3) — playSound
       // self-gates on the user's sound setting.
       if (newStatus === "won") { try { haptic("correct"); playSound("correct"); } catch {} }
@@ -639,7 +763,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
   }, [shareText, state.guesses, state.status, state.clue, answer, dateLabel, date]);
 
   return (
-    <div className={`wd-screen${inApp.src ? " has-inapp" : ""}`}>
+    <div ref={screenRef} className={`wd-screen${inApp.src ? " has-inapp" : ""}`}>
       {/* Social in-app browsers only (no Smart App Banner there). A row the
           height budget pays for: has-inapp -> --wd-inapp-h in footle.css. */}
       <InAppStrip src={inApp.src} onDismiss={inApp.dismiss} />
@@ -706,7 +830,7 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
           is on screen once. Between the last ENTER and `revealed` (the row is
           still turning) the board stays exactly as it was. */}
       {!(state.status !== "playing" && revealed) && (
-      <div className={`wd-grid${state.status !== "playing" ? " wd-grid--ended" : ""}`} style={{ "--wd-cols": answer.length }}>
+      <div className={`wd-grid${state.status !== "playing" ? " wd-grid--ended" : ""}`} ref={gridRef} style={{ "--wd-cols": answer.length }}>
         {/* The key stays in the layout for the whole game and only goes
             invisible after the first guess (2026-10-08). It used to be removed,
             and because the grid is centred the whole board hopped up about
@@ -716,9 +840,14 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
             They used to be three separate blocks: when "Stuck? Take a clue"
             arrived after the third guess it pushed the board AND the keyboard
             about 40pt down, under the player's thumbs (Alex's own recording on
-            an iPhone 17 Pro Max, 12 Oct 2026). */}
-        {state.status === "playing" && (
-          <div className="wd-slot">
+            an iPhone 17 Pro Max, 12 Oct 2026).
+            ⚠️ THE SLOT AND THE KEYBOARD STAY IN THE LAYOUT UNTIL THE RESULT IS UP
+            (4 Dec 2026). The board is centred in the room they leave, so taking
+            them away at the last ENTER moved the turning row down the screen
+            (Alex saw the grid jump on iOS 214). They go invisible instead, and
+            leave with the board at `revealed`. */}
+        {(state.status === "playing" || !revealed) && (
+          <div className={`wd-slot${state.status !== "playing" ? " is-done" : ""}`} aria-hidden={state.status !== "playing" || undefined}>
             <div className="wd-slot-row">
               {clueOffer ? (
                 <button type="button" className="wd-clue wd-clue--offer" onClick={takeClue}>
@@ -846,8 +975,8 @@ export const FootballWordle = React.memo(function FootballWordle({ onBack, userI
         </div>
       )}
 
-      {state.status === "playing" && (
-        <div className="wd-keyboard" ref={keyboardRef}>
+      {(state.status === "playing" || !revealed) && (
+        <div className={`wd-keyboard${state.status !== "playing" ? " is-done" : ""}`} ref={keyboardRef} aria-hidden={state.status !== "playing" || undefined}>
           {WORDLE_KB_ROWS.map((row, ri) => (
             <div className="wd-kb-row" key={ri}>
               {row.map((k) => {

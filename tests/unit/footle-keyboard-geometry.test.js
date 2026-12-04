@@ -84,7 +84,9 @@ describe('footle keyboard geometry', () => {
 
   it('lets the grid absorb the slack instead of leaving one hole', () => {
     expect(rule('.wd-grid{display')).toMatch(/justify-content:center;flex:1 1 auto/);
-    // The finished board packs tight against its result copy — it must NOT grow.
-    expect(rule('.wd-grid.wd-grid--ended')).toMatch(/flex:0 0 auto/);
+    // The finished board KEEPS its playing geometry until the result card
+    // takes over (4 Dec 2026: re-sizing it at the last ENTER made the grid jump
+    // on iOS 214). No rule may re-size .wd-grid--ended or its rows and tiles.
+    expect(CSS).not.toMatch(/\.wd-grid\.wd-grid--ended[^{]*\{/);
   });
 });
