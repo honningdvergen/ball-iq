@@ -1,0 +1,137 @@
+{
+ "id": "Q63966349",
+ "name": "Devyne Rensch",
+ "era": "playing now",
+ "rank": 8047,
+ "category": "Devyne Rensch",
+ "categoriesOnRecord": [
+  "Devyne Rensch"
+ ],
+ "p18": [
+  "Devyne Rensch GAE - Ajax (53464925551).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Devyne Rensch"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4) (Devyne Rensch).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Devyne Rensch GAE - Ajax (53464925551).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Devyne_Rensch_GAE_-_Ajax_(53464925551).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Devyne_Rensch_GAE_-_Ajax_%2853464925551%29.jpg/500px-Devyne_Rensch_GAE_-_Ajax_%2853464925551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1274,
+    "original": false
+   },
+   "original": {
+    "w": 996,
+    "h": 2537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Devyne_Rensch_GAE_-_Ajax_%2853464925551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil from Nederland",
+   "date": "2024-01-14 15:52",
+   "object": "Devyne Rensch GAE - Ajax (53464925551)",
+   "desc": "Deventer, zondag 14 januari 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Ajax, einduitslag 2-3 (1-2)",
+   "cats": [
+    "Association football players in the rain",
+    "Devyne Rensch",
+    "Go Ahead Eagles v Ajax, 14 January 2024"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Devyne Rensch"
+    ]
+   ],
+   "photoKey": "devynerenschgaeajax53464925551",
+   "photoNumber": "53464925551",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "996 x 2537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Devyne Rensch GAE - Ajax 53464925551 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Devyne_Rensch_GAE_-_Ajax_53464925551_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Devyne_Rensch_GAE_-_Ajax_53464925551_%28cropped%29.jpg/500px-Devyne_Rensch_GAE_-_Ajax_53464925551_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 507,
+    "original": false
+   },
+   "original": {
+    "w": 613,
+    "h": 621,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Devyne_Rensch_GAE_-_Ajax_53464925551_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil from Nederland",
+   "date": "2024-01-14 15:52",
+   "object": "Devyne Rensch GAE - Ajax 53464925551 (cropped)",
+   "desc": "Deventer, zondag 14 januari 2024, seizoen 2023 / 2024 , competitiewedstrijd tussen Go Ahead Eagles en Ajax, einduitslag 2-3 (1-2)",
+   "cats": [
+    "Association football players in the rain",
+    "Devyne Rensch",
+    "Go Ahead Eagles v Ajax, 14 January 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Devyne Rensch"
+    ]
+   ],
+   "photoKey": "devynerenschgaeajax53464925551",
+   "photoNumber": "53464925551",
+   "passed": [
+    "in his own category \"Devyne Rensch\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "613 x 621: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:42:34.057Z"
+}

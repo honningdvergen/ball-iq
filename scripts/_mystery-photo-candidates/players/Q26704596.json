@@ -1,0 +1,80 @@
+{
+ "id": "Q26704596",
+ "name": "Maxime Lopez",
+ "era": "playing now",
+ "rank": 7982,
+ "category": "Maxime Lopez",
+ "categoriesOnRecord": [
+  "Maxime Lopez"
+ ],
+ "p18": [
+  "Maxime Lopez 2017.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maxime Lopez"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Maxime Lopez 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxime_Lopez_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Maxime_Lopez_2017.jpg/500px-Maxime_Lopez_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 904,
+    "original": false
+   },
+   "original": {
+    "w": 1057,
+    "h": 1911,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Maxime_Lopez_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-28 19:04:53",
+   "object": "Maxime Lopez 2017",
+   "desc": "UEFA Euroleague group stage matchday 2",
+   "cats": [
+    "FC Salzburg gegen Olympique Marseille (28. September 2017)",
+    "Maxime Lopez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Maxime Lopez"
+    ]
+   ],
+   "photoKey": "maximelopez2017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1057 x 1911: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:42:20.120Z"
+}

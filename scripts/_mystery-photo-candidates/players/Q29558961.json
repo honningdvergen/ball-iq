@@ -1,0 +1,174 @@
+{
+ "id": "Q29558961",
+ "name": "Manuel Lazzari",
+ "era": "everyone else",
+ "rank": 8828,
+ "category": "Manuel Lazzari",
+ "categoriesOnRecord": [
+  "Manuel Lazzari"
+ ],
+ "p18": [
+  "Manuel Lazzari02 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 16,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Lazzari"
+   ],
+   "files": 28,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "Alessandro Bellemo e Manuel Lazzari.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "CFR Cluj - Lazio 0-0 (52708190375) (Lazio Players) (Luis Alberto).png",
+   "another player's whole name",
+   "luis alberto"
+  ],
+  [
+   "CFR Cluj - Lazio 0-0 (52708190375) (Luis Alberto).png",
+   "another player's whole name",
+   "luis alberto"
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 005.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 035.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 041.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 048.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Manuel Lazzari02 (cropped).jpg",
+   "description: another player's last name",
+   "meazza"
+  ],
+  [
+   "Manuel Lazzari02.jpg",
+   "description: another player's last name",
+   "meazza"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Manuel Lazzari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Lazzari.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Manuel_Lazzari.jpg/500px-Manuel_Lazzari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Manuel_Lazzari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-08-31 09:30:55",
+   "object": "Manuel Lazzari",
+   "desc": "Manuel Lazzari",
+   "cats": [
+    "Manuel Lazzari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Lazzari"
+    ]
+   ],
+   "photoKey": "manuellazzari",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Lazzari\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Manuel Lazzari01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Lazzari01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Manuel_Lazzari01.jpg/500px-Manuel_Lazzari01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Manuel_Lazzari01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-09-05 14:26:59",
+   "object": "Manuel Lazzari01",
+   "desc": "Manuel Lazzari giocatore della Spal",
+   "cats": [
+    "Manuel Lazzari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Lazzari"
+    ]
+   ],
+   "photoKey": "manuellazzari01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Lazzari\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:43:14.211Z"
+}

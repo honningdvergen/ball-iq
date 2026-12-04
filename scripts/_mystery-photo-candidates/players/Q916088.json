@@ -1,0 +1,99 @@
+{
+ "id": "Q916088",
+ "name": "Sergio Floccari",
+ "era": "stopped in 2015 or later",
+ "rank": 8070,
+ "category": "Sergio Floccari",
+ "categoriesOnRecord": [
+  "Sergio Floccari"
+ ],
+ "p18": [
+  "Sergio Floccari (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sergio Floccari"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Francesco Vicari e Sergio Floccari.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sergio Floccari (cropped).jpg",
+   "description: another player's last name",
+   "ferrara"
+  ],
+  [
+   "Sergio Floccari.jpg",
+   "description: another player's last name",
+   "ferrara"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sergio Floccari01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergio_Floccari01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sergio_Floccari01.jpg/500px-Sergio_Floccari01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sergio_Floccari01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-10-11 17:39:14",
+   "object": "Sergio Floccari01",
+   "desc": "Sergio Floccari, giocatore della Spal",
+   "cats": [
+    "Sergio Floccari"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sergio Floccari"
+    ]
+   ],
+   "photoKey": "sergiofloccari01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sergio Floccari\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:42:42.068Z"
+}

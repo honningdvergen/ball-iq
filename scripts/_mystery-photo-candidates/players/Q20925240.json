@@ -1,0 +1,266 @@
+{
+ "id": "Q20925240",
+ "name": "Jérémie Boga",
+ "era": "playing now",
+ "rank": 7923,
+ "category": "Jérémie Boga",
+ "categoriesOnRecord": [
+  "Jérémie Boga"
+ ],
+ "p18": [
+  "Entrainement SRFC Dinan 20150902 - Jérémie Boga (cropped).JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 15,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 25,
+  "its text names another player": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jérémie Boga"
+   ],
+   "files": 47,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 47,
+ "someoneElse": [
+  [
+   "Joueur guinéen et ivoirien 01.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur guinéen et ivoirien 06.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 07.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et Guinéen 08.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 09.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 10.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 11.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 12.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 13.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 14.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 15.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 16.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 29.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 30.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Joueur ivoirien et guinéen 31.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Yohan Boli Côte d'Ivoire 2022.jpg",
+   "another player's last name",
+   "boli"
+  ]
+ ],
+ "doubts": [
+  [
+   "Chelsea 2 Manchester City 1 (5-2 Agg).jpg",
+   "its text names another player",
+   "\"ola aina\""
+  ],
+  [
+   "Entrainement SRFC Dinan 20150902 - Joueurs (2).JPG",
+   "description: another player's last name",
+   "paul"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Entrainement SRFC Dinan 20150902 - Jérémie Boga (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_J%C3%A9r%C3%A9mie_Boga_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Entrainement_SRFC_Dinan_20150902_-_J%C3%A9r%C3%A9mie_Boga_%28cropped%29.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_J%C3%A9r%C3%A9mie_Boga_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1794,
+    "h": 2690,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Entrainement_SRFC_Dinan_20150902_-_J%C3%A9r%C3%A9mie_Boga_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 18:11:42",
+   "object": "Entrainement SRFC Dinan 20150902 - Jérémie Boga (cropped)",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Jérémie Boga .",
+   "cats": [
+    "Jérémie Boga",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jérémie Boga"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902jeremieboga",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1794 x 2690: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jérémie Boga Piverdière 16 mars 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:J%C3%A9r%C3%A9mie_Boga_Piverdi%C3%A8re_16_mars_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/J%C3%A9r%C3%A9mie_Boga_Piverdi%C3%A8re_16_mars_2016.jpg/500px-J%C3%A9r%C3%A9mie_Boga_Piverdi%C3%A8re_16_mars_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 824,
+    "h": 1236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/J%C3%A9r%C3%A9mie_Boga_Piverdi%C3%A8re_16_mars_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "RamosFils2Chèvre",
+   "date": "2016-03-16",
+   "object": "Jérémie Boga Piverdière 16 mars 2016",
+   "desc": "photo de jérémie boga après un entraînement à la piverdière",
+   "cats": [
+    "2015-2016 season of Stade rennais FC",
+    "Jérémie Boga"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jérémie Boga"
+    ]
+   ],
+   "photoKey": "jeremiebogapiverdiere16mars2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jérémie Boga\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "824 x 1236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Entrainement SRFC Dinan 20150902 - Jérémie Boga.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrainement_SRFC_Dinan_20150902_-_J%C3%A9r%C3%A9mie_Boga.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Entrainement_SRFC_Dinan_20150902_-_J%C3%A9r%C3%A9mie_Boga.JPG/500px-Entrainement_SRFC_Dinan_20150902_-_J%C3%A9r%C3%A9mie_Boga.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 2345,
+    "h": 2976,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Entrainement_SRFC_Dinan_20150902_-_J%C3%A9r%C3%A9mie_Boga.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-09-02 18:11:42",
+   "object": "Entrainement SRFC Dinan 20150902 - Jérémie Boga",
+   "desc": "Photographie prise lors d'un entraînement du Stade rennais délocalisé à Dinan . Ici, Jérémie Boga .",
+   "cats": [
+    "Jérémie Boga",
+    "Stade rennais FC training at Dinan, September 2nd 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jérémie Boga"
+    ]
+   ],
+   "photoKey": "entrainementsrfcdinan20150902jeremieboga",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jérémie Boga\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2345 x 2976: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:42:16.204Z"
+}

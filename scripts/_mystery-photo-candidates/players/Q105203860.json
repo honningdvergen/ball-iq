@@ -1,0 +1,78 @@
+{
+ "id": "Q105203860",
+ "name": "Anass Zaroury",
+ "era": "playing now",
+ "rank": 8131,
+ "category": "Anass Zaroury",
+ "categoriesOnRecord": [
+  "Anass Zaroury"
+ ],
+ "p18": [
+  "Anass Zaroury.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Anass Zaroury"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Anass Zaroury.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anass_Zaroury.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Anass_Zaroury.jpg/500px-Anass_Zaroury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 708,
+    "h": 928,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Anass_Zaroury.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Biso",
+   "date": "2026-09-11 07:42:57",
+   "object": "Anass Zaroury",
+   "desc": "Anass Zaroury - professional footballer who plays as a left winger for Major League Soccer side Columbus Crew, on loan from Greek Super League club Panathinaikos.",
+   "cats": [
+    "Anass Zaroury"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Anass Zaroury"
+    ]
+   ],
+   "photoKey": "anasszaroury",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "708 x 928: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:42:46.071Z"
+}

@@ -1,0 +1,322 @@
+{
+ "id": "Q116146104",
+ "name": "Moïse Bombito",
+ "era": "playing now",
+ "rank": 8137,
+ "category": "Moïse Bombito",
+ "categoriesOnRecord": [
+  "Moïse Bombito"
+ ],
+ "p18": [
+  "Moise Bombito Canada v Qatar 18 June 2026-156 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 2,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Moïse Bombito"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Ismaël Kone Canada v Qatar 18 June 2026-148.jpg",
+   "another player's whole name",
+   "ismael kone"
+  ]
+ ],
+ "doubts": [
+  [
+   "Moise Bombito Canada v Qatar 18 June 2026-229.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Alistair Johnston\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Moise Bombito Canada v Qatar 18 June 2026-156 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moise_Bombito_Canada_v_Qatar_18_June_2026-156_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Moise_Bombito_Canada_v_Qatar_18_June_2026-156_%28cropped%29.jpg/500px-Moise_Bombito_Canada_v_Qatar_18_June_2026-156_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 858,
+    "original": false
+   },
+   "original": {
+    "w": 2200,
+    "h": 3774,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Moise_Bombito_Canada_v_Qatar_18_June_2026-156_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 19:10:12",
+   "object": "Moise Bombito Canada v Qatar 18 June 2026-156 (cropped)",
+   "desc": "Moise Bombito during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Moïse Bombito",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Moïse Bombito"
+    ]
+   ],
+   "photoKey": "moisebombitocanadavqatar18june2026156",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2200 x 3774: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Moise Bombito Canada v Qatar 18 June 2026-156.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moise_Bombito_Canada_v_Qatar_18_June_2026-156.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Moise_Bombito_Canada_v_Qatar_18_June_2026-156.jpg/500px-Moise_Bombito_Canada_v_Qatar_18_June_2026-156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Moise_Bombito_Canada_v_Qatar_18_June_2026-156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 19:10:12",
+   "object": "Moise Bombito Canada v Qatar 18 June 2026-156",
+   "desc": "Moise Bombito during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Moïse Bombito",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moïse Bombito"
+    ]
+   ],
+   "photoKey": "moisebombitocanadavqatar18june2026156",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moïse Bombito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Moise Bombito Canada v Qatar 18 June 2026-194.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moise_Bombito_Canada_v_Qatar_18_June_2026-194.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moise_Bombito_Canada_v_Qatar_18_June_2026-194.jpg/500px-Moise_Bombito_Canada_v_Qatar_18_June_2026-194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Moise_Bombito_Canada_v_Qatar_18_June_2026-194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 19:28:53",
+   "object": "Moise Bombito Canada v Qatar 18 June 2026-194",
+   "desc": "Moise Bombito during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Moïse Bombito",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moïse Bombito"
+    ]
+   ],
+   "photoKey": "moisebombitocanadavqatar18june2026194",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moïse Bombito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Moise Bombito Canada v Qatar 18 June 2026 face crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moise_Bombito_Canada_v_Qatar_18_June_2026_face_crop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Moise_Bombito_Canada_v_Qatar_18_June_2026_face_crop.jpg/500px-Moise_Bombito_Canada_v_Qatar_18_June_2026_face_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 581,
+    "original": false
+   },
+   "original": {
+    "w": 1095,
+    "h": 1272,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Moise_Bombito_Canada_v_Qatar_18_June_2026_face_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 20:01:04",
+   "object": "Moise Bombito Canada v Qatar 18 June 2026 face crop",
+   "desc": "Moise Bombito during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Moïse Bombito",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moïse Bombito"
+    ]
+   ],
+   "photoKey": "moisebombitocanadavqatar18june2026face",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moïse Bombito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1095 x 1272: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Moise Bombito Canada v Qatar 18 June 2026-212.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moise_Bombito_Canada_v_Qatar_18_June_2026-212.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Moise_Bombito_Canada_v_Qatar_18_June_2026-212.jpg/500px-Moise_Bombito_Canada_v_Qatar_18_June_2026-212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Moise_Bombito_Canada_v_Qatar_18_June_2026-212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 19:42:28",
+   "object": "Moise Bombito Canada v Qatar 18 June 2026-212",
+   "desc": "Moise Bombito during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Moïse Bombito",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moïse Bombito"
+    ]
+   ],
+   "photoKey": "moisebombitocanadavqatar18june2026212",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moïse Bombito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Moise Bombito Canada v Qatar 18 June 2026-239.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moise_Bombito_Canada_v_Qatar_18_June_2026-239.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Moise_Bombito_Canada_v_Qatar_18_June_2026-239.jpg/500px-Moise_Bombito_Canada_v_Qatar_18_June_2026-239.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Moise_Bombito_Canada_v_Qatar_18_June_2026-239.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-18 20:01:04",
+   "object": "Moise Bombito Canada v Qatar 18 June 2026-239",
+   "desc": "Moise Bombito during Canada v Qatar on 18 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 27, Canada v Qatar",
+    "Moïse Bombito",
+    "WikiPortraits at 2026 FIFA World Cup (Canada v Qatar, 18 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moïse Bombito"
+    ]
+   ],
+   "photoKey": "moisebombitocanadavqatar18june2026239",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moïse Bombito\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T02:42:54.122Z"
+}

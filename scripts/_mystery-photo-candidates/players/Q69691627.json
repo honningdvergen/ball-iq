@@ -1,0 +1,86 @@
+{
+ "id": "Q69691627",
+ "name": "Junior Messias",
+ "era": "playing now",
+ "rank": 8051,
+ "category": "Junior Messias",
+ "categoriesOnRecord": [
+  "Junior Messias"
+ ],
+ "p18": [
+  "Junior Messias.jpg"
+ ],
+ "removed": {
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Junior Messias"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "doubts": [
+  [
+   "Junior Messias.jpg",
+   "a relative",
+   "his name carried on (Jr, Filho …)"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Messias Milan 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Messias_Milan_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Messias_Milan_2022.jpg/500px-Messias_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 2736,
+    "h": 2830,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Messias_Milan_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Saggittarius A",
+   "date": "2022-02-13 12:45:14",
+   "object": "Messias Milan 2022",
+   "desc": "Junior Messias in Milan-Sampdoria 2021-2022.",
+   "cats": [
+    "A.C. Milan team jerseys (Puma)",
+    "Junior Messias"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Junior Messias"
+    ]
+   ],
+   "photoKey": "messiasmilan2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Junior Messias\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2736 x 2830: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:42:38.068Z"
+}

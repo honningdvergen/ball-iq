@@ -1,0 +1,43 @@
+{
+ "id": "Q112081015",
+ "name": "Cesare Casadei",
+ "era": "playing now",
+ "rank": 8135,
+ "category": "Cesare Casadei",
+ "categoriesOnRecord": [
+  "Cesare Casadei"
+ ],
+ "p18": [
+  "Norway Italy - June 2025 A 28 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2,
+  "description: another player's whole name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cesare Casadei"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "doubts": [
+  [
+   "Uruguay 1 Italia 0 a Italia - Uruguay campeón Mundial Sub 20 2023 230611-4427-jikatu (52989760354).jpg",
+   "description: another player's whole name",
+   "facundo gonzalez"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:42:50.161Z"
+}

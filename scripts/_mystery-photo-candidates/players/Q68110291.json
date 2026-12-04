@@ -1,0 +1,61 @@
+{
+ "id": "Q68110291",
+ "name": "Salis Abdul Samed",
+ "era": "playing now",
+ "rank": 8898,
+ "category": "Salis Abdul Samed",
+ "categoriesOnRecord": [
+  "Salis Abdul Samed"
+ ],
+ "p18": [
+  "Lens - Reims (12-05-2023) 45.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Salis Abdul Samed"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Lens - Reims (12-05-2023) 44.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Reims (12-05-2023) 45.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 56.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Toulouse FC (24-09-2023) 64.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Toulouse FC (24-09-2023) 66.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:43:25.136Z"
+}

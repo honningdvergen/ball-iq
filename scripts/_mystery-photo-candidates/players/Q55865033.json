@@ -1,0 +1,123 @@
+{
+ "id": "Q55865033",
+ "name": "Maxence Caqueret",
+ "era": "playing now",
+ "rank": 8878,
+ "category": "Maxence Caqueret",
+ "categoriesOnRecord": [
+  "Maxence Caqueret"
+ ],
+ "p18": [
+  "Maxence Caqueret (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maxence Caqueret"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Maxence Caqueret (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxence_Caqueret_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Maxence_Caqueret_%28cropped%29.jpg/500px-Maxence_Caqueret_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 621,
+    "original": false
+   },
+   "original": {
+    "w": 755,
+    "h": 937,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Maxence_Caqueret_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jim Easton",
+   "date": "2021-09-16 21:39:26",
+   "object": "Maxence Caqueret (cropped)",
+   "desc": "Rangers 0 Lyon 2",
+   "cats": [
+    "Maxence Caqueret"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Maxence Caqueret"
+    ]
+   ],
+   "photoKey": "maxencecaqueret",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "755 x 937: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Maxence Caqueret Como 2025-1 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxence_Caqueret_Como_2025-1_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maxence_Caqueret_Como_2025-1_%28cropped%29.jpg/500px-Maxence_Caqueret_Como_2025-1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 791,
+    "original": false
+   },
+   "original": {
+    "w": 1170,
+    "h": 1850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Maxence_Caqueret_Como_2025-1_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fra Casa",
+   "date": "2025-02-07",
+   "object": "Maxence Caqueret Como 2025-1 (cropped)",
+   "desc": "Maxence Cacqueret with Como 1907 before Como-Juventus (Serie A 2024-25)",
+   "cats": [
+    "Como 1907 v Juventus FC, 7 February 2025",
+    "Maxence Caqueret"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maxence Caqueret"
+    ]
+   ],
+   "photoKey": "maxencecaqueretcomo20251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maxence Caqueret\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1170 x 1850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:43:22.072Z"
+}

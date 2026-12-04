@@ -1,0 +1,35 @@
+{
+ "id": "Q6438734",
+ "name": "Gastón Pereiro",
+ "era": "playing now",
+ "rank": 8418,
+ "category": "Gastón Pereiro",
+ "categoriesOnRecord": [
+  "Gastón Pereiro"
+ ],
+ "p18": [
+  "GastonPereiro2022.jpeg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gastón Pereiro"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:42:58.120Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "Q18589006",
+ "name": "Kevin Lasagna",
+ "era": "playing now",
+ "rank": 8485,
+ "category": "Kevin Lasagna",
+ "categoriesOnRecord": [
+  "Kevin Lasagna"
+ ],
+ "p18": [
+  "Kevin Lasagna Udinese.JPG"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Lasagna"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kevin Lasagna Udinese.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Lasagna_Udinese.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kevin_Lasagna_Udinese.JPG/500px-Kevin_Lasagna_Udinese.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 679,
+    "original": false
+   },
+   "original": {
+    "w": 814,
+    "h": 1105,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kevin_Lasagna_Udinese.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fuarceudin1896",
+   "date": "2017-07-27",
+   "object": "Kevin Lasagna Udinese",
+   "desc": "Lasagna during 2017 preseason by Udinese",
+   "cats": [
+    "Kevin Lasagna"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kevin Lasagna"
+    ]
+   ],
+   "photoKey": "kevinlasagnaudinese",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "814 x 1105: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:43:10.060Z"
+}

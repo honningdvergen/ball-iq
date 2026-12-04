@@ -1,0 +1,43 @@
+{
+ "id": "Q17350507",
+ "name": "Ali Abdi",
+ "era": "playing now",
+ "rank": 8474,
+ "category": "Ali Abdi (footballer)",
+ "categoriesOnRecord": [
+  "Ali Abdi (footballer)"
+ ],
+ "p18": [
+  "Abdi asse ogcn 2425.png"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "not a picture": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ali Abdi (footballer)"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Lens - Paris FC (05-08-2020) 23.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:43:06.055Z"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "Q28974034",
+ "name": "Christian Kouamé",
+ "era": "playing now",
+ "rank": 7998,
+ "category": "Christian Kouamé",
+ "categoriesOnRecord": [
+  "Christian Kouamé"
+ ],
+ "p18": [
+  "Christian Kouamé (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 22
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christian Kouamé"
+   ],
+   "files": 25,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 25,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:42:24.163Z"
+}

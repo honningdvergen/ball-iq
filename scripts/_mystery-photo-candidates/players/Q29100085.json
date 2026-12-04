@@ -1,0 +1,72 @@
+{
+ "id": "Q29100085",
+ "name": "Han Kwang-song.",
+ "era": "everyone else",
+ "rank": 7999,
+ "category": "Han Kwang-song",
+ "categoriesOnRecord": [
+  "Han Kwang-song"
+ ],
+ "p18": [
+  "Han Kwang-song vs Lebanon, 2019.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: its name is about a club or a place, not him": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Han Kwang-song"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Han Kwang-song vs Lebanon, 2019 (2).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Han Kwang-song vs Lebanon, 2019.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lebanon v North Korea, 19 November 2019 01.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Lebanon v North Korea, 19 November 2019 04.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Lebanon v North Korea, 19 November 2019 05 (cropped).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Lebanon v North Korea, 19 November 2019 05.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Lebanon v North Korea, 19 November 2019 06.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:42:25.132Z"
+}
