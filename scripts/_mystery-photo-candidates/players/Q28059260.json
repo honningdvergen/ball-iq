@@ -311,5 +311,19 @@
   "clean": 1,
   "best": "Fredrikstad Fotballklubb v Crystal Palace FC, 28 August 2025 A11 (Dean Henderson).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dean henderson\" filetype:bitmap filew:>499"
+  ],
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "outside his category: his whole name not in its file name or title": 12,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T05:49:32.248Z"
  }
 }
