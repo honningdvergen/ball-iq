@@ -1495,5 +1495,15 @@
   "clean": 0,
   "best": "Juan Bernat 2016.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19367 filetype:bitmap filew:>499",
+  "found": 103,
+  "removed": {
+   "already in his list, or already set aside there": 103
+  },
+  "added": 0,
+  "at": "2026-12-04T22:54:17.241Z"
  }
 }

@@ -234,18 +234,139 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0765.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Hannes_Halld%C3%B3rsson_0765.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0765.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0765.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0765.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:43:42",
+   "object": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0765",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20140530austriaicelandfootballmatchhanneshalldorsson0765",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0766.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Hannes_Halld%C3%B3rsson_0766.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0766.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:43:42",
+   "object": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0766",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20140530austriaicelandfootballmatchhanneshalldorsson0766",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0805.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-05-30_Austria_-_Iceland_football_match,_Hannes_Halld%C3%B3rsson_0805.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0805.jpg/500px-2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/2014-05-30_Austria_-_Iceland_football_match%2C_Hannes_Halld%C3%B3rsson_0805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Please attribute as: \"Wikipedia / Tobias Klenze\" (user page link optional). Remember that you must also mention the license (and link to it). So for example, if",
+   "date": "2014-05-30 21:45:41",
+   "object": "2014-05-30 Austria - Iceland football match, Hannes Halldórsson 0805",
+   "desc": "Austria - Iceland football match in Innsbruck, Austria on 2014-05-30. Austria in red, Iceland in blue.",
+   "cats": [
+    "Austria - Iceland, 30 May 2014",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20140530austriaicelandfootballmatchhanneshalldorsson0805",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T16:51:57.006Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:52:09.970Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q2067320 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "the same photograph twice": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:51:40.137Z"
  }
 }

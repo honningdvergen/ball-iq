@@ -799,18 +799,58 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 11,
+   "file": "Bournemouth 2 Chelsea 2 (49617101218).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bournemouth_2_Chelsea_2_(49617101218).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bournemouth_2_Chelsea_2_%2849617101218%29.jpg/500px-Bournemouth_2_Chelsea_2_%2849617101218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3184,
+    "h": 3184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bournemouth_2_Chelsea_2_%2849617101218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2020-02-29 16:38",
+   "object": "Bournemouth 2 Chelsea 2 (49617101218)",
+   "desc": "AFC Bournemouth vs. Chelsea on 29 February 2020",
+   "cats": [
+    "Aaron Ramsdale",
+    "Bournemouth v Chelsea, 29 February 2020"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bournemouth2chelsea249617101218",
+   "photoNumber": "49617101218",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "3184 x 3184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 10,
  "at": "2026-12-04T16:53:49.114Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:55:14.395Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 10,
-  "pass": 4,
-  "clean": 2,
-  "best": "Aaron Ramsdale February 2020.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q27967807 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T22:54:04.206Z"
  }
 }

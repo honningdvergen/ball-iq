@@ -1701,18 +1701,59 @@
     "score": 66,
     "rank": 5
    }
+  },
+  {
+   "order": 22,
+   "file": "Mert Hakan Yandaş 2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mert_Hakan_Yanda%C5%9F_2023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mert_Hakan_Yanda%C5%9F_2023.jpg/500px-Mert_Hakan_Yanda%C5%9F_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1575,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Mert_Hakan_Yanda%C5%9F_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2023-07-09 19:39:49",
+   "object": "Mert Hakan Yandaş 2023",
+   "desc": "09.07.2023.Россия, Санкт-Петербург, «Газпром Арена». Кубок Pari Премьер 2023: «Зенит» (Россия) — «Фенербахче» (Турция).",
+   "cats": [
+    "FC Zenit Saint Petersburg vs. Fenerbahçe, 9 July 2023",
+    "Mert Hakan Yandaş"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "merthakanyandas2023",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1575 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 21,
  "at": "2026-12-04T16:53:25.098Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:54:20.243Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 20,
-  "pass": 10,
-  "clean": 0,
-  "best": "Malcom, June 2020.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q16745198 filetype:bitmap filew:>499",
+  "found": 38,
+  "removed": {
+   "already in his list, or already set aside there": 36,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:53:22.161Z"
  }
 }

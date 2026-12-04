@@ -455,5 +455,16 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q11956 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:54:07.296Z"
  }
 }

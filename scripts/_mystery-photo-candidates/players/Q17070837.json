@@ -329,6 +329,21 @@
    "Iran training before 2018 FIFA World Cup qualification match against Qatar, Sanat Naft Training Complex 09.jpg",
    "also in another person's category",
    "also in a category of another player (\"Alireza Jahanbakhsh\")"
+  ],
+  [
+   "Iran v Wales in the 2022 FIFA World Cup Match 17 - 15.jpg",
+   "depicts: also in a category of another player (\"Wayne Hennessey\")",
+   ""
+  ],
+  [
+   "Iran, S. Korea Closer to Securing Spot in World Cup Tournament after Draw 2021-12.jpg",
+   "depicts: also in a category of another player (\"Kim Young-gwon\")",
+   ""
+  ],
+  [
+   "2022 FIFA World Cup Match 34, Iran v United States - 04.jpg",
+   "depicts: also in a category of another player (\"Tyler Adams\")",
+   ""
   ]
  ],
  "candidates": [
@@ -1288,18 +1303,917 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 15,
+   "file": "Iran training 20190110 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_training_20190110_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Iran_training_20190110_02.jpg/500px-Iran_training_20190110_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Iran_training_20190110_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Bolourian",
+   "date": "2019-01-10",
+   "object": "Iran training 20190110 02",
+   "desc": "Iran training before Vietnam match",
+   "cats": [
+    "Iran national football training at AFC Asian Cup 2019",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irantraining2019011002",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "IRN-YMN 20190107 Asian Cup 31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-YMN_20190107_Asian_Cup_31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/IRN-YMN_20190107_Asian_Cup_31.jpg/500px-IRN-YMN_20190107_Asian_Cup_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 852,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/IRN-YMN_20190107_Asian_Cup_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Zare",
+   "date": "2019-01-07",
+   "object": "IRN-YMN 20190107 Asian Cup 31",
+   "desc": "Iran Yemen Group D match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Yemen, 7 January 2019",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnymn20190107asiancup31",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1280 x 852: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "China-Iran 2019 AFC Asian Cup by Mehdi Zare 12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_12.jpg/500px-China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 453,
+    "original": false
+   },
+   "original": {
+    "w": 942,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Zare",
+   "date": "2019-01-24",
+   "object": "China-Iran 2019 AFC Asian Cup by Mehdi Zare 12",
+   "desc": "China-Iran, 2019 AFC Asian Cup Quarter-finals",
+   "cats": [
+    "China PR v Iran, 24 January 2019",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chinairan2019afcasiancupbymehdizare12",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "942 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "China-Iran 2019 AFC Asian Cup by Mehdi Zare 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_11.jpg/500px-China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 489,
+    "original": false
+   },
+   "original": {
+    "w": 873,
+    "h": 854,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Zare",
+   "date": "2019-01-24",
+   "object": "China-Iran 2019 AFC Asian Cup by Mehdi Zare 11",
+   "desc": "China-Iran, 2019 AFC Asian Cup Quarter-finals",
+   "cats": [
+    "China PR v Iran, 24 January 2019",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chinairan2019afcasiancupbymehdizare11",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "873 x 854: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Iran training before Morocco match 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_training_before_Morocco_match_4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Iran_training_before_Morocco_match_4.jpg/500px-Iran_training_before_Morocco_match_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Iran_training_before_Morocco_match_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Meghdad Madadi",
+   "date": "2018-06-14",
+   "object": "Iran training before Morocco match 4",
+   "desc": "Iran national team training before 2018 FIFA World Cup match against Morocco",
+   "cats": [
+    "Iran at the 2018 FIFA World Cup",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irantrainingbeforemoroccomatch4",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "533 x 753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "2022 FIFA World Cup England 6–2 Iran - (40).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_FIFA_World_Cup_England_6%E2%80%932_Iran_-_(40).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2022_FIFA_World_Cup_England_6%E2%80%932_Iran_-_%2840%29.jpg/500px-2022_FIFA_World_Cup_England_6%E2%80%932_Iran_-_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/2022_FIFA_World_Cup_England_6%E2%80%932_Iran_-_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "مهدی مریزاد",
+   "date": "2022-11-21 19:40:59",
+   "object": "2022 FIFA World Cup England 6–2 Iran - (40)",
+   "desc": "جام جهانی ۲۰۲۲ ایران ۲ - ۶ انگلیس",
+   "cats": [
+    "2022 FIFA World Cup Match 2, England v Iran",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2022fifaworldcupengland62iran40",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "China - Iran, AFC Asian Cup 2019 33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:China_-_Iran,_AFC_Asian_Cup_2019_33.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/China_-_Iran%2C_AFC_Asian_Cup_2019_33.jpg/500px-China_-_Iran%2C_AFC_Asian_Cup_2019_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/China_-_Iran%2C_AFC_Asian_Cup_2019_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mojnews",
+   "date": "2019-01-24",
+   "object": "China - Iran, AFC Asian Cup 2019 33",
+   "desc": "Iran-China",
+   "cats": [
+    "China PR v Iran, 24 January 2019",
+    "Mehdi Taremi",
+    "Men taking smartphone selfies"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chinairanafcasiancup201933",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Iran - Japan, AFC Asian Cup 2019 42.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Japan,_AFC_Asian_Cup_2019_42.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Iran_-_Japan%2C_AFC_Asian_Cup_2019_42.jpg/500px-Iran_-_Japan%2C_AFC_Asian_Cup_2019_42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Iran_-_Japan%2C_AFC_Asian_Cup_2019_42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Parto Joghataee",
+   "date": "2019-01-28",
+   "object": "Iran - Japan, AFC Asian Cup 2019 42",
+   "desc": "دیدار تیم‌های ملی فوتبال ایران و ژاپن دیدار تیم های ملی فوتبال ایران و ژاپن در مرحله نیمه نهایی هفدهمین دوره جام ملت های آسیا ۲۰۱۹ امارات ، با برتری ۳ بر صفر ژاپن در ورزشگاه بن زاید شهر العین برگزار شد.",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranjapanafcasiancup201942",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Iran - Oman, AFC Asian Cup 2019 29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Oman,_AFC_Asian_Cup_2019_29.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Iran_-_Oman%2C_AFC_Asian_Cup_2019_29.jpg/500px-Iran_-_Oman%2C_AFC_Asian_Cup_2019_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Iran_-_Oman%2C_AFC_Asian_Cup_2019_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Parto Joghataee",
+   "date": "2019-01-20",
+   "object": "Iran - Oman, AFC Asian Cup 2019 29",
+   "desc": "دیدار تیم های ملی فوتبال ایران و عمان در مرحله یک هشتم نهایی هفدهمین دوره جام ملت های آسیا ۲۰۱۹ امارات ، با برتری ۲ بر صفر ایران در ورزشگاه محمد بن‌زاید شهر ابوظبی به پایان رسید.",
+   "cats": [
+    "Iran v Oman, 20 January 2019",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranomanafcasiancup201929",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Iran training before China match, 2019 AFC Asian Cup 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_training_before_China_match,_2019_AFC_Asian_Cup_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Iran_training_before_China_match%2C_2019_AFC_Asian_Cup_2.jpg/500px-Iran_training_before_China_match%2C_2019_AFC_Asian_Cup_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Iran_training_before_China_match%2C_2019_AFC_Asian_Cup_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Zare",
+   "date": "2019-01-23",
+   "object": "Iran training before China match, 2019 AFC Asian Cup 2",
+   "desc": "Iran national football team's training before China PR match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran national football training at AFC Asian Cup 2019",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irantrainingbeforechinamatch2019afcasiancup2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Iran mens national football team training 122.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_mens_national_football_team_training_122.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Iran_mens_national_football_team_training_122.jpg/500px-Iran_mens_national_football_team_training_122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1126,
+    "h": 750,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Iran_mens_national_football_team_training_122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-06-03",
+   "object": "Iran mens national football team training 122",
+   "desc": "Iran national football team in training.",
+   "cats": [
+    "Iran national football team in training",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranmensnationalfootballteamtraining122",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1126 x 750: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Sepahan v Persepolis F.C. at Naghsh-e Jahan Stadium 012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_012.jpg/500px-Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Hoseini",
+   "date": "2017-09-21",
+   "object": "Sepahan v Persepolis F.C. at Naghsh-e Jahan Stadium 012",
+   "desc": "سپاهان ۲ - پرسپولیس ۲. دیدار سپاهان اصفهان و پرسپولیس تهران در هفته هفتم لیگ برتر فوتبال",
+   "cats": [
+    "Association football matches at Naghsh-e-Jahan Stadium",
+    "Mehdi Taremi",
+    "Persepolis FC matches in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sepahanvpersepolisfcatnaghshejahanstadium012",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Sepahan v Persepolis F.C. at Naghsh-e Jahan Stadium 015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_015.jpg/500px-Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Hoseini",
+   "date": "2017-09-21",
+   "object": "Sepahan v Persepolis F.C. at Naghsh-e Jahan Stadium 015",
+   "desc": "سپاهان ۲ - پرسپولیس ۲. دیدار سپاهان اصفهان و پرسپولیس تهران در هفته هفتم لیگ برتر فوتبال",
+   "cats": [
+    "Ali Alipour",
+    "Association football matches at Naghsh-e-Jahan Stadium",
+    "Bashar Resan",
+    "Farshad Ahmadzadeh",
+    "Mehdi Taremi",
+    "Persepolis FC matches in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sepahanvpersepolisfcatnaghshejahanstadium015",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Iran-Japan, 2019 AFC Asian Cup Semi-final by Mehrnews 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran-Japan,_2019_AFC_Asian_Cup_Semi-final_by_Mehrnews_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Iran-Japan%2C_2019_AFC_Asian_Cup_Semi-final_by_Mehrnews_2.jpg/500px-Iran-Japan%2C_2019_AFC_Asian_Cup_Semi-final_by_Mehrnews_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Iran-Japan%2C_2019_AFC_Asian_Cup_Semi-final_by_Mehrnews_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hadi Abyar",
+   "date": "2019-01-28",
+   "object": "Iran-Japan, 2019 AFC Asian Cup Semi-final by Mehrnews 2",
+   "desc": "Iran-Japan, 2019 AFC Asian Cup Semi-final",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranjapan2019afcasiancupsemifinalbymehrnews2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Persepolis F.C. championship ceremony 2016-17 20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Persepolis_F.C._championship_ceremony_2016-17_20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Persepolis_F.C._championship_ceremony_2016-17_20.jpg/500px-Persepolis_F.C._championship_ceremony_2016-17_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 356,
+    "original": false
+   },
+   "original": {
+    "w": 742,
+    "h": 528,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Persepolis_F.C._championship_ceremony_2016-17_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mahmoud Hosseini",
+   "date": "2017-04-19",
+   "object": "Persepolis F.C. championship ceremony 2016-17 20",
+   "desc": "Persepolis F.C. title winning ceremony",
+   "cats": [
+    "Celebrations of Persepolis F.C.",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "persepolisfcchampionshipceremony20161720",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "742 x 528: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Iran v Wales in the 2022 FIFA World Cup Match 17 - 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_v_Wales_in_the_2022_FIFA_World_Cup_Match_17_-_10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Iran_v_Wales_in_the_2022_FIFA_World_Cup_Match_17_-_10.jpg/500px-Iran_v_Wales_in_the_2022_FIFA_World_Cup_Match_17_-_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 348,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 557,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Iran_v_Wales_in_the_2022_FIFA_World_Cup_Match_17_-_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hossein Zohrevand",
+   "date": "2022-11-25",
+   "object": "Iran v Wales in the 2022 FIFA World Cup Match 17 - 10",
+   "desc": "Football World Cup 2022: Wales v Iran.",
+   "cats": [
+    "2022 FIFA World Cup Match 17, Iran v Wales",
+    "Chris Mepham",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranvwalesinthe2022fifaworldcupmatch1710",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "800 x 557: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Esteghlal Edges Past Persepolis 3-2 to Claim Tehran Derby-26.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-26.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-26.jpg/500px-Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "گزارشگر تسنیم",
+   "date": "2017-02-13 10:14",
+   "object": "Esteghlal Edges Past Persepolis 3-2 to Claim Tehran Derby-26",
+   "desc": "Esteghlal Edges Past Persepolis 3-2 to Claim Tehran Derby - TEHRAN (Tasnim) - The 84th Tehran derby between Iran’s professional football teams Persepolis (Reds) and Esteghlal (Blues) held at Azadi Stadium, west of Tehran, with a 3-2 win for Esteghlal.",
+   "cats": [
+    "Esteghlal FC vs Persepolis FC, 13 February 2017",
+    "Leandro Padovani",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "esteghlaledgespastpersepolis32toclaimtehranderby26",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Esteghlal Edges Past Persepolis 3-2 to Claim Tehran Derby-32.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-32.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-32.jpg/500px-Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "گزارشگر تسنیم",
+   "date": "2017-02-13 10:14",
+   "object": "Esteghlal Edges Past Persepolis 3-2 to Claim Tehran Derby-32",
+   "desc": "Esteghlal Edges Past Persepolis 3-2 to Claim Tehran Derby - TEHRAN (Tasnim) - The 84th Tehran derby between Iran’s professional football teams Persepolis (Reds) and Esteghlal (Blues) held at Azadi Stadium, west of Tehran, with a 3-2 win for Esteghlal.",
+   "cats": [
+    "Esteghlal FC vs Persepolis FC, 13 February 2017",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "esteghlaledgespastpersepolis32toclaimtehranderby32",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "China-Iran 2019 AFC Asian Cup by Mehdi Zare 9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_9.jpg/500px-China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 389,
+    "original": false
+   },
+   "original": {
+    "w": 1095,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Zare",
+   "date": "2019-01-24",
+   "object": "China-Iran 2019 AFC Asian Cup by Mehdi Zare 9",
+   "desc": "China-Iran, 2019 AFC Asian Cup Quarter-finals",
+   "cats": [
+    "China PR v Iran, 24 January 2019",
+    "Mehdi Taremi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chinairan2019afcasiancupbymehdizare9",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1095 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "Sepahan v Persepolis F.C. at Naghsh-e Jahan Stadium 022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_022.jpg/500px-Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Hoseini",
+   "date": "2017-09-21",
+   "object": "Sepahan v Persepolis F.C. at Naghsh-e Jahan Stadium 022",
+   "desc": "سپاهان ۲ - پرسپولیس ۲. دیدار سپاهان اصفهان و پرسپولیس تهران در هفته هفتم لیگ برتر فوتبال",
+   "cats": [
+    "Association football matches at Naghsh-e-Jahan Stadium",
+    "Mehdi Taremi",
+    "Persepolis FC matches in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sepahanvpersepolisfcatnaghshejahanstadium022",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "Esteghlal Edges Past Persepolis 3-2 to Claim Tehran Derby-37.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-37.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-37.jpg/500px-Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Esteghlal_Edges_Past_Persepolis_3-2_to_Claim_Tehran_Derby-37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "گزارشگر تسنیم",
+   "date": "2017-02-13 10:14",
+   "object": "Esteghlal Edges Past Persepolis 3-2 to Claim Tehran Derby-37",
+   "desc": "Esteghlal Edges Past Persepolis 3-2 to Claim Tehran Derby - TEHRAN (Tasnim) - The 84th Tehran derby between Iran’s professional football teams Persepolis (Reds) and Esteghlal (Blues) held at Azadi Stadium, west of Tehran, with a 3-2 win for Esteghlal.",
+   "cats": [
+    "Esteghlal FC vs Persepolis FC, 13 February 2017",
+    "Mehdi Taremi",
+    "Róbson Januário"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "esteghlaledgespastpersepolis32toclaimtehranderby37",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "Sepahan v Persepolis F.C. at Naghsh-e Jahan Stadium 023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_023.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_023.jpg/500px-Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Sepahan_v_Persepolis_F.C._at_Naghsh-e_Jahan_Stadium_023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Hoseini",
+   "date": "2017-09-21",
+   "object": "Sepahan v Persepolis F.C. at Naghsh-e Jahan Stadium 023",
+   "desc": "سپاهان ۲ - پرسپولیس ۲. دیدار سپاهان اصفهان و پرسپولیس تهران در هفته هفتم لیگ برتر فوتبال",
+   "cats": [
+    "Ali Alipour",
+    "Association football matches at Naghsh-e-Jahan Stadium",
+    "Bashar Resan",
+    "Mehdi Taremi",
+    "Persepolis FC matches in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sepahanvpersepolisfcatnaghshejahanstadium023",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 14,
  "at": "2026-12-04T16:53:33.142Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:54:40.256Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 10,
-  "pass": 4,
-  "clean": 0,
-  "best": "Mehdi Taremi - 2015.JPG",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q17070837 filetype:bitmap filew:>499",
+  "found": 100,
+  "removed": {
+   "already in his list, or already set aside there": 30,
+   "it depicts another player too": 36,
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 6,
+   "also in another person's category": 3,
+   "the same photograph twice": 1,
+   "licence or author": 1
+  },
+  "added": 22,
+  "at": "2026-12-04T22:53:38.191Z"
  }
 }

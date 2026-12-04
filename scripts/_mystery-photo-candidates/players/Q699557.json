@@ -1142,5 +1142,17 @@
   "clean": 1,
   "best": "Stanislav Cherchesov.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q699557 filetype:bitmap filew:>499",
+  "found": 26,
+  "removed": {
+   "shown for another player": 1,
+   "already in his list, or already set aside there": 15,
+   "no date, or a date outside his playing years": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T22:51:00.129Z"
  }
 }

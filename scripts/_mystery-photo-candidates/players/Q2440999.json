@@ -269,18 +269,61 @@
     "score": 20,
     "rank": 1
    }
+  },
+  {
+   "order": 2,
+   "file": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 74 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_74_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_74_%28cropped%29.jpg/500px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_74_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 1023,
+    "h": 1818,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_74_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-04 17:32:01",
+   "object": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 74 (cropped)",
+   "desc": "Testspiel gegen den spanischen Spitzenklub CF Barcelona",
+   "cats": [
+    "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021)",
+    "Kamil Piątkowski in 2021",
+    "Martin Braithwaite",
+    "Pictures taken by Werner100359 in August 2021"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencfbarcelonatestspiel4august202174",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1023 x 1818: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T16:52:51.114Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:53:01.980Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 1,
-  "clean": 0,
-  "best": "Braithwaite 2020.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q2440999 filetype:bitmap filew:>499",
+  "found": 32,
+  "removed": {
+   "already in his list, or already set aside there": 29,
+   "it depicts another player too": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T22:52:28.164Z"
  }
 }
