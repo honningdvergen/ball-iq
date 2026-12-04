@@ -546,5 +546,361 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:54.298Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 465,
+  "removed": {
+   "a scene, by its name": 4,
+   "already in his lists": 81,
+   "also in another person's category": 140,
+   "under 400 px, or very wide": 97,
+   "its text names another player": 1,
+   "face: profile: not facing the camera": 64,
+   "face: a scene, not a portrait (\"Supporters\")": 1,
+   "face: more than one face": 29,
+   "face: no face": 19,
+   "face: soft or blurred face": 6,
+   "face: low face confidence": 6,
+   "not sharp enough (under 600)": 7,
+   "face: lookingDown": 6
+  },
+  "measured": 142,
+  "kept": 4,
+  "list": [
+   {
+    "order": 113,
+    "file": "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28)- Übergabe des Meistertellers 52.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_(2023-05-28)-_%C3%9Cbergabe_des_Meistertellers_52.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29-_%C3%9Cbergabe_des_Meistertellers_52.jpg/500px-FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29-_%C3%9Cbergabe_des_Meistertellers_52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 394,
+     "original": false
+    },
+    "original": {
+     "w": 5070,
+     "h": 4000,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%282023-05-28%29-_%C3%9Cbergabe_des_Meistertellers_52.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2023-05-28 19:32:17",
+    "object": "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28)- Übergabe des Meistertellers 52",
+    "desc": "Übergabe des Meistertellers 2023 an Red Bull Salzburg",
+    "cats": [
+     "FC RB Salzburg gegen SK Austria Klagenfurt (2023-05-28)- Übergabe des Meistertellers",
+     "Nicolas Seiwald in 2023"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Nicolas Seiwald",
+      "Nicolas Seiwald in 2023"
+     ]
+    ],
+    "photoKey": "fcrbsalzburggegenskaustriaklagenfurt20230528ubergabedesmeistertellers52",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Nicolas Seiwald in 2023\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2023, after he was 15",
+     "5070 x 4000: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 15,
+      "roll": 9,
+      "eyes": 2,
+      "noseOffset": 0.151,
+      "sharp": 1142,
+      "quality": null,
+      "lum": 114,
+      "faceShare": 0.42,
+      "pitch": -10,
+      "faces": 1,
+      "facePx": 126
+     },
+     "face": {
+      "x": 0.28318142890930176,
+      "y": 0.34261345863342285,
+      "w": 0.25184643268585205,
+      "h": 0.3195260763168335,
+      "conf": 0.8031038641929626
+     },
+     "crop": {
+      "x": 0.0766,
+      "y": 0.0824,
+      "s": 0.5996,
+      "side": 3040,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 77,
+     "rank": 1
+    }
+   },
+   {
+    "order": 87,
+    "file": "FC RB Salzburg gegen SK Sturm Graz (2022-03-13) 94.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Sturm_Graz_(2022-03-13)_94.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/FC_RB_Salzburg_gegen_SK_Sturm_Graz_%282022-03-13%29_94.jpg/500px-FC_RB_Salzburg_gegen_SK_Sturm_Graz_%282022-03-13%29_94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 910,
+     "original": false
+    },
+    "original": {
+     "w": 1965,
+     "h": 3578,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/FC_RB_Salzburg_gegen_SK_Sturm_Graz_%282022-03-13%29_94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2022-03-13 17:23:38",
+    "object": "FC RB Salzburg gegen SK Sturm Graz (2022-03-13) 94",
+    "desc": "23. Runde Österreichische Bundesliga 1:0",
+    "cats": [
+     "FC RB Salzburg gegen SK Sturm Graz (2022-03-13)",
+     "Nicolas Seiwald in 2022"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Nicolas Seiwald",
+      "Nicolas Seiwald in 2022"
+     ]
+    ],
+    "photoKey": "fcrbsalzburggegensksturmgraz2022031394",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Nicolas Seiwald in 2022\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2022, after he was 15",
+     "1965 x 3578: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -14,
+      "roll": -4,
+      "eyes": 2,
+      "noseOffset": 0.122,
+      "sharp": 1295,
+      "quality": null,
+      "lum": 133,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 126
+     },
+     "face": {
+      "x": 0.3396751284599304,
+      "y": 0.10288552939891815,
+      "w": 0.25268638134002686,
+      "h": 0.13887596130371094,
+      "conf": 0.917371392250061
+     },
+     "crop": {
+      "x": 0.1954,
+      "y": 0,
+      "s": 0.6016,
+      "side": 1182,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 72,
+     "rank": 2
+    }
+   },
+   {
+    "order": 95,
+    "file": "FC Salzburg U19 gegen Derby County U19 (4. März 2020 UEFA Youth League Achtelfinale) 60.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_U19_gegen_Derby_County_U19_(4._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale)_60.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/FC_Salzburg_U19_gegen_Derby_County_U19_%284._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale%29_60.jpg/500px-FC_Salzburg_U19_gegen_Derby_County_U19_%284._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale%29_60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 581,
+     "original": false
+    },
+    "original": {
+     "w": 3380,
+     "h": 3925,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/FC_Salzburg_U19_gegen_Derby_County_U19_%284._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale%29_60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2020-03-04 15:42:47",
+    "object": "FC Salzburg U19 gegen Derby County U19 (4. März 2020 UEFA Youth League Achtelfinale) 60",
+    "desc": "Uefa Youth League 2019/20 Achtelfinalspiel",
+    "cats": [
+     "FC Salzburg U19 gegen Derby County U19 (4. März 2020 UEFA Youth League Achtelfinale)",
+     "Nicolas Seiwald in 2020"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Nicolas Seiwald",
+      "Nicolas Seiwald in 2020"
+     ]
+    ],
+    "photoKey": "fcsalzburgu19gegenderbycountyu194marz2020uefayouthleagueachtelfinale60",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Nicolas Seiwald in 2020\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2020, after he was 15",
+     "3380 x 3925: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 9,
+      "roll": -9,
+      "eyes": 2,
+      "noseOffset": 0.058,
+      "sharp": 892,
+      "quality": null,
+      "lum": 147,
+      "faceShare": 0.575,
+      "pitch": 15,
+      "faces": 1,
+      "facePx": 287
+     },
+     "face": {
+      "x": 0.2459082305431366,
+      "y": 0.2977173328399658,
+      "w": 0.5746928453445435,
+      "h": 0.4945693016052246,
+      "conf": 0.828947901725769
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0526,
+      "s": 1,
+      "side": 3380,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 72,
+     "rank": 3
+    }
+   },
+   {
+    "order": 72,
+    "file": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 71 (Ante Bajic).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(1._August_2021)_71_(Ante_Bajic).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_71_%28Ante_Bajic%29.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_71_%28Ante_Bajic%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 756,
+     "original": false
+    },
+    "original": {
+     "w": 760,
+     "h": 1149,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_71_%28Ante_Bajic%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2021-08-01 16:00:21",
+    "object": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 71 (Ante Bajic)",
+    "desc": "Bundesliga Österreich 2. Runde 2021/22",
+    "cats": [
+     "Ante Bajic",
+     "FC Red Bull Salzburg gegen SV Ried (1. August 2021)",
+     "Nicolas Seiwald in 2021",
+     "Pictures taken by Werner100359 in August 2021"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Nicolas Seiwald",
+      "Nicolas Seiwald in 2021"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegensvried1august202171antebajic",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Nicolas Seiwald in 2021\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2021, after he was 15",
+     "760 x 1149: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 20,
+      "roll": 0,
+      "eyes": 2,
+      "noseOffset": 0.164,
+      "sharp": 695,
+      "quality": null,
+      "lum": 125,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 110
+     },
+     "face": {
+      "x": 0.41913697123527527,
+      "y": 0.1897086501121521,
+      "w": 0.2190268337726593,
+      "h": 0.14485234022140503,
+      "conf": 0.7665108442306519
+     },
+     "crop": {
+      "x": 0.23,
+      "y": 0.0716,
+      "s": 0.5215,
+      "side": 396,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 44,
+     "rank": 4
+    }
+   }
+  ],
+  "at": "2026-12-04T10:25:17.759Z",
+  "sharpFloor": 600
  }
 }
