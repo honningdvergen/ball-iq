@@ -71,6 +71,8 @@ export function prefetchQuestionIndex() {
 let cache = null;
 let inFlight = null;
 // The two files a hung load is asked for again (restartQuestionLoad below).
+// retryImport keys a file by the address in the function's own text, so these
+// name the same files as the inline imports in loadQuestions.
 const loadBank = () => import('./questions.js');
 const loadConflicts = () => import('./questionConflicts.js');
 
@@ -109,7 +111,7 @@ export function loadQuestions() {
   // ⚠️ retryImport, not a bare import(): a file that failed once is asked for
   // again at a new address, or WebKit fails the next tap with no request
   // (lib/retryImport.js).
-  const mine = Promise.all([retryImport(loadBank, import.meta.url), retryImport(loadConflicts, import.meta.url), loadClubData(), loadSpanishQuestionsCapped()]).then(([mod, conflicts]) => {
+  const mine = Promise.all([retryImport(() => import('./questions.js'), import.meta.url), retryImport(() => import('./questionConflicts.js'), import.meta.url), loadClubData(), loadSpanishQuestionsCapped()]).then(([mod, conflicts]) => {
     // A load given up on (restartQuestionLoad) can still land after the one
     // that replaced it: the bank is made once, by whichever lands first.
     if (cache) return cache;
