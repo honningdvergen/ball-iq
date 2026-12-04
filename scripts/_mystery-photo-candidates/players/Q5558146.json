@@ -86,5 +86,24 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:42:53.316Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 15,
+  "removed": {
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 7,
+   "also in another person's category": 3,
+   "art, by its text or categories": 1,
+   "description: another player's last name": 1,
+   "face: smallFace": 1,
+   "not sharp enough (under 600)": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:21:58.658Z",
+  "sharpFloor": 600
  }
 }

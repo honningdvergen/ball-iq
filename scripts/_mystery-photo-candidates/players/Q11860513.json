@@ -241,5 +241,20 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:38:58.192Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 13,
+   "a scene, by its text": 3,
+   "description: another player's last name": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:18:58.351Z",
+  "sharpFloor": 600
  }
 }

@@ -290,5 +290,22 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:38:38.461Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 20,
+  "removed": {
+   "already in his lists": 7,
+   "also in another person's category": 8,
+   "dated before he was 15": 2,
+   "face: more than one face": 2,
+   "face: no face": 1
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T12:17:12.684Z",
+  "sharpFloor": 600
  }
 }
