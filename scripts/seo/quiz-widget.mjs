@@ -219,7 +219,10 @@ export const BQ_CSS = `  .bq{scroll-margin-top:72px}
   .bq-open-r:active{background:rgba(255,255,255,.04)}
   .bq-open-n{display:flex;flex-direction:column;min-width:0}
   .bq-open-n b{font-size:14.5px;font-weight:700}
-  .bq-open-n i{font-style:normal;font-size:12.5px;color:var(--tx3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  /* The line under the name wraps rather than ending in "…" (4 Dec 2026):
+     translated, "Name the player from his clubs" runs 199-254px in a
+     169-217px box (de, nl at 375; es, fr, it, id at 320). */
+  .bq-open-n i{font-style:normal;font-size:12.5px;color:var(--tx3)}
   /* Quiet pills since 2026-10-17: the card's one solid green is its main
      button (Alex, 16 Oct: one loud thing per screen). */
   .bq-open-r em{flex:0 0 auto;font-style:normal;font-size:13px;font-weight:800;color:var(--grn);background:transparent;border:1px solid currentColor;border-radius:999px;padding:5px 13px}
