@@ -258,7 +258,12 @@
    board were looking for it; then the one it belongs to turns over (the
    ring of light that used to fade off it is gone with the redraw: a plain
    tile, no glow). */
-.t10-board.is-wait .t10-cell.is-open { animation: t10Wait 220ms ease-in-out both; animation-delay: calc(var(--t10-i, 0) * 20ms); }
+/* ⚠️ THE RIPPLE MUST END INSIDE THE BEAT (BEAT_MS in Top10.jsx). It ran
+   220ms plus 20ms a tile, 400ms in all, made for the old 380ms beat; at 220
+   the answer cut it off halfway and six tiles snapped from half to full
+   brightness in one frame (measured 4 Dec 2026). 120ms plus 7ms a tile ends
+   at 183ms. tests/unit/top10-ripple-fits-beat.test.js holds the two together. */
+.t10-board.is-wait .t10-cell.is-open { animation: t10Wait 120ms ease-in-out both; animation-delay: calc(var(--t10-i, 0) * 7ms); }
 .t10-cell.is-new { animation: t10Flip 260ms cubic-bezier(0.2, 0.9, 0.3, 1.15) both; }
 
 /* Names tried that are not in the ten: one plain line, newest first (the
