@@ -21,7 +21,7 @@
 // the daily plays from, lib/scheduleRemote.js). This screen never reads or
 // writes a daily's save, counts toward no streak and no day, pays no XP and
 // sends no daily-completed event.
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, CircleHelp, Search, Loader, CircleAlert } from "lucide-react";
 import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useT, fmtLocale } from "../i18n/index.js";
@@ -173,6 +173,15 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
   const [entry, setEntry] = useState("");
   const [focused, setFocused] = useState(false);
   const [note, setNote] = useState(null);       // { kind: "repeat" | "pick", name } in the field
+  // The refused name is 16 on its own line; a name too long for the field at
+  // 16 steps down to 13.5 (round 11, 4 Dec 2026). Measured before paint.
+  const sayRef = useRef(null);
+  useLayoutEffect(() => {
+    const b = sayRef.current?.querySelector("b");
+    if (!b) return;
+    b.classList.remove("is-small");
+    if (b.scrollWidth > b.clientWidth + 0.5) b.classList.add("is-small");
+  }, [note]);
   const [shown, setShown] = useState(game.turn); // whose prompt the field shows (lags the turn by the fade)
   const [fading, setFading] = useState(false);
   const [fresh, setFresh] = useState(null);     // the newest row, lit for a moment
@@ -447,7 +456,7 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
                 onChange={(e) => { if (note) { clearTimeout(noteTimer.current); setNote(null); } setEntry(e.target.value); }}
                 autoCapitalize="words" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="go"
               />
-              <span className="mpr-say" aria-hidden="true">
+              <span ref={sayRef} className="mpr-say" aria-hidden="true">
                 {note && <><b>{note.name}</b><i>{t(note.kind === "repeat" ? "race.already" : "t10t.pick")}</i></>}
               </span>
             </form>
