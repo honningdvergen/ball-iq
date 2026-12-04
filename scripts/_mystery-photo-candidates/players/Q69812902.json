@@ -70,7 +70,34 @@
     "866 x 1271: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.226,
+     "sharp": 196,
+     "quality": null,
+     "lum": 101,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 120
+    },
+    "face": {
+     "x": 0.3561461567878723,
+     "y": 0.09537485986948013,
+     "w": 0.240778386592865,
+     "h": 0.16401413083076477,
+     "conf": 0.8913385272026062
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -113,7 +140,34 @@
     "1290 x 2501: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.217,
+     "sharp": 196,
+     "quality": null,
+     "lum": 126,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 82
+    },
+    "face": {
+     "x": 0.39905574917793274,
+     "y": 0.08129405975341797,
+     "w": 0.16349360346794128,
+     "h": 0.08436080813407898,
+     "conf": 0.850182056427002
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -157,7 +211,47 @@
     "730 x 2070: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 26,
+     "roll": 14,
+     "eyes": 2,
+     "noseOffset": 0.192,
+     "sharp": 1509,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.44189149141311646,
+     "y": 0.15547995269298553,
+     "w": 0.24763059616088867,
+     "h": 0.08731618523597717,
+     "conf": 0.7124673128128052
+    },
+    "crop": {
+     "x": 0.2157,
+     "y": 0.0843,
+     "s": 0.5896,
+     "side": 430,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 28,
+    "rank": 1
+   }
   },
   {
    "order": 4,
@@ -201,9 +295,23 @@
     "447 x 535: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T18:40:58.457Z"
+ "at": "2026-12-03T18:40:58.457Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:44:54.446Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Micky van de Ven FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 21 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

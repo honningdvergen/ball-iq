@@ -120,7 +120,45 @@
     "2631 x 3776: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 8,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.073,
+     "sharp": 430,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.459,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 230
+    },
+    "face": {
+     "x": 0.3051653504371643,
+     "y": 0.22640171647071838,
+     "w": 0.4594292640686035,
+     "h": 0.3199438154697418,
+     "conf": 0.9297481179237366
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2631,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -163,7 +201,34 @@
     "2936 x 4064: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 41,
+     "roll": 11,
+     "eyes": 2,
+     "noseOffset": 0.401,
+     "sharp": 164,
+     "quality": null,
+     "lum": 159,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 108
+    },
+    "face": {
+     "x": 0.34550872445106506,
+     "y": 0.12354011833667755,
+     "w": 0.215918630361557,
+     "h": 0.15600137412548065,
+     "conf": 0.7819725275039673
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -206,9 +271,57 @@
     "3168 x 4264: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.072,
+     "sharp": 465,
+     "quality": null,
+     "lum": 114,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 190
+    },
+    "face": {
+     "x": 0.40131351351737976,
+     "y": 0.1823560744524002,
+     "w": 0.38098350167274475,
+     "h": 0.28303563594818115,
+     "conf": 0.9481537342071533
+    },
+    "crop": {
+     "x": 0.0929,
+     "y": 0,
+     "s": 0.9071,
+     "side": 2874,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 66,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T18:46:22.605Z"
+ "at": "2026-12-03T18:46:22.605Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:46:28.918Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "Adam Hložek, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
