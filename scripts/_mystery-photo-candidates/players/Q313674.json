@@ -84,7 +84,47 @@
     "1258 x 1842: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 2254,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.39490973949432373,
+     "y": 0.1126500740647316,
+     "w": 0.23504555225372314,
+     "h": 0.160601407289505,
+     "conf": 0.8463550806045532
+    },
+    "crop": {
+     "x": 0.2462,
+     "y": 0,
+     "s": 0.5596,
+     "side": 704,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -130,7 +170,19 @@
     "1683 x 1787: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -177,7 +229,11 @@
     "413 x 537: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 4,
@@ -223,7 +279,19 @@
     "3606 x 2419: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 5,
@@ -269,7 +337,19 @@
     "3669 x 2437: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -312,9 +392,31 @@
     "4288 x 2848: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 6,
- "at": "2026-12-04T17:02:31.699Z"
+ "at": "2026-12-04T17:02:31.699Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:00:17.997Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 5,
+  "pass": 1,
+  "clean": 0,
+  "best": "Jack Charlton.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

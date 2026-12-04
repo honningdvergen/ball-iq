@@ -78,7 +78,45 @@
     "2000 x 3000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.078,
+     "sharp": 647,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.643,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 322
+    },
+    "face": {
+     "x": 0.2195201814174652,
+     "y": 0.23931971192359924,
+     "w": 0.64349365234375,
+     "h": 0.42899927496910095,
+     "conf": 0.7609822750091553
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0669,
+     "s": 1,
+     "side": 2000,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -123,7 +161,34 @@
     "2000 x 3000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -43,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.329,
+     "sharp": 111,
+     "quality": null,
+     "lum": 130,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.28479158878326416,
+     "y": 0.10426583886146545,
+     "w": 0.14144420623779297,
+     "h": 0.09430482983589172,
+     "conf": 0.9156472682952881
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -166,9 +231,23 @@
     "474 x 607: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T17:03:03.671Z"
+ "at": "2026-12-04T17:03:03.671Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T20:01:12.087Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Ivan Cordoba - Inter Mailand (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

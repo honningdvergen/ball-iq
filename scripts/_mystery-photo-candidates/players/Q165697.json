@@ -73,7 +73,45 @@
     "3289 x 4337: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 661,
+     "quality": null,
+     "lum": 76,
+     "faceShare": 0.42,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 134
+    },
+    "face": {
+     "x": 0.39283642172813416,
+     "y": 0.20586729049682617,
+     "w": 0.26869311928749084,
+     "h": 0.2038523554801941,
+     "conf": 0.8770105838775635
+    },
+    "crop": {
+     "x": 0.1923,
+     "y": 0.0397,
+     "s": 0.6397,
+     "side": 2104,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 75,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -116,7 +154,19 @@
     "882 x 1323: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -159,9 +209,57 @@
     "800 x 1200: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 12,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.09,
+     "sharp": 537,
+     "quality": null,
+     "lum": 142,
+     "faceShare": 0.509,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 255
+    },
+    "face": {
+     "x": 0.28723883628845215,
+     "y": 0.20786024630069733,
+     "w": 0.50937819480896,
+     "h": 0.33959782123565674,
+     "conf": 0.8935722708702087
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0019,
+     "s": 1,
+     "side": 800,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T17:01:33.759Z"
+ "at": "2026-12-04T17:01:33.759Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:58:30.188Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "Sven Bender IMG 1650.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

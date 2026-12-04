@@ -114,7 +114,45 @@
     "2381 x 3569: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -3,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 2124,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.462,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 231
+    },
+    "face": {
+     "x": 0.223199725151062,
+     "y": 0.22535443305969238,
+     "w": 0.4617384672164917,
+     "h": 0.3081434369087219,
+     "conf": 0.7288967967033386
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0073,
+     "s": 1,
+     "side": 2381,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 87,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -158,9 +196,31 @@
     "2160 x 3060: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T17:02:11.732Z"
+ "at": "2026-12-04T17:02:11.732Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:59:51.991Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Marco Tardelli-0282.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

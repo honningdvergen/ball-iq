@@ -118,7 +118,45 @@
     "686 x 869: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.038,
+     "sharp": 887,
+     "quality": null,
+     "lum": 173,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.359125554561615,
+     "y": 0.18602415919303894,
+     "w": 0.34398186206817627,
+     "h": 0.27169883251190186,
+     "conf": 0.9566035866737366
+    },
+    "crop": {
+     "x": 0.1028,
+     "y": 0,
+     "s": 0.819,
+     "side": 562,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -161,7 +199,47 @@
     "902 x 1836: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 5,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.03,
+     "sharp": 965,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 132
+    },
+    "face": {
+     "x": 0.403581440448761,
+     "y": 0.09785743802785873,
+     "w": 0.2637566924095154,
+     "h": 0.12955808639526367,
+     "conf": 0.7968966364860535
+    },
+    "crop": {
+     "x": 0.2093,
+     "y": 0,
+     "s": 0.628,
+     "side": 566,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -204,9 +282,46 @@
     "503 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.264,
+     "sharp": 154,
+     "quality": null,
+     "lum": 84,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 130
+    },
+    "face": {
+     "x": 0.688028872013092,
+     "y": 0.15245912969112396,
+     "w": 0.2599540948867798,
+     "h": 0.16348715126514435,
+     "conf": 0.8077385425567627
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T17:01:37.654Z"
+ "at": "2026-12-04T17:01:37.654Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:58:36.109Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "Stiliyan Petrov - 2011 (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

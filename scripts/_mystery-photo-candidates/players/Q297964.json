@@ -199,9 +199,46 @@
     "832 x 938: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.204,
+     "sharp": 112,
+     "quality": null,
+     "lum": 111,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 188
+    },
+    "face": {
+     "x": 0.22068390250205994,
+     "y": 0.23194587230682373,
+     "w": 0.3755905330181122,
+     "h": 0.3330821394920349,
+     "conf": 0.9236084222793579
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T17:01:25.682Z"
+ "at": "2026-12-04T17:01:25.682Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:58:16.070Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

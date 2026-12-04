@@ -84,7 +84,45 @@
     "1200 x 1800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 1706,
+     "quality": null,
+     "lum": 81,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 199
+    },
+    "face": {
+     "x": 0.3345091938972473,
+     "y": 0.25280845165252686,
+     "w": 0.39844197034835815,
+     "h": 0.2656296491622925,
+     "conf": 0.9264829158782959
+    },
+    "crop": {
+     "x": 0.0251,
+     "y": 0.0362,
+     "s": 0.9487,
+     "side": 1138,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 71,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -131,9 +169,57 @@
     "2597 x 3463: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -24,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.192,
+     "sharp": 301,
+     "quality": null,
+     "lum": 89,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.5548466444015503,
+     "y": 0.26095253229141235,
+     "w": 0.14192628860473633,
+     "h": 0.10638990998268127,
+     "conf": 0.8967057466506958
+    },
+    "crop": {
+     "x": 0.4859,
+     "y": 0.1741,
+     "s": 0.3379,
+     "side": 878,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T16:53:36.971Z"
+ "at": "2026-12-04T16:53:36.971Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:54:43.962Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 2,
+  "best": "20250905-Yui Hasegawa.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
