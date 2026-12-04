@@ -71,7 +71,47 @@
     "1213 x 1275: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.174,
+     "sharp": 804,
+     "quality": null,
+     "lum": 87,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 159
+    },
+    "face": {
+     "x": 0.4396724998950958,
+     "y": 0.14540566504001617,
+     "w": 0.31729820370674133,
+     "h": 0.30148011445999146,
+     "conf": 0.8539866209030151
+    },
+    "crop": {
+     "x": 0.1643,
+     "y": 0,
+     "s": 0.7555,
+     "side": 916,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 41,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -114,7 +154,34 @@
     "663 x 995: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.278,
+     "sharp": 1635,
+     "quality": null,
+     "lum": 45,
+     "pitch": -14,
+     "faces": 1,
+     "facePx": 129
+    },
+    "face": {
+     "x": 0.2957167625427246,
+     "y": 0.12206906080245972,
+     "w": 0.2585420608520508,
+     "h": 0.17232665419578552,
+     "conf": 0.8355090618133545
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -157,9 +224,60 @@
     "601 x 807: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.111,
+     "sharp": 1092,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.6523827314376831,
+     "y": 0.11001252382993698,
+     "w": 0.12794989347457886,
+     "h": 0.09534912556409836,
+     "conf": 0.7934929728507996
+    },
+    "crop": {
+     "x": 0.5469,
+     "y": 0.0323,
+     "s": 0.3046,
+     "side": 183,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T23:58:22.878Z"
+ "at": "2026-12-03T23:58:22.878Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:41:46.191Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "Arsen Zakharyan 2020.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

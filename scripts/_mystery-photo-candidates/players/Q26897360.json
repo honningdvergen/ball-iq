@@ -124,7 +124,19 @@
     "1219 x 1786: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -168,9 +180,59 @@
     "852 x 1246: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 14,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.136,
+     "sharp": 348,
+     "quality": null,
+     "lum": 84,
+     "faceShare": 0.419,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.4227258563041687,
+     "y": 0.11380892992019653,
+     "w": 0.11121392250061035,
+     "h": 0.07604125142097473,
+     "conf": 0.7423338294029236
+    },
+    "crop": {
+     "x": 0.3322,
+     "y": 0.0518,
+     "s": 0.2648,
+     "side": 226,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 37,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T23:57:27.012Z"
+ "at": "2026-12-03T23:57:27.012Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:40:42.116Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Diakhaby2.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

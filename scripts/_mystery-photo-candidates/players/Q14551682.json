@@ -124,9 +124,57 @@
     "3000 x 4000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 751,
+     "quality": null,
+     "lum": 169,
+     "faceShare": 0.445,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 222
+    },
+    "face": {
+     "x": 0.3795338273048401,
+     "y": 0.26083290576934814,
+     "w": 0.44482922554016113,
+     "h": 0.3334633708000183,
+     "conf": 0.816473126411438
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0109,
+     "s": 1,
+     "side": 3000,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 75,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-03T23:56:25.002Z"
+ "at": "2026-12-03T23:56:25.002Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:39:54.195Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Levin-Oeztunali.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

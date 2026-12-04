@@ -78,7 +78,45 @@
     "2496 x 3424: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 27,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.173,
+     "sharp": 166,
+     "quality": null,
+     "lum": 142,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.43081629276275635,
+     "y": 0.10924123227596283,
+     "w": 0.11189216375350952,
+     "h": 0.08158271014690399,
+     "conf": 0.9015799164772034
+    },
+    "crop": {
+     "x": 0.3278,
+     "y": 0.0427,
+     "s": 0.2664,
+     "side": 665,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 17,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -121,7 +159,34 @@
     "4485 x 2990: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -62,
+     "roll": -21,
+     "eyes": 2,
+     "noseOffset": 0.562,
+     "sharp": 21,
+     "quality": null,
+     "lum": 147,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 23
+    },
+    "face": {
+     "x": 0.6056687831878662,
+     "y": 0.3751554787158966,
+     "w": 0.04697155952453613,
+     "h": 0.07050377130508423,
+     "conf": 0.791628360748291
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -164,9 +229,31 @@
     "3609 x 2406: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T23:57:44.798Z"
+ "at": "2026-12-03T23:57:44.798Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:41:00.259Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Dwight McNeil controls the ball.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

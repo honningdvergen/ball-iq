@@ -71,7 +71,34 @@
     "670 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.223,
+     "sharp": 267,
+     "quality": null,
+     "lum": 164,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.44624263048171997,
+     "y": 0.09795744717121124,
+     "w": 0.17902874946594238,
+     "h": 0.14994138479232788,
+     "conf": 0.8352857232093811
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -114,7 +141,34 @@
     "510 x 764: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -28,
+     "eyes": 2,
+     "noseOffset": 0.253,
+     "sharp": 174,
+     "quality": null,
+     "lum": 104,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 113
+    },
+    "face": {
+     "x": 0.19723501801490784,
+     "y": 0.09766767174005508,
+     "w": 0.22616711258888245,
+     "h": 0.15095120668411255,
+     "conf": 0.9566304087638855
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -157,7 +211,11 @@
     "417 x 476: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 4,
@@ -201,7 +259,48 @@
     "754 x 973: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 16,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.13,
+     "sharp": 797,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.42,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.3921467363834381,
+     "y": 0.0926588699221611,
+     "w": 0.11798533797264099,
+     "h": 0.09146974235773087,
+     "conf": 0.7702807784080505
+    },
+    "crop": {
+     "x": 0.2948,
+     "y": 0.0181,
+     "s": 0.2809,
+     "side": 212,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 1
+   }
   },
   {
    "order": 5,
@@ -244,9 +343,23 @@
     "402 x 656: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 5,
- "at": "2026-12-03T23:58:15.039Z"
+ "at": "2026-12-03T23:58:15.039Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:41:36.186Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Rostov-DM18 (15).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
