@@ -223,5 +223,41 @@
   "list": [],
   "single": false,
   "at": "2026-12-03T20:54:31.008Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 16,
+  "removed": {
+   "file name: another player's whole name": 7,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 3,
+   "already in his list, or already set aside there": 1,
+   "art, by its name": 1,
+   "art, by its text or categories": 2,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:41:13.913Z"
  }
 }

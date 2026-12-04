@@ -3228,18 +3228,79 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 12,
+   "file": "Desire Doue France v Paraguay 4 July 2026-192.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Desire_Doue_France_v_Paraguay_4_July_2026-192.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Desire_Doue_France_v_Paraguay_4_July_2026-192.jpg/500px-Desire_Doue_France_v_Paraguay_4_July_2026-192.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Desire_Doue_France_v_Paraguay_4_July_2026-192.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 19:00:25",
+   "object": "Desire Doue France v Paraguay 4 July 2026-192",
+   "desc": "Desire Doue during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "desiredouefrancevparaguay4july2026192",
+   "photoNumber": null,
+   "uploader": "Berlination",
+   "passed": [
+    "found among the uploads of Commons user \"Berlination\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 11,
  "at": "2026-12-03T17:48:09.179Z",
- "faces": {
+ "photographers": {
   "version": 1,
-  "at": "2026-12-04T05:07:19.708Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 11,
-  "pass": 2,
-  "clean": 2,
-  "best": "Desire Doue France v Norway 26 June 26-032.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "file name: another player's last name": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T07:41:29.401Z"
  }
 }

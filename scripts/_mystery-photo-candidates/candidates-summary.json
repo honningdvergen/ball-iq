@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:41:00.793Z",
+ "generated": "2026-12-04T07:43:17.638Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -12,7 +12,7 @@
  "done": 1305,
  "notDone": [],
  "candidates": {
-  "total": 6493,
+  "total": 6503,
   "min": 0,
   "median": 3,
   "max": 126
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 21557,
-  "ok": 21290,
+  "lines": 21602,
+  "ok": 21335,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1929,9 +1929,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1305,
-  "withCleanFrame": 429,
-  "withPassingFrame": 630,
+  "measuredPlayers": 1299,
+  "withCleanFrame": 423,
+  "withPassingFrame": 624,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -5317,9 +5317,9 @@
   "kept": 9
  },
  "photographers": {
-  "looked": 974,
-  "withNew": 17,
-  "added": 38,
+  "looked": 1305,
+  "withNew": 23,
+  "added": 48,
   "uploaders": [
    "Berlination",
    "Serg Stallone",
@@ -17619,10 +17619,8 @@
    "rank": 1174,
    "category": "Désiré Doué",
    "listed": 502,
-   "candidates": 11,
-   "measuredOnMac": 11,
-   "cloudPass": 2,
-   "cloudClean": 2
+   "candidates": 12,
+   "measuredOnMac": 11
   },
   {
    "id": "Q4754963",
@@ -17739,10 +17737,8 @@
    "rank": 1615,
    "category": "Mike Maignan",
    "listed": 42,
-   "candidates": 22,
-   "measuredOnMac": 22,
-   "cloudPass": 3,
-   "cloudClean": 2
+   "candidates": 25,
+   "measuredOnMac": 22
   },
   {
    "id": "Q17501875",
@@ -19131,10 +19127,8 @@
    "rank": 4060,
    "category": "Kouadio Manu Koné",
    "listed": 24,
-   "candidates": 11,
-   "measuredOnMac": 11,
-   "cloudPass": 6,
-   "cloudClean": 6
+   "candidates": 12,
+   "measuredOnMac": 11
   },
   {
    "id": "Q1355390",
@@ -20031,10 +20025,8 @@
    "rank": 5826,
    "category": "Thomas Kraft",
    "listed": 8,
-   "candidates": 2,
-   "measuredOnMac": 2,
-   "cloudPass": 1,
-   "cloudClean": 1
+   "candidates": 4,
+   "measuredOnMac": 2
   },
   {
    "id": "Q107745867",
@@ -20235,10 +20227,8 @@
    "rank": 6220,
    "category": null,
    "listed": 1,
-   "candidates": 1,
-   "measuredOnMac": 1,
-   "cloudPass": 1,
-   "cloudClean": 1
+   "candidates": 3,
+   "measuredOnMac": 1
   },
   {
    "id": "Q69656941",
@@ -20619,10 +20609,8 @@
    "rank": 7433,
    "category": null,
    "listed": 1,
-   "candidates": 1,
-   "measuredOnMac": 1,
-   "cloudPass": 1,
-   "cloudClean": 1
+   "candidates": 2,
+   "measuredOnMac": 1
   },
   {
    "id": "Q195324",

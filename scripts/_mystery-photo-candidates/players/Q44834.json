@@ -213,18 +213,116 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "BSC01 - Thomas Kraft 0838b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BSC01_-_Thomas_Kraft_0838b.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BSC01_-_Thomas_Kraft_0838b.jpg/500px-BSC01_-_Thomas_Kraft_0838b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/BSC01_-_Thomas_Kraft_0838b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "-- Steindy ( talk ) 22:36, 13 October 2019 (UTC)",
+   "date": "2019-07-31 16:32:10",
+   "object": "BSC01 - Thomas Kraft 0838b",
+   "desc": "Friendly match Hertha BSC (blue-white shirts) vs. West Ham United (red-blue shirts) at 31-07-2019 3-5 (3-2) in the Sonnenseestadium in Roitzing . – The photo shwos .",
+   "cats": [
+    "Hertha BSC vs. West Ham United 20190731"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "bsc01thomaskraft0838b",
+   "photoNumber": null,
+   "uploader": "Steindy",
+   "passed": [
+    "found among the uploads of Commons user \"Steindy\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "BSC01 - Thomas Kraft 1377b.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BSC01_-_Thomas_Kraft_1377b.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BSC01_-_Thomas_Kraft_1377b.jpg/500px-BSC01_-_Thomas_Kraft_1377b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/BSC01_-_Thomas_Kraft_1377b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "-- Steindy ( talk ) 22:36, 13 October 2019 (UTC)",
+   "date": "2019-07-31 17:39:53",
+   "object": "BSC01 - Thomas Kraft 1377b",
+   "desc": "Friendly match Hertha BSC (blue-white shirts) vs. West Ham United (red-blue shirts) at 31-07-2019 3-5 (3-2) in the Sonnenseestadium in Roitzing . – The photo shwos .",
+   "cats": [
+    "Hertha BSC vs. West Ham United 20190731"
+   ],
+   "how": "photographer",
+   "paths": [],
+   "photoKey": "bsc01thomaskraft1377b",
+   "photoNumber": null,
+   "uploader": "Steindy",
+   "passed": [
+    "found among the uploads of Commons user \"Steindy\", whose pictures already gave clean frames for other players, outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-04T02:33:40.461Z",
- "faces": {
+ "photographers": {
   "version": 1,
-  "at": "2026-12-04T05:30:47.693Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 1,
-  "best": "Thomas Kraft 2011.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 2,
+  "removed": {},
+  "added": 2,
+  "at": "2026-12-04T07:42:45.614Z"
  }
 }
