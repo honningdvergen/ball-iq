@@ -1,0 +1,617 @@
+{
+ "id": "Q244363",
+ "name": "Miguel Veloso",
+ "era": "stopped in 2015 or later",
+ "rank": 1821,
+ "category": "Miguel Veloso",
+ "categoriesOnRecord": [
+  "Miguel Veloso"
+ ],
+ "p18": [
+  "Miguel Veloso 20120609.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 10,
+  "description: another player's last name": 4,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 58
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Miguel Veloso"
+   ],
+   "files": 89,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 89,
+ "someoneElse": [
+  [
+   "Wp jacob poulsen.jpg",
+   "another player's last name",
+   "poulsen"
+  ],
+  [
+   "Домагой Вида и Мигель Велозу - Domagoj Vida and Miguel Veloso (22249146571).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Miguel Veloso - Мигель Велозу (22352247155).jpg",
+   "its text names another player",
+   "\"diego costa\""
+  ],
+  [
+   "Мигел Велозу - Miguel Veloso (16248224954).jpg",
+   "description: another player's last name",
+   "yarmolenko"
+  ],
+  [
+   "Мигел Велозу - Miguel Veloso (16248225344).jpg",
+   "description: another player's last name",
+   "yarmolenko"
+  ],
+  [
+   "Мигел Велозу - Miguel Veloso (16250620963).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"James McCarthy\")"
+  ],
+  [
+   "Мигел Велозу - Miguel Veloso (16663283497).jpg",
+   "description: another player's last name",
+   "yarmolenko"
+  ],
+  [
+   "Мигел Велозу - Miguel Veloso (16682966858).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Andriy Yarmolenko in 2015\")"
+  ],
+  [
+   "Мигел Велозу - Miguel Veloso (16683192360).jpg",
+   "description: another player's last name",
+   "yarmolenko"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Мигель Велозу - Miguel Veloso (21615987234).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83_-_Miguel_Veloso_(21615987234).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83_-_Miguel_Veloso_%2821615987234%29.jpg/500px-%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83_-_Miguel_Veloso_%2821615987234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 683,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83_-_Miguel_Veloso_%2821615987234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:25",
+   "object": "Мигель Велозу - Miguel Veloso (21615987234)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "miguelveloso21615987234",
+   "photoNumber": "21615987234",
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "683 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Miguel Veloso 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Veloso_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Miguel_Veloso_2015.jpg/500px-Miguel_Veloso_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 570,
+    "h": 858,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Miguel_Veloso_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ИЛЬЯ ХОХЛОВ",
+   "date": "2015-05-14",
+   "object": "Miguel Veloso 2015",
+   "desc": "Динамо 6:0 Говерла",
+   "cats": [
+    "2015-05-04 Dynamo Kyiv vs Hoverla Uzhhorod",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "miguelveloso2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "570 x 858: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Miguel Veloso 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Veloso_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Miguel_Veloso_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Miguel_Veloso_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ИЛЬЯ ХОХЛОВ",
+   "date": "2013-09-23",
+   "object": "Miguel Veloso 2013",
+   "desc": "Динамо 1:0 Карпаты",
+   "cats": [
+    "2013-09-22 Dynamo Kyiv vs Karpaty Lviv",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "miguelveloso2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "465 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Мигель Велозу - Miguel Veloso (22050705230).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83_-_Miguel_Veloso_(22050705230).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83_-_Miguel_Veloso_%2822050705230%29.jpg/500px-%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83_-_Miguel_Veloso_%2822050705230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/%D0%9C%D0%B8%D0%B3%D0%B5%D0%BB%D1%8C_%D0%92%D0%B5%D0%BB%D0%BE%D0%B7%D1%83_-_Miguel_Veloso_%2822050705230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:26",
+   "object": "Мигель Велозу - Miguel Veloso (22050705230)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "miguelveloso22050705230",
+   "photoNumber": "22050705230",
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "DK-Porto15 (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DK-Porto15_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/DK-Porto15_%2811%29.jpg/500px-DK-Porto15_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 674,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/DK-Porto15_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2015-09-20 02:49:14",
+   "object": "DK-Porto15 (11)",
+   "desc": "Miguel Veloso",
+   "cats": [
+    "2015-09-16 Dynamo Kyiv vs Porto",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "dkporto1511",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "674 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "DK-Olborg (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DK-Olborg_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/DK-Olborg_%285%29.jpg/500px-DK-Olborg_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/DK-Olborg_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2014-11-30 17:24:28",
+   "object": "DK-Olborg (5)",
+   "desc": "Miguel Veloso",
+   "cats": [
+    "2014-11-06 Dynamo Kyiv vs AaB",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "dkolborg5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "598 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "DK-Porto15 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DK-Porto15_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/DK-Porto15_%2810%29.jpg/500px-DK-Porto15_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 753,
+    "original": false
+   },
+   "original": {
+    "w": 598,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/DK-Porto15_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2015-09-20 02:49:11",
+   "object": "DK-Porto15 (10)",
+   "desc": "Miguel Veloso",
+   "cats": [
+    "2015-09-16 Dynamo Kyiv vs Porto",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "dkporto1510",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "598 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "DK-Chel15 (20).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DK-Chel15_(20).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/DK-Chel15_%2820%29.jpg/500px-DK-Chel15_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 580,
+    "original": false
+   },
+   "original": {
+    "w": 568,
+    "h": 659,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/DK-Chel15_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov",
+   "date": "2015-10-25 16:19:42",
+   "object": "DK-Chel15 (20)",
+   "desc": "Miguel Veloso",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv vs Chelsea",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "dkchel1520",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "568 x 659: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Kiev-St (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kiev-St_(9).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Kiev-St_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 487,
+    "h": 571,
+    "original": true
+   },
+   "original": {
+    "w": 487,
+    "h": 571,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Kiev-St_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2014-10-05 00:34:43",
+   "object": "Kiev-St (9)",
+   "desc": "Miguel Veloso",
+   "cats": [
+    "2014-10-02 Dynamo Kyiv vs FCSB",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "kievst9",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "487 x 571: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Rus-Por2012 (20).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rus-Por2012_(20).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Rus-Por2012_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 466,
+    "h": 461,
+    "original": true
+   },
+   "original": {
+    "w": 466,
+    "h": 461,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Rus-Por2012_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-11-02 10:03:21",
+   "object": "Rus-Por2012 (20)",
+   "desc": "Miguel Veloso",
+   "cats": [
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "ruspor201220",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "466 x 461: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "DinamoKiev-Everton (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DinamoKiev-Everton_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/DinamoKiev-Everton_%282%29.jpg/500px-DinamoKiev-Everton_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 433,
+    "original": false
+   },
+   "original": {
+    "w": 661,
+    "h": 572,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/DinamoKiev-Everton_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2015-03-21 13:05:01",
+   "object": "DinamoKiev-Everton (2)",
+   "desc": "Miguel Veloso",
+   "cats": [
+    "2015-03-19 Dynamo Kyiv vs Everton",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "dinamokieveverton2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "661 x 572: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Miguel Veloso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Miguel_Veloso.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Miguel_Veloso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 700,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Miguel_Veloso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ИЛЬЯ ХОХЛОВ",
+   "date": "2013-09-23",
+   "object": "Miguel Veloso",
+   "desc": "Динамо 1:0 Карпаты",
+   "cats": [
+    "2013-09-22 Dynamo Kyiv vs Karpaty Lviv",
+    "Miguel Veloso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miguel Veloso"
+    ]
+   ],
+   "photoKey": "miguelveloso",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miguel Veloso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "465 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-04T16:50:09.372Z"
+}

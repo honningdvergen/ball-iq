@@ -1,0 +1,189 @@
+{
+ "id": "Q208680",
+ "name": "Walter Gargano",
+ "era": "stopped in 2015 or later",
+ "rank": 1775,
+ "category": "Walter Gargano",
+ "categoriesOnRecord": [
+  "Walter Gargano"
+ ],
+ "p18": [
+  "Walter Gargano - SSC Neapel (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "not a picture": 6,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "file name: its name is about a club or a place, not him": 2,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Walter Gargano"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Walter Gargano",
+    "Walter Gargano in 2014"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Gargano and Balotelli Inter-Milan february 2013.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gargano and Montolivo Inter-Milan february 2013.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Carlos Tevez, Supercoppa Italiana 2014.jpg",
+   "another player's whole name",
+   "carlos tevez"
+  ],
+  [
+   "Champions Napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (19).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (7).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Walter Gargano - SSC Neapel (1).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Walter Gargano - SSC Neapel (2).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Walter Gargano - SSC Neapel (3).jpg",
+   "description: another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Walter Gargano - FC Inter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walter_Gargano_-_FC_Inter.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Walter_Gargano_-_FC_Inter.jpg/500px-Walter_Gargano_-_FC_Inter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 894,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1544,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Walter_Gargano_-_FC_Inter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "danheap77",
+   "date": "2013-02-24 21:16:47",
+   "object": "Walter Gargano - FC Inter",
+   "desc": "Walter Gargano in FC Internazionale Milano-AC Milan, february 2013 Italiano: Walter Gargano durante Inter-Milan, febbraio 2013",
+   "cats": [
+    "FC Internazionale Milano team jerseys (Nike)",
+    "FC Internazionale Milano vs AC Milan, February 24, 2013",
+    "Walter Gargano"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Walter Gargano"
+    ]
+   ],
+   "photoKey": "waltergarganofcinter",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Walter Gargano\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "864 x 1544: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "U05 Walter Gargano 3262.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:U05_Walter_Gargano_3262.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/U05_Walter_Gargano_3262.jpg/500px-U05_Walter_Gargano_3262.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1707,
+    "h": 1138,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/U05_Walter_Gargano_3262.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2014-03-05 21:40:07",
+   "object": "U05 Walter Gargano 3262",
+   "desc": "Freundschaftliches Länderspiel Österreich - Uruguay am 5. März 2014 in Klagenfurt: Walter Gargano",
+   "cats": [
+    "Austria - Uruguay, March 5 2014",
+    "Christian Stuani in 2014",
+    "Walter Gargano in 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Walter Gargano",
+     "Walter Gargano in 2014"
+    ]
+   ],
+   "photoKey": "u05waltergargano3262",
+   "photoNumber": null,
+   "passed": [
+    "in \"Walter Gargano > Walter Gargano in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "1707 x 1138: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:46:12.933Z"
+}

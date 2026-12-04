@@ -1,0 +1,86 @@
+{
+ "id": "Q245057",
+ "name": "Anders Lindegaard",
+ "era": "stopped in 2015 or later",
+ "rank": 1822,
+ "category": "Anders Lindegaard",
+ "categoriesOnRecord": [
+  "Anders Lindegaard"
+ ],
+ "p18": [
+  "Anders Lindegaard 2016.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Anders Lindegaard"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Anders Lindegaard MLS vs MUTD.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Anders Lindegaard 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anders_Lindegaard_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Anders_Lindegaard_2016.jpg/500px-Anders_Lindegaard_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 2400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Anders_Lindegaard_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Preston North End F.C.",
+   "date": "2016-07-25 14:49:38",
+   "object": "Anders Lindegaard 2016",
+   "desc": "Anders Lindegaard in Preston North End F.C. keeper kit, 2016",
+   "cats": [
+    "Anders Lindegaard"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Anders Lindegaard"
+    ]
+   ],
+   "photoKey": "anderslindegaard2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1800 x 2400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:50:12.888Z"
+}

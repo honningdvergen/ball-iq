@@ -1,0 +1,229 @@
+{
+ "id": "Q270311",
+ "name": "Santiago Cañizares",
+ "era": "everyone else",
+ "rank": 1825,
+ "category": "Santiago Cañizares",
+ "categoriesOnRecord": [
+  "Santiago Cañizares"
+ ],
+ "p18": [
+  "Cañizares a Silla.jpg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Santiago Cañizares"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "doubts": [
+  [
+   "Santiago Cañizares 24sept2006.jpg",
+   "description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Santiago Cañizares, Rías Baixas 2014.JPG",
+   "description: another player's last name",
+   "alba"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Santiago Cañizares 2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_Ca%C3%B1izares_2026.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Santiago_Ca%C3%B1izares_2026.jpg/500px-Santiago_Ca%C3%B1izares_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 476,
+    "original": false
+   },
+   "original": {
+    "w": 1805,
+    "h": 1720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Santiago_Ca%C3%B1izares_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Francesc Fort",
+   "date": "11 April 2026 (according to Exif data)",
+   "object": "Santiago Cañizares 2026",
+   "desc": "A Silla",
+   "cats": [
+    "April 2026 in the Land of Valencia",
+    "Santiago Cañizares"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Santiago Cañizares"
+    ]
+   ],
+   "photoKey": "santiagocanizares2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Santiago Cañizares\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1805 x 1720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Cañizares (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1izares_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ca%C3%B1izares_%281%29.jpg/500px-Ca%C3%B1izares_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ca%C3%B1izares_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jorjum",
+   "date": "2012-09-21 18:33:59",
+   "object": "Cañizares (1)",
+   "desc": "Santiago Cañizares en 2012.",
+   "cats": [
+    "Rally de Galicia Histórico 2012",
+    "Santiago Cañizares"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Santiago Cañizares"
+    ]
+   ],
+   "photoKey": "canizares1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Santiago Cañizares\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Cañizares (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1izares_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Ca%C3%B1izares_%282%29.jpg/500px-Ca%C3%B1izares_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Ca%C3%B1izares_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jorjum",
+   "date": "2012-09-21 18:34:01",
+   "object": "Cañizares (2)",
+   "desc": "Santiago Cañizares en 2012.",
+   "cats": [
+    "Rally de Galicia Histórico 2012",
+    "Santiago Cañizares"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Santiago Cañizares"
+    ]
+   ],
+   "photoKey": "canizares2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Santiago Cañizares\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Santiago Cañizares (Tio Pep 2019).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Santiago_Ca%C3%B1izares_(Tio_Pep_2019).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Santiago_Ca%C3%B1izares_%28Tio_Pep_2019%29.jpg/500px-Santiago_Ca%C3%B1izares_%28Tio_Pep_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 556,
+    "original": false
+   },
+   "original": {
+    "w": 1550,
+    "h": 1724,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Santiago_Ca%C3%B1izares_%28Tio_Pep_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Francesc Fort",
+   "date": "2019-03-18 12:58:01",
+   "object": "Santiago Cañizares (Tio Pep 2019)",
+   "desc": "This is a photography of a Folklore festival in Spain ( Wikidata id",
+   "cats": [
+    "Falla Tio Pep 2019",
+    "Files supported by Amical Wikimedia in 2019",
+    "Santiago Cañizares",
+    "Uploaded via Campaign:wlfalles 2019",
+    "Wlfalles:fotografies que il·lustren una falla"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Santiago Cañizares"
+    ]
+   ],
+   "photoKey": "santiagocanizarestiopep2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Santiago Cañizares\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1550 x 1724: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:50:24.969Z"
+}

@@ -1,0 +1,344 @@
+{
+ "id": "Q154856",
+ "name": "Andreas Köpke",
+ "era": "everyone else",
+ "rank": 1816,
+ "category": "Andreas Köpke",
+ "categoriesOnRecord": [
+  "Andreas Köpke"
+ ],
+ "p18": [
+  "20180602 FIFA Friendly Match Austria vs. Germany Andreas Köpke 850 0604.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1,
+  "licence or author": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andreas Köpke"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "2006 Lehmann spickzettel.jpg",
+   "another player's last name",
+   "lehmann"
+  ],
+  [
+   "2007-Köpcke-Meyer.jpg",
+   "another player's last name",
+   "meyer"
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Andreas Köpke 850 0604.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "20180602 FIFA Friendly Match Austria vs. Germany Andreas Köpke 850 0757.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Andreas Köpke 01.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Andreas Köpke 02.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs. Germany 2012-09-11 - Andreas Köpke 03.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Gdansk MOSiR GER trening 17.jpg",
+   "its text names another player",
+   "\"mesut ozil\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andreas Köpke 2006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_K%C3%B6pke_2006.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Andreas_K%C3%B6pke_2006.jpg/500px-Andreas_K%C3%B6pke_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 404,
+    "original": false
+   },
+   "original": {
+    "w": 1946,
+    "h": 1571,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Andreas_K%C3%B6pke_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Tomukas - Thomas Holbach",
+   "date": "2006-08-24",
+   "object": "Andreas Köpke 2006",
+   "desc": "Andreas Köpke during press conference in August 2006",
+   "cats": [
+    "Andreas Köpke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Köpke"
+    ]
+   ],
+   "photoKey": "andreaskopke2006",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Köpke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1946 x 1571: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Andreas Köpke, Germany national football team (01).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_K%C3%B6pke,_Germany_national_football_team_(01).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2801%29.jpg/500px-Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 09:20, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Andreas Köpke, Germany national football team (01)",
+   "desc": "Andreas Köpke , goalkeeping coach of the german national football team",
+   "cats": [
+    "Andreas Köpke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Köpke"
+    ]
+   ],
+   "photoKey": "andreaskopkegermanynationalfootballteam01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Köpke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Andreas Köpke, Germany national football team (03).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_K%C3%B6pke,_Germany_national_football_team_(03).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2803%29.jpg/500px-Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 09:20, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Andreas Köpke, Germany national football team (03)",
+   "desc": "Andreas Köpke , goalkeeping coach of the german national football team",
+   "cats": [
+    "Andreas Köpke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Köpke"
+    ]
+   ],
+   "photoKey": "andreaskopkegermanynationalfootballteam03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Köpke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Gdansk MOSiR GER trening 07.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gdansk_MOSiR_GER_trening_07.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Gdansk_MOSiR_GER_trening_07.jpg/500px-Gdansk_MOSiR_GER_trening_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1842,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Gdansk_MOSiR_GER_trening_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Andrzej Otrębski",
+   "date": "Taken on 4 June 2012",
+   "object": "Gdansk MOSiR GER trening 07",
+   "desc": "Gdańsk - open training of the Germany national team before Euro 2012 tournament at the MOSiR stadium - Andreas Köpke",
+   "cats": [
+    "Andreas Köpke",
+    "Germany national football team training in Gdańsk",
+    "June 2012 in Gdańsk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Köpke"
+    ]
+   ],
+   "photoKey": "gdanskmosirgertrening07",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Köpke\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1500 x 1842: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Andreas Köpke, Germany national football team (04).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_K%C3%B6pke,_Germany_national_football_team_(04).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2804%29.jpg/500px-Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 09:20, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Andreas Köpke, Germany national football team (04)",
+   "desc": "Andreas Köpke , goalkeeping coach of the german national football team",
+   "cats": [
+    "Andreas Köpke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Köpke"
+    ]
+   ],
+   "photoKey": "andreaskopkegermanynationalfootballteam04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Köpke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1200 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Andreas Köpke, Germany national football team (02).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andreas_K%C3%B6pke,_Germany_national_football_team_(02).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2802%29.jpg/500px-Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Andreas_K%C3%B6pke%2C_Germany_national_football_team_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Steindy ( talk ) 09:20, 27 June 2011 (UTC)",
+   "date": "2011-06-03",
+   "object": "Andreas Köpke, Germany national football team (02)",
+   "desc": "Andreas Köpke , goalkeeping coach of the german national football team",
+   "cats": [
+    "Andreas Köpke"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andreas Köpke"
+    ]
+   ],
+   "photoKey": "andreaskopkegermanynationalfootballteam02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andreas Köpke\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:49:46.933Z"
+}

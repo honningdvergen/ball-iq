@@ -1,0 +1,95 @@
+{
+ "id": "Q59194",
+ "name": "Mousa Dembélé",
+ "era": "stopped in 2015 or later",
+ "rank": 1747,
+ "category": "Mousa Dembélé",
+ "categoriesOnRecord": [
+  "Mousa Dembélé"
+ ],
+ "p18": [
+  "Moussa Dembélé Belgium (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 6,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 8,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mousa Dembélé"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "2017 RUS v BEL exhibition - Moussa Dembélé.jpg",
+   "another player's last name",
+   "moussa"
+  ],
+  [
+   "Clint Dempsey vs Belgium.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Clint Dempsey with Tottenham teammates USA vs Belgium 1.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Clint Dempsey with Tottenham teammates USA vs Belgium 2.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Dembele Belgium National Team vs USA 2013 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Eric Dier 2018-06-28 2.jpg",
+   "another player's whole name",
+   "eric dier"
+  ],
+  [
+   "Ji-Sung Park vs Fulham (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ji-Sung Park vs Fulham.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Moussa Dembélé Belgium (cropped).jpg",
+   "another player's last name",
+   "moussa"
+  ],
+  [
+   "Moussa Dembélé Belgium.jpg",
+   "another player's last name",
+   "moussa"
+  ],
+  [
+   "Moussa-Dembele.jpg",
+   "another player's last name",
+   "moussa"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:45:16.852Z"
+}

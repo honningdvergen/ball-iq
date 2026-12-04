@@ -1,0 +1,56 @@
+{
+ "id": "Q206237",
+ "name": "Matt Busby",
+ "era": "everyone else",
+ "rank": 1772,
+ "category": "Matt Busby",
+ "categoriesOnRecord": [
+  "Matt Busby"
+ ],
+ "p18": [
+  "Matt Busby cropped.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matt Busby"
+   ],
+   "files": 4,
+   "skipped": [
+    [
+     "Grave of Matt Busby",
+     "art or objects (\"grave\")"
+    ],
+    [
+     "Sir Matt Busby statue, Old Trafford",
+     "art or objects (\"statue\")"
+    ],
+    [
+     "Sir Matt Busby Way, Stretford",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "doubts": [
+  [
+   "Manchester United FC 1957.jpg",
+   "its text names another player",
+   "\"tommy taylor\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:45:58.850Z"
+}

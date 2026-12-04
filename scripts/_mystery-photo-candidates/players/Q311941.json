@@ -1,0 +1,266 @@
+{
+ "id": "Q311941",
+ "name": "Sebastián Coates",
+ "era": "playing now",
+ "rank": 1799,
+ "category": "Sebastián Coates",
+ "categoriesOnRecord": [
+  "Sebastián Coates"
+ ],
+ "p18": [
+  "Sebastian Coates - Olympics 2012.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 2,
+  "not a picture": 5,
+  "a scene, by its text": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 3,
+  "a relative": 1,
+  "its text names another player": 15,
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sebastián Coates"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sebastián Coates",
+    "Sebastián Coates by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sebastián Coates",
+    "Sebastián Coates by year",
+    "Sebastián Coates in 2012"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sebastián Coates",
+    "Sebastián Coates by year",
+    "Sebastián Coates in 2014"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sebastián Coates",
+    "Sebastián Coates by year",
+    "Sebastián Coates in 2015"
+   ],
+   "files": 7,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sebastián Coates",
+    "Sebastián Coates by year",
+    "Sebastián Coates in 2018"
+   ],
+   "files": 5,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sebastián Coates",
+    "Sebastián Coates by year",
+    "Sebastián Coates in 2021"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Sebastián Coates",
+    "Sebastián Coates by year",
+    "Sebastián Coates in 2022"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "Martin Kelly and Sebastian Coates.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Abel Hernández - La Joya - His time now to rise up? - 140619-6262-jikatu (14331812339).jpg",
+   "another player's whole name",
+   "abel hernandez"
+  ],
+  [
+   "Chelsea 3 Sunderland 1 Coates Costa Remy.jpg",
+   "another player's last name",
+   "costa"
+  ],
+  [
+   "2018 FIFA World Cup Group A march EGY-URU - Warm-up.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gracias Muchachos por haber dejado todo! - Thanks guys for giving all! - 140628-8053-jikatu (14347237519).jpg",
+   "a relative",
+   "\"filho\""
+  ],
+  [
+   "NO SERÁ FÁCIL SACARNOS PARA AFUERA! ARRIBA URUGUAY! - WON'T BE EASY TO GET US OUT! GO URUGUAY GO! 140624-7450-jikatu (14326321217).jpg",
+   "its text names another player",
+   "\"jose maria gimenez\""
+  ],
+  [
+   "SELECCIÓN URUGUAY (22326903264).jpg",
+   "its text names another player",
+   "\"carlos sanchez\""
+  ],
+  [
+   "SELECCIÓN URUGUAY (22557495689) (cropped).jpg",
+   "description: another player's last name",
+   "cesar"
+  ],
+  [
+   "SELECCIÓN URUGUAY (22557495689).jpg",
+   "description: another player's last name",
+   "cesar"
+  ],
+  [
+   "SELECCIÓN URUGUAY (22761629360).jpg",
+   "its text names another player",
+   "\"carlos sanchez\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7037-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7083-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7104-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7163-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7167-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7170-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7171-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7172-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7207-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7270-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7274-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7275-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sebastian Coates - Olympics 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Coates_-_Olympics_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sebastian_Coates_-_Olympics_2012.jpg/500px-Sebastian_Coates_-_Olympics_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 763,
+    "original": false
+   },
+   "original": {
+    "w": 1111,
+    "h": 1696,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Sebastian_Coates_-_Olympics_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anthony Booker",
+   "date": "2012-07-26 18:53:16",
+   "object": "Sebastian Coates - Olympics 2012",
+   "desc": "Sebastian Coates at 2012 Summer Olympics.",
+   "cats": [
+    "Sebastián Coates in 2012",
+    "Uruguay at the 2012 Summer Olympics"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sebastián Coates",
+     "Sebastián Coates by year",
+     "Sebastián Coates in 2012"
+    ]
+   ],
+   "photoKey": "sebastiancoatesolympics2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1111 x 1696: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:48:37.042Z"
+}

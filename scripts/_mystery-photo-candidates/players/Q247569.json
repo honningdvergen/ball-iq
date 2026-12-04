@@ -1,0 +1,76 @@
+{
+ "id": "Q247569",
+ "name": "Matthew Bingley",
+ "era": "everyone else",
+ "rank": 1823,
+ "category": "Matthew Bingley",
+ "categoriesOnRecord": [
+  "Matthew Bingley"
+ ],
+ "p18": [
+  "Matthew Bingley.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matthew Bingley"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matthew Bingley.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Bingley.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Matthew_Bingley.jpg/500px-Matthew_Bingley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 659,
+    "original": false
+   },
+   "original": {
+    "w": 759,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Matthew_Bingley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2009-06-15",
+   "object": "Matthew Bingley",
+   "desc": "Matthew Bingley playing for Manly United FC against Sydney Tigers in the 2009 NSW Premier League.",
+   "cats": [
+    "Matthew Bingley"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matthew Bingley"
+    ]
+   ],
+   "photoKey": "matthewbingley",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "759 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:50:16.878Z"
+}

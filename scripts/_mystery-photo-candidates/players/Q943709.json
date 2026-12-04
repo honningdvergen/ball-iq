@@ -1,0 +1,129 @@
+{
+ "id": "Q943709",
+ "name": "Pieter Huistra",
+ "era": "everyone else",
+ "rank": 1849,
+ "category": "Pieter Huistra",
+ "categoriesOnRecord": [
+  "Pieter Huistra"
+ ],
+ "p18": [
+  "Pieter huistra.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pieter Huistra"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Pieter Huistra en Dennis Bergkamp.jpg",
+   "another player's whole name",
+   "dennis bergkamp"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pieter huistra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_huistra.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Pieter_huistra.jpg/500px-Pieter_huistra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1364,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pieter_huistra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pete88888",
+   "date": "2021-11-30",
+   "object": "Pieter huistra",
+   "desc": "Pieter Huistra 2021",
+   "cats": [
+    "Pieter Huistra"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pieter Huistra"
+    ]
+   ],
+   "photoKey": "pieterhuistra",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1364 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Pieter Huistra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pieter_Huistra.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pieter_Huistra.jpg/500px-Pieter_Huistra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 620,
+    "original": false
+   },
+   "original": {
+    "w": 508,
+    "h": 630,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Pieter_Huistra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Fars News Agency",
+   "date": "2020-09-25",
+   "object": "Pieter Huistra",
+   "desc": "Pieter Huistra",
+   "cats": [
+    "Pieter Huistra"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pieter Huistra"
+    ]
+   ],
+   "photoKey": "pieterhuistra",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pieter Huistra\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "508 x 630: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:51:48.892Z"
+}

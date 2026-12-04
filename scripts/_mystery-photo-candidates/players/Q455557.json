@@ -1,0 +1,67 @@
+{
+ "id": "Q455557",
+ "name": "Humberlito Borges",
+ "era": "stopped in 2015 or later",
+ "rank": 1834,
+ "category": "Humberlito Borges",
+ "categoriesOnRecord": [
+  "Humberlito Borges"
+ ],
+ "p18": [
+  "Humberlito Borges Teixeira 01.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Humberlito Borges"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Borges e Richarlyson.JPG",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Humberlito Borges Teixeira 01.jpg",
+   "another player's last name",
+   "teixeira"
+  ],
+  [
+   "Humberlito Borges Teixeira 02.jpg",
+   "another player's last name",
+   "teixeira"
+  ],
+  [
+   "Mirassol e sao paulo - campeonato paulista de 2008 03.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Mirassol e sao paulo - campeonato paulista de 2008 06.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Mirassol e sao paulo - campeonato paulista de 2008 07.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:50:53.988Z"
+}

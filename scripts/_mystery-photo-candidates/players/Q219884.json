@@ -1,0 +1,89 @@
+{
+ "id": "Q219884",
+ "name": "Stefan Savić",
+ "era": "playing now",
+ "rank": 1789,
+ "category": "Stefan Savić",
+ "categoriesOnRecord": [
+  "Stefan Savić"
+ ],
+ "p18": [
+  "Ros-che 25.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stefan Savić"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (36).jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ros-che 25.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ros-che_25.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ros-che_25.jpg/500px-Ros-che_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 506,
+    "original": false
+   },
+   "original": {
+    "w": 636,
+    "h": 643,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ros-che_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "Taken on 13 October 2015, 14:31:08",
+   "object": "Ros-che 25",
+   "desc": "Stefan Savić",
+   "cats": [
+    "Number 15 on association football kits",
+    "Sportspeople from Montenegro in 2015",
+    "Stefan Savić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stefan Savić"
+    ]
+   ],
+   "photoKey": "rosche25",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "636 x 643: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:47:08.858Z"
+}

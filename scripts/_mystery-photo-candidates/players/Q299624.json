@@ -1,0 +1,79 @@
+{
+ "id": "Q299624",
+ "name": "Vincent Candela",
+ "era": "everyone else",
+ "rank": 1793,
+ "category": "Vincent Candela",
+ "categoriesOnRecord": [
+  "Vincent Candela"
+ ],
+ "p18": [
+  "Vincent Candela.jpeg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vincent Candela"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vincent Candela.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_Candela.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Vincent_Candela.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 591,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 591,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Vincent_Candela.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2011-09-10",
+   "object": "Vincent Candela",
+   "desc": "Vincent Candela",
+   "cats": [
+    "2011-09-10 Dynamo Kyiv Senior vs World XI Senior",
+    "Vincent Candela"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Vincent Candela"
+    ]
+   ],
+   "photoKey": "vincentcandela",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "465 x 591: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:47:58.819Z"
+}

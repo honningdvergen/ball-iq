@@ -1,0 +1,114 @@
+{
+ "id": "Q311403",
+ "name": "Teófilo Cubillas",
+ "era": "everyone else",
+ "rank": 1796,
+ "category": "Teófilo Cubillas",
+ "categoriesOnRecord": [
+  "Teófilo Cubillas"
+ ],
+ "p18": [
+  "Teofilo cubillas panini card (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "not a picture": 2,
+  "file name: a joining word": 8,
+  "art, by its name": 2,
+  "licence or author": 17,
+  "art, by its text or categories": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Teófilo Cubillas"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "someoneElse": [
+  [
+   "Alianza Lima 1970.jpg",
+   "another player's last name",
+   "lima"
+  ],
+  [
+   "Alianza Lima Plantel 1977.jpg",
+   "another player's last name",
+   "lima"
+  ],
+  [
+   "Cubillas en pomalca, el lino.jpg",
+   "another player's last name",
+   "lino"
+  ],
+  [
+   "Cubillas y Sotil 1979.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Cubillas y uribe con la 10 de peru.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Duarte, Cubillas y Olaechea.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Lazon, Zegarra, Sotil, Cubillas y Ravello.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Luces y Cubillas.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Sotil Cubillas Challe 1973.jpg",
+   "another player's last name",
+   "sotil"
+  ],
+  [
+   "Sotil Cubillas Challe 1973.png",
+   "another player's last name",
+   "sotil"
+  ],
+  [
+   "Sotil, Perico y Cubillas.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Teofilo cubillas con peru 1978.jpg",
+   "a joining word",
+   "con"
+  ],
+  [
+   "Teófilo Cubillas y Hugo Sotil Alianza Lima.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Teófilo Cubillas.JPG",
+   "description: another player's last name",
+   "lima"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:48:10.945Z"
+}

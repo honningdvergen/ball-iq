@@ -1,0 +1,477 @@
+{
+ "id": "Q27736107",
+ "name": "Édouard Mendy",
+ "era": "playing now",
+ "rank": 1740,
+ "category": "Édouard Mendy",
+ "categoriesOnRecord": [
+  "Édouard Mendy"
+ ],
+ "p18": [
+  "Edouard Mendy France v Senegal 16 June 2026-375 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 4,
+  "a scene, by its name": 2,
+  "also in another person's category": 2,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 49
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Édouard Mendy"
+   ],
+   "files": 74,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 74,
+ "someoneElse": [
+  [
+   "Entrée des équipes du Senegal et du Burkina.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Kylian Mbappe France v Senegal 16 June 2026-345.jpg",
+   "another player's whole name",
+   "kylian mbappe"
+  ],
+  [
+   "Lamine Camara Aurelien Tchouameni France v Senegal 16 June 2026-415.jpg",
+   "another player's whole name",
+   "lamine camara"
+  ],
+  [
+   "Roberto Firmino no Al-Ahli (cropped).png",
+   "another player's whole name",
+   "roberto firmino"
+  ],
+  [
+   "Roberto Firmino no Al-Ahli.png",
+   "another player's whole name",
+   "roberto firmino"
+  ]
+ ],
+ "doubts": [
+  [
+   "Edouard Mendy France v Senegal 16 June 2026-372.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Adrien Rabiot\")"
+  ],
+  [
+   "Geste de Mendy Edouard.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Pape Gueye\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Edouard Mendy France v Senegal 16 June 2026-375 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edouard_Mendy_France_v_Senegal_16_June_2026-375_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Edouard_Mendy_France_v_Senegal_16_June_2026-375_%28cropped%29.jpg/500px-Edouard_Mendy_France_v_Senegal_16_June_2026-375_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1687,
+    "h": 2529,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Edouard_Mendy_France_v_Senegal_16_June_2026-375_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:46:51",
+   "object": "Edouard Mendy France v Senegal 16 June 2026-375 (cropped)",
+   "desc": "Edouard Mendy during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "Édouard Mendy"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendyfrancevsenegal16june2026375",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1687 x 2529: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Edouard Mendy.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edouard_Mendy.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Edouard_Mendy.jpg/500px-Edouard_Mendy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Edouard_Mendy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-02-02 19:29:11",
+   "object": "Edouard Mendy",
+   "desc": "le gardien de but sénégalais arrête un ballon",
+   "cats": [
+    "Burkina Faso vs Senegal, 2 February 2022",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendy",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Édouard Mendy 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Mendy_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/%C3%89douard_Mendy_2020.jpg/500px-%C3%89douard_Mendy_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 660,
+    "original": false
+   },
+   "original": {
+    "w": 735,
+    "h": 970,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%C3%89douard_Mendy_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2020-10-28",
+   "object": "Édouard Mendy 2020",
+   "desc": "Senegalese association football player Édouard Mendy playing for Chelsea FC in a UEFA Champions League match against FC Krasnodar on 28 October 2020.",
+   "cats": [
+    "FC Krasnodar vs Chelsea F.C. 28-10-2020",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendy2020",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "735 x 970: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Édouard Mendy 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Mendy_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%C3%89douard_Mendy_2021.jpg/500px-%C3%89douard_Mendy_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 786,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%C3%89douard_Mendy_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Мейер",
+   "date": "2021-09-14 23:23:36",
+   "object": "Édouard Mendy 2021",
+   "desc": "14.09.2021.Великобритания, Лондон, «Стэмфорд Бридж». Лига Чемпионов УЕФА 2021/22, группа H, «Челси» — «Зенит».",
+   "cats": [
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendy2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "668 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Edouard Mendy France v Senegal 16 June 2026-312.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edouard_Mendy_France_v_Senegal_16_June_2026-312.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Edouard_Mendy_France_v_Senegal_16_June_2026-312.jpg/500px-Edouard_Mendy_France_v_Senegal_16_June_2026-312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Edouard_Mendy_France_v_Senegal_16_June_2026-312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:03:51",
+   "object": "Edouard Mendy France v Senegal 16 June 2026-312",
+   "desc": "Edouard Mendy during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendyfrancevsenegal16june2026312",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Edouard Mendy France v Senegal 16 June 2026-375.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edouard_Mendy_France_v_Senegal_16_June_2026-375.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Edouard_Mendy_France_v_Senegal_16_June_2026-375.jpg/500px-Edouard_Mendy_France_v_Senegal_16_June_2026-375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Edouard_Mendy_France_v_Senegal_16_June_2026-375.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:46:51",
+   "object": "Edouard Mendy France v Senegal 16 June 2026-375",
+   "desc": "Edouard Mendy during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "edouardmendyfrancevsenegal16june2026375",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Mendy Edouard.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mendy_Edouard.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Mendy_Edouard.jpg/500px-Mendy_Edouard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Mendy_Edouard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-02-02 19:25:38",
+   "object": "Mendy Edouard",
+   "desc": "le gardien Mendy et sa serviette",
+   "cats": [
+    "Senegal vs. Equatorial Guinea, 30 January 2022",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "mendyedouard",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4896 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Mendy Edouard, N* 16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mendy_Edouard,_N*_16.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Mendy_Edouard%2C_N%2A_16.jpg/500px-Mendy_Edouard%2C_N%2A_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Mendy_Edouard%2C_N%2A_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 20:06:26",
+   "object": "Mendy Edouard, N* 16",
+   "desc": "le gardien Edouard Mendy porte le N* 16",
+   "cats": [
+    "Senegal vs. Equatorial Guinea, 30 January 2022",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "mendyedouardn16",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4896 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Signe du gardien.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Signe_du_gardien.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Signe_du_gardien.jpg/500px-Signe_du_gardien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Signe_du_gardien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-30 21:13:14",
+   "object": "Signe du gardien",
+   "desc": "Edouard Mendy donne un signe",
+   "cats": [
+    "Senegal vs. Equatorial Guinea, 30 January 2022",
+    "Édouard Mendy"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Édouard Mendy"
+    ]
+   ],
+   "photoKey": "signedugardien",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Édouard Mendy\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T16:45:01.031Z"
+}

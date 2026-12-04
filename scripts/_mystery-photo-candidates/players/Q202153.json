@@ -1,0 +1,138 @@
+{
+ "id": "Q202153",
+ "name": "Gary Speed",
+ "era": "everyone else",
+ "rank": 1783,
+ "category": "Gary Speed",
+ "categoriesOnRecord": [
+  "Gary Speed"
+ ],
+ "p18": [
+  "Gary Speed 2011.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "description: another player's last name": 1,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gary Speed"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "1999 FA Cup Final Scholes goal celeb.jpg",
+   "another player's last name",
+   "scholes"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gary Speed 2011.jpg",
+   "description: another player's last name",
+   "andrew"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gary Speed.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gary_Speed.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Gary_Speed.jpg/500px-Gary_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 580,
+    "original": false
+   },
+   "original": {
+    "w": 747,
+    "h": 867,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Gary_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2011-09-02 20:21:34",
+   "object": "Gary Speed",
+   "desc": "02/09/11 Wales V Montenegro, Euro 2012 qualifying, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Gary Speed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gary Speed"
+    ]
+   ],
+   "photoKey": "garyspeed",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gary Speed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "747 x 867: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gary Speed on the Sideline.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gary_Speed_on_the_Sideline.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gary_Speed_on_the_Sideline.jpg/500px-Gary_Speed_on_the_Sideline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 436,
+    "original": false
+   },
+   "original": {
+    "w": 1395,
+    "h": 1217,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Gary_Speed_on_the_Sideline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy",
+   "date": "2011-09-02 19:21:47",
+   "object": "Gary Speed on the Sideline",
+   "desc": "02/09/11 Wales V Montenegro, Euro 2012 qualifying, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Gary Speed"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gary Speed"
+    ]
+   ],
+   "photoKey": "garyspeedonthesideline",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gary Speed\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1395 x 1217: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:46:44.837Z"
+}

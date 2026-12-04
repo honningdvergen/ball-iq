@@ -1,0 +1,246 @@
+{
+ "id": "Q314376",
+ "name": "Cristian Rodríguez",
+ "era": "stopped in 2015 or later",
+ "rank": 1804,
+ "category": "Cristian Rodríguez",
+ "categoriesOnRecord": [
+  "Cristian Rodríguez"
+ ],
+ "p18": [
+  "Cristian Rodriguez wears PUMA evoSPEED Tricks 4.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "a scene, by its name": 2,
+  "not a picture": 18,
+  "shown for another player": 1,
+  "file name: another player's whole name": 1,
+  "file name: its name is about a club or a place, not him": 3,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 11,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cristian Rodríguez"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Cristian Rodríguez",
+    "Cristian Rodríguez by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Cristian Rodríguez",
+    "Cristian Rodríguez by year",
+    "Cristian Rodríguez in 2013"
+   ],
+   "files": 4,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Cristian Rodríguez",
+    "Cristian Rodríguez by year",
+    "Cristian Rodríguez in 2014"
+   ],
+   "files": 29,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Cristian Rodríguez",
+    "Cristian Rodríguez by year",
+    "Cristian Rodríguez in 2015"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Cristian Rodríguez",
+    "Cristian Rodríguez by year",
+    "Cristian Rodríguez in 2018"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 47,
+ "someoneElse": [
+  [
+   "Cristian Gabriel Rodríguez.jpg",
+   "another player's last name",
+   "gabriel"
+  ],
+  [
+   "A27 David Alaba U07 Cristian Rodríguez A18 Christoph Leitgeb 2950.jpg",
+   "another player's whole name",
+   "david alaba"
+  ],
+  [
+   "U07 Christian Rodríguez 7442.jpg",
+   "another player's last name",
+   "christian"
+  ],
+  [
+   "U07 Christian Rodríguez 7458.jpg",
+   "another player's last name",
+   "christian"
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (16).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (17).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (26).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Anthems 2.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group A march URU-KSA - Uruguay squad.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "doubts": [
+  [
+   "U07 Cristian Rodríguez 2935.jpg",
+   "description: another player's last name",
+   "christian"
+  ],
+  [
+   "U07 Cristian Rodríguez 3295.jpg",
+   "description: another player's last name",
+   "christian"
+  ],
+  [
+   "U07 Cristian Rodríguez 7542.jpg",
+   "description: another player's last name",
+   "christian"
+  ],
+  [
+   "Gracias Muchachos por haber dejado todo! - Thanks guys for giving all! - 140628-8053-jikatu (14347237519).jpg",
+   "a relative",
+   "\"filho\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cristian Rodriguez wears PUMA evoSPEED Tricks 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Rodriguez_wears_PUMA_evoSPEED_Tricks_4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cristian_Rodriguez_wears_PUMA_evoSPEED_Tricks_4.jpg/500px-Cristian_Rodriguez_wears_PUMA_evoSPEED_Tricks_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 678,
+    "h": 878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cristian_Rodriguez_wears_PUMA_evoSPEED_Tricks_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Puma",
+   "date": "2014-02-26",
+   "object": "Cristian Rodriguez wears PUMA evoSPEED Tricks 4",
+   "desc": "Cristian Rodríguez in 2014.",
+   "cats": [
+    "Cristian Rodríguez in 2014"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Cristian Rodríguez",
+     "Cristian Rodríguez by year",
+     "Cristian Rodríguez in 2014"
+    ]
+   ],
+   "photoKey": "cristianrodriguezwearspumaevospeedtricks4",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "678 x 878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Cristian Rodriguez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristian_Rodriguez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristian_Rodriguez.jpg/500px-Cristian_Rodriguez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 569,
+    "h": 681,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cristian_Rodriguez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 1.0",
+   "author": "PieRRoMaN",
+   "date": "2007-05-14",
+   "object": "Cristian Rodriguez",
+   "desc": "Cristian Rodriguez, Uruguayan soccer player playing for FC Porto.",
+   "cats": [
+    "Association football players in 2007",
+    "Cristian Rodríguez",
+    "Sportspeople from Uruguay in 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cristian Rodríguez"
+    ]
+   ],
+   "photoKey": "cristianrodriguez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cristian Rodríguez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "569 x 681: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:49:11.108Z"
+}

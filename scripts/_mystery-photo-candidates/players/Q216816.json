@@ -1,0 +1,195 @@
+{
+ "id": "Q216816",
+ "name": "Míchel Salgado",
+ "era": "everyone else",
+ "rank": 1781,
+ "category": "Míchel Salgado",
+ "categoriesOnRecord": [
+  "Míchel Salgado"
+ ],
+ "p18": [
+  "Míchel Salgado 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "file name: a joining word": 1,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Míchel Salgado"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 45.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 47.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 59.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "Ambassador’s UAE Trip in Support of the Abraham Accords. March 28-30, 2022 62.jpg",
+   "another player's last name",
+   "abraham"
+  ],
+  [
+   "World Stars Football team vs Iranian Stars football team in a charity match in Tehran.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Míchel Salgado 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%ADchel_Salgado_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/M%C3%ADchel_Salgado_2018.jpg/500px-M%C3%ADchel_Salgado_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/M%C3%ADchel_Salgado_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-07-12",
+   "object": "Míchel Salgado 2018",
+   "desc": "Spanish former footballer Míchel Salgado on 12 July 2018, during the Legends SuperCup in Moscow.",
+   "cats": [
+    "Míchel Salgado"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Míchel Salgado"
+    ]
+   ],
+   "photoKey": "michelsalgado2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "600 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Míchel Salgado.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%ADchel_Salgado.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/M%C3%ADchel_Salgado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 426,
+    "h": 680,
+    "original": true
+   },
+   "original": {
+    "w": 426,
+    "h": 680,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/M%C3%ADchel_Salgado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2011",
+   "object": "Míchel Salgado",
+   "desc": "The Spanish footballer Míchel Salgado.",
+   "cats": [
+    "Míchel Salgado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Míchel Salgado"
+    ]
+   ],
+   "photoKey": "michelsalgado",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Míchel Salgado\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "426 x 680: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Míchel Salgado in Tehran.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%ADchel_Salgado_in_Tehran.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/M%C3%ADchel_Salgado_in_Tehran.jpg/500px-M%C3%ADchel_Salgado_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 531,
+    "h": 531,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/M%C3%ADchel_Salgado_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hossein Heidarpour",
+   "date": "2015-08-28",
+   "object": "Míchel Salgado in Tehran",
+   "desc": "Míchel Salgado, captain of the world soccer stars team in Tehran for a charity football match in Iran.",
+   "cats": [
+    "Iranian Stars v World Stars, 28 August 2015",
+    "Míchel Salgado"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Míchel Salgado"
+    ]
+   ],
+   "photoKey": "michelsalgadointehran",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Míchel Salgado\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "531 x 531: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:46:36.856Z"
+}

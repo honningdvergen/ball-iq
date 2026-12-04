@@ -1,0 +1,168 @@
+{
+ "id": "Q185344",
+ "name": "Irfan Bachdim",
+ "era": "playing now",
+ "rank": 1764,
+ "category": "Irfan Bachdim",
+ "categoriesOnRecord": [
+  "Irfan Bachdim"
+ ],
+ "p18": [
+  "IBachdim.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Irfan Bachdim"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Timnas-irfan-bachdim (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Timnas-irfan-bachdim_(cropped).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Timnas-irfan-bachdim_%28cropped%29.png/500px-Timnas-irfan-bachdim_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 698,
+    "h": 1048,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Timnas-irfan-bachdim_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Riza Fahdli",
+   "date": "2014-09-14 17:24:15",
+   "object": "Timnas-irfan-bachdim (cropped)",
+   "desc": "Irfan Caps",
+   "cats": [
+    "Irfan Bachdim",
+    "Matches of Indonesia national association football team"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Irfan Bachdim"
+    ]
+   ],
+   "photoKey": "timnasirfanbachdim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Irfan Bachdim\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "698 x 1048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Irfan Bachdim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Irfan_Bachdim.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Irfan_Bachdim.jpg/500px-Irfan_Bachdim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 540,
+    "h": 720,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Irfan_Bachdim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ciko at Indonesian Wikipedia",
+   "date": "28 December 2010 (original upload date)",
+   "object": "Irfan Bachdim",
+   "desc": "Irfan Bachdim",
+   "cats": [
+    "Indonesia national football team in training",
+    "Irfan Bachdim"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Irfan Bachdim"
+    ]
+   ],
+   "photoKey": "irfanbachdim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Irfan Bachdim\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "540 x 720: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Timnas-irfan-bachdim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Timnas-irfan-bachdim.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Timnas-irfan-bachdim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 428,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 428,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Timnas-irfan-bachdim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Riza Fahdli",
+   "date": "2014-09-14 17:24:15",
+   "object": "Timnas-irfan-bachdim",
+   "desc": "Irfan Caps",
+   "cats": [
+    "Irfan Bachdim",
+    "Matches of Indonesia national association football team"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Irfan Bachdim"
+    ]
+   ],
+   "photoKey": "timnasirfanbachdim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Irfan Bachdim\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "428 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:45:30.879Z"
+}

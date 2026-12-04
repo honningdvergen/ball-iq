@@ -1,0 +1,58 @@
+{
+ "id": "Q202429",
+ "name": "Juan",
+ "era": "stopped in 2015 or later",
+ "rank": 1784,
+ "category": "Juan Silveira dos Santos",
+ "categoriesOnRecord": [
+  "Juan Silveira dos Santos"
+ ],
+ "p18": [
+  "Juan Silveira dos Santos Brazil V Morocco 13 June 2026-52.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Juan Silveira dos Santos"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Bruno Guimarães, Ismael Saibari and Ayyoub Bouaddi at 2026 FIFA World Cup by YantsImages 01.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Juan Silveira dos Santos Brazil V Morocco 13 June 2026-52.jpg",
+   "another player's last name",
+   "silveira"
+  ],
+  [
+   "Juan silveira dos santos.jpg",
+   "another player's last name",
+   "silveira"
+  ],
+  [
+   "Neymar Junior Brazil V Morocco 13 June 2026-145.jpg",
+   "another player's last name",
+   "neymar"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:46:48.826Z"
+}

@@ -1,0 +1,58 @@
+{
+ "id": "Q346945",
+ "name": "Alessandro Altobelli",
+ "era": "everyone else",
+ "rank": 1782,
+ "category": "Alessandro Altobelli",
+ "categoriesOnRecord": [
+  "Alessandro Altobelli"
+ ],
+ "p18": [
+  "Alessandro Altobelli - 1982 - Inter Milan.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 3,
+  "under 400 px, or very wide": 1,
+  "a relative": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alessandro Altobelli"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Alessandro Altobelli (1982).jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Alessandro Altobelli - 1982 - Inter Milan.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Altobelli, Alessandro - 1982 - Inter Milan.jpg",
+   "description: another player's last name",
+   "holland"
+  ],
+  [
+   "Inter Milan - 1982 - Juary, Marchesi, Altobelli.jpg",
+   "a relative",
+   "\"filho\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:46:40.827Z"
+}

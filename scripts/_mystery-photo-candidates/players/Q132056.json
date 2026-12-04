@@ -1,0 +1,235 @@
+{
+ "id": "Q132056",
+ "name": "Sebastián Abreu",
+ "era": "stopped in 2015 or later",
+ "rank": 1814,
+ "category": "Sebastián Abreu",
+ "categoriesOnRecord": [
+  "Sebastián Abreu"
+ ],
+ "p18": [
+  "SEBASTIAN ABREU (16821761936) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "a scene, by its name": 1,
+  "description: another player's last name": 9,
+  "his whole name is not in its name or description": 2,
+  "licence or author": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sebastián Abreu"
+   ],
+   "files": 19,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 19,
+ "someoneElse": [
+  [
+   "Argentina vs. Uruguay - 2011 Copa América (1).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Argentina vs. Uruguay - 2011 Copa América (8).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "SEBASTIAN ABREU (16640310417).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16660039538).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16821761936) (cropped).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16821761936).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16821762076).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16846564431) (cropped).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16846564431).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "SEBASTIAN ABREU (16847620555).jpg",
+   "description: another player's last name",
+   "ayala"
+  ],
+  [
+   "Visita a Lavalleja (5621730429).jpg",
+   "description: another player's last name",
+   "nelson"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sebastian Abreu 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Abreu_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sebastian_Abreu_2011.jpg/500px-Sebastian_Abreu_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 725,
+    "h": 1091,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sebastian_Abreu_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius",
+   "date": "2011-06-08 19:35:01",
+   "object": "Sebastian Abreu 2011",
+   "desc": "Sebastián Abreu, association football player at the warm-up before match Uruguay v. Netherlands",
+   "cats": [
+    "Netherlands - Uruguay, 8 June 2011",
+    "Sebastián Abreu",
+    "Sports warm-ups"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastián Abreu"
+    ]
+   ],
+   "photoKey": "sebastianabreu2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastián Abreu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "725 x 1091: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sebastián Abreu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebasti%C3%A1n_Abreu.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Sebasti%C3%A1n_Abreu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 451,
+    "h": 542,
+    "original": true
+   },
+   "original": {
+    "w": 451,
+    "h": 542,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Sebasti%C3%A1n_Abreu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius",
+   "date": "2010-07-02 18:11:00",
+   "object": "Sebastián Abreu",
+   "desc": "Sebastián Abreu taking a penalty at the 2010 World Cup against Ghana.",
+   "cats": [
+    "2010 FIFA World Cup Match 58, Uruguay v Ghana",
+    "Association football players in 2010",
+    "Sebastián Abreu",
+    "Sportspeople from Uruguay in 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastián Abreu"
+    ]
+   ],
+   "photoKey": "sebastianabreu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastián Abreu\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "451 x 542: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FIFA World Cup 2010 Uruguay Ghana2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_2010_Uruguay_Ghana2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/FIFA_World_Cup_2010_Uruguay_Ghana2.jpg/500px-FIFA_World_Cup_2010_Uruguay_Ghana2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 346,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 887,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/FIFA_World_Cup_2010_Uruguay_Ghana2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jimmy Baikovicius",
+   "date": "2010-07-02 18:11:00",
+   "object": "FIFA World Cup 2010 Uruguay Ghana2",
+   "desc": "Sebastián Abreu takes the decisive penalty kick during the FIFA World Cup 2010 quaterfinal between Uruguay and Ghana , 2 July 2010, Soccer City , Johannesburg",
+   "cats": [
+    "2010 FIFA World Cup Match 58, Uruguay v Ghana",
+    "Sebastián Abreu",
+    "Sportspeople from Uruguay in 2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastián Abreu"
+    ]
+   ],
+   "photoKey": "fifaworldcup2010uruguayghana2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastián Abreu\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1280 x 887: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:49:42.934Z"
+}

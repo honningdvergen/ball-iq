@@ -1,0 +1,31 @@
+{
+ "id": "Q181126",
+ "name": "Alexandre Lopes",
+ "era": "everyone else",
+ "rank": 1762,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Alexandre da Silva Lopes (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "Alexandre da Silva Lopes (cropped).jpg",
+   "another player's whole name",
+   "alexandre da silva"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:45:26.832Z"
+}

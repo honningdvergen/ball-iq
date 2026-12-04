@@ -1,0 +1,129 @@
+{
+ "id": "Q471837",
+ "name": "Mario Haas",
+ "era": "everyone else",
+ "rank": 1835,
+ "category": "Mario Haas",
+ "categoriesOnRecord": [
+  "Mario Haas"
+ ],
+ "p18": [
+  "Mario Haas - SK Sturm Graz.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mario Haas"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Mario Haas & Ritter Markus.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mario Haas - SK Sturm Graz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Haas_-_SK_Sturm_Graz.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Mario_Haas_-_SK_Sturm_Graz.jpg/500px-Mario_Haas_-_SK_Sturm_Graz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1400,
+    "h": 2100,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Mario_Haas_-_SK_Sturm_Graz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Steindy",
+   "date": "2009-04-04",
+   "object": "Mario Haas - SK Sturm Graz",
+   "desc": "Mario Haas – SK Sturm Graz",
+   "cats": [
+    "Mario Haas"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mario Haas"
+    ]
+   ],
+   "photoKey": "mariohaassksturmgraz",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1400 x 2100: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mario Haas in Aktion - SK Sturm Graz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Haas_in_Aktion_-_SK_Sturm_Graz.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Mario_Haas_in_Aktion_-_SK_Sturm_Graz.jpg/500px-Mario_Haas_in_Aktion_-_SK_Sturm_Graz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2700,
+    "h": 1800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mario_Haas_in_Aktion_-_SK_Sturm_Graz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 at",
+   "author": "Steindy 13:35, 18. Apr. 2009 (CEST)",
+   "date": "2009-04-04",
+   "object": "Mario Haas in Aktion - SK Sturm Graz",
+   "desc": "Mario Haas in Aktion – SK Sturm Graz",
+   "cats": [
+    "Mario Haas"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Haas"
+    ]
+   ],
+   "photoKey": "mariohaasinaktionsksturmgraz",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Haas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2700 x 1800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:50:58.979Z"
+}

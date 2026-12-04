@@ -1,0 +1,93 @@
+{
+ "id": "Q16264162",
+ "name": "Yōsuke Ideguchi",
+ "era": "playing now",
+ "rank": 1731,
+ "category": "Yosuke Ideguchi",
+ "categoriesOnRecord": [
+  "Yosuke Ideguchi"
+ ],
+ "p18": [
+  "Yosuke Ideguchi (37340172202) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "shown for another player": 1,
+  "his whole name is not in its name or description": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yosuke Ideguchi"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Genta Miura Gamba Osaka 2017.jpg",
+   "another player's whole name",
+   "genta miura"
+  ],
+  [
+   "Shun Nagasawa 2017 (1).jpg",
+   "another player's whole name",
+   "shun nagasawa"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yosuke Ideguchi (37340172202) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yosuke_Ideguchi_(37340172202)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Yosuke_Ideguchi_%2837340172202%29_%28cropped%29.jpg/500px-Yosuke_Ideguchi_%2837340172202%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1514,
+    "h": 2021,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Yosuke_Ideguchi_%2837340172202%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "TAKA@P.P.R.S",
+   "date": "2017-09-09 19:48",
+   "object": "Yosuke Ideguchi (37340172202) (cropped)",
+   "desc": "明治安田生命J1リーグ【2017シーズン17第25節】G大阪vs神戸-41.jpg",
+   "cats": [
+    "Gamba Osaka vs Vissel Kobe, 9 September 2017",
+    "Yosuke Ideguchi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yosuke Ideguchi"
+    ]
+   ],
+   "photoKey": "yosukeideguchi37340172202",
+   "photoNumber": "37340172202",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1514 x 2021: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:44:44.840Z"
+}

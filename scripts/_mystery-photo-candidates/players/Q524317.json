@@ -1,0 +1,78 @@
+{
+ "id": "Q524317",
+ "name": "Aurelio Vidmar",
+ "era": "everyone else",
+ "rank": 1838,
+ "category": "Aurelio Vidmar",
+ "categoriesOnRecord": [
+  "Aurelio Vidmar"
+ ],
+ "p18": [
+  "Aurelio Vidmar 2023.jpg"
+ ],
+ "removed": {
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aurelio Vidmar"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aurelio Vidmar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aurelio_Vidmar.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Aurelio_Vidmar.jpg/500px-Aurelio_Vidmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1066,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Aurelio_Vidmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Robertscriva",
+   "date": null,
+   "object": "Aurelio Vidmar",
+   "desc": "Aurelio Vidmar",
+   "cats": [
+    "Aurelio Vidmar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aurelio Vidmar"
+    ]
+   ],
+   "photoKey": "aureliovidmar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aurelio Vidmar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1066 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:51:10.875Z"
+}

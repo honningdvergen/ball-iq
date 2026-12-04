@@ -1,0 +1,100 @@
+{
+ "id": "Q311410",
+ "name": "Igor Belanov",
+ "era": "everyone else",
+ "rank": 1798,
+ "category": "Ihor Belanov",
+ "categoriesOnRecord": [
+  "Ihor Belanov"
+ ],
+ "p18": [
+  "Ihor Belanov.jpeg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "a scene, by its name": 7,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ihor Belanov"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "Andriy Shevchenko, Oleh Blokhin, Ihor Belanov.jpeg",
+   "another player's whole name",
+   "andriy shevchenko"
+  ],
+  [
+   "Memory match Byalkevich, Bal and Husin2.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Memory match Byalkevich, Bal and Husin6.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ihor Belanov.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ihor_Belanov.jpeg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ihor_Belanov.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 465,
+    "h": 633,
+    "original": true
+   },
+   "original": {
+    "w": 465,
+    "h": 633,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ihor_Belanov.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2012-03-04",
+   "object": "Ihor Belanov",
+   "desc": "Ihor Belanov",
+   "cats": [
+    "2012-03-04 Dynamo Kyiv vs Arsenal Kyiv",
+    "Ihor Belanov"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ihor Belanov"
+    ]
+   ],
+   "photoKey": "ihorbelanov",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "465 x 633: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:48:18.860Z"
+}

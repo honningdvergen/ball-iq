@@ -1,0 +1,220 @@
+{
+ "id": "Q313457",
+ "name": "Enzo Bearzot",
+ "era": "everyone else",
+ "rank": 1801,
+ "category": "Enzo Bearzot",
+ "categoriesOnRecord": [
+  "Enzo Bearzot"
+ ],
+ "p18": [
+  "Enzo Bearzot 2.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 6,
+  "licence or author": 3,
+  "art, by its text or categories": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Enzo Bearzot"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Italia, 1976, Bearzot, Tardelli e Bettega.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Zoff, Causio, Pertini, Bearzot - Mondiale 1982.jpg",
+   "another player's last name",
+   "zoff"
+  ],
+  [
+   "Sandro Pertini e Bearzot.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Sandro Pertini Enzo Bearzot 1982.jpg",
+   "another player's last name",
+   "sandro"
+  ],
+  [
+   "Sandro Pertini Spagna 1982.jpg",
+   "another player's last name",
+   "sandro"
+  ],
+  [
+   "Sivori bearzot elgrafico.jpg",
+   "another player's last name",
+   "sivori"
+  ],
+  [
+   "Sivori bearzot sonrientes.jpg",
+   "another player's last name",
+   "sivori"
+  ],
+  [
+   "Tema natale Enzo Bearzot 26-9-1927 Udine 10-00.png",
+   "another player's last name",
+   "natale"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Enzo Bearzot (1948).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_Bearzot_(1948).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Enzo_Bearzot_%281948%29.jpg/500px-Enzo_Bearzot_%281948%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 1984,
+    "h": 2560,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Enzo_Bearzot_%281948%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "PUBLIFOTO",
+   "date": "1948",
+   "object": "Enzo Bearzot (1948)",
+   "desc": "Italian footballer Enzo Bearzot in 1948.",
+   "cats": [
+    "Association football in Italy in 1948",
+    "Black and white photographs of Italy in the 1940s",
+    "Enzo Bearzot",
+    "Sportspeople from Italy in the 1940s"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Bearzot"
+    ]
+   ],
+   "photoKey": "enzobearzot1948",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Bearzot\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1948, after he was 15",
+    "1984 x 2560: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Enzo Bearzot 1982.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_Bearzot_1982.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Enzo_Bearzot_1982.jpg/500px-Enzo_Bearzot_1982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 646,
+    "original": false
+   },
+   "original": {
+    "w": 801,
+    "h": 1035,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Enzo_Bearzot_1982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Presidenza della Repubblica",
+   "date": "1982",
+   "object": "Enzo Bearzot 1982",
+   "desc": "Italy head coach Enzo Bearzot at the 1982 FIFA World Cup final in Madrid.",
+   "cats": [
+    "Coaches winners of the FIFA World Cup",
+    "Enzo Bearzot",
+    "Italy at the 1982 FIFA World Cup"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Bearzot"
+    ]
+   ],
+   "photoKey": "enzobearzot1982",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Bearzot\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1982, after he was 15",
+    "801 x 1035: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Enzo Bearzot - Talmone Torino 1958-59.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Enzo_Bearzot_-_Talmone_Torino_1958-59.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Enzo_Bearzot_-_Talmone_Torino_1958-59.jpg/500px-Enzo_Bearzot_-_Talmone_Torino_1958-59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 578,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Enzo_Bearzot_-_Talmone_Torino_1958-59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "LaPresse Historical Archive",
+   "date": "between 1958 and 1959 date QS:P,+1958-00",
+   "object": "Enzo Bearzot - Talmone Torino 1958-59",
+   "desc": "Italian footballer Enzo Bearzot, captain of A.C. Talmone Torino in the 1958–59 season.",
+   "cats": [
+    "Association football in 1958-1959",
+    "Black and white photographs of Italy in the 1950s",
+    "Enzo Bearzot",
+    "History of Torino FC",
+    "Sportspeople from Italy in the 1950s",
+    "Talmone (cocoa)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Enzo Bearzot"
+    ]
+   ],
+   "photoKey": "enzobearzottalmonetorino195859",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Enzo Bearzot\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1958, after he was 15",
+    "578 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:48:46.879Z"
+}

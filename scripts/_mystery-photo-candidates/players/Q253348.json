@@ -1,0 +1,287 @@
+{
+ "id": "Q253348",
+ "name": "Blerim Džemaili",
+ "era": "stopped in 2015 or later",
+ "rank": 1824,
+ "category": "Blerim Dzemaili",
+ "categoriesOnRecord": [
+  "Blerim Dzemaili"
+ ],
+ "p18": [
+  "Blerim Dzemaili 2018.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Blerim Dzemaili"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Blerim Dzemaili (L), Pablo Zabaleta (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Blerim Dzemaili - Switzerland vs. Argentina, 29th February 2012 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Blerim Dzemaili - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Blerim Dzemaili Napoli.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Lionel Messi (L), Blerim Dzemaili (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Suisse vs Argentine - équipe de Suisse.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Blerim Dzemaili 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Blerim_Dzemaili_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Blerim_Dzemaili_2018.jpg/500px-Blerim_Dzemaili_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 788,
+    "h": 1182,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Blerim_Dzemaili_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-16 15:27:39",
+   "object": "Blerim Dzemaili 2018",
+   "desc": "Бразилия и Швейцария готовятся к очной встрече на «Ростов Арене»",
+   "cats": [
+    "2018 FIFA World Cup Match 9, Brazil v Switzerland",
+    "Blerim Dzemaili"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Blerim Dzemaili"
+    ]
+   ],
+   "photoKey": "blerimdzemaili2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "788 x 1182: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Blerim Dzemaili.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Blerim_Dzemaili.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Blerim_Dzemaili.jpg/500px-Blerim_Dzemaili.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 944,
+    "original": false
+   },
+   "original": {
+    "w": 1342,
+    "h": 2533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Blerim_Dzemaili.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Fanny Schertzer",
+   "date": "2012-02-29 22:54:15",
+   "object": "Blerim Dzemaili",
+   "desc": "The making of this document was supported by Wikimedia CH . ( Submit your project! ) For all the files concerned, please see the category Supported by Wikimedia CH . العربية ∙ বাংলা ∙ čeština ∙ Deutsch ∙ English ∙ Esperanto ∙ español ∙ français ∙ galego ∙ हिन्दी ∙ magyar ∙ italiano ∙ 日本語 ∙ македонски ∙ Nederlands ∙ português do Brasil ∙ rumantsch ∙ русский ∙ sicilianu ∙ slovenščina ∙ தமிழ் ∙ українська ∙ 中文 ∙ +/− Switzerland vs. Argentina, 29th February 2012",
+   "cats": [
+    "Blerim Dzemaili",
+    "Switzerland - Argentina, 29 February 2012"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Blerim Dzemaili"
+    ]
+   ],
+   "photoKey": "blerimdzemaili",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Blerim Dzemaili\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1342 x 2533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Blerim Džemaili.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Blerim_D%C5%BEemaili.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Blerim_D%C5%BEemaili.JPG/500px-Blerim_D%C5%BEemaili.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 912,
+    "original": false
+   },
+   "original": {
+    "w": 748,
+    "h": 1364,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Blerim_D%C5%BEemaili.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2014-05-25 15:03:40",
+   "object": "Blerim Džemaili",
+   "desc": "Le footballeur suisse Blerim Džemaili.",
+   "cats": [
+    "Blerim Dzemaili"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Blerim Dzemaili"
+    ]
+   ],
+   "photoKey": "blerimdzemaili",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Blerim Dzemaili\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "748 x 1364: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Blerim Xhemaili'14.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Blerim_Xhemaili%2714.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Blerim_Xhemaili%2714.JPG/500px-Blerim_Xhemaili%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 705,
+    "original": false
+   },
+   "original": {
+    "w": 1687,
+    "h": 2379,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Blerim_Xhemaili%2714.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ultraslansi",
+   "date": "2014-09-16 23:16:49",
+   "object": "Blerim Xhemaili'14",
+   "desc": "Blerim Dzemaili'nin Galatasaray'da giydiği formanın sırtında \"Xhemaili\" yazmaktadır.",
+   "cats": [
+    "Blerim Dzemaili"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Blerim Dzemaili"
+    ]
+   ],
+   "photoKey": "blerimxhemaili14",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Blerim Dzemaili\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1687 x 2379: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Blerim Džemaili 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Blerim_D%C5%BEemaili_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Blerim_D%C5%BEemaili_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 480,
+    "h": 1104,
+    "original": true
+   },
+   "original": {
+    "w": 480,
+    "h": 1104,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Blerim_D%C5%BEemaili_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-16 14:59:53",
+   "object": "Blerim Džemaili 2018",
+   "desc": "Бразилия и Швейцария готовятся к очной встрече на «Ростов Арене»",
+   "cats": [
+    "2018 FIFA World Cup Match 9, Brazil v Switzerland",
+    "Blerim Dzemaili"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Blerim Dzemaili"
+    ]
+   ],
+   "photoKey": "blerimdzemaili2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Blerim Dzemaili\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "480 x 1104: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:50:20.940Z"
+}

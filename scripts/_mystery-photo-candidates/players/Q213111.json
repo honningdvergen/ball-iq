@@ -1,0 +1,608 @@
+{
+ "id": "Q213111",
+ "name": "Sebastian Giovinco",
+ "era": "stopped in 2015 or later",
+ "rank": 1778,
+ "category": "Sebastian Giovinco",
+ "categoriesOnRecord": [
+  "Sebastian Giovinco"
+ ],
+ "p18": [
+  "Sebastian Giovinco 2015-05-23 Toronto FC (edited).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sebastian Giovinco"
+   ],
+   "files": 23,
+   "skipped": [
+    [
+     "Wall of Honour (BMO Field)",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Juventus v Chievo, 5 April 2009 - Morero, Sardo and Giovinco.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dariush Shojaeian and Sebastian Giovinco-2019.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Giovinco in action vs Orlando City.png",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sebastian Giovinco 2015-05-23 Toronto FC (edited).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Giovinco_2015-05-23_Toronto_FC_(edited).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Sebastian_Giovinco_2015-05-23_Toronto_FC_%28edited%29.jpg/500px-Sebastian_Giovinco_2015-05-23_Toronto_FC_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 868,
+    "original": false
+   },
+   "original": {
+    "w": 691,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sebastian_Giovinco_2015-05-23_Toronto_FC_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Original: HighlanderICT from Toronto, Canada / Derivative work: Danyele This JPG graphic was created with GIMP .",
+   "date": "2015-05-23 18:18:51",
+   "object": "Sebastian Giovinco 2015-05-23 Toronto FC (edited)",
+   "desc": "Italian footballer Sebastian Giovinco playing for Toronto FC in 2015.",
+   "cats": [
+    "2015 Toronto FC season",
+    "Sebastian Giovinco"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "sebastiangiovinco20150523torontofc",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "691 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Giovinco 130515 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovinco_130515_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Giovinco_130515_%28cropped%29.jpg/500px-Giovinco_130515_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 716,
+    "original": false
+   },
+   "original": {
+    "w": 528,
+    "h": 756,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Giovinco_130515_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "HighlanderICT from Toronto, Canada",
+   "date": "2015-05-13 20:30",
+   "object": "Giovinco 130515 (cropped)",
+   "desc": "Sebastian Giovinco playing for Toronto FC in 2015",
+   "cats": [
+    "2015 Toronto FC season",
+    "Sebastian Giovinco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "giovinco130515",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "528 x 756: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sebastian Giovinco 2012.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Giovinco_2012.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Sebastian_Giovinco_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 400,
+    "h": 950,
+    "original": true
+   },
+   "original": {
+    "w": 400,
+    "h": 950,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Sebastian_Giovinco_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mess",
+   "date": "2012-08-04",
+   "object": "Sebastian Giovinco 2012",
+   "desc": "Sebastian Giovinco during the friendly match Juventus-Málaga played in Salerno",
+   "cats": [
+    "Juventus FC team jerseys (Nike)",
+    "Juventus FC vs Málaga CF, 4 August 2012, Exhibition Game",
+    "Sebastian Giovinco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "sebastiangiovinco2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "400 x 950: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Giovinco 130515.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovinco_130515.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Giovinco_130515.jpg/500px-Giovinco_130515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 342,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Giovinco_130515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "HighlanderICT from Toronto, Canada",
+   "date": "2015-05-13 20:30",
+   "object": "Giovinco 130515",
+   "desc": "Sebastian Giovinco playing for Toronto FC in 2015",
+   "cats": [
+    "2015 Toronto FC season",
+    "Sebastian Giovinco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "giovinco130515",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1200 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Sebastian Giovinco 2015-05-23 Toronto FC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Giovinco_2015-05-23_Toronto_FC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sebastian_Giovinco_2015-05-23_Toronto_FC.jpg/500px-Sebastian_Giovinco_2015-05-23_Toronto_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 868,
+    "original": false
+   },
+   "original": {
+    "w": 691,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Sebastian_Giovinco_2015-05-23_Toronto_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "HighlanderICT from Toronto, Canada",
+   "date": "2015-05-23 18:18",
+   "object": "Sebastian Giovinco 2015-05-23 Toronto FC",
+   "desc": "Italian footballer Sebastian Giovinco playing for Toronto FC in 2015.",
+   "cats": [
+    "2015 Toronto FC season",
+    "Sebastian Giovinco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "sebastiangiovinco20150523torontofc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "691 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Sebastian Giovinco BGR-ITA 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Giovinco_BGR-ITA_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sebastian_Giovinco_BGR-ITA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 432,
+    "h": 660,
+    "original": true
+   },
+   "original": {
+    "w": 432,
+    "h": 660,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sebastian_Giovinco_BGR-ITA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biser Todorov (original picture), Mess (derivative work)",
+   "date": "2012-09-07 21:44:30",
+   "object": "Sebastian Giovinco BGR-ITA 2012",
+   "desc": "Sebastian Giovinco before the football game with Bulgaria, \"Vasil Levski\" stadium, Sofia, Bulgaria, September 7, 2012",
+   "cats": [
+    "Sebastian Giovinco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "sebastiangiovincobgrita2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "432 x 660: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Sebastian Giovinco (Formica Atomica) Juventus.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sebastian_Giovinco_(Formica_Atomica)_Juventus.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sebastian_Giovinco_%28Formica_Atomica%29_Juventus.jpg/500px-Sebastian_Giovinco_%28Formica_Atomica%29_Juventus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 613,
+    "original": false
+   },
+   "original": {
+    "w": 505,
+    "h": 619,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sebastian_Giovinco_%28Formica_Atomica%29_Juventus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Валерий Дудуш",
+   "date": "2012-12-06 01:57:22",
+   "object": "Sebastian Giovinco (Formica Atomica) Juventus",
+   "desc": "Sebastian giovinco",
+   "cats": [
+    "2012-12-05 Shakhtar Donetsk vs Juventus",
+    "Juventus FC team jerseys (Nike)",
+    "Sebastian Giovinco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "sebastiangiovincoformicaatomicajuventus",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "505 x 619: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Juventus v Chievo, 5 April 2009 - Sebastian Giovinco (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juventus_v_Chievo,_5_April_2009_-_Sebastian_Giovinco_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Juventus_v_Chievo%2C_5_April_2009_-_Sebastian_Giovinco_%283%29.jpg/500px-Juventus_v_Chievo%2C_5_April_2009_-_Sebastian_Giovinco_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 743,
+    "original": false
+   },
+   "original": {
+    "w": 538,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Juventus_v_Chievo%2C_5_April_2009_-_Sebastian_Giovinco_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Carlo \"Granchius\" Bonini",
+   "date": "2009-04-05 14:33:47",
+   "object": "Juventus v Chievo, 5 April 2009 - Sebastian Giovinco (3)",
+   "desc": "Turin (Italy), Olympic Stadium, April 5, 2009. Juventus F.C. — A.C. ChievoVerona 3-3, Matchday 30 of Italian League 2008–09 Serie A: Juventus' forward Sebastian Giovinco attemps a corner kick.",
+   "cats": [
+    "2009 photographs of Italy",
+    "Association football corner flagposts",
+    "Corner flags",
+    "Corner kick",
+    "History of Juventus FC",
+    "Juventus FC team jerseys (Nike)",
+    "Juventus v Chievo, 5 April 2009",
+    "People with Nike association football shoes",
+    "Sebastian Giovinco",
+    "Sportspeople from Italy in 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "juventusvchievo5april2009sebastiangiovinco3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "538 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Juventus v Chievo, 5 April 2009 - Sebastian Giovinco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juventus_v_Chievo,_5_April_2009_-_Sebastian_Giovinco.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Juventus_v_Chievo%2C_5_April_2009_-_Sebastian_Giovinco.jpg/500px-Juventus_v_Chievo%2C_5_April_2009_-_Sebastian_Giovinco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 784,
+    "original": false
+   },
+   "original": {
+    "w": 510,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Juventus_v_Chievo%2C_5_April_2009_-_Sebastian_Giovinco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Carlo \"Granchius\" Bonini",
+   "date": "2009-04-05 14:47:05",
+   "object": "Juventus v Chievo, 5 April 2009 - Sebastian Giovinco",
+   "desc": "Turin (Italy), Olympic Stadium, April 5, 2009. Juventus F.C. — A.C. ChievoVerona 3-3, Matchday 30 of Italian League 2008–09 Serie A: Juventus' forward Sebastian Giovinco in action.",
+   "cats": [
+    "2009 photographs of Italy",
+    "History of Juventus FC",
+    "Juventus FC team jerseys (Nike)",
+    "Juventus v Chievo, 5 April 2009",
+    "People with Nike association football shoes",
+    "Sebastian Giovinco",
+    "Sportspeople from Italy in 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "juventusvchievo5april2009sebastiangiovinco",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "510 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Flickr - tpower1978 - 'Espoirs' of Toulon (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_tpower1978_-_%27Espoirs%27_of_Toulon_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Flickr_-_tpower1978_-_%27Espoirs%27_of_Toulon_%281%29.jpg/500px-Flickr_-_tpower1978_-_%27Espoirs%27_of_Toulon_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Flickr_-_tpower1978_-_%27Espoirs%27_of_Toulon_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tsutomu Takasu",
+   "date": "2008-05-22 02:45",
+   "object": "Flickr - tpower1978 - 'Espoirs' of Toulon (1)",
+   "desc": "MAY 21, 2008 - Football : Sebastian Giovinco of Italy in action during the 36th Festival International 'Espoirs' of Toulon match between U23 Italy and U23 Cote d'Ivoire at Stade Mayol on May 21, 2008 in Toulon, France. (Photo by Tsutomu Takasu)",
+   "cats": [
+    "Ivory Coast national association football team",
+    "Sebastian Giovinco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "flickrtpower1978espoirsoftoulon1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Flickr - tpower1978 - 'Espoirs' of Toulon (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_tpower1978_-_%27Espoirs%27_of_Toulon_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flickr_-_tpower1978_-_%27Espoirs%27_of_Toulon_%283%29.jpg/500px-Flickr_-_tpower1978_-_%27Espoirs%27_of_Toulon_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Flickr_-_tpower1978_-_%27Espoirs%27_of_Toulon_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tsutomu Takasu",
+   "date": "2008-05-22 01:12",
+   "object": "Flickr - tpower1978 - 'Espoirs' of Toulon (3)",
+   "desc": "MAY 21, 2008 - Football : Sebastian Giovinco of Italy before the 36th Festival International 'Espoirs' of Toulon match between U23 Italy and U23 Cote d'Ivoire at Stade Mayol on May 21, 2008 in Toulon, France. (Photo by Tsutomu Takasu)",
+   "cats": [
+    "Italy national association football team",
+    "Pablo Daniel Osvaldo",
+    "Sebastian Giovinco"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "flickrtpower1978espoirsoftoulon3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1200 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Juventus v Chievo, 5 April 2009 - Sebastian Giovinco (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Juventus_v_Chievo,_5_April_2009_-_Sebastian_Giovinco_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Juventus_v_Chievo%2C_5_April_2009_-_Sebastian_Giovinco_%282%29.jpg/500px-Juventus_v_Chievo%2C_5_April_2009_-_Sebastian_Giovinco_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 501,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Juventus_v_Chievo%2C_5_April_2009_-_Sebastian_Giovinco_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Carlo \"Granchius\" Bonini",
+   "date": "2009-04-05 14:38:23",
+   "object": "Juventus v Chievo, 5 April 2009 - Sebastian Giovinco (2)",
+   "desc": "Turin (Italy), Olympic Stadium, April 5, 2009. Juventus F.C. — A.C. ChievoVerona 3-3, Matchday 30 of Italian League 2008–09 Serie A: Juventus' forward Sebastian Giovinco in action.",
+   "cats": [
+    "2009 photographs of Italy",
+    "History of Juventus FC",
+    "Juventus FC team jerseys (Nike)",
+    "Juventus v Chievo, 5 April 2009",
+    "People with Nike association football shoes",
+    "Sebastian Giovinco",
+    "Sportspeople from Italy in 2009"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sebastian Giovinco"
+    ]
+   ],
+   "photoKey": "juventusvchievo5april2009sebastiangiovinco2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sebastian Giovinco\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "501 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-04T16:46:24.884Z"
+}

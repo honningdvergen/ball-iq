@@ -1,0 +1,232 @@
+{
+ "id": "Q1387207",
+ "name": "John van Loen",
+ "era": "everyone else",
+ "rank": 1850,
+ "category": "John van Loen",
+ "categoriesOnRecord": [
+  "John van Loen"
+ ],
+ "p18": [
+  "John-van-loen.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "John van Loen"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Training Nederlands elftal v.l.n.r. John van Loen , bondsmanager Rinus Michels , Bestanddeelnr 933-4769.jpg",
+   "another player's whole name",
+   "rinus michels"
+  ],
+  [
+   "Training Nederlands elftal v.l.n.r. Peter Houtman , Ruud Gullit , bondscoach Le, Bestanddeelnr 933-4768.jpg",
+   "another player's whole name",
+   "ruud gullit"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nederland tegen Belgie (Rotterdam) 2-1, WK kwalificatiewedstrijd John van Loen , Bestanddeelnr 933-4902.jpg",
+   "description: another player's last name",
+   "holland"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "John-van-loen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John-van-loen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/John-van-loen.jpg/500px-John-van-loen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/John-van-loen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Paulblank",
+   "date": null,
+   "object": "John-van-loen",
+   "desc": "John van Loen",
+   "cats": [
+    "John van Loen"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "John van Loen"
+    ]
+   ],
+   "photoKey": "johnvanloen",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Johnvanloen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johnvanloen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Johnvanloen.jpg/500px-Johnvanloen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 438,
+    "original": false
+   },
+   "original": {
+    "w": 1363,
+    "h": 1193,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Johnvanloen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Luctor IV",
+   "date": "2007-08-11",
+   "object": "Johnvanloen",
+   "desc": "John van Loen, co-trainer of FC Utrecht",
+   "cats": [
+    "John van Loen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John van Loen"
+    ]
+   ],
+   "photoKey": "johnvanloen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John van Loen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1363 x 1193: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "John van Loen en Tim Cornelisse.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_van_Loen_en_Tim_Cornelisse.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/John_van_Loen_en_Tim_Cornelisse.jpg/500px-John_van_Loen_en_Tim_Cornelisse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2112,
+    "h": 2816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/John_van_Loen_en_Tim_Cornelisse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Victor van Werkhooven",
+   "date": "2008-07-19",
+   "object": "John van Loen en Tim Cornelisse",
+   "desc": "Trainer John van Loen bekijkt Tim Cornelisse op de eerste training van het seizoen 2008-2009 van FC Utrecht",
+   "cats": [
+    "2008-07-19 FC Utrecht open training",
+    "John van Loen",
+    "Tim Cornelisse"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John van Loen"
+    ]
+   ],
+   "photoKey": "johnvanloenentimcornelisse",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John van Loen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "2112 x 2816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Training Nederlands elftal in Zeist John van Loen in gesprek met dr. Kessel (m), Bestanddeelnr 933-4855.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Training_Nederlands_elftal_in_Zeist_John_van_Loen_in_gesprek_met_dr._Kessel_(m),_Bestanddeelnr_933-4855.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Training_Nederlands_elftal_in_Zeist_John_van_Loen_in_gesprek_met_dr._Kessel_%28m%29%2C_Bestanddeelnr_933-4855.jpg/500px-Training_Nederlands_elftal_in_Zeist_John_van_Loen_in_gesprek_met_dr._Kessel_%28m%29%2C_Bestanddeelnr_933-4855.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3649,
+    "h": 2419,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Training_Nederlands_elftal_in_Zeist_John_van_Loen_in_gesprek_met_dr._Kessel_%28m%29%2C_Bestanddeelnr_933-4855.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1985-11-15",
+   "object": "Training Nederlands elftal in Zeist John van Loen in gesprek met dr. Kessel (m), Bestanddeelnr 933-4855",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Training Nederlands elftal in Zeist; John van Loen in gesprek met dr. Kessel (m) Datum : 15 november 1985 Locatie : Utrecht, Zeist Trefwoorden : sport, voetbal Persoonsnaam : John van Loen Fotograaf : Bogaerts, Rob / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 933-4855",
+   "cats": [
+    "1985-11-15 Netherlands national football team open training",
+    "Football photography by Rob Bogaerts",
+    "Frits Kessel",
+    "John van Loen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John van Loen"
+    ]
+   ],
+   "photoKey": "trainingnederlandselftalinzeistjohnvanloeningesprekmetdrkesselmbestanddeelnr9334855",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John van Loen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1985, after he was 15",
+    "3649 x 2419: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:51:52.913Z"
+}

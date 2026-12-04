@@ -1,0 +1,158 @@
+{
+ "id": "Q10855654",
+ "name": "Ángel Correa",
+ "era": "playing now",
+ "rank": 1729,
+ "category": "Ángel Correa",
+ "categoriesOnRecord": [
+  "Ángel Correa"
+ ],
+ "p18": [
+  "Ángel Correa.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 23
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ángel Correa"
+   ],
+   "files": 31,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 31,
+ "someoneElse": [
+  [
+   "Manchester United v Atlético de Madrid, 15 March 2022 (36).jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Paseo de los Olímpicos Rosario 2019 83.jpg",
+   "another player's last name",
+   "rosario"
+  ],
+  [
+   "PSG attacking vs Atletico Madrid Club World Cup.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Angel Correa U20 World Cup crop.jpg",
+   "description: another player's last name",
+   "under"
+  ],
+  [
+   "Angel Correa U20 World Cup.jpg",
+   "description: another player's last name",
+   "under"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ángel Correa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%81ngel_Correa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%C3%81ngel_Correa.jpg/500px-%C3%81ngel_Correa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/%C3%81ngel_Correa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-15 15:47:42",
+   "object": "Ángel Correa",
+   "desc": "Вечер, когда «Локомотив» встретился с грандом",
+   "cats": [
+    "Association football players in 2018",
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "Sportspeople from Argentina in 2018",
+    "Ángel Correa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ángel Correa"
+    ]
+   ],
+   "photoKey": "angelcorrea",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "700 x 984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Loko-AM2018 tren (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_tren_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Loko-AM2018_tren_%287%29.jpg/500px-Loko-AM2018_tren_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 709,
+    "original": false
+   },
+   "original": {
+    "w": 705,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Loko-AM2018_tren_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 11:48:28",
+   "object": "Loko-AM2018 tren (7)",
+   "desc": "Ángel Correa",
+   "cats": [
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "Ángel Correa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ángel Correa"
+    ]
+   ],
+   "photoKey": "lokoam2018tren7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ángel Correa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "705 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:44:36.945Z"
+}

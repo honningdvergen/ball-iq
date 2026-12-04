@@ -1,0 +1,326 @@
+{
+ "id": "Q309778",
+ "name": "Mario Yepes",
+ "era": "stopped in 2015 or later",
+ "rank": 1794,
+ "category": "Mario Yepes",
+ "categoriesOnRecord": [
+  "Mario Yepes"
+ ],
+ "p18": [
+  "Yepes at skbo.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 13,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 2,
+  "a scene, by its text": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mario Yepes"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Allegri with Milan players.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Allegri with Robinho.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (12).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Brazil and Colombia match at the FIFA World Cup 2014-07-04 (24).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Clarence Seedorf, Alessandro Nesta, Thomas Vermaelen, Mario Yepes & Marouane Chamakh (4867595302).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Gennaro Gattuso, Mario Yepes, Samir Nasri & Jack Wilshere (4867652106).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Gennaro Gattuso, Thomas Vermaelen, Lauren Koscielny, Mario Yepes, Marco Borriello & Emmanuel Frimpong (4867534020).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Jack Wilshere & Mario Yepes (4867049473).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mario Yepes and Kevin Constant, AC Milan (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mario Yepes and Kevin Constant, AC Milan.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mario Yepes, Marouane Chamakh & Clarence Seedorf (4867038697).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Mauro Tassotti talks to Mario Yepes.jpg",
+   "another player's whole name",
+   "mauro tassotti"
+  ],
+  [
+   "Samir Nasri & Mario Yepes (4867648380).jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Yepes and De Sciglio, August 2012.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yepes at skbo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yepes_at_skbo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Yepes_at_skbo.jpg/500px-Yepes_at_skbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 891,
+    "original": false
+   },
+   "original": {
+    "w": 582,
+    "h": 1037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Yepes_at_skbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Scoelho86",
+   "date": "2019-07-11",
+   "object": "Yepes at skbo",
+   "desc": "former colombian footballer Mario Yepes at SKBO-BOG airport",
+   "cats": [
+    "Mario Yepes"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "yepesatskbo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "582 x 1037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mario Yepes.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Yepes.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mario_Yepes.jpg/500px-Mario_Yepes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 991,
+    "h": 1486,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mario_Yepes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2010-07-31 16:44",
+   "object": "Mario Yepes",
+   "desc": "Mario Yepes",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "Mario Yepes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "marioyepes",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Yepes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "991 x 1486: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mario Yepes 02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Yepes_02.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mario_Yepes_02.JPG/500px-Mario_Yepes_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1187,
+    "original": false
+   },
+   "original": {
+    "w": 652,
+    "h": 1548,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Mario_Yepes_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ago76",
+   "date": "2013-07-20 09:49:59",
+   "object": "Mario Yepes 02",
+   "desc": "Mario Yepes, colombian footballer",
+   "cats": [
+    "Mario Yepes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "marioyepes02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Yepes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "652 x 1548: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mario Yepes – A.C. Milan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Yepes_%E2%80%93_A.C._Milan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mario_Yepes_%E2%80%93_A.C._Milan.jpg/500px-Mario_Yepes_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 940,
+    "original": false
+   },
+   "original": {
+    "w": 714,
+    "h": 1343,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mario_Yepes_%E2%80%93_A.C._Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "goatling",
+   "date": "2012-08-08",
+   "object": "Mario Yepes – A.C. Milan",
+   "desc": "",
+   "cats": [
+    "Mario Yepes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "marioyepesacmilan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Yepes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "714 x 1343: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Mario Yepes Técnico del Deportivo Cali.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Yepes_T%C3%A9cnico_del_Deportivo_Cali.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mario_Yepes_T%C3%A9cnico_del_Deportivo_Cali.jpg/500px-Mario_Yepes_T%C3%A9cnico_del_Deportivo_Cali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 834,
+    "h": 1209,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mario_Yepes_T%C3%A9cnico_del_Deportivo_Cali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Policía Nacional de los colombianos from Colombia",
+   "date": "2016-05-01",
+   "object": "Mario Yepes Técnico del Deportivo Cali",
+   "desc": "Mario Yepes exjugador canterano y actual técnico del Deportivo Cali",
+   "cats": [
+    "Mario Yepes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Yepes"
+    ]
+   ],
+   "photoKey": "marioyepestecnicodeldeportivocali",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Yepes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "834 x 1209: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:48:02.985Z"
+}

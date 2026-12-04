@@ -1,0 +1,119 @@
+{
+ "id": "Q313774",
+ "name": "Jorge Burruchaga",
+ "era": "everyone else",
+ "rank": 1802,
+ "category": "Jorge Burruchaga",
+ "categoriesOnRecord": [
+  "Jorge Burruchaga"
+ ],
+ "p18": [
+  "Burruchaga final cropped.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 4,
+  "licence or author": 15,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jorge Burruchaga"
+   ],
+   "files": 13,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Jorge Burruchaga",
+    "Jorge Burruchaga at the 1986 FIFA World Cup"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Burruchaga bochini vs gillespie.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Burruchaga trossero bochini copa.jpg",
+   "another player's last name",
+   "bochini"
+  ],
+  [
+   "Road 2 Australia - Burruchaga V Olivieri semifinal - BugWarp 001203.jpg",
+   "another player's last name",
+   "olivieri"
+  ],
+  [
+   "Brown pelota al cielo.jpg",
+   "another player's last name",
+   "brown"
+  ],
+  [
+   "Olarticoeche enrique burruchaga.jpg",
+   "another player's last name",
+   "enrique"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Burruchaga gritando gol de argentina.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Burruchaga_gritando_gol_de_argentina.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Burruchaga_gritando_gol_de_argentina.JPG/500px-Burruchaga_gritando_gol_de_argentina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 380,
+    "original": false
+   },
+   "original": {
+    "w": 1168,
+    "h": 888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Burruchaga_gritando_gol_de_argentina.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Revista El Gráfico. 23 de Junio de 1986.",
+   "date": "1986-06",
+   "object": "Burruchaga gritando gol de argentina",
+   "desc": "Jorge Burruchaga celebrando gol de Argentina en México 1986.",
+   "cats": [
+    "Celebrations of Argentina at the 1986 FIFA World Cup",
+    "Final of the 1986 FIFA World Cup",
+    "Jorge Burruchaga at the 1986 FIFA World Cup"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Jorge Burruchaga",
+     "Jorge Burruchaga at the 1986 FIFA World Cup"
+    ]
+   ],
+   "photoKey": "burruchagagritandogoldeargentina",
+   "photoNumber": null,
+   "passed": [
+    "in \"Jorge Burruchaga > Jorge Burruchaga at the 1986 FIFA World Cup\", a subcategory whose title names him",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1986, after he was 15, agreeing with its subcategory's year",
+    "1168 x 888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:48:52.946Z"
+}

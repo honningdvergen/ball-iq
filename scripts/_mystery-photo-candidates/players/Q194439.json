@@ -1,0 +1,136 @@
+{
+ "id": "Q194439",
+ "name": "Marcos Senna",
+ "era": "stopped in 2015 or later",
+ "rank": 1767,
+ "category": "Marcos Senna",
+ "categoriesOnRecord": [
+  "Marcos Senna"
+ ],
+ "p18": [
+  "Marcos senna neustift 080606 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcos Senna"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "El Vila-real celebrant un gol.jpg",
+   "another player's last name",
+   "vila"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcos senna neustift 080606 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_senna_neustift_080606_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Marcos_senna_neustift_080606_%28cropped%29.jpg/500px-Marcos_senna_neustift_080606_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 621,
+    "original": false
+   },
+   "original": {
+    "w": 743,
+    "h": 923,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Marcos_senna_neustift_080606_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Thomas Laiminger",
+   "date": "2008-06-06",
+   "object": "Marcos senna neustift 080606 (cropped)",
+   "desc": "Marcos Senna beim Trainingslager Euro08 in Neustift Stubaital 6.6.2008",
+   "cats": [
+    "Blue male clothing",
+    "Marcos Senna",
+    "People with Adidas association football jerseys",
+    "People with Adidas association football shoes"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcos Senna"
+    ]
+   ],
+   "photoKey": "marcossennaneustift080606",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "743 x 923: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marcos senna neustift 080606.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_senna_neustift_080606.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Marcos_senna_neustift_080606.jpg/500px-Marcos_senna_neustift_080606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 814,
+    "original": false
+   },
+   "original": {
+    "w": 1007,
+    "h": 1639,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Marcos_senna_neustift_080606.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0 de",
+   "author": "Thomas Laiminger",
+   "date": "2008-06-06",
+   "object": "Marcos senna neustift 080606",
+   "desc": "Marcos Senna beim Trainingslager Euro08 in Neustift Stubaital 6.6.2008",
+   "cats": [
+    "Blue male clothing",
+    "Marcos Senna",
+    "People with Adidas association football jerseys",
+    "People with Adidas association football shoes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Senna"
+    ]
+   ],
+   "photoKey": "marcossennaneustift080606",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Senna\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "1007 x 1639: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:45:42.849Z"
+}

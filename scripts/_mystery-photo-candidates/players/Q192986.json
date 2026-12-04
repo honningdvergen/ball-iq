@@ -1,0 +1,200 @@
+{
+ "id": "Q192986",
+ "name": "John Carew",
+ "era": "everyone else",
+ "rank": 1766,
+ "category": "John Carew",
+ "categoriesOnRecord": [
+  "John Carew"
+ ],
+ "p18": [
+  "Carew.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "John Carew"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "John Carew and Brede Hangeland.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "John Carew vs Fulham.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "John Carew, Gabriel Aghbonlahor & Joe Cole.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Serata di beneficenza con i calciatori John Carew(Lione) ,Olivier Dacourt (a.s Roma), Donati Lorenzo(al-Shamal).jpg",
+   "a joining word",
+   "con"
+  ]
+ ],
+ "doubts": [
+  [
+   "Carew NR-C Wrestling.JPG",
+   "its text names another player",
+   "\"nigel reo coker\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "JohnCarewWHU.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JohnCarewWHU.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/JohnCarewWHU.jpg/500px-JohnCarewWHU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1168,
+    "original": false
+   },
+   "original": {
+    "w": 928,
+    "h": 2168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/JohnCarewWHU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Egghead06",
+   "date": "2011-09-24",
+   "object": "JohnCarewWHU",
+   "desc": "John Carew warming-up for West Ham United",
+   "cats": [
+    "2011 in the London Borough of Newham",
+    "Boleyn Ground",
+    "John Carew",
+    "September 2011 in London"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Carew"
+    ]
+   ],
+   "photoKey": "johncarewwhu",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Carew\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "928 x 2168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "John Carew close.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Carew_close.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/John_Carew_close.jpg/500px-John_Carew_close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 674,
+    "original": false
+   },
+   "original": {
+    "w": 602,
+    "h": 812,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/John_Carew_close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/suetonius/",
+   "date": "2008-10-16",
+   "object": "John Carew close",
+   "desc": "en:John Carew",
+   "cats": [
+    "John Carew"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Carew"
+    ]
+   ],
+   "photoKey": "johncarewclose",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Carew\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "602 x 812: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Carewkit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carewkit.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Carewkit.jpg/500px-Carewkit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Carewkit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Arnemann at English Wikipedia",
+   "date": "2 September 2007 (original upload date)",
+   "object": "Carewkit",
+   "desc": "John Carew's kit at the Norwegian national team. From the dressing room at Ullevaal Stadion",
+   "cats": [
+    "John Carew",
+    "Ullevaal Stadion"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "John Carew"
+    ]
+   ],
+   "photoKey": "carewkit",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"John Carew\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "1600 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:45:38.859Z"
+}

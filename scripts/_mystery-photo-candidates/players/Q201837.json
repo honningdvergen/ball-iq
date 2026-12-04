@@ -1,0 +1,189 @@
+{
+ "id": "Q201837",
+ "name": "Matthew Upson",
+ "era": "stopped in 2015 or later",
+ "rank": 1786,
+ "category": "Matthew Upson",
+ "categoriesOnRecord": [
+  "Matthew Upson"
+ ],
+ "p18": [
+  "Matthew-Upson-2009.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Matthew Upson"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Spain vs England.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stoke City F.C. - West Ham United 2009.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "MatthewUpson.jpg",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Matthew-Upson-2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew-Upson-2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Matthew-Upson-2009.jpg/500px-Matthew-Upson-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Matthew-Upson-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": null,
+   "object": "Matthew-Upson-2009",
+   "desc": "Matthew-Upson-2009",
+   "cats": [
+    "Matthew Upson"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Matthew Upson"
+    ]
+   ],
+   "photoKey": "matthewupson2009",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Matthew Upson.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew_Upson.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Matthew_Upson.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 491,
+    "h": 951,
+    "original": true
+   },
+   "original": {
+    "w": 491,
+    "h": 951,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Matthew_Upson.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "law_keven",
+   "date": "2007-12-15",
+   "object": "Matthew Upson",
+   "desc": "Matthew Upson . Image cropped from original at flickr.",
+   "cats": [
+    "Matthew Upson",
+    "Number 6 on association football kits",
+    "West Ham United v Everton, 15 December 2007"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthew Upson"
+    ]
+   ],
+   "photoKey": "matthewupson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthew Upson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "491 x 951: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Matthew-Upson-2009 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matthew-Upson-2009_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Matthew-Upson-2009_%28cropped%29.jpg/500px-Matthew-Upson-2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 525,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Matthew-Upson-2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": null,
+   "object": "Matthew-Upson-2009 (cropped)",
+   "desc": "Matthew-Upson-2009",
+   "cats": [
+    "Matthew Upson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Matthew Upson"
+    ]
+   ],
+   "photoKey": "matthewupson2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Matthew Upson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "525 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:46:56.854Z"
+}

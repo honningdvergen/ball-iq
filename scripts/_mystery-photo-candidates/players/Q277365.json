@@ -1,0 +1,43 @@
+{
+ "id": "Q277365",
+ "name": "Paulino Alcántara",
+ "era": "everyone else",
+ "rank": 1827,
+ "category": "Paulino Alcántara",
+ "categoriesOnRecord": [
+  "Paulino Alcántara"
+ ],
+ "p18": [
+  "Paulino alcantara portrait.jpg"
+ ],
+ "removed": {
+  "licence or author": 7,
+  "under 400 px, or very wide": 4,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Paulino Alcántara"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "doubts": [
+  [
+   "Clasico 1926-RM BCN (2).jpg",
+   "description: another player's last name",
+   "felix"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:50:33.582Z"
+}

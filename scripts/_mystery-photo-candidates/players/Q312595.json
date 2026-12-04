@@ -1,0 +1,321 @@
+{
+ "id": "Q312595",
+ "name": "Ian Wright",
+ "era": "everyone else",
+ "rank": 1800,
+ "category": "Ian Wright",
+ "categoriesOnRecord": [
+  "Ian Wright"
+ ],
+ "p18": [
+  "Ian Wright Eng Women 0 Czech Rep 0 11 10 2022-23 (52426854534) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ian Wright"
+   ],
+   "files": 6,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Ian Wright",
+    "Ian Wright at South by Southwest London 2025"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Ebenezer Addo-Kufuor with Ian Wright – Baller League Season 1 (2025).jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Ian Wright from Lee Dixon interview 1.jpg",
+   "another player's whole name",
+   "lee dixon"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ian Wright Eng Women 0 Czech Rep 0 11 10 2022-23 (52426854534) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Wright_Eng_Women_0_Czech_Rep_0_11_10_2022-23_(52426854534)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Ian_Wright_Eng_Women_0_Czech_Rep_0_11_10_2022-23_%2852426854534%29_%28cropped%29.jpg/500px-Ian_Wright_Eng_Women_0_Czech_Rep_0_11_10_2022-23_%2852426854534%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 714,
+    "original": false
+   },
+   "original": {
+    "w": 1523,
+    "h": 2176,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Ian_Wright_Eng_Women_0_Czech_Rep_0_11_10_2022-23_%2852426854534%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2022-10-11 19:14",
+   "object": "Ian Wright Eng Women 0 Czech Rep 0 11 10 2022-23 (52426854534) (cropped)",
+   "desc": "Ian Wright",
+   "cats": [
+    "England vs Czech Republic, 11 October 2022",
+    "Ian Wright"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ian Wright"
+    ]
+   ],
+   "photoKey": "ianwrightengwomen0czechrep0111020222352426854534",
+   "photoNumber": "52426854534",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1523 x 2176: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ian Wright at SXSW London June 2025 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Wright_at_SXSW_London_June_2025_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ian_Wright_at_SXSW_London_June_2025_%28cropped%29.jpg/500px-Ian_Wright_at_SXSW_London_June_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 520,
+    "h": 693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ian_Wright_at_SXSW_London_June_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Duk3L1xon",
+   "date": "2025-06-02 10:33:39",
+   "object": "Ian Wright at SXSW London June 2025 (cropped)",
+   "desc": "Ian Wright, English ex-footballer and footbal pundit, at the SXSW London festival hosted in London, England during June 2025.",
+   "cats": [
+    "Ian Wright at South by Southwest London 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ian Wright",
+     "Ian Wright at South by Southwest London 2025"
+    ]
+   ],
+   "photoKey": "ianwrightatsxswlondonjune2025",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ian Wright > Ian Wright at South by Southwest London 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "520 x 693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Eng Women 0 Czech Rep 0 11 10 2022-119 (52427029515).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eng_Women_0_Czech_Rep_0_11_10_2022-119_(52427029515).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eng_Women_0_Czech_Rep_0_11_10_2022-119_%2852427029515%29.jpg/500px-Eng_Women_0_Czech_Rep_0_11_10_2022-119_%2852427029515%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 317,
+    "original": false
+   },
+   "original": {
+    "w": 5115,
+    "h": 3248,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Eng_Women_0_Czech_Rep_0_11_10_2022-119_%2852427029515%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2022-10-11 19:32",
+   "object": "Eng Women 0 Czech Rep 0 11 10 2022-119 (52427029515)",
+   "desc": "Ian Wright",
+   "cats": [
+    "England vs Czech Republic, 11 October 2022",
+    "Ian Wright"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ian Wright"
+    ]
+   ],
+   "photoKey": "engwomen0czechrep01110202211952427029515",
+   "photoNumber": "52427029515",
+   "passed": [
+    "in his own category \"Ian Wright\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5115 x 3248: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ian Wright Eng Women 0 Czech Rep 0 11 10 2022-23 (52426854534).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Wright_Eng_Women_0_Czech_Rep_0_11_10_2022-23_(52426854534).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ian_Wright_Eng_Women_0_Czech_Rep_0_11_10_2022-23_%2852426854534%29.jpg/500px-Ian_Wright_Eng_Women_0_Czech_Rep_0_11_10_2022-23_%2852426854534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ian_Wright_Eng_Women_0_Czech_Rep_0_11_10_2022-23_%2852426854534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2022-10-11 19:14",
+   "object": "Ian Wright Eng Women 0 Czech Rep 0 11 10 2022-23 (52426854534)",
+   "desc": "Ian Wright",
+   "cats": [
+    "England vs Czech Republic, 11 October 2022",
+    "Ian Wright"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ian Wright"
+    ]
+   ],
+   "photoKey": "ianwrightengwomen0czechrep0111020222352426854534",
+   "photoNumber": "52426854534",
+   "passed": [
+    "in his own category \"Ian Wright\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Ian Wright at SXSW London June 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Wright_at_SXSW_London_June_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ian_Wright_at_SXSW_London_June_2025.jpg/500px-Ian_Wright_at_SXSW_London_June_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 2100,
+    "h": 1402,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ian_Wright_at_SXSW_London_June_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Duk3L1xon",
+   "date": "2025-06-02 10:33:39",
+   "object": "Ian Wright at SXSW London June 2025",
+   "desc": "Ian Wright, English ex-footballer and footbal pundit, at the SXSW London festival hosted in London, England during June 2025.",
+   "cats": [
+    "Ian Wright at South by Southwest London 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ian Wright",
+     "Ian Wright at South by Southwest London 2025"
+    ]
+   ],
+   "photoKey": "ianwrightatsxswlondonjune2025",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ian Wright > Ian Wright at South by Southwest London 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "2100 x 1402: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Ian Wright at SXSW London June 2025bv2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ian_Wright_at_SXSW_London_June_2025bv2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Ian_Wright_at_SXSW_London_June_2025bv2.jpg/500px-Ian_Wright_at_SXSW_London_June_2025bv2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2100,
+    "h": 1399,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Ian_Wright_at_SXSW_London_June_2025bv2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Duk3L1xon",
+   "date": "2025-06-02 10:33:50",
+   "object": "Ian Wright at SXSW London June 2025bv2",
+   "desc": "Ian Wright, English ex-footballer and footbal pundit, at the SXSW London festival hosted in London, England during June 2025.",
+   "cats": [
+    "Ian Wright at South by Southwest London 2025"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Ian Wright",
+     "Ian Wright at South by Southwest London 2025"
+    ]
+   ],
+   "photoKey": "ianwrightatsxswlondonjune2025bv2",
+   "photoNumber": null,
+   "passed": [
+    "in \"Ian Wright > Ian Wright at South by Southwest London 2025\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15, agreeing with its subcategory's year",
+    "2100 x 1399: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T16:48:42.863Z"
+}

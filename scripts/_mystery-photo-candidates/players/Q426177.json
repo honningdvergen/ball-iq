@@ -1,0 +1,121 @@
+{
+ "id": "Q426177",
+ "name": "Alex Brosque",
+ "era": "everyone else",
+ "rank": 1831,
+ "category": "Alex Brosque",
+ "categoriesOnRecord": [
+  "Alex Brosque"
+ ],
+ "p18": [
+  "Alex Brosque-27.04.09.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alex Brosque"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex Brosque-27.04.09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Brosque-27.04.09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alex_Brosque-27.04.09.jpg/500px-Alex_Brosque-27.04.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 873,
+    "original": false
+   },
+   "original": {
+    "w": 2142,
+    "h": 3742,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Alex_Brosque-27.04.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "2009-04-27",
+   "object": "Alex Brosque-27.04.09",
+   "desc": "Alex Brosque at 2009-2010 pre-season training with Sydney FC.",
+   "cats": [
+    "Alex Brosque"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alex Brosque"
+    ]
+   ],
+   "photoKey": "alexbrosque270409",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "2142 x 3742: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alex Brosque.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Brosque.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Alex_Brosque.jpg/500px-Alex_Brosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 562,
+    "original": false
+   },
+   "original": {
+    "w": 890,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Alex_Brosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Camw",
+   "date": "1 November 2008, 06:09:40 (according to ",
+   "object": "Alex Brosque",
+   "desc": "Alex Brosque playing for Sydney FC against the Central Coast Mariners in Round 10 of the 08/09 A-League.",
+   "cats": [
+    "Alex Brosque"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Brosque"
+    ]
+   ],
+   "photoKey": "alexbrosque",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Brosque\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "890 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:50:44.893Z"
+}

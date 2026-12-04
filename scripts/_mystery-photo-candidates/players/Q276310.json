@@ -1,0 +1,71 @@
+{
+ "id": "Q276310",
+ "name": "Duncan Edwards",
+ "era": "everyone else",
+ "rank": 1826,
+ "category": "Duncan Edwards",
+ "categoriesOnRecord": [
+  "Duncan Edwards"
+ ],
+ "p18": [
+  "DuncanEdwards1.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "not a picture": 1,
+  "description: another player's last name": 1,
+  "art, by its text or categories": 5,
+  "a relative": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Duncan Edwards"
+   ],
+   "files": 9,
+   "skipped": [
+    [
+     "Duncan Edwards Leisure Centre",
+     "its title is about something else"
+    ],
+    [
+     "Duncan Edwards statue, Dudley",
+     "art or objects (\"statue\")"
+    ],
+    [
+     "Munich air disaster, 1958",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Busby babes 1955.jpg",
+   "another player's last name",
+   "busby"
+  ]
+ ],
+ "doubts": [
+  [
+   "Duncan Edwards honoured as Dell Stadium declared Peace Field site (51669095962).jpg",
+   "description: another player's last name",
+   "clark"
+  ],
+  [
+   "Duncan Edwards honoured as Dell Stadium declared Peace Field site (51670111098).jpg",
+   "a relative",
+   "\"children\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:50:28.943Z"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "Q311407",
+ "name": "Tostão",
+ "era": "everyone else",
+ "rank": 1797,
+ "category": "Tostão",
+ "categoriesOnRecord": [
+  "Tostão"
+ ],
+ "p18": [
+  "Tostão (Eduardo Gonçalves de Andrade, 1970).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "art, by its text or categories": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tostão"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Tostão (Eduardo Gonçalves de Andrade, 1970).jpg",
+   "another player's last name",
+   "goncalves"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tostão 1970.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tost%C3%A3o_1970.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tost%C3%A3o_1970.jpg/500px-Tost%C3%A3o_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 980,
+    "h": 1264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Tost%C3%A3o_1970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Getty Images",
+   "date": "1970",
+   "object": "Tostão 1970",
+   "desc": "A photograph of Tostão playing for Brazil in 1970",
+   "cats": [
+    "Association football in Brazil in 1970",
+    "Tostão"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tostão"
+    ]
+   ],
+   "photoKey": "tostao1970",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tostão\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1970, after he was 15",
+    "980 x 1264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:48:14.866Z"
+}

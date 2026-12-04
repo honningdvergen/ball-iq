@@ -1,0 +1,209 @@
+{
+ "id": "Q206780",
+ "name": "Vyacheslav Malafeev",
+ "era": "stopped in 2015 or later",
+ "rank": 1773,
+ "category": "Vyacheslav Malafeev",
+ "categoriesOnRecord": [
+  "Vyacheslav Malafeev"
+ ],
+ "p18": [
+  "Vyacheslav Malafeev 2007.JPG"
+ ],
+ "removed": {
+  "licence or author": 2,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vyacheslav Malafeev"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Vyacheslav Malafeev.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vyacheslav_Malafeev.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Vyacheslav_Malafeev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 460,
+    "h": 644,
+    "original": true
+   },
+   "original": {
+    "w": 460,
+    "h": 644,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Vyacheslav_Malafeev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-01-19 00:27:43",
+   "object": "Vyacheslav Malafeev",
+   "desc": "Презентация логотипа Санкт-Петербурга на Евро-2020",
+   "cats": [
+    "Vyacheslav Malafeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vyacheslav Malafeev"
+    ]
+   ],
+   "photoKey": "vyacheslavmalafeev",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vyacheslav Malafeev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "460 x 644: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Amkar-Zenit (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amkar-Zenit_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Amkar-Zenit_%281%29.jpg/500px-Amkar-Zenit_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 578,
+    "original": false
+   },
+   "original": {
+    "w": 752,
+    "h": 870,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Amkar-Zenit_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2015-05-23 13:19:32",
+   "object": "Amkar-Zenit (1)",
+   "desc": "Vyacheslav Malafeev",
+   "cats": [
+    "Vyacheslav Malafeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vyacheslav Malafeev"
+    ]
+   ],
+   "photoKey": "amkarzenit1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vyacheslav Malafeev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "752 x 870: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Vyacheslav Malafeev 2011 Russia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vyacheslav_Malafeev_2011_Russia.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Vyacheslav_Malafeev_2011_Russia.jpg/500px-Vyacheslav_Malafeev_2011_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 506,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 539,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Vyacheslav_Malafeev_2011_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Новикова Юлия",
+   "date": "2011-08-30",
+   "object": "Vyacheslav Malafeev 2011 Russia",
+   "desc": "Vyacheslav Malafeev with the Russia national football team in 2011.",
+   "cats": [
+    "Vyacheslav Malafeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vyacheslav Malafeev"
+    ]
+   ],
+   "photoKey": "vyacheslavmalafeev2011russia",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vyacheslav Malafeev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "533 x 539: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Базель-Зенит 12 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C-%D0%97%D0%B5%D0%BD%D0%B8%D1%82_12_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D0%91%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C-%D0%97%D0%B5%D0%BD%D0%B8%D1%82_12_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 468,
+    "h": 404,
+    "original": true
+   },
+   "original": {
+    "w": 468,
+    "h": 404,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D0%91%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C-%D0%97%D0%B5%D0%BD%D0%B8%D1%82_12_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2014-11-22 22:58:28",
+   "object": "Базель-Зенит 12 (2)",
+   "desc": "Vyacheslav Malafeev",
+   "cats": [
+    "Vyacheslav Malafeev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Vyacheslav Malafeev"
+    ]
+   ],
+   "photoKey": "122",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Vyacheslav Malafeev\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "468 x 404: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T16:46:02.875Z"
+}

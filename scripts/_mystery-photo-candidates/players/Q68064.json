@@ -1,0 +1,87 @@
+{
+ "id": "Q68064",
+ "name": "Antonio Cabrini",
+ "era": "everyone else",
+ "rank": 1806,
+ "category": "Antonio Cabrini",
+ "categoriesOnRecord": [
+  "Antonio Cabrini"
+ ],
+ "p18": [
+  "Cabrini sez.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "licence or author": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Cabrini"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Borghi vs Italy.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Antonio Cabrini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Cabrini.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Antonio_Cabrini.jpg/500px-Antonio_Cabrini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Antonio_Cabrini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Elena Torre",
+   "date": "2008-07-26",
+   "object": "Antonio Cabrini",
+   "desc": "Italian football player Antonio Cabrini",
+   "cats": [
+    "Antonio Cabrini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Antonio Cabrini"
+    ]
+   ],
+   "photoKey": "antoniocabrini",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Antonio Cabrini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "3888 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:49:18.853Z"
+}
