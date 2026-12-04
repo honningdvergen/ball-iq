@@ -23,7 +23,7 @@
 import { useEffect, useSyncExternalStore } from 'react';
 import { setClubRoutes } from './ballIqCard.js';
 import { buildClubRoutes } from './clubFaceRoute.js';
-import { retryImport } from './retryImport.js';
+import { retryImport, abandonImport } from './retryImport.js';
 
 let loaded = null;
 let inFlight = null;
@@ -35,17 +35,38 @@ export function loadClubData() {
   if (loaded) return Promise.resolve(loaded);
   if (inFlight) return inFlight;
   // retryImport: a retry after a failure is a real request (lib/retryImport.js).
-  inFlight = retryImport(() => import('../data/clubPacks.js'), import.meta.url).then((mod) => {
+  const mine = retryImport(() => import('../data/clubPacks.js'), import.meta.url).then((mod) => {
+    // A load given up on (restartClubDataLoad) can still land after the one
+    // that replaced it: the tables are taken once, by whichever lands first.
+    if (loaded) return loaded;
     setClubRoutes(buildClubRoutes(mod.CLUB_PACK_TO_QB, mod.CLUB_LEAGUES));
     loaded = mod;
-    inFlight = null;
+    if (inFlight === mine) inFlight = null;
     for (const fn of listeners) fn();
     return mod;
   }).catch((err) => {
-    inFlight = null; // allow a retry on the next call
+    if (inFlight === mine) inFlight = null; // allow a retry on the next call
     throw err;
   });
+  inFlight = mine;
   return inFlight;
+}
+
+// The file a hung load is asked for again (restartClubDataLoad below). Same
+// address as the inline import above: retryImport keys a file by its text.
+const loadPacks = () => import('../data/clubPacks.js');
+
+// "Try again" on a start that has been loading too long (round 14 bad-
+// connection hunt, 4 Dec 2026). A request that hangs never fails, so every
+// later loadClubData() joined it: a club start, and the question bank (which
+// waits for these tables), stayed on "Getting your questions" for good, Try
+// again included. This lets go of it, as restartQuestionLoad does for the
+// bank: the next call asks again at a new address.
+export function restartClubDataLoad() {
+  if (loaded || !inFlight) return false;
+  abandonImport(loadPacks, import.meta.url);
+  inFlight = null;
+  return true;
 }
 
 export function clubData() {

@@ -41,7 +41,7 @@
 //
 // The index preserves QB's row ORDER, so an index position maps to the same
 // question. Do not sort it: the Daily 7 shuffles by array position.
-import { loadClubData } from './lib/clubData.js';
+import { loadClubData, restartClubDataLoad } from './lib/clubData.js';
 import { loadSpanishQuestionsCapped, indexEnglishBank, registerBankLoader } from './i18n/questionText.js';
 import { retryImport, abandonImport } from './lib/retryImport.js';
 
@@ -151,6 +151,9 @@ export function loadQuestions() {
 // next call asks for the bank again at a new address (lib/retryImport.js).
 // Nothing to do once the bank is here or when no load is running.
 export function restartQuestionLoad() {
+  // The bank waits for the club tables, so a hung tables file held the bank
+  // too, and a club start waits for them directly (round 14, 4 Dec 2026).
+  restartClubDataLoad();
   if (cache || !inFlight) return false;
   abandonImport(loadBank, import.meta.url);
   abandonImport(loadConflicts, import.meta.url);

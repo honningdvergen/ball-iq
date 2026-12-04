@@ -51,7 +51,7 @@ import { syncWidget } from './lib/widgetBridge.js';
 import { computeCard, CARD_TIERS, recordAnswers, cardDelta, storeCardDelta, drainPendingRounds } from './lib/ballIqCard.js';
 // The club tables are LAZY (src/data/clubPacks.js); this is the only way in.
 import { loadClubData, useClubData } from './lib/clubData.js';
-import { retryImport } from './lib/retryImport.js';
+import { retryImport, abandonImport } from './lib/retryImport.js';
 import { CLUB_INDEX } from './marketing/clubIndex.js';
 import { liveStreak, localDayNow, needsTodayCredit, owedStreakDays, shieldsAvailable, tickOwedStreak, tickStreakLocally } from './lib/streak.js';
 import { isNetFail, markSyncOwed } from './lib/syncOwed.js';
@@ -110,6 +110,29 @@ const lazyNamed = (loader, name) => React.lazy(() => loader().then(m => ({ defau
 // the screen, and would otherwise stay up over the Home it sent the player to.
 const SUSPENSE_TABS = new Set(["Loading online", "Loading history"]);
 const SUSPENSE_CLOSE = { "Loading sign-in": "onClose" };
+// ⚠️ A SCREEN'S FILE THAT HANGS (round 14 bad-connection hunt, 4 Dec 2026).
+// The loader said "taking longer than usual" and offered only Back to Home, and
+// coming back joined the same hung load: React.lazy keeps its promise for the
+// life of the page, and a file the screen imports statically (QuizScreen pulls
+// the club tables in that way) stays pending in the page's module map. So the
+// Quiz screen stayed on "Loading quiz" for the rest of the session. Only a
+// fresh page clears that. Try again reloads, but only once the site answers:
+// on a line that still hangs, a reload would swap this card for a blank page,
+// so the card stays and the slow note starts over. Web only: native has every
+// file on the device. The heal note says why the player is back on Home.
+async function reloadIfSiteAnswers() {
+  try { if (window.Capacitor?.isNativePlatform?.()) return; } catch { return; }
+  const ac = typeof AbortController === "function" ? new AbortController() : null;
+  const t = setTimeout(() => { try { ac?.abort(); } catch { /* nothing to stop */ } }, 4000);
+  try {
+    const res = await fetch(`/version.json?_=${Date.now()}`, { method: "HEAD", cache: "no-store", signal: ac?.signal });
+    if (!res.ok) return;
+  } catch { return; } finally { clearTimeout(t); }
+  try { sessionStorage.setItem("biq_heal_note", String(Date.now())); } catch { /* no note */ }
+  window.__biqReloading = true;
+  window.location.reload();
+}
+const canReloadScreen = () => { try { return !window.Capacitor?.isNativePlatform?.(); } catch { return false; } };
 const withSuspense = (Comp, label = "Loading") => function LazyScreen(props) {
   // Boundary + Suspense together: a chunk that fails to load, or a screen
   // that throws, offers the way out (the app's own go-home event) instead of
@@ -120,7 +143,7 @@ const withSuspense = (Comp, label = "Loading") => function LazyScreen(props) {
     if (close) { try { props[close]?.(); } catch { /* the owner's close must not throw here */ } }
     try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ }
   };
-  return <TabErrorBoundary name={label} onExit={inTab ? undefined : exit}><React.Suspense fallback={<ScreenLoading label={label} inTab={inTab} onExit={exit} />}><Comp {...props} /></React.Suspense></TabErrorBoundary>;
+  return <TabErrorBoundary name={label} onExit={inTab ? undefined : exit}><React.Suspense fallback={<ScreenLoading label={label} inTab={inTab} onExit={exit} onRetry={canReloadScreen() ? reloadIfSiteAnswers : undefined} />}><Comp {...props} /></React.Suspense></TabErrorBoundary>;
 };
 // Login is an ON-DEMAND OVERLAY, never on the boot path — guest-first means
 // AppInner always has a user||guest context and the sign-in screen appears
@@ -238,6 +261,7 @@ import { perfMark } from './lib/perf.js';
 import { IS_NATIVE } from './lib/platform.js';
 import { playSound, haptic } from './lib/feedback.js';
 import { loopEvent, isSyntheticTraffic } from './lib/funnel.js';
+import { safeBottom } from './lib/bottomBar.js';
 import { Confetti } from './components/Confetti.jsx';
 import BackArrow from "./components/BackArrow.jsx";
 perfMark('module-load: App.jsx parsed');
@@ -724,9 +748,11 @@ async function getDailyQsForDate(date) {
   // the top of the file: it moved to lib/dailyDraw.js so it stops riding into
   // the eager Home chunk via lib/quiz.js. Both awaits resolve in parallel and
   // the draw cannot run without QB anyway.
+  // retryImport, so Try again on a start that hangs here asks again at a new
+  // address (restartDailyDrawLoad below; round 14, 4 Dec 2026).
   const [{ QB }, { pickDailyQuestions }] = await Promise.all([
     loadQuestions(),
-    import('./lib/dailyDraw.js'),
+    retryImport(() => import('./lib/dailyDraw.js'), import.meta.url),
   ]);
   // Selection lives in src/lib/quiz.js — pure and tested. It must depend on the
   // date and nothing else (the Daily 7 feeds /c/ challenge links and an OG card),
@@ -754,7 +780,11 @@ async function getDailyQsForDate(date) {
     return { ...q, o: sh.map(i => q.o[i]), a: sh.indexOf(q.a), _histKey: histKey };
   });
 }
-function getDailyQs() { return getDailyQsForDate(new Date()); }  // returns Promise (delegates to async)
+function getDailyQs() { return getDailyQsForDate(new Date()); }
+// "Try again" on a Daily 7 start that hangs: a plain import that never answers
+// held every later start too. Same address as the import above.
+const loadDailyDraw = () => import('./lib/dailyDraw.js');
+function restartDailyDrawLoad() { try { abandonImport(loadDailyDraw, import.meta.url); } catch { /* the next start asks as before */ } }  // returns Promise (delegates to async)
 
 
 
@@ -3076,6 +3106,61 @@ const OfflineBanner = React.memo(function OfflineBannerImpl({ tabBar = false }) 
     return () => { try { ro?.disconnect(); } catch {} root.style.removeProperty("--biq-notice-h"); };
   }, [online]);
 
+  // ⚠️ THE PILL MUST NOT SIT ON A SCREEN'S OWN BOTTOM BUTTON (4 Dec 2026). It is
+  // fixed 24px above the safe area at z-index 1300, and the quiz's Next, the
+  // Quiz screen's Start and pass and play's Start all live at the foot.
+  // Offline, a tap on Next hit the pill and the quiz did not move; at 320x568
+  // the whole button was covered. While the pill shows, it looks at what lies
+  // under its usual spot: if that is a button or link in the lower half of the
+  // screen, html.biq-offbar stands the pill, and any toast, 10 above that
+  // control's top. It asks the page, not a list of class names, so a screen
+  // redesigned later is still covered. A class of its own, so it cannot undo
+  // Footle's biq-bar (lib/bottomBar.js) when either goes away.
+  const visible = !online || showBackOnline;
+  useEffect(() => {
+    if (!visible) return undefined;
+    const root = document.documentElement;
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      let lift = 0;
+      try {
+        const pill = pillRef.current;
+        const h = window.innerHeight, w = window.innerWidth;
+        const ph = pill ? pill.offsetHeight : 44, pw = pill ? pill.offsetWidth : Math.min(w - 32, 320);
+        const bottom = h - safeBottom() - 24;          // the pill's usual spot
+        const left = (w - pw) / 2;
+        for (const x of [left + 12, w / 2, left + pw - 12]) {
+          for (const y of [bottom - ph + 6, bottom - 6]) {
+            const under = document.elementsFromPoint(x, y).find((el) => !pill || !pill.contains(el));
+            const ctl = under && under.closest('button, a[href], input, select, textarea, [role="button"]');
+            if (!ctl || (pill && pill.contains(ctl))) continue;
+            const top = ctl.getBoundingClientRect().top;
+            if (top > h / 2) lift = Math.max(lift, Math.round(h - top));
+          }
+        }
+      } catch { /* measuring must never break the banner */ }
+      root.classList.toggle("biq-offbar", lift > 0);
+      if (lift > 0) root.style.setProperty("--biq-offbar-h", `${lift}px`);
+      else root.style.removeProperty("--biq-offbar-h");
+    };
+    const soon = () => { if (!frame) frame = requestAnimationFrame(measure); };
+    measure();
+    // Screens change under the pill while it shows; a cheap poll catches a
+    // button arriving or leaving without watching the whole tree.
+    const id = setInterval(soon, 400);
+    window.addEventListener("resize", soon);
+    window.addEventListener("scroll", soon, { passive: true, capture: true });
+    return () => {
+      clearInterval(id);
+      if (frame) cancelAnimationFrame(frame);
+      window.removeEventListener("resize", soon);
+      window.removeEventListener("scroll", soon, { capture: true });
+      root.classList.remove("biq-offbar");
+      root.style.removeProperty("--biq-offbar-h");
+    };
+  }, [visible]);
+
   if (online && !showBackOnline) return null;
   return (
     <div ref={pillRef} className={`notice-pill offline-banner ${online ? "is-online reconnected" : "is-offline"}${tabBar ? " over-tabs" : ""}`} role="status" aria-live="polite">
@@ -3783,6 +3868,9 @@ function AppInner() {
   // Home on a slow start move `n` on, so the start they replaced cannot open
   // its quiz or drop the overlay when its load finally lands.
   const startTry = useRef({ n: 0, again: null });
+  // Try again on a club or league start calls the launcher's latest copy.
+  const launchClubRef = useRef(null);
+  const launchLeagueRef = useRef(null);
   const [result, setResult] = useState(null);
   const [wrongAnswers, setWrongAnswers] = useState([]);
   const [dailyReviewState, setDailyReviewState] = useState(null);
@@ -5354,10 +5442,20 @@ function AppInner() {
   // Launch a specific club's quiz directly (the Quiz picker, the all-clubs
   // screen and ?club= links). Prefers our verified, hint-bearing QB questions.
   const launchClubQuiz = useCallback(async (clubKey) => {
+    // ⚠️ THE SAME "Getting your questions" OVERLAY A HOME START SHOWS. A club
+    // start whose question file hung showed nothing at all: the tap seemed
+    // dead, a second tap joined the same hung load, and it never came back
+    // (round 14 bad-connection hunt, 4 Dec 2026). The overlay waits before it
+    // shows, so a normal start looks as it did; a slow one gets Try again
+    // and Back to Home (startTry, as in startMode).
+    setStartingQuiz(true);
+    const my = ++startTry.current.n;
+    startTry.current.again = () => launchClubRef.current?.(clubKey);
     try {
       // Lazy tables: in hand already unless this is the very first tap of a
       // cold boot on a slow line (App.jsx starts the load at module eval).
       const { CLUB_PACKS, CLUB_PACK_TO_QB } = await loadClubData();
+      if (my !== startTry.current.n) return; // given up on (Try again, Back to Home)
       const pack = CLUB_PACKS[clubKey];
       if (!pack) return;
       haptic("soft");
@@ -5370,6 +5468,7 @@ function AppInner() {
       if (qbName) {
         try {
           const { QB, conflictsWith } = await loadQuestions();
+          if (my !== startTry.current.n) return;
           // ⚠️ THE CLUB DRAW BYPASSES getQs, so the retired-tag filter there does
           // not reach it — 26 of the summer-2026 rows still carry a `club`.
           // The second implementation of the same rule, applied at the same time.
@@ -5445,6 +5544,7 @@ function AppInner() {
       // server answering 404). The loaders now ask again at a new address
       // (lib/retryImport.js, 3 Dec 2026), so a second tap is a real request;
       // the words still promise nothing, as the file may still be away.
+      if (my !== startTry.current.n) return;
       if (!qs.length) { showToast(tl(loadFailed ? "ts.clubLoadFail" : "ts.noClubQs"), loadFailed ? 4200 : undefined, loadFailed ? "fail" : null); return; }
       setActiveLeague(null);
       setActiveClub(clubKey);
@@ -5452,19 +5552,28 @@ function AppInner() {
       setQuestions(qs);
       setScreen("quiz");
     } catch (e) {
+      if (my !== startTry.current.n) return; // a start given up on: the newer one speaks
       showToast(tl("ts.clubFail"));
+    } finally {
+      if (my === startTry.current.n) setStartingQuiz(false);
     }
   }, [showToast]);
+  launchClubRef.current = launchClubQuiz;
 
   // Launch a single-competition quiz from the league picker. Questions keep
   // their real `cat` (unlike club quiz's cat:"ClubQuiz" re-tag), so each
   // answer feeds the matching competition rating on the Ball IQ card.
   const launchLeagueQuiz = useCallback(async (catKey) => {
+    const lg = LEAGUE_QUIZ_BY_CAT[catKey];
+    if (!lg) return;
+    // The same overlay as a club start (see launchClubQuiz above).
+    setStartingQuiz(true);
+    const my = ++startTry.current.n;
+    startTry.current.again = () => launchLeagueRef.current?.(catKey);
     try {
-      const lg = LEAGUE_QUIZ_BY_CAT[catKey];
-      if (!lg) return;
       haptic("soft");
       const { QB, conflictsWith } = await loadQuestions();
+      if (my !== startTry.current.n) return; // given up on (Try again, Back to Home)
       // Retired packs withheld here too — the league draw bypasses getQs, and
       // the summer-2026 rows carry real cats (Transfers, WorldCup, Managers…).
       const pool = QB.filter(q => q && q.cat === catKey && q.type === "mcq" && Array.isArray(q.o)
@@ -5496,9 +5605,13 @@ function AppInner() {
       setQuestions(qs);
       setScreen("quiz");
     } catch (e) {
+      if (my !== startTry.current.n) return; // a start given up on: the newer one speaks
       showToast(tl("ts.leagueFail"));
+    } finally {
+      if (my === startTry.current.n) setStartingQuiz(false);
     }
   }, [showToast]);
+  launchLeagueRef.current = launchLeagueQuiz;
   // The profile card's Play button, per face. Most faces are a league quiz;
   // CLUBS is the one with none (its rating is built from the club packs), and
   // handing "Clubs" to launchLeagueQuiz returned silently: Alex tapped Play
@@ -7767,7 +7880,7 @@ function AppInner() {
         {startingQuiz && (
           <div className="starting-quiz" role="status" aria-live="polite">
             <ScreenLoading label="Getting your questions"
-              onRetry={() => { const again = startTry.current.again; restartQuestionLoad(); again?.(); }}
+              onRetry={() => { const again = startTry.current.again; restartQuestionLoad(); restartDailyDrawLoad(); again?.(); }}
               onExit={() => { startTry.current.n++; setStartingQuiz(false); try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ } }} />
           </div>
         )}
