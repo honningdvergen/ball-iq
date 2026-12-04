@@ -34,3 +34,17 @@ describe('the app\'s go-home event clears a past day, as goHome does', () => {
     expect(m[1]).toMatch(/archiveFromTabRef\.current = false/);
   });
 });
+
+describe('the sign-up sheet on a narrow, short phone', () => {
+  const short = LOGIN.match(/@media \(max-width: 374px\) and \(max-height: 639px\) \{([\s\S]*?)\n\}/);
+  it('the narrow, short block exists', () => { expect(short).not.toBeNull(); });
+  it('the logo is not pulled up into the Close and "Log in" row', () => {
+    expect(short[1]).not.toMatch(/\.biql-hero \{[^}]*margin-top:\s*-/);
+  });
+  it('the room-code button has its own class and keeps to one line under 375', () => {
+    expect(LOGIN).toMatch(/className="biql-code" onClick=\{\(\) => setJoinOpen\(true\)\}/);
+    const narrow = LOGIN.match(/@media \(max-width: 374px\) \{\s*\.biql \.biql-code \{([^}]*)\}/);
+    expect(narrow).not.toBeNull();
+    expect(narrow[1]).toMatch(/font-size:14px/);
+  });
+});
