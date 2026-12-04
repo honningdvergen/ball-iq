@@ -87,13 +87,16 @@
      On plain --s1 the eleven read as a grid of switched-off buttons. */
   background: linear-gradient(180deg, rgba(46, 125, 50, 0.20) 0%, rgba(46, 125, 50, 0.09) 100%), var(--s1);
 }
-.dr-pitch::before {
-  content: ""; position: absolute; left: 10px; right: 10px; top: 50%; height: 1px;
+/* The halfway line sits in the gap above the defence (the third row), 3 above it, where it always
+   was. It was at half the pitch's height, which is the same place while every row is 32, but a row
+   with a two-line name (4 Dec 2026) would have moved the middle into the chips. */
+.dr-pitch-row:nth-child(3)::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -3px; height: 1px;
   background: rgba(255, 255, 255, 0.10); pointer-events: none;
 }
-.dr-pitch-row { display: flex; justify-content: center; gap: 6px; }
+.dr-pitch-row { position: relative; display: flex; justify-content: center; gap: 6px; }
 .dr-slot {
-  flex: 1 1 0; max-width: 31%; min-width: 0; height: 32px; padding: 0 6px; box-sizing: border-box;
+  flex: 1 1 0; max-width: 31%; min-width: 0; min-height: 32px; padding: 0 6px; box-sizing: border-box;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   border-radius: 10px; border: 1px dashed rgba(255, 255, 255, 0.16); background: rgba(8, 12, 10, 0.35);
   color: var(--t3); font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
@@ -108,8 +111,23 @@
 /* The finished pitch (approved 30 Nov 2026): the chips share each row equally
    and stay inside it. Its one grid column was as wide as its widest row, so a
    long surname pushed the chips, and the page, past the screen. While drafting
-   the pitch is as it was (a second job). */
-.dr.is-done .dr-pitch { grid-template-columns: minmax(0, 1fr); overflow: hidden; }
+   the column is held to the pitch too (4 Dec 2026): with Larger Text at 320 the
+   drafting pitch ran 47 past the screen. */
+.dr-pitch { grid-template-columns: minmax(0, 1fr); }
+.dr.is-done .dr-pitch { overflow: hidden; }
+/* WHILE DRAFTING, THE FINISHED PITCH'S NAME RULE (4 Dec 2026, round 10 item 1,
+   option B, approved): the name at 12, never cut, two lines at most with the
+   soft hyphens of lib/draftNames.js (Pitch in Draft.jsx steps it to 11 or 10.5
+   where it needs), the row's chips as tall as the tallest. A row of one-line
+   names stays 32: 2 above and below, where the finished pitch has 3. Every place
+   is 32 at least, not 32 exactly, so an open place or the man being considered
+   stretches to the row's tallest chip (.dr-slot above). */
+.dr-slot.is-on { height: auto; min-height: 32px; padding: 2px 1px; }
+.dr-slot.is-on b { font-size: 12px; white-space: normal; overflow: visible; text-overflow: clip; text-align: center; overflow-wrap: normal; word-break: normal; -webkit-hyphens: manual; hyphens: manual; max-width: 100%; }
+/* A name under 9 letters stays whole while a smaller size can hold it: Pitch
+   (Draft.jsx) adds .is-brk, and the soft hyphens back, only where none can. */
+.dr:not(.is-done) .dr-slot.is-on b .dr-whole { -webkit-hyphens: none; hyphens: none; }
+.dr:not(.is-done) .dr-slot.is-on b.is-brk .dr-whole { -webkit-hyphens: manual; hyphens: manual; }
 .dr.is-done .dr-pitch-row { gap: 4px; }
 .dr.is-done .dr-slot { padding: 0 3px; }
 /* Where the spin landed. */
@@ -233,7 +251,7 @@ html.is-android .dr-take { padding-bottom: var(--foot-clear); }
    two lines at most, the row's chips as tall as the tallest, 1 px inside. */
 .dr.is-done .dr-slot.is-on { height: auto; min-height: 32px; padding: 3px 1px; }
 .dr.is-done .dr-slot.is-on b { font-size: 12px; line-height: 1.1; white-space: normal; overflow: visible; text-overflow: clip; text-align: center; overflow-wrap: normal; word-break: normal; -webkit-hyphens: manual; hyphens: manual; max-width: 100%; }
-.dr.is-done .dr-pitch::before { display: none; }
+.dr.is-done .dr-pitch-row::before { display: none; }
 .dr-xi-pos { font: 700 12px/1 var(--font, Inter, system-ui, sans-serif); letter-spacing: 0.02em; color: var(--t2); }
 .dr-xi-who i, .dr-xi-num small, .dr-source { font-size: 12px; }
 .dr-season.is-played .dr-record-n { font-size: 24px; letter-spacing: -0.01em; }
