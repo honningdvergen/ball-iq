@@ -3456,7 +3456,7 @@ function buildEmbedQuizPage(hints) {
     canonical: `${SITE.base}/embed/quiz/`,
     ld: '',
   }).replace('</head>', '<meta name="robots" content="noindex,follow" />\n</head>')}
-<main style="padding:12px 12px 16px;max-width:760px;margin:0 auto">
+<main id="main" style="padding:12px 12px 16px;max-width:760px;margin:0 auto">
 ${/* 'football', not 'this week' (4 Dec 2026): the name fills "Your {name} IQ"
      and "Share your {name} IQ" on the result card. Kind 'hub', not 'club':
      this is a sample, not a club's whole pool (see allDone in the engine). */''}
@@ -3567,7 +3567,7 @@ ${/* ⚠️ THE ONE BUILDER OF 22 THAT NEVER EMITTED NAV. The sitemap and footer
      email could read the pitch and then had no search, no menu, and no way to
      go and look at the thing being offered. */''}
 ${NAV}
-<main>
+<main id="main">
 <section class="sec">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="${SITE.base}/">Home</a> › <span>Partners</span></nav>
 <div style="max-width:760px">
@@ -4583,7 +4583,7 @@ function buildFootballGridPage() {
 
   const html = `${head({ title: cfg.title, description: cfg.description, canonical, ld })}
 ${NAV}
-<main>
+<main id="main">
 <section class="sec narrow">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="${SITE.base}/">Home</a> › <span>Football Grid</span></nav>
 <h1 style="font-weight:800">${esc(cfg.h1)}</h1>

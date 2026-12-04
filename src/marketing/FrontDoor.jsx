@@ -249,7 +249,7 @@ export default function FrontDoor() {
       <a className="fd-skip" href="#today">Skip to today's games</a>
       <SiteHeader />
 
-      <main className="fd-w">
+      <main className="fd-w" id="main">
         {/* 0 · who we are, in one visible line, and the way to the app. The h1
             used to be screen-reader only, so nothing on the first screen said
             what Ball IQ is or that there is an app (website review, 15 Oct
