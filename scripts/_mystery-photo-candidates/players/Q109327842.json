@@ -29,19 +29,169 @@
  ],
  "capped": false,
  "listed": 7,
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Barcelona Training Miami 2022 04 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Training_Miami_2022_04_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Barcelona_Training_Miami_2022_04_%28cropped%29.jpg/500px-Barcelona_Training_Miami_2022_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 867,
+    "original": false
+   },
+   "original": {
+    "w": 529,
+    "h": 917,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Barcelona_Training_Miami_2022_04_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2023-03-14 19:26:58",
+   "object": "Barcelona Training Miami 2022 04 (cropped)",
+   "desc": "FC Barcelona training in the DRV PNK Stadium ahead of their friendly against Inter Miami CF. 18 July 2022. Screenshot of my own video",
+   "cats": [
+    "Abde Ezzalzouli"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "barcelonatrainingmiami202204",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "529 x 917: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-12.jpg/500px-Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 14:36:37",
+   "object": "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-12",
+   "desc": "Abdessamad Ezzalzouli during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Abde Ezzalzouli",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "abdessamadezzalzoulimoroccovnorway7june202612",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-38.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-38.jpg/500px-Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 14:58:49",
+   "object": "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-38",
+   "desc": "Abdessamad Ezzalzouli during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Abde Ezzalzouli",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "abdessamadezzalzoulimoroccovnorway7june202638",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-76.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-76.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-76.jpg/500px-Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Abdessamad_Ezzalzouli_Morocco_v_Norway_7_June_2026-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 15:11:22",
+   "object": "Abdessamad Ezzalzouli Morocco v Norway 7 June 2026-76",
+   "desc": "Abdessamad Ezzalzouli during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Abde Ezzalzouli",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "abdessamadezzalzoulimoroccovnorway7june202676",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-03T23:39:14.554Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:00:42.562Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "doubts": [
   [
    "Abde Ezzalzouli.jpg",
@@ -130,5 +280,15 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:27:51.680Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q109327842 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T20:31:05.711Z"
  }
 }

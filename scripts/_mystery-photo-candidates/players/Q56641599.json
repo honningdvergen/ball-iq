@@ -55,6 +55,11 @@
    "Max Aarons 2021-08-07 1.jpg",
    "description: another player's last name",
    "james"
+  ],
+  [
+   "Norwich 2 Chelsea 3 (48616829348).jpg",
+   "depicts: also in a category of another player (\"Grant Hanley\")",
+   ""
   ]
  ],
  "candidates": [
@@ -129,20 +134,92 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Norwich 2 Chelsea 3 (48617182001).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_(48617182001).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Norwich_2_Chelsea_3_%2848617182001%29.jpg/500px-Norwich_2_Chelsea_3_%2848617182001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4167,
+    "h": 2778,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Norwich_2_Chelsea_3_%2848617182001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 13:21",
+   "object": "Norwich 2 Chelsea 3 (48617182001)",
+   "desc": "24.8.19",
+   "cats": [
+    "Max Aarons",
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwich2chelsea348617182001",
+   "photoNumber": "48617182001",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4167 x 2778: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Norwich 2 Chelsea 3 (48617333052).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_(48617333052).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Norwich_2_Chelsea_3_%2848617333052%29.jpg/500px-Norwich_2_Chelsea_3_%2848617333052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5371,
+    "h": 3581,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Norwich_2_Chelsea_3_%2848617333052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 12:00",
+   "object": "Norwich 2 Chelsea 3 (48617333052)",
+   "desc": "24.8.19",
+   "cats": [
+    "Max Aarons",
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwich2chelsea348617333052",
+   "photoNumber": "48617333052",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5371 x 3581: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T23:38:32.647Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:00:10.535Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -220,5 +297,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:27:37.639Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56641599 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 3,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T20:30:13.686Z"
  }
 }

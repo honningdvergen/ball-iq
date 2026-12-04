@@ -247,5 +247,42 @@
   "list": [],
   "at": "2026-12-04T09:51:32.278Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Francia-usa-49.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-56.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-64.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-52.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-63.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q51855361 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "description: another player's last name": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T20:32:21.725Z"
  }
 }

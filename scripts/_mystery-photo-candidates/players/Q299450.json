@@ -214,5 +214,15 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:27:55.154Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q299450 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 9
+  },
+  "added": 0,
+  "at": "2026-12-04T20:31:18.864Z"
  }
 }

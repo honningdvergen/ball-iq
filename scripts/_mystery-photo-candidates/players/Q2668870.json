@@ -335,5 +335,16 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:11.966Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q2668870 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:31:25.663Z"
  }
 }

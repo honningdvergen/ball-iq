@@ -955,5 +955,15 @@
   },
   "added": 0,
   "at": "2026-12-04T07:36:15.774Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q53996595 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:31:58.788Z"
  }
 }

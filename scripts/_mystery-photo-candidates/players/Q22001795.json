@@ -177,5 +177,23 @@
   "list": [],
   "at": "2026-12-04T09:50:37.881Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Manchester United v Villarreal CF, 29 September 2021 (22).jpg",
+   "depicts: also in a category of another player (\"Paco Alcácer\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q22001795 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "it depicts another player too": 2,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:31:49.660Z"
  }
 }
