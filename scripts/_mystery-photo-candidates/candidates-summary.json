@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:07:10.340Z",
+ "generated": "2026-12-04T19:20:49.160Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -7,7 +7,7 @@
  "thumbWidth": 500,
  "userAgent": "BallIQ-photo-candidates/1.0 (+https://balliq.app)",
  "rules": 2,
- "rulesHash": "168c876aa7c9",
+ "rulesHash": "c188257b579a",
  "targets": 1305,
  "done": 1305,
  "notDone": [],
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 34691,
-  "ok": 34384,
+  "lines": 35036,
+  "ok": 34721,
   "s429": 11,
   "s503": 37,
   "noAnswer": 0

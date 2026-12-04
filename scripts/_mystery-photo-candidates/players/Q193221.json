@@ -91,7 +91,19 @@
     "1753 x 2788: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -134,9 +146,59 @@
     "944 x 802: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 17,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.121,
+     "sharp": 2771,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 115
+    },
+    "face": {
+     "x": 0.4825374186038971,
+     "y": 0.17641788721084595,
+     "w": 0.2302558720111847,
+     "h": 0.270845502614975,
+     "conf": 0.8718189597129822
+    },
+    "crop": {
+     "x": 0.2892,
+     "y": 0,
+     "s": 0.5482,
+     "side": 518,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 45,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T16:38:42.775Z"
+ "at": "2026-12-04T16:38:42.775Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:30:52.825Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Gabriel Milito 2011.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

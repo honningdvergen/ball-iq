@@ -68,7 +68,48 @@
     "1199 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.055,
+     "sharp": 1000,
+     "quality": null,
+     "lum": 147,
+     "faceShare": 0.42,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 86
+    },
+    "face": {
+     "x": 0.42846009135246277,
+     "y": 0.14019745588302612,
+     "w": 0.17240849137306213,
+     "h": 0.2580443322658539,
+     "conf": 0.7981041669845581
+    },
+    "crop": {
+     "x": 0.2994,
+     "y": 0,
+     "s": 0.4105,
+     "side": 492,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 3
+   }
   },
   {
    "order": 2,
@@ -111,7 +152,45 @@
     "709 x 1530: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -16,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.13,
+     "sharp": 408,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.3954465389251709,
+     "y": 0.062322963029146194,
+     "w": 0.1890292763710022,
+     "h": 0.08760674297809601,
+     "conf": 0.8262290954589844
+    },
+    "crop": {
+     "x": 0.2915,
+     "y": 0,
+     "s": 0.4501,
+     "side": 319,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -154,9 +233,57 @@
     "523 x 1063: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 549,
+     "quality": null,
+     "lum": 110,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 180
+    },
+    "face": {
+     "x": 0.41648513078689575,
+     "y": 0.10941320657730103,
+     "w": 0.3602115511894226,
+     "h": 0.177261084318161,
+     "conf": 0.93025141954422
+    },
+    "crop": {
+     "x": 0.1424,
+     "y": 0,
+     "s": 0.8576,
+     "side": 449,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:37:22.723Z"
+ "at": "2026-12-04T16:37:22.723Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:25:23.613Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 3,
+  "clean": 2,
+  "best": "Shoya Nakajima.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

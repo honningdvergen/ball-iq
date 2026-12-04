@@ -77,9 +77,57 @@
     "813 x 978: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.016,
+     "sharp": 742,
+     "quality": null,
+     "lum": 118,
+     "faceShare": 0.467,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 234
+    },
+    "face": {
+     "x": 0.3513931632041931,
+     "y": 0.26775699853897095,
+     "w": 0.4673618674278259,
+     "h": 0.3888097405433655,
+     "conf": 0.8471603393554688
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 813,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T16:36:34.742Z"
+ "at": "2026-12-04T16:36:34.742Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:23:41.240Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Fabio Simplicio.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

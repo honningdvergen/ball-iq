@@ -106,7 +106,45 @@
     "1365 x 1710: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0,
+     "sharp": 284,
+     "quality": null,
+     "lum": 132,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 93
+    },
+    "face": {
+     "x": 0.40971481800079346,
+     "y": 0.1606210470199585,
+     "w": 0.185113787651062,
+     "h": 0.14788758754730225,
+     "conf": 0.9234954714775085
+    },
+    "crop": {
+     "x": 0.2793,
+     "y": 0.0402,
+     "s": 0.4407,
+     "side": 602,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 48,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -153,7 +191,34 @@
     "1845 x 2950: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.012,
+     "sharp": 89,
+     "quality": null,
+     "lum": 129,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 61
+    },
+    "face": {
+     "x": 0.4304163455963135,
+     "y": 0.10961468517780304,
+     "w": 0.12146240472793579,
+     "h": 0.07602141797542572,
+     "conf": 0.867062509059906
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -199,7 +264,19 @@
     "1248 x 1919: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -244,7 +321,11 @@
     "482 x 768: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 5,
@@ -291,7 +372,19 @@
     "4896 x 3264: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -336,9 +429,23 @@
     "500 x 1000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 6,
- "at": "2026-12-04T16:40:20.805Z"
+ "at": "2026-12-04T16:40:20.805Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:32:26.759Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Kwadwo Asamoah 20140816 (cropped) (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

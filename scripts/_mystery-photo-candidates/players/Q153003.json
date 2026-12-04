@@ -72,7 +72,45 @@
     "2324 x 3281: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 18,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.171,
+     "sharp": 782,
+     "quality": null,
+     "lum": 106,
+     "faceShare": 0.538,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 269
+    },
+    "face": {
+     "x": 0.30051934719085693,
+     "y": 0.2379862666130066,
+     "w": 0.5378310084342957,
+     "h": 0.3808874487876892,
+     "conf": 0.9126467108726501
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0267,
+     "s": 1,
+     "side": 2324,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -116,7 +154,34 @@
     "733 x 1146: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.204,
+     "sharp": 185,
+     "quality": null,
+     "lum": 90,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.44940686225891113,
+     "y": 0.1621031016111374,
+     "w": 0.1320236325263977,
+     "h": 0.08443586528301239,
+     "conf": 0.734819233417511
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -160,9 +225,57 @@
     "2080 x 2714: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.175,
+     "sharp": 689,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.591,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 295
+    },
+    "face": {
+     "x": 0.28898587822914124,
+     "y": 0.224792942404747,
+     "w": 0.5905678272247314,
+     "h": 0.4529038071632385,
+     "conf": 0.7236736416816711
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0114,
+     "s": 1,
+     "side": 2080,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 51,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:41:38.780Z"
+ "at": "2026-12-04T16:41:38.780Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:34:18.328Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "Spieler – Tag der Legenden 2016 06.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

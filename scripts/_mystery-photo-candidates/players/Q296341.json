@@ -109,7 +109,19 @@
     "1123 x 1558: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -158,7 +170,34 @@
     "875 x 2027: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.282,
+     "sharp": 149,
+     "quality": null,
+     "lum": 125,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.5143714547157288,
+     "y": 0.07676663994789124,
+     "w": 0.18322479724884033,
+     "h": 0.07910092175006866,
+     "conf": 0.6609105467796326
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -201,9 +240,59 @@
     "744 x 1067: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.031,
+     "sharp": 1528,
+     "quality": null,
+     "lum": 108,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 199
+    },
+    "face": {
+     "x": 0.4128819704055786,
+     "y": 0.13427898287773132,
+     "w": 0.39763450622558594,
+     "h": 0.2773291766643524,
+     "conf": 0.9153901934623718
+    },
+    "crop": {
+     "x": 0.0533,
+     "y": 0,
+     "s": 0.9467,
+     "side": 704,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:40:12.784Z"
+ "at": "2026-12-04T16:40:12.784Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:32:16.837Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Demba Ba Sinsheim.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

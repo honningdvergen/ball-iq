@@ -137,7 +137,45 @@
     "2724 x 2724: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 23,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.189,
+     "sharp": 319,
+     "quality": null,
+     "lum": 104,
+     "faceShare": 0.494,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 247
+    },
+    "face": {
+     "x": 0.36561450362205505,
+     "y": 0.2157570719718933,
+     "w": 0.4937655031681061,
+     "h": 0.49377286434173584,
+     "conf": 0.7742540240287781
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 2724,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -180,7 +218,48 @@
     "579 x 798: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -6,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.04,
+     "sharp": 402,
+     "quality": null,
+     "lum": 116,
+     "faceShare": 0.562,
+     "pitch": 27,
+     "faces": 1,
+     "facePx": 281
+    },
+    "face": {
+     "x": 0.32090145349502563,
+     "y": 0.32262083888053894,
+     "w": 0.5616788268089294,
+     "h": 0.40767017006874084,
+     "conf": 0.8128380179405212
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.1127,
+     "s": 1,
+     "side": 579,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -224,9 +303,23 @@
     "500 x 675: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:42:12.821Z"
+ "at": "2026-12-04T16:42:12.821Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:35:02.228Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 1,
+  "best": "Federico Balzaretti Udinese Wikipedia.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
