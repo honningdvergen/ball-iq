@@ -1020,18 +1020,60 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 14,
+   "file": "Patrik Schick, 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Patrik_Schick,_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Patrik_Schick%2C_2024.jpg/500px-Patrik_Schick%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 888,
+    "original": false
+   },
+   "original": {
+    "w": 608,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Patrik_Schick%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Dave Berghoff",
+   "date": "2026-10-04 18:36:36",
+   "object": "Patrik Schick, 2024",
+   "desc": "Its the Footballer Patrik Schick in 2024.",
+   "cats": [],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "patrikschick2024",
+   "photoNumber": null,
+   "query": "patrik schick",
+   "passed": [
+    "found by a search of all of Commons for \"patrik schick\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "608 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 13,
  "at": "2026-12-03T17:47:02.955Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T02:46:40.155Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 13,
-  "pass": 4,
-  "clean": 4,
-  "best": "Patrik Schick, CZE-NIR 2019-10-14 (1).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"patrik schick\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 1,
+  "at": "2026-12-04T05:37:51.817Z"
  }
 }

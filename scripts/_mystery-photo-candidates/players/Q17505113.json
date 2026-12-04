@@ -508,5 +508,21 @@
   "clean": 0,
   "best": "Joe Gomez.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joe gomez\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "file name: a joining word": 171,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 16,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:38:57.839Z"
  }
 }
