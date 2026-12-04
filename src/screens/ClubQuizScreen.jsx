@@ -22,11 +22,12 @@ import "./clubQuiz.css";
 function ClubRow({ clubKey, pack, onPick }) {
   const lightClub = clubReadableText(pack.color) === "#0B0C10";
   const a1 = lightClub ? 0.20 : 0.32, a2 = lightClub ? 0.05 : 0.06;
+  const abbr = CLUB_ABBR[clubKey] || clubInitials(pack.name);
   return (
     <button type="button" className="cq-row" onClick={() => { haptic("select"); onPick(clubKey); }}
       style={{ background: `linear-gradient(90deg, ${clubHexToRgba(pack.color, a1)} 0%, ${clubHexToRgba(pack.color, a2)} 100%)` }}>
-      <span className="cq-badge" aria-hidden="true" style={{ background: pack.color, color: clubReadableText(pack.color), boxShadow: swatchEdge(pack.color) || undefined }}>
-        {CLUB_ABBR[clubKey] || clubInitials(pack.name)}
+      <span className={abbr.length > 3 ? "cq-badge is-long" : "cq-badge"} aria-hidden="true" style={{ background: pack.color, color: clubReadableText(pack.color), boxShadow: swatchEdge(pack.color) || undefined }}>
+        {abbr}
       </span>
       <FitName className="cq-name" small={13.5}>{pack.name}</FitName>
       <ChevronRight className="cq-go" size={18} strokeWidth={2.2} aria-hidden="true" />
