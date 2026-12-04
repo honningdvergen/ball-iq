@@ -2734,5 +2734,206 @@
   },
   "added": 0,
   "at": "2026-12-04T07:36:54.692Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 1114,
+  "removed": {
+   "already in his lists": 311,
+   "under 400 px, or very wide": 257,
+   "also in another person's category": 444,
+   "art, by its text or categories": 3,
+   "its text names another player": 6,
+   "a scene, by its text": 3,
+   "description: another player's last name": 1,
+   "face: profile: not facing the camera": 42,
+   "face: more than one face": 7,
+   "face: low face confidence": 5,
+   "face: no face": 13,
+   "face: soft or blurred face": 6,
+   "not sharp enough (under 600)": 3,
+   "face: offCentre, lookingDown": 1,
+   "face: smallFace, lookingDown": 1,
+   "face: dark": 1,
+   "face: a scene, not a portrait (\"Supporters\")": 5,
+   "face: offCentre": 1,
+   "face: crop: no room below the chin": 1,
+   "face: wide, lookingDown": 1
+  },
+  "measured": 89,
+  "kept": 2,
+  "list": [
+   {
+    "order": 63,
+    "file": "Bundesliga FC Red Bull Salzburg gegen SK Rapid Wien 14.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundesliga_FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_14.JPG",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Bundesliga_FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_14.JPG/500px-Bundesliga_FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1022,
+     "original": false
+    },
+    "original": {
+     "w": 827,
+     "h": 1691,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bundesliga_FC_Red_Bull_Salzburg_gegen_SK_Rapid_Wien_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC0",
+    "author": "Werner100359",
+    "date": "2014-03-02 15:58:00",
+    "object": "Bundesliga FC Red Bull Salzburg gegen SK Rapid Wien 14",
+    "desc": "Austrian Bundesliga round 25 2. März 2014",
+    "cats": [
+     "FC Red Bull Salzburg gegen SK Rapid Wien (2. März 2014)",
+     "Stefan Ilsanker in 2014"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Ilsanker",
+      "Stefan Ilsanker by year",
+      "Stefan Ilsanker in 2014"
+     ]
+    ],
+    "photoKey": "bundesligafcredbullsalzburggegenskrapidwien14",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Ilsanker in 2014\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2014, after he was 15",
+     "827 x 1691: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -2,
+      "roll": 5,
+      "eyes": 2,
+      "noseOffset": 0.01,
+      "sharp": 867,
+      "quality": null,
+      "lum": 124,
+      "faceShare": 0.42,
+      "pitch": 11,
+      "faces": 1,
+      "facePx": 109
+     },
+     "face": {
+      "x": 0.3792800307273865,
+      "y": 0.12083319574594498,
+      "w": 0.21800410747528076,
+      "h": 0.10664939135313034,
+      "conf": 0.9454953670501709
+     },
+     "crop": {
+      "x": 0.2324,
+      "y": 0.0339,
+      "s": 0.5191,
+      "side": 429,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 64,
+     "rank": 1
+    }
+   },
+   {
+    "order": 83,
+    "file": "Meisterfeier des FC Red Bull Salzburg 24. Mai 2015 34.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Meisterfeier_des_FC_Red_Bull_Salzburg_24._Mai_2015_34.JPG",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Meisterfeier_des_FC_Red_Bull_Salzburg_24._Mai_2015_34.JPG/500px-Meisterfeier_des_FC_Red_Bull_Salzburg_24._Mai_2015_34.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 572,
+     "original": false
+    },
+    "original": {
+     "w": 1747,
+     "h": 2000,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Meisterfeier_des_FC_Red_Bull_Salzburg_24._Mai_2015_34.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2015-05-24 21:28:38",
+    "object": "Meisterfeier des FC Red Bull Salzburg 24. Mai 2015 34",
+    "desc": "Celebration of the 6th title 2015",
+    "cats": [
+     "Christian Schwegler in 2015",
+     "Jonatan Soriano in 2015",
+     "Meisterfeier Saison 2014/15 24. Mai 2015",
+     "Stefan Ilsanker in 2015"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Stefan Ilsanker",
+      "Stefan Ilsanker by year",
+      "Stefan Ilsanker in 2015"
+     ]
+    ],
+    "photoKey": "meisterfeierdesfcredbullsalzburg24mai201534",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Stefan Ilsanker in 2015\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2015, after he was 15",
+     "1747 x 2000: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -20,
+      "roll": -8,
+      "eyes": 2,
+      "noseOffset": 0.189,
+      "sharp": 1212,
+      "quality": null,
+      "lum": 127,
+      "faceShare": 0.42,
+      "pitch": 14,
+      "faces": 1,
+      "facePx": 100
+     },
+     "face": {
+      "x": 0.4067685306072235,
+      "y": 0.5114919543266296,
+      "w": 0.19941136240959167,
+      "h": 0.1743232011795044,
+      "conf": 0.7825353145599365
+     },
+     "crop": {
+      "x": 0.3038,
+      "y": 0.3695,
+      "s": 0.4748,
+      "side": 829,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 49,
+     "rank": 2
+    }
+   }
+  ],
+  "at": "2026-12-04T10:32:16.842Z",
+  "sharpFloor": 600
  }
 }
