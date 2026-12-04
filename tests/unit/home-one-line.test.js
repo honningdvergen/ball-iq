@@ -70,7 +70,7 @@ describe('app.css: both lines are a row one line high that wraps', () => {
     expect(css).toMatch(/\.home-screen \.t7s-cta\{white-space:nowrap;\}/);
     expect(css).toMatch(/\.t7s-cta\{[^}]*flex-shrink:0;/);
     expect(css).toMatch(/\.t7s-sub\{font-size:12\.5px;line-height:1\.3;/);
-    expect(css).toMatch(/\.t7s-title\{font-size:14px;font-weight:900;line-height:1\.1;/);
+    expect(css).toMatch(/\.t7s-title\{font-size:14px;font-weight:800;line-height:1\.1;/);
   });
   it('the smallest phones give the words their margins, on the pane (it is contain:content)', () => {
     expect(css).toMatch(/@media \(max-width: 359px\)\{[^@]*\.tab-pane-home\{margin-left:-4px;margin-right:-4px;\}/);

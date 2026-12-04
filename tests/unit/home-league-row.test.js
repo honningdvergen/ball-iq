@@ -23,7 +23,7 @@ describe("a member's league row on Home", () => {
   });
   it('the well, the title and the grey line are every other row\'s', () => {
     expect(block).toContain('.home-mates .lg-home-ic{width:46px;height:46px;border-radius:13px;box-sizing:border-box;background:rgba(255,170,0,0.10);border:1px solid rgba(255,170,0,0.32);}');
-    expect(block).toContain('.home-mates .lg-home-name{font-size:14px;font-weight:900;letter-spacing:-0.2px;line-height:1.1;height:1.1em;height:1lh;}');
+    expect(block).toContain('.home-mates .lg-home-name{font-size:14px;font-weight:800;letter-spacing:-0.2px;line-height:1.1;height:1.1em;height:1lh;}');
     expect(block).toContain('.home-mates .lg-home-line{font-weight:500;}');
   });
   it('the invite is a soft pill 36 high to the eye and 44 to the thumb', () => {
