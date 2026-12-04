@@ -1,0 +1,51 @@
+{
+ "id": "Q26262219",
+ "name": "Youssef En-Nesyri",
+ "era": "playing now",
+ "rank": 1881,
+ "category": "Youssef En-Nesyri",
+ "categoriesOnRecord": [
+  "Youssef En-Nesyri"
+ ],
+ "p18": [
+  "Ennesyri.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 6,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Youssef En-Nesyri"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Spain vs Morocco (21).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ennesyri.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:53:44.949Z"
+}

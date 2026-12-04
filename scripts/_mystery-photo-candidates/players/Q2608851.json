@@ -1,0 +1,143 @@
+{
+ "id": "Q2608851",
+ "name": "Cristhian Stuani",
+ "era": "playing now",
+ "rank": 1865,
+ "category": "Christian Stuani",
+ "categoriesOnRecord": [
+  "Christian Stuani"
+ ],
+ "p18": [
+  "U11 Christian Stuani 7529.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "not a picture": 5,
+  "file name: a joining word": 1,
+  "file name: another player's last name": 5,
+  "file name: its name is about a club or a place, not him": 5,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 3,
+  "a relative": 1,
+  "its text names another player": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Christian Stuani"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Stuani",
+    "Christian Stuani in 2014"
+   ],
+   "files": 20,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Christian Stuani",
+    "Christian Stuani in 2018"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 28,
+ "someoneElse": [
+  [
+   "A13 Markus Suttner U11 Christian Stuani 3204.jpg",
+   "another player's whole name",
+   "markus suttner"
+  ],
+  [
+   "Italy and Uruguay match at the FIFA World Cup 2014-06-24 . Photo by Jimmy Baikovicius (14317972478).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "U05 Walter Gargano 3262.jpg",
+   "another player's whole name",
+   "walter gargano"
+  ],
+  [
+   "U11 Christian Stuani 3068.jpg",
+   "another player's last name",
+   "christian"
+  ],
+  [
+   "U11 Christian Stuani 3197.jpg",
+   "another player's last name",
+   "christian"
+  ],
+  [
+   "U11 Christian Stuani 7529.jpg",
+   "another player's last name",
+   "christian"
+  ],
+  [
+   "U11 Christian Stuani 7548.jpg",
+   "another player's last name",
+   "christian"
+  ],
+  [
+   "U11 Christian Stuani 7561.jpg",
+   "another player's last name",
+   "christian"
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (2).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (3).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (4).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (5).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Uruguay - Costa Rica FIFA World Cup 2014 (8).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Gracias Muchachos por haber dejado todo! - Thanks guys for giving all! - 140628-8053-jikatu (14347237519).jpg",
+   "a relative",
+   "\"filho\""
+  ],
+  [
+   "NO SERÁ FÁCIL SACARNOS PARA AFUERA! ARRIBA URUGUAY! - WON'T BE EASY TO GET US OUT! GO URUGUAY GO! 140624-7450-jikatu (14326321217).jpg",
+   "its text names another player",
+   "\"jose maria gimenez\""
+  ],
+  [
+   "URU-POR (14).jpg",
+   "description: another player's last name",
+   "christian"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:52:58.950Z"
+}

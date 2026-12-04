@@ -1,0 +1,329 @@
+{
+ "id": "Q11956",
+ "name": "Ola Toivonen",
+ "era": "stopped in 2015 or later",
+ "rank": 1886,
+ "category": "Ola Toivonen",
+ "categoriesOnRecord": [
+  "Ola Toivonen"
+ ],
+ "p18": [
+  "SWE-SWI (17).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "under 400 px, or very wide": 3,
+  "a relative": 2,
+  "his whole name is not in its name or description": 22,
+  "description: another player's last name": 1,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ola Toivonen"
+   ],
+   "files": 44,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 44,
+ "someoneElse": [
+  [
+   "2015 Chelsea vs Sunderland - Ola Toivonen.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ola Toivonen & Sebastian Larsson 2012-03-07 001.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ola Toivonen & Sebastian Larsson 2012-03-07 002.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ola Toivonen & Sebastian Larsson 2012-03-07 003.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Ola Toivonen Euro 2012 vs France.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ola Toivonen Hugo Lloris and Sweden-France Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Philippe Mexès and Ola Toivonen Sweden-France Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Ola Toivonen 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Ola Toivonen 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Ola Toivonen 3.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ola Toivonen 2012-03-07 001.jpg",
+   "a relative",
+   "\"brothers\""
+  ],
+  [
+   "Ola Toivonen 2012-03-07 002.jpg",
+   "a relative",
+   "\"brothers\""
+  ],
+  [
+   "Nijland Toivonen PSV 2011.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SWE-SWI (17).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SWE-SWI_(17).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/SWE-SWI_%2817%29.jpg/500px-SWE-SWI_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 460,
+    "original": false
+   },
+   "original": {
+    "w": 1087,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/SWE-SWI_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-07-05 12:13:13",
+   "object": "SWE-SWI (17)",
+   "desc": "Ola Toivonen",
+   "cats": [
+    "2018 FIFA World Cup Match 55, Sweden v Switzerland",
+    "Ola Toivonen"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ola Toivonen"
+    ]
+   ],
+   "photoKey": "sweswi17",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1087 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Olatoiv (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Olatoiv_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Olatoiv_%28cropped%29.jpg/500px-Olatoiv_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 642,
+    "original": false
+   },
+   "original": {
+    "w": 638,
+    "h": 819,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Olatoiv_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Aleksandr Osipov",
+   "date": "2010-09-30 21:52:33",
+   "object": "Olatoiv (cropped)",
+   "desc": "Ola Toivonen",
+   "cats": [
+    "2010-09-30 Metalist Kharkiv vs PSV",
+    "Ola Toivonen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ola Toivonen"
+    ]
+   ],
+   "photoKey": "olatoiv",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ola Toivonen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "638 x 819: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Caen - Rennes 20140709 - Ola Toivonen.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Caen_-_Rennes_20140709_-_Ola_Toivonen.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Caen_-_Rennes_20140709_-_Ola_Toivonen.JPG/500px-Caen_-_Rennes_20140709_-_Ola_Toivonen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 615,
+    "original": false
+   },
+   "original": {
+    "w": 2016,
+    "h": 2480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Caen_-_Rennes_20140709_-_Ola_Toivonen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2014-07-09 18:36:35",
+   "object": "Caen - Rennes 20140709 - Ola Toivonen",
+   "desc": "Photographie prise à l'occasion de la rencontre amicale opposant le Stade Malherbe de Caen au Stade rennais , le 9 juillet 2014 au stade Pierre-Comte de Vire . Ici, Ola Toivonen .",
+   "cats": [
+    "Amical, Stade Malherbe de Caen - Stade rennais, 9 juillet 2014",
+    "Ola Toivonen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ola Toivonen"
+    ]
+   ],
+   "photoKey": "caenrennes20140709olatoivonen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ola Toivonen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2016 x 2480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Olatoiv.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Olatoiv.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Olatoiv.jpg/500px-Olatoiv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 410,
+    "original": false
+   },
+   "original": {
+    "w": 999,
+    "h": 819,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Olatoiv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Aleksandr Osipov",
+   "date": "2010-09-30 21:52:33",
+   "object": "Olatoiv",
+   "desc": "Ola Toivonen",
+   "cats": [
+    "2010-09-30 Metalist Kharkiv vs PSV",
+    "Ola Toivonen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ola Toivonen"
+    ]
+   ],
+   "photoKey": "olatoiv",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ola Toivonen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "999 x 819: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "30 09 2010, Лига Европы, Металлист-ПСВ Эйндховен 30 09 2010, Europa League, Metalist Kharkiv - PSV Eindhoven (5041432702).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:30_09_2010,_%D0%9B%D0%B8%D0%B3%D0%B0_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D1%8B,_%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82-%D0%9F%D0%A1%D0%92_%D0%AD%D0%B9%D0%BD%D0%B4%D1%85%D0%BE%D0%B2%D0%B5%D0%BD_30_09_2010,_Europa_League,_Metalist_Kharkiv_-_PSV_Eindhoven_(5041432702).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/30_09_2010%2C_%D0%9B%D0%B8%D0%B3%D0%B0_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D1%8B%2C_%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82-%D0%9F%D0%A1%D0%92_%D0%AD%D0%B9%D0%BD%D0%B4%D1%85%D0%BE%D0%B2%D0%B5%D0%BD_30_09_2010%2C_Europa_League%2C_Metalist_Kharkiv_-_PSV_Eindhoven_%285041432702%29.jpg/500px-30_09_2010%2C_%D0%9B%D0%B8%D0%B3%D0%B0_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D1%8B%2C_%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82-%D0%9F%D0%A1%D0%92_%D0%AD%D0%B9%D0%BD%D0%B4%D1%85%D0%BE%D0%B2%D0%B5%D0%BD_30_09_2010%2C_Europa_League%2C_Metalist_Kharkiv_-_PSV_Eindhoven_%285041432702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/30_09_2010%2C_%D0%9B%D0%B8%D0%B3%D0%B0_%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D1%8B%2C_%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82-%D0%9F%D0%A1%D0%92_%D0%AD%D0%B9%D0%BD%D0%B4%D1%85%D0%BE%D0%B2%D0%B5%D0%BD_30_09_2010%2C_Europa_League%2C_Metalist_Kharkiv_-_PSV_Eindhoven_%285041432702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2010-09-30 21:52",
+   "object": "30 09 2010, Лига Европы, Металлист-ПСВ Эйндховен 30 09 2010, Europa League, Metalist Kharkiv - PSV Eindhoven (5041432702)",
+   "desc": "Ола Тойвонен Ola Toivonen",
+   "cats": [
+    "2010-09-30 Metalist Kharkiv vs PSV",
+    "Ola Toivonen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ola Toivonen"
+    ]
+   ],
+   "photoKey": "3009201030092010europaleaguemetalistkharkivpsveindhoven5041432702",
+   "photoNumber": "5041432702",
+   "passed": [
+    "in his own category \"Ola Toivonen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1280 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T16:53:53.119Z"
+}

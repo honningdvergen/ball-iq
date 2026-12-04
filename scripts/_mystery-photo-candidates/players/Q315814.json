@@ -1,0 +1,43 @@
+{
+ "id": "Q315814",
+ "name": "José Leandro Andrade",
+ "era": "everyone else",
+ "rank": 1855,
+ "category": "José Leandro Andrade",
+ "categoriesOnRecord": [
+  "José Leandro Andrade"
+ ],
+ "p18": [
+  "Andrade urug.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "licence or author": 14,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "José Leandro Andrade"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Andrade, Fernández y Gestido, Los Sports, 1930-07-25 (385).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:52:04.981Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "Q508010",
+ "name": "Hugo Campagnaro",
+ "era": "stopped in 2015 or later",
+ "rank": 1859,
+ "category": "Hugo Campagnaro",
+ "categoriesOnRecord": [
+  "Hugo Campagnaro"
+ ],
+ "p18": [
+  "Hugo Campagnaro - SSC Neapel (3).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 5,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hugo Campagnaro"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Hugo Campagnaro (L), Granit Xhaka (R) - Switzerland vs. Argentina, 29th February 2012.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Hugo Campagnaro - SSC Neapel (1).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Hugo Campagnaro - SSC Neapel (2).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Hugo Campagnaro - SSC Neapel (3).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Hugo Campagnaro - SSC Neapel (4).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Hugo Campagnaro - SSC Neapel (5).jpg",
+   "description: another player's last name",
+   "napoli"
+  ],
+  [
+   "Argentina NT team line-up against Uruguay.jpg",
+   "its text names another player",
+   "\"jose maria basanta\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:52:20.916Z"
+}

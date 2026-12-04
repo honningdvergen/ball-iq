@@ -1,0 +1,175 @@
+{
+ "id": "Q2067320",
+ "name": "Hannes Þór Halldórsson",
+ "era": "stopped in 2015 or later",
+ "rank": 1852,
+ "category": "Hannes Þór Halldórsson",
+ "categoriesOnRecord": [
+  "Hannes Þór Halldórsson"
+ ],
+ "p18": [
+  "Hannes Þór Halldórsson 2018 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hannes Þór Halldórsson"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "FWC 2018 - Group D - ARG v ISL - Messi penalty kick.jpg",
+   "another player's last name",
+   "messi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hannes Þór Halldórsson.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson.JPG/500px-Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 365,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1168,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jarle Vines",
+   "date": "2014-03-29 13:21:19",
+   "object": "Hannes Þór Halldórsson",
+   "desc": "Hannes Þór Halldórsson foran 2014 sesongen for Sandnes Ulf",
+   "cats": [
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hannes Þór Halldórsson"
+    ]
+   ],
+   "photoKey": "hannesthorhalldorsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hannes Þór Halldórsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1600 x 1168: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Hannes Þór Halldórsson 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson_2018.jpg/500px-Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 996,
+    "original": false
+   },
+   "original": {
+    "w": 556,
+    "h": 1108,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Hannes_%C3%9E%C3%B3r_Halld%C3%B3rsson_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-26 20:16:47",
+   "object": "Hannes Þór Halldórsson 2018",
+   "desc": "Сборная Исландии уступает Хорватии и покидает ЧМ-2018",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hannes Þór Halldórsson"
+    ]
+   ],
+   "photoKey": "hannesthorhalldorsson2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hannes Þór Halldórsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "556 x 1108: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "ISL-HRV (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ISL-HRV_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/ISL-HRV_%286%29.jpg/500px-ISL-HRV_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 317,
+    "original": false
+   },
+   "original": {
+    "w": 1800,
+    "h": 1142,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/ISL-HRV_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-27 19:46:43",
+   "object": "ISL-HRV (6)",
+   "desc": "Hannes Þór Halldórsson",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Hannes Þór Halldórsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hannes Þór Halldórsson"
+    ]
+   ],
+   "photoKey": "islhrv6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hannes Þór Halldórsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1800 x 1142: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:51:57.006Z"
+}

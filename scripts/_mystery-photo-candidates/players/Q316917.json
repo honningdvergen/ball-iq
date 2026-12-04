@@ -1,0 +1,159 @@
+{
+ "id": "Q316917",
+ "name": "Kevin Mirallas",
+ "era": "stopped in 2015 or later",
+ "rank": 1856,
+ "category": "Kevin Mirallas",
+ "categoriesOnRecord": [
+  "Kevin Mirallas"
+ ],
+ "p18": [
+  "Kevin Mirallas.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "a scene, by its name": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kevin Mirallas"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Belgium National Team vs USA.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Clint Dempsey vs Kevin Mirallas USA vs Belgium.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Defour Mirallas Fellaini v USA.jpg",
+   "another player's last name",
+   "defour"
+  ],
+  [
+   "Kevin Mirallas vs DaMarcus Beasley USA vs. Belgium.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Kevin Mirallas vs USA.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mirallas elgium National Team vs USA 2013 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Kevin Mirallas 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Mirallas_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kevin_Mirallas_2015.jpg/500px-Kevin_Mirallas_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 1989,
+    "h": 1992,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Kevin_Mirallas_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Tommy Low from Singapore, Singapore",
+   "date": "2015-07-18 20:17",
+   "object": "Kevin Mirallas 2015",
+   "desc": "Kevin Mirallas warming-up for Everton",
+   "cats": [
+    "Kevin Mirallas",
+    "Premier League Asia Trophy 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Mirallas"
+    ]
+   ],
+   "photoKey": "kevinmirallas2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Mirallas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1989 x 1992: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kevin Mirallas v USA.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Mirallas_v_USA.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kevin_Mirallas_v_USA.jpg/500px-Kevin_Mirallas_v_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 450,
+    "original": false
+   },
+   "original": {
+    "w": 806,
+    "h": 725,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Kevin_Mirallas_v_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Erik Drost",
+   "date": "2013-05-29 20:07:14",
+   "object": "Kevin Mirallas v USA",
+   "desc": "Kevin Mirallas before an international friendly against the United States .",
+   "cats": [
+    "Kevin Mirallas",
+    "United States vs Belgium, 30 May 2013"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kevin Mirallas"
+    ]
+   ],
+   "photoKey": "kevinmirallasvusa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kevin Mirallas\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "806 x 725: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T16:52:08.915Z"
+}

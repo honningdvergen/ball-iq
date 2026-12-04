@@ -1,0 +1,78 @@
+{
+ "id": "Q26522",
+ "name": "Mbaye Niang",
+ "era": "playing now",
+ "rank": 1889,
+ "category": "M'Baye Niang",
+ "categoriesOnRecord": [
+  "M'Baye Niang"
+ ],
+ "p18": [
+  "M'Baye Niang.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "M'Baye Niang"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "M-baye-niang.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M-baye-niang.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/M-baye-niang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 462,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 462,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/M-baye-niang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Benoit-caen",
+   "date": "2011-07-23",
+   "object": "M-baye-niang",
+   "desc": "M'baye Niang après le match amical Caen - Cherbourg le 23 juillet 2011 à Bayeux",
+   "cats": [
+    "M'Baye Niang"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "M'Baye Niang"
+    ]
+   ],
+   "photoKey": "mbayeniang",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"M'Baye Niang\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "462 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:54:00.915Z"
+}

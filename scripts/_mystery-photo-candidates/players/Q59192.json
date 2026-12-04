@@ -1,0 +1,121 @@
+{
+ "id": "Q59192",
+ "name": "Michael Dawson",
+ "era": "stopped in 2015 or later",
+ "rank": 1896,
+ "category": "Michael Dawson (footballer)",
+ "categoriesOnRecord": [
+  "Michael Dawson (footballer)"
+ ],
+ "p18": [
+  "Michael Dawson 2016-05-28 1.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 3,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michael Dawson (footballer)"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Angel Di María vs Michael Dawson.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gol de Adebayor (5593696272).jpg",
+   "another player's last name",
+   "adebayor"
+  ],
+  [
+   "Gol de Dí María (5593110865).jpg",
+   "another player's last name",
+   "maria"
+  ],
+  [
+   "Man U vs Spurs 2006, Jenas taking a corner kick.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Mido Training.jpg",
+   "another player's last name",
+   "mido"
+  ],
+  [
+   "Theo Walcott vs Tottenham - 1 September 2013 01.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Michael Dawson (cropped).jpg",
+   "its text names another player",
+   "\"angel di maria\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Michael Dawson 2016-05-28 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Dawson_2016-05-28_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Michael_Dawson_2016-05-28_1.jpg/500px-Michael_Dawson_2016-05-28_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 786,
+    "original": false
+   },
+   "original": {
+    "w": 1391,
+    "h": 2186,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Michael_Dawson_2016-05-28_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "https://www.flickr.com/photos/bensutherland/",
+   "date": "2016-05-28 19:03:12",
+   "object": "Michael Dawson 2016-05-28 1",
+   "desc": "Michael Dawson after playing for Hull City against Sheffield Wednesday at Wembley Stadium , London on 18 May 2016",
+   "cats": [
+    "Michael Dawson (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Michael Dawson (footballer)"
+    ]
+   ],
+   "photoKey": "michaeldawson201605281",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1391 x 2186: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T16:54:10.914Z"
+}

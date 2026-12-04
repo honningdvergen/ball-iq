@@ -1,0 +1,35 @@
+{
+ "id": "Q11452996",
+ "name": "Sei Muroya",
+ "era": "playing now",
+ "rank": 1873,
+ "category": "Sei Muroya",
+ "categoriesOnRecord": [
+  "Sei Muroya"
+ ],
+ "p18": [
+  "Sei Morayo - Iran - Japan, AFC Asian Cup (2019).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sei Muroya"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T16:53:18.904Z"
+}

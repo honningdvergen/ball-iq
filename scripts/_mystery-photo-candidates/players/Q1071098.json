@@ -1,0 +1,163 @@
+{
+ "id": "Q1071098",
+ "name": "Frode Johnsen",
+ "era": "stopped in 2015 or later",
+ "rank": 1861,
+ "category": "Frode Johnsen",
+ "categoriesOnRecord": [
+  "Frode Johnsen"
+ ],
+ "p18": [
+  "Frode Johnsen.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Frode Johnsen"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Frode Johnsen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frode_Johnsen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Frode_Johnsen.jpg/500px-Frode_Johnsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 644,
+    "original": false
+   },
+   "original": {
+    "w": 3002,
+    "h": 3866,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Frode_Johnsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Løken",
+   "date": "2026-07-13 15:26:10",
+   "object": "Frode Johnsen",
+   "desc": "Before the chartity match Kamp mot Kreft in Molde in 2026",
+   "cats": [
+    "Frode Johnsen",
+    "Kamp mot Kreft"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Frode Johnsen"
+    ]
+   ],
+   "photoKey": "frodejohnsen",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3002 x 3866: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Frode Johnsen Nadderud.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frode_Johnsen_Nadderud.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Frode_Johnsen_Nadderud.jpg/500px-Frode_Johnsen_Nadderud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 540,
+    "original": false
+   },
+   "original": {
+    "w": 1704,
+    "h": 1840,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Frode_Johnsen_Nadderud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mr. Kjetil Ree",
+   "date": "2006-05-04",
+   "object": "Frode Johnsen Nadderud",
+   "desc": "Norwegian footballer Frode Johnsen .",
+   "cats": [
+    "Frode Johnsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Frode Johnsen"
+    ]
+   ],
+   "photoKey": "frodejohnsennadderud",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Frode Johnsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1704 x 1840: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Frode Johnsen 2006-05-21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frode_Johnsen_2006-05-21.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Frode_Johnsen_2006-05-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 452,
+    "h": 1256,
+    "original": true
+   },
+   "original": {
+    "w": 452,
+    "h": 1256,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Frode_Johnsen_2006-05-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mr. Kjetil Ree",
+   "date": "2006-05-21",
+   "object": "Frode Johnsen 2006-05-21",
+   "desc": "Norwegian footballer Frode Johnsen .",
+   "cats": [
+    "Frode Johnsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Frode Johnsen"
+    ]
+   ],
+   "photoKey": "frodejohnsen20060521",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Frode Johnsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "452 x 1256: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T16:52:28.894Z"
+}
