@@ -2897,5 +2897,26 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:34:42.778Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 726,
+  "removed": {
+   "already in his lists": 190,
+   "a scene, by its name": 12,
+   "passes every rule by its name and date (the main list removes it only for a reason checked later, or has it already)": 149,
+   "also in another person's category": 236,
+   "under 400 px, or very wide": 133,
+   "art, by its text or categories": 2,
+   "description: another player's last name": 1,
+   "its text names another player": 2,
+   "no standard-width thumbnail": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:28:28.784Z",
+  "sharpFloor": 600
  }
 }
