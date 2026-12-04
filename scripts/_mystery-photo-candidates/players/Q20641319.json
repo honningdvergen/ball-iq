@@ -86,7 +86,34 @@
     "542 x 723: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -31,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.234,
+     "sharp": 51,
+     "quality": null,
+     "lum": 109,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 121
+    },
+    "face": {
+     "x": 0.3696836829185486,
+     "y": 0.1897275447845459,
+     "w": 0.24280232191085815,
+     "h": 0.1819744110107422,
+     "conf": 0.8517441153526306
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -129,7 +156,11 @@
     "413 x 584: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -173,9 +204,60 @@
     "927 x 1527: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.196,
+     "sharp": 152,
+     "quality": null,
+     "lum": 145,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.3325875997543335,
+     "y": 0.11812043190002441,
+     "w": 0.13734209537506104,
+     "h": 0.08336246013641357,
+     "conf": 0.8483916521072388
+    },
+    "crop": {
+     "x": 0.2745,
+     "y": 0.0501,
+     "s": 0.327,
+     "side": 303,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": -3,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T18:14:17.976Z"
+ "at": "2026-12-03T18:14:17.976Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:10:20.215Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Yokohama F. Marinos - Manchester City (3-5) - 53075276949 (Kalvin Phillips).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

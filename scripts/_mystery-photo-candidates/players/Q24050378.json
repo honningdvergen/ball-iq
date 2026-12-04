@@ -361,7 +361,34 @@
     "1481 x 2308: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -34,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.299,
+     "sharp": 400,
+     "quality": null,
+     "lum": 78,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 97
+    },
+    "face": {
+     "x": 0.35882964730262756,
+     "y": 0.11642581224441528,
+     "w": 0.1930128037929535,
+     "h": 0.1238572746515274,
+     "conf": 0.8504793047904968
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -407,9 +434,46 @@
     "1643 x 2240: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 58,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.506,
+     "sharp": 417,
+     "quality": null,
+     "lum": 159,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.4007299840450287,
+     "y": 0.14523014426231384,
+     "w": 0.14652207493782043,
+     "h": 0.10742807388305664,
+     "conf": 0.785855233669281
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T18:16:36.312Z"
+ "at": "2026-12-03T18:16:36.312Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:11:58.216Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

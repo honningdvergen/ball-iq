@@ -90,7 +90,34 @@
     "991 x 1321: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 40,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.337,
+     "sharp": 13,
+     "quality": null,
+     "lum": 78,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 56
+    },
+    "face": {
+     "x": 0.43435120582580566,
+     "y": 0.08493578433990479,
+     "w": 0.11287921667098999,
+     "h": 0.08477543294429779,
+     "conf": 0.8277329206466675
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -134,9 +161,23 @@
     "467 x 700: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T18:15:31.966Z"
+ "at": "2026-12-03T18:15:31.966Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:11:28.296Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
