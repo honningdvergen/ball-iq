@@ -49,6 +49,26 @@
    "André Silva 2021.jpg",
    "description: another player's last name",
    "valente"
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2633 by Stepro.jpg",
+   "depicts: description: another player's last name",
+   "valente"
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2749 by Stepro.jpg",
+   "depicts: also in a category of another player (\"Zack Steffen\")",
+   ""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2750 by Stepro.jpg",
+   "depicts: also in a category of another player (\"Zack Steffen\")",
+   ""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2634 by Stepro.jpg",
+   "depicts: description: another player's last name",
+   "valente"
   ]
  ],
  "candidates": [
@@ -379,18 +399,105 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 6,
+   "file": "Russia-Portugal CC2017 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Russia-Portugal_CC2017_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Russia-Portugal_CC2017_%288%29.jpg/500px-Russia-Portugal_CC2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Russia-Portugal_CC2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-06-21",
+   "object": "Russia-Portugal CC2017 (8)",
+   "desc": "Russia VS. Portugal 0 - 1, 21 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 5, Russia v Portugal",
+    "André Silva",
+    "Viktor Vasin"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "russiaportugalcc20178",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "FC Salzburg gegen SG Eintracht Frankfurt (28. Februar 2020 EL Sechzehntelfinale Rückspiel) 66.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_SG_Eintracht_Frankfurt_(28._Februar_2020_EL_Sechzehntelfinale_R%C3%BCckspiel)_66.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/FC_Salzburg_gegen_SG_Eintracht_Frankfurt_%2828._Februar_2020_EL_Sechzehntelfinale_R%C3%BCckspiel%29_66.jpg/500px-FC_Salzburg_gegen_SG_Eintracht_Frankfurt_%2828._Februar_2020_EL_Sechzehntelfinale_R%C3%BCckspiel%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 637,
+    "original": false
+   },
+   "original": {
+    "w": 2168,
+    "h": 2764,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/FC_Salzburg_gegen_SG_Eintracht_Frankfurt_%2828._Februar_2020_EL_Sechzehntelfinale_R%C3%BCckspiel%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-02-28 18:00:23",
+   "object": "FC Salzburg gegen SG Eintracht Frankfurt (28. Februar 2020 EL Sechzehntelfinale Rückspiel) 66",
+   "desc": "EL Sechzehntelfinale Rückspiel 2:2",
+   "cats": [
+    "Andre Ramalho Silva in 2020",
+    "André Silva",
+    "FC Salzburg gegen SG Eintracht Frankfurt (28. Februar 2020 EL Sechzehntelfinale Rückspiel)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegensgeintrachtfrankfurt28februar2020elsechzehntelfinaleruckspiel66",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2168 x 2764: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T16:23:06.489Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:20:20.218Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 1,
-  "clean": 0,
-  "best": "AndreSilva (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q15113616 filetype:bitmap filew:>499",
+  "found": 35,
+  "removed": {
+   "it depicts another player too": 21,
+   "already in his list, or already set aside there": 6,
+   "a scene, by its name": 1,
+   "description: another player's last name": 2,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:15:21.947Z"
  }
 }

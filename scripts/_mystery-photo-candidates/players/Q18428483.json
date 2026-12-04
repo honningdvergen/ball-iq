@@ -372,5 +372,15 @@
   "clean": 1,
   "best": "Sofyan Amrabat France v Morocco 9 July 2026-033.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18428483 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T22:14:51.023Z"
  }
 }

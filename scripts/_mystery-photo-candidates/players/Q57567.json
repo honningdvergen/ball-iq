@@ -79,6 +79,16 @@
    "WINNERS (52134492753).jpg",
    "its text names another player",
    "\"jordan henderson\""
+  ],
+  [
+   "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021) 09.jpg",
+   "depicts: also in a category of another player (\"Naby Keita in 2021\")",
+   ""
+  ],
+  [
+   "Testspiel gegen Schalke 0443.JPG",
+   "depicts: also in a category of another player (\"Kevin Kampl in 2013\")",
+   ""
   ]
  ],
  "candidates": [
@@ -582,18 +592,101 @@
     "score": 72,
     "rank": 2
    }
+  },
+  {
+   "order": 8,
+   "file": "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021) 12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liverpool_FC_gegen_1._FSV_Mainz_05_(Testspiel_23._Juli_2021)_12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_12.jpg/500px-Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 850,
+    "original": false
+   },
+   "original": {
+    "w": 2117,
+    "h": 3601,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-23 17:43:42",
+   "object": "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021) 12",
+   "desc": "Testspiel in Grödig",
+   "cats": [
+    "Joël Matip",
+    "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "liverpoolfcgegen1fsvmainz05testspiel23juli202112",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2117 x 3601: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021) 21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liverpool_FC_gegen_1._FSV_Mainz_05_(Testspiel_23._Juli_2021)_21.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_21.jpg/500px-Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 2824,
+    "h": 3211,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Liverpool_FC_gegen_1._FSV_Mainz_05_%28Testspiel_23._Juli_2021%29_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-23 17:43:42",
+   "object": "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021) 21",
+   "desc": "Testspiel in Grödig",
+   "cats": [
+    "Joël Matip",
+    "Liverpool FC gegen 1. FSV Mainz 05 (Testspiel 23. Juli 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "liverpoolfcgegen1fsvmainz05testspiel23juli202121",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2824 x 3211: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-04T16:23:14.426Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:20:36.323Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 7,
-  "pass": 2,
-  "clean": 1,
-  "best": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2092 by Stepro (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q57567 filetype:bitmap filew:>499",
+  "found": 29,
+  "removed": {
+   "it depicts another player too": 10,
+   "already in his list, or already set aside there": 14,
+   "also in another person's category": 2,
+   "licence or author": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:15:35.939Z"
  }
 }

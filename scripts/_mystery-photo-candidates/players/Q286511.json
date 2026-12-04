@@ -771,5 +771,18 @@
   "clean": 4,
   "best": "Christian Karembeu in 2017.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q286511 filetype:bitmap filew:>499",
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "it depicts another player too": 4,
+   "licence or author": 3,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:11:29.930Z"
  }
 }

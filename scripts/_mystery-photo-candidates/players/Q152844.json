@@ -1710,5 +1710,16 @@
   "clean": 8,
   "best": "Oliver Bierhoff, Germany national football team (03).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q152844 filetype:bitmap filew:>499",
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "under 400 px, or very wide": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T22:10:23.871Z"
  }
 }

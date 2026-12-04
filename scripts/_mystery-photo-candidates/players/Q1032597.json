@@ -269,18 +269,59 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Inter Miami CF 0-3 Orlando City SC (18 May 2025) 111.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_0-3_Orlando_City_SC_(18_May_2025)_111.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg/500px-Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-05-18 19:57:40",
+   "object": "Inter Miami CF 0-3 Orlando City SC (18 May 2025) 111",
+   "desc": "Inter Miami CF 0-3 Orlando City SC (18 May 2025)",
+   "cats": [
+    "Inter Miami CF v Orlando City SC, 18 May 2025",
+    "Luis Muriel"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf03orlandocitysc18may2025111",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T16:22:12.399Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:18:50.138Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q1032597 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:13:15.876Z"
  }
 }

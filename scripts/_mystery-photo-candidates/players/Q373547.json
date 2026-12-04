@@ -153,6 +153,11 @@
    "Gracias Muchachos por haber dejado todo! - Thanks guys for giving all! - 140628-8053-jikatu (14347237519).jpg",
    "a relative",
    "\"filho\""
+  ],
+  [
+   "CHE-FB Başlangıç.jpg",
+   "depicts: also in a category of another player (\"Colin Kazim-Richards\")",
+   ""
   ]
  ],
  "candidates": [
@@ -515,5 +520,19 @@
   "clean": 1,
   "best": "U02 Diego Lugano 7557.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q373547 filetype:bitmap filew:>499",
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "a scene, by its name": 1,
+   "it depicts another player too": 6,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:11:43.863Z"
  }
 }

@@ -309,5 +309,24 @@
   "list": [],
   "at": "2026-12-04T11:45:51.719Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Italy national football team - 2021 (51099525577) (cropped).jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6526099 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:14:43.877Z"
  }
 }

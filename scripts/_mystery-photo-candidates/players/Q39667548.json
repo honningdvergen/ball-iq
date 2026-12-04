@@ -53,6 +53,21 @@
    "Arthur Melo.jpg",
    "description: another player's last name",
    "cesar"
+  ],
+  [
+   "2019 Final da Copa América 2019 - 48226596656.jpg",
+   "depicts: its text names another player",
+   "alejandro dominguez"
+  ],
+  [
+   "Real Valladolid - FC Barcelona, 2018-08-25 (41).jpg",
+   "depicts: also in a category of another player (\"Jordi Masip\")",
+   ""
+  ],
+  [
+   "BARCELONA-GREMIO (37938123841).jpg",
+   "depicts: also in a category of another player (\"Lucas Barrios\")",
+   ""
   ]
  ],
  "candidates": [
@@ -185,5 +200,19 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q39667548 filetype:bitmap filew:>499",
+  "found": 19,
+  "removed": {
+   "it depicts another player too": 8,
+   "already in his list, or already set aside there": 5,
+   "its text names another player": 1,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T22:15:29.898Z"
  }
 }

@@ -245,5 +245,16 @@
   "clean": 0,
   "best": "Pandev Lazio allenamento.JPG",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q238163 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "shown for another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:11:05.008Z"
  }
 }

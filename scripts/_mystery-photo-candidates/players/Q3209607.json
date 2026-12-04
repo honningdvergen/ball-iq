@@ -956,5 +956,15 @@
   "clean": 4,
   "best": "Ante Rebic playing for Beşiktaş - 2 (cropped).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3209607 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T22:14:25.021Z"
  }
 }
