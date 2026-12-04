@@ -1,0 +1,155 @@
+{
+ "id": "Q867245",
+ "name": "Saphir Taïder",
+ "era": "playing now",
+ "rank": 4926,
+ "category": "Saphir Taïder",
+ "categoriesOnRecord": [
+  "Saphir Taïder"
+ ],
+ "p18": [
+  "Algérie - Arménie - 20140531 - Saphir Taider.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 2,
+  "dated before he was 15": 2,
+  "his whole name is not in its name or description": 11,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Saphir Taïder"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "ATALANTA VS. BOLOGNA 3 - 2.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Saphir Sliti Taïder (cropped).jpg",
+   "another player's last name",
+   "sliti"
+  ],
+  [
+   "Saphir Sliti Taïder.jpg",
+   "another player's last name",
+   "sliti"
+  ]
+ ],
+ "doubts": [
+  [
+   "Algérie-Roumanie - 20140604 - 08.jpg",
+   "its text names another player",
+   "\"ciprian marica\""
+  ],
+  [
+   "Desert Warriors arrive in Brazil 01.jpg",
+   "its text names another player",
+   "\"nabil ghilas\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Algérie - Arménie - 20140531 - Saphir Taider.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Saphir_Taider.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Saphir_Taider.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Saphir_Taider.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 2003,
+    "h": 3025,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Saphir_Taider.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 16:55:48",
+   "object": "Algérie - Arménie - 20140531 - Saphir Taider",
+   "desc": "Algérie - Arménie - 20140531 - Saphir Taider",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Saphir Taïder"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Saphir Taïder"
+    ]
+   ],
+   "photoKey": "algeriearmenie20140531saphirtaider",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2003 x 3025: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Saphir Taider Impact de Montréal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saphir_Taider_Impact_de_Montr%C3%A9al.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Saphir_Taider_Impact_de_Montr%C3%A9al.jpg/500px-Saphir_Taider_Impact_de_Montr%C3%A9al.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 725,
+    "original": false
+   },
+   "original": {
+    "w": 1069,
+    "h": 1550,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Saphir_Taider_Impact_de_Montr%C3%A9al.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pok",
+   "date": "2018-08-05",
+   "object": "Saphir Taider Impact de Montréal",
+   "desc": "Saphir Taider Impact de Montréal",
+   "cats": [
+    "Saphir Taïder"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Saphir Taïder"
+    ]
+   ],
+   "photoKey": "saphirtaiderimpactdemontreal",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Saphir Taïder\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1069 x 1550: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:30:59.265Z"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "Q60791524",
+ "name": "Pavel Sulc",
+ "era": "playing now",
+ "rank": 6219,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Pavel Šulc (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pavel Šulc (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavel_%C5%A0ulc_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Pavel_%C5%A0ulc_%28cropped%29.jpg/500px-Pavel_%C5%A0ulc_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 914,
+    "original": false
+   },
+   "original": {
+    "w": 1118,
+    "h": 2044,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pavel_%C5%A0ulc_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Patourek",
+   "date": "2019-05-12",
+   "object": "Pavel Šulc (cropped)",
+   "desc": "Pavel Šulc v jihlavském dresu.",
+   "cats": [
+    "Pavel Šulc"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "pavelsulc",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1118 x 2044: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:39:51.990Z"
+}

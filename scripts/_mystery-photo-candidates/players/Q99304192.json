@@ -1,0 +1,63 @@
+{
+ "id": "Q99304192",
+ "name": "Yunus Musah",
+ "era": "playing now",
+ "rank": 5383,
+ "category": "Yunus Musah",
+ "categoriesOnRecord": [
+  "Yunus Musah"
+ ],
+ "p18": [
+  "2022 FIFA World Cup United States 1–1 Wales - (13) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "not a picture": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yunus Musah"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "2022 FIFA World Cup England 0-0 USA - Bellingham falls.jpg",
+   "another player's last name",
+   "bellingham"
+  ],
+  [
+   "Jesús Valenzuela (World Cup 2022).jpg",
+   "another player's last name",
+   "jesus"
+  ],
+  [
+   "Secretary Blinken at the U.S.-Wales Men’s World Cup Match and Opening Ceremony in Doha, Qatar (52514936122) (USA).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Yunus Musah CC video screenshot.png",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:32:40.519Z"
+}

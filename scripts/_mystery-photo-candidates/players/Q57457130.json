@@ -1,0 +1,92 @@
+{
+ "id": "Q57457130",
+ "name": "Kenneth Taylor",
+ "era": "playing now",
+ "rank": 5309,
+ "category": "Kenneth Taylor (footballer, born 2002)",
+ "categoriesOnRecord": [
+  "Kenneth Taylor (footballer, born 2002)"
+ ],
+ "p18": [
+  "GAE - Ajax - 52788474930 (Kenneth Taylor).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kenneth Taylor (footballer, born 2002)"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4) (Kenneth Taylor).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Qarabağ vs Ajax (24.10.2024) (4).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "GAE - Ajax - 52788474930 (Kenneth Taylor).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788474930_(Kenneth_Taylor).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg/500px-GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 957,
+    "h": 1126,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/GAE_-_Ajax_-_52788474930_%28Kenneth_Taylor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 11:01:43",
+   "object": "GAE - Ajax - 52788474930 (Kenneth Taylor)",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Kenneth Taylor (footballer, born 2002)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kenneth Taylor (footballer, born 2002)"
+    ]
+   ],
+   "photoKey": "gaeajax52788474930kennethtaylor",
+   "photoNumber": "52788474930",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "957 x 1126: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:32:12.456Z"
+}

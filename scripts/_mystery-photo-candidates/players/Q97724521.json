@@ -1,0 +1,67 @@
+{
+ "id": "Q97724521",
+ "name": "Arthur Theate",
+ "era": "playing now",
+ "rank": 4360,
+ "category": "Arthur Theate",
+ "categoriesOnRecord": [
+  "Arthur Theate"
+ ],
+ "p18": [
+  "Arthur Theate USMNT v Belgium Mar 28 2026-22 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Arthur Theate"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Lens - Stade Rennais (20-08-2023) 16.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Mika Godts USMNT v Belgium Mar 28 2026-236.jpg",
+   "another player's whole name",
+   "mika godts"
+  ],
+  [
+   "Sergino Dest Belgium v USA 6 July 2026-102.jpg",
+   "another player's whole name",
+   "sergino dest"
+  ]
+ ],
+ "doubts": [
+  [
+   "Arthur Theate USMNT v Belgium Mar 28 2026-22 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Arthur Theate USMNT v Belgium Mar 28 2026-22.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:29:44.440Z"
+}

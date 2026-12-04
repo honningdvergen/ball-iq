@@ -1,0 +1,77 @@
+{
+ "id": "Q15984480",
+ "name": "Alfred Gomis",
+ "era": "playing now",
+ "rank": 5160,
+ "category": "Alfred Gomis",
+ "categoriesOnRecord": [
+  "Alfred Gomis"
+ ],
+ "p18": [
+  "Alfred Gomis.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "a scene, by its name": 1,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 26,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alfred Gomis"
+   ],
+   "files": 38,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 38,
+ "someoneElse": [
+  [
+   "Lens - Dijon (15-08-2020) 1.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Dijon (15-08-2020) 2.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Dijon (15-08-2020) 28 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Dijon (15-08-2020) 28.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Dijon (15-08-2020) 30.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Alfred Gomis (cropped).jpg",
+   "description: another player's last name",
+   "meazza"
+  ],
+  [
+   "Alfred Gomis.jpg",
+   "description: another player's last name",
+   "meazza"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:31:38.519Z"
+}

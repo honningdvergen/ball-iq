@@ -1,0 +1,134 @@
+{
+ "id": "Q20666686",
+ "name": "Jonathan Ikoné",
+ "era": "playing now",
+ "rank": 4630,
+ "category": "Jonathan Ikoné",
+ "categoriesOnRecord": [
+  "Jonathan Ikoné"
+ ],
+ "p18": [
+  "Jonathan Ikoné.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jonathan Ikoné"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "RC Lens - Lille OSC (17-09-2021) 20.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 23.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jonathan Ikoné.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonathan_Ikon%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Jonathan_Ikon%C3%A9.jpg/500px-Jonathan_Ikon%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 1045,
+    "h": 1478,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Jonathan_Ikon%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "34 super héros",
+   "date": "2018-05-08 11:13:22",
+   "object": "Jonathan Ikoné",
+   "desc": "Jonathan Ikoné (MHSC).",
+   "cats": [
+    "Jonathan Ikoné"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jonathan Ikoné"
+    ]
+   ],
+   "photoKey": "jonathanikone",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1045 x 1478: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jonathan Ikoné (LOSC).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jonathan_Ikon%C3%A9_(LOSC).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jonathan_Ikon%C3%A9_%28LOSC%29.jpg/500px-Jonathan_Ikon%C3%A9_%28LOSC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 979,
+    "original": false
+   },
+   "original": {
+    "w": 634,
+    "h": 1242,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jonathan_Ikon%C3%A9_%28LOSC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2019-11-27 22:17:29",
+   "object": "Jonathan Ikoné (LOSC)",
+   "desc": "Jonathan Ikoné (LOSC)",
+   "cats": [
+    "Jonathan Ikoné",
+    "Lille OSC v AFC Ajax, 27 November 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jonathan Ikoné"
+    ]
+   ],
+   "photoKey": "jonathanikonelosc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jonathan Ikoné\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "634 x 1242: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:30:18.445Z"
+}

@@ -1,0 +1,197 @@
+{
+ "id": "Q2811689",
+ "name": "Marcos Lopes",
+ "era": "playing now",
+ "rank": 5355,
+ "category": "Marcos Lopes",
+ "categoriesOnRecord": [
+  "Marcos Lopes"
+ ],
+ "p18": [
+  "Marcos Lopes 2015.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcos Lopes"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 33.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 41.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 42.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 46.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lille vs Lyon, 18 novembre 2016 - 47.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Taylor Moore vs Rony Lopes.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marcos Lopes 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Lopes_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Marcos_Lopes_2015.jpg/500px-Marcos_Lopes_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 769,
+    "original": false
+   },
+   "original": {
+    "w": 2020,
+    "h": 3108,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Marcos_Lopes_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Maxime Delobel from Croix, France",
+   "date": "2015-05-07 10:48",
+   "object": "Marcos Lopes 2015",
+   "desc": "Marcos Lopes in training with Lille OSC in 2015.",
+   "cats": [
+    "Marcos Lopes"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Marcos Lopes"
+    ]
+   ],
+   "photoKey": "marcoslopes2015",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2020 x 3108: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Marcos Lopes 2015 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Lopes_2015_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Marcos_Lopes_2015_%28cropped%29.jpg/500px-Marcos_Lopes_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 612,
+    "original": false
+   },
+   "original": {
+    "w": 1202,
+    "h": 1471,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Marcos_Lopes_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Maxime Delobel from Croix, France",
+   "date": "2015-05-07 10:48",
+   "object": "Marcos Lopes 2015 (cropped)",
+   "desc": "Marcos Lopes in training with Lille OSC in 2015.",
+   "cats": [
+    "Marcos Lopes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Lopes"
+    ]
+   ],
+   "photoKey": "marcoslopes2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Lopes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1202 x 1471: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Marcos Lopes (LOSC Lille).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Marcos_Lopes_(LOSC_Lille).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Marcos_Lopes_%28LOSC_Lille%29.JPG/500px-Marcos_Lopes_%28LOSC_Lille%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 907,
+    "original": false
+   },
+   "original": {
+    "w": 803,
+    "h": 1456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Marcos_Lopes_%28LOSC_Lille%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2014-09-18 22:31:38",
+   "object": "Marcos Lopes (LOSC Lille)",
+   "desc": "Marcos Lopes (LOSC Lille)",
+   "cats": [
+    "Marcos Lopes"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marcos Lopes"
+    ]
+   ],
+   "photoKey": "marcoslopeslosclille",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marcos Lopes\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "803 x 1456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:32:36.515Z"
+}

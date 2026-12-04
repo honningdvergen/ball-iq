@@ -1,0 +1,128 @@
+{
+ "id": "Q2637408",
+ "name": "Bartosz Salamon",
+ "era": "playing now",
+ "rank": 4565,
+ "category": "Bartosz Salamon",
+ "categoriesOnRecord": [
+  "Bartosz Salamon"
+ ],
+ "p18": [
+  "Bartosz Salamon01.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Bartosz Salamon"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Felipe Dal Bello, Bartosz Salamon e Filippo Costa.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Bartosz Salamon01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bartosz_Salamon01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Bartosz_Salamon01.jpg/500px-Bartosz_Salamon01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 705,
+    "h": 969,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bartosz_Salamon01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-10-28 12:40:23",
+   "object": "Bartosz Salamon01",
+   "desc": "Bartosz Salamon giocatore della Spal",
+   "cats": [
+    "Bartosz Salamon"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Bartosz Salamon"
+    ]
+   ],
+   "photoKey": "bartoszsalamon01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "705 x 969: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Bartosz Salamon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bartosz_Salamon.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bartosz_Salamon.jpg/500px-Bartosz_Salamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bartosz_Salamon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rapallo80",
+   "date": "2017-09-06 09:53:22",
+   "object": "Bartosz Salamon",
+   "desc": "Bartosz Salamon, giocatore della Spal",
+   "cats": [
+    "Bartosz Salamon"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Bartosz Salamon"
+    ]
+   ],
+   "photoKey": "bartoszsalamon",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Bartosz Salamon\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:29:56.427Z"
+}

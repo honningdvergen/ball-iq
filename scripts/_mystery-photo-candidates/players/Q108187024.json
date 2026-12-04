@@ -1,0 +1,82 @@
+{
+ "id": "Q108187024",
+ "name": "Mamadou Sarr",
+ "era": "playing now",
+ "rank": 5385,
+ "category": "Mamadou Sarr",
+ "categoriesOnRecord": [
+  "Mamadou Sarr"
+ ],
+ "p18": [
+  "Sarr asse rcsa 2425.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mamadou Sarr"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "AH100487 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1152 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1173 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1176 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1183 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1184 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1186 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1202 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "P20250713DT-1236 President Donald Trump and First Lady Melania Trump attend the FIFA Club World Cup Final soccer match.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:32:44.464Z"
+}

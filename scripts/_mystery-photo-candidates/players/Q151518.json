@@ -1,0 +1,122 @@
+{
+ "id": "Q151518",
+ "name": "Alfred Duncan",
+ "era": "playing now",
+ "rank": 5121,
+ "category": "Joseph Alfred Duncan",
+ "categoriesOnRecord": [
+  "Joseph Alfred Duncan"
+ ],
+ "p18": [
+  "Alfred Duncan 2016.jpg",
+  "Alfred Duncan.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joseph Alfred Duncan"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alfred Duncan 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfred_Duncan_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Alfred_Duncan_2016.jpg/500px-Alfred_Duncan_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 462,
+    "original": false
+   },
+   "original": {
+    "w": 943,
+    "h": 871,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Alfred_Duncan_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2016-09-06",
+   "object": "Alfred Duncan 2016",
+   "desc": "Alfred Duncan playing for Ghana national football team against Russia.",
+   "cats": [
+    "Joseph Alfred Duncan",
+    "People of Ghana in 2016",
+    "Russia vs. Ghana, 6 September 2016"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joseph Alfred Duncan"
+    ]
+   ],
+   "photoKey": "alfredduncan2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "943 x 871: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alfred Duncan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfred_Duncan.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Alfred_Duncan.jpg/500px-Alfred_Duncan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 875,
+    "original": false
+   },
+   "original": {
+    "w": 588,
+    "h": 1029,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Alfred_Duncan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Pitroipa10",
+   "date": "2024-04-04",
+   "object": "Alfred Duncan",
+   "desc": "Alfred Duncan nel 2024",
+   "cats": [
+    "Joseph Alfred Duncan"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joseph Alfred Duncan"
+    ]
+   ],
+   "photoKey": "alfredduncan",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "588 x 1029: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:31:32.445Z"
+}

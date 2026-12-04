@@ -1,0 +1,166 @@
+{
+ "id": "Q317347",
+ "name": "Abdul Majeed Waris",
+ "era": "playing now",
+ "rank": 5910,
+ "category": "Abdul Majeed Waris",
+ "categoriesOnRecord": [
+  "Abdul Majeed Waris"
+ ],
+ "p18": [
+  "Abdul Majeed Waris 2013.jpg"
+ ],
+ "removed": {
+  "shown for another player": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Abdul Majeed Waris"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Abdul Majeed Waris 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abdul_Majeed_Waris_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Abdul_Majeed_Waris_2013.jpg/500px-Abdul_Majeed_Waris_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 397,
+    "original": false
+   },
+   "original": {
+    "w": 676,
+    "h": 537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Abdul_Majeed_Waris_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Садовников Дмитрий",
+   "date": "2013-03-16",
+   "object": "Abdul Majeed Waris 2013",
+   "desc": "Abdul Majeed Waris with FC Spartak Moscow in 2013.",
+   "cats": [
+    "Abdul Majeed Waris"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Abdul Majeed Waris"
+    ]
+   ],
+   "photoKey": "abdulmajeedwaris2013",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "676 x 537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Metallist-Trabzonspor (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metallist-Trabzonspor_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Metallist-Trabzonspor_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 472,
+    "h": 537,
+    "original": true
+   },
+   "original": {
+    "w": 472,
+    "h": 537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Metallist-Trabzonspor_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2014-09-27 20:44:55",
+   "object": "Metallist-Trabzonspor (1)",
+   "desc": "Abdul Majeed Waris",
+   "cats": [
+    "2014-09-18 Metalist Kharkiv vs Trabzonspor",
+    "Abdul Majeed Waris"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Majeed Waris"
+    ]
+   ],
+   "photoKey": "metallisttrabzonspor1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Majeed Waris\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "472 x 537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "CSKA-Spartak (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-Spartak_(1).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/CSKA-Spartak_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 446,
+    "h": 496,
+    "original": true
+   },
+   "original": {
+    "w": 446,
+    "h": 496,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/CSKA-Spartak_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Наталия Кондратенко",
+   "date": "2014-08-17 17:11:19",
+   "object": "CSKA-Spartak (1)",
+   "desc": "Abdul Majeed Waris",
+   "cats": [
+    "Abdul Majeed Waris"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abdul Majeed Waris"
+    ]
+   ],
+   "photoKey": "cskaspartak1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abdul Majeed Waris\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "446 x 496: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:33:52.490Z"
+}

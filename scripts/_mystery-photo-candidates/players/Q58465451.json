@@ -1,0 +1,74 @@
+{
+ "id": "Q58465451",
+ "name": "Khéphren Thuram",
+ "era": "playing now",
+ "rank": 4653,
+ "category": "Khéphren Thuram",
+ "categoriesOnRecord": [
+  "Khéphren Thuram"
+ ],
+ "p18": [
+  "Lens - Nice (23-01-2021) 36 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 6,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Khéphren Thuram"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Lens - Nice (23-01-2021) 36 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Nice (23-01-2021) 36.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Nice (23-01-2021) 7.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - OGC Nice (10-04-2022) 31.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - OGC Nice (10-04-2022) 6 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - OGC Nice (10-04-2022) 6.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Khéphren Thuram.jpg",
+   "description: another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:30:26.431Z"
+}

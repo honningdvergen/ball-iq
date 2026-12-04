@@ -1,0 +1,51 @@
+{
+ "id": "Q56754409",
+ "name": "Luca Pellegrini",
+ "era": "playing now",
+ "rank": 6216,
+ "category": "Luca Pellegrini (footballer, born 1999)",
+ "categoriesOnRecord": [
+  "Luca Pellegrini (footballer, born 1999)"
+ ],
+ "p18": [
+  "UEFA Youth League FC Salzburg gegen AS Roma 11 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luca Pellegrini (footballer, born 1999)"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "UEF Youth League FC Salzburg gegen AS Roma 10.JPG",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "UEF Youth League FC Salzburg gegen AS Roma 11.JPG",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "UEFA Youth League FC Salzburg gegen AS Roma 11 (cropped).jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:39:49.123Z"
+}

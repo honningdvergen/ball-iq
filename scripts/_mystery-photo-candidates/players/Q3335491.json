@@ -1,0 +1,276 @@
+{
+ "id": "Q3335491",
+ "name": "Nampalys Mendy",
+ "era": "playing now",
+ "rank": 4567,
+ "category": "Nampalys Mendy",
+ "categoriesOnRecord": [
+  "Nampalys Mendy"
+ ],
+ "p18": [
+  "Nampalys Mendy ASSE RCL 2324.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 2,
+  "a scene, by its name": 2,
+  "his whole name is not in its name or description": 43,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nampalys Mendy"
+   ],
+   "files": 56,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 56,
+ "someoneElse": [
+  [
+   "Célébrations CAN 2021 au Cameroun, Aliou Cissé.jpg",
+   "another player's whole name",
+   "aliou cisse"
+  ],
+  [
+   "Entrée des équipes du Senegal et du Burkina.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Faute et sanction.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nampalys Mendy ASSE RCL 2324.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nampalys_Mendy_ASSE_RCL_2324.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Nampalys_Mendy_ASSE_RCL_2324.jpg/500px-Nampalys_Mendy_ASSE_RCL_2324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 650,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1405,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nampalys_Mendy_ASSE_RCL_2324.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Paté kroute",
+   "date": "2024-10-19",
+   "object": "Nampalys Mendy ASSE RCL 2324",
+   "desc": "Mendy ASSE RCL 2324",
+   "cats": [
+    "AS Saint-Étienne v RC Lens, 19 October 2024",
+    "Nampalys Mendy"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nampalys Mendy"
+    ]
+   ],
+   "photoKey": "nampalysmendyassercl2324",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "1080 x 1405: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nampalys Mendy 03042026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nampalys_Mendy_03042026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Nampalys_Mendy_03042026_%284%29.jpg/500px-Nampalys_Mendy_03042026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 452,
+    "original": false
+   },
+   "original": {
+    "w": 2170,
+    "h": 1961,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Nampalys_Mendy_03042026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-04-03 17:55:14",
+   "object": "Nampalys Mendy 03042026 (4)",
+   "desc": "Nampalys Mendy at Loftus Road after the Queens Park Rangers and Watford match.",
+   "cats": [
+    "Nampalys Mendy",
+    "Queens Park Rangers v Watford, 3 April 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nampalys Mendy"
+    ]
+   ],
+   "photoKey": "nampalysmendy030420264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nampalys Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2170 x 1961: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Nampalys Mendy 03042026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nampalys_Mendy_03042026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nampalys_Mendy_03042026_%281%29.jpg/500px-Nampalys_Mendy_03042026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 649,
+    "original": false
+   },
+   "original": {
+    "w": 1058,
+    "h": 1374,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Nampalys_Mendy_03042026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-04-03 13:34:51",
+   "object": "Nampalys Mendy 03042026 (1)",
+   "desc": "Nampalys Mendy arriving at Loftus Road prior to the Queens Park Rangers and Watford match.",
+   "cats": [
+    "Nampalys Mendy",
+    "Queens Park Rangers v Watford, 3 April 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nampalys Mendy"
+    ]
+   ],
+   "photoKey": "nampalysmendy030420261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nampalys Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1058 x 1374: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nampalys Mendy 03042026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nampalys_Mendy_03042026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Nampalys_Mendy_03042026_%282%29.jpg/500px-Nampalys_Mendy_03042026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 385,
+    "original": false
+   },
+   "original": {
+    "w": 2646,
+    "h": 2036,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Nampalys_Mendy_03042026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-04-03 17:54:59",
+   "object": "Nampalys Mendy 03042026 (2)",
+   "desc": "Nampalys Mendy at Loftus Road after the Queens Park Rangers and Watford match.",
+   "cats": [
+    "Nampalys Mendy",
+    "Queens Park Rangers v Watford, 3 April 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nampalys Mendy"
+    ]
+   ],
+   "photoKey": "nampalysmendy030420262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nampalys Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2646 x 2036: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nampalys Mendy 03042026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nampalys_Mendy_03042026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Nampalys_Mendy_03042026_%283%29.jpg/500px-Nampalys_Mendy_03042026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 435,
+    "original": false
+   },
+   "original": {
+    "w": 2500,
+    "h": 2174,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Nampalys_Mendy_03042026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-04-03 17:55:02",
+   "object": "Nampalys Mendy 03042026 (3)",
+   "desc": "Nampalys Mendy at Loftus Road after the Queens Park Rangers and Watford match.",
+   "cats": [
+    "Nampalys Mendy",
+    "Queens Park Rangers v Watford, 3 April 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nampalys Mendy"
+    ]
+   ],
+   "photoKey": "nampalysmendy030420263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nampalys Mendy\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2500 x 2174: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T02:30:04.593Z"
+}

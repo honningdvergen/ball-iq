@@ -1,0 +1,152 @@
+{
+ "id": "Q3099240",
+ "name": "Gastón Silva",
+ "era": "playing now",
+ "rank": 5804,
+ "category": "Gastón Silva",
+ "categoriesOnRecord": [
+  "Gastón Silva"
+ ],
+ "p18": [
+  "20171114 AUT URU 4513.jpg"
+ ],
+ "removed": {
+  "its text names another player": 5,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gastón Silva"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "doubts": [
+  [
+   "Gaston Silva 20171010.jpg",
+   "its text names another player",
+   "\"jose maria gimenez\""
+  ],
+  [
+   "20171114 AUT URU 7801 (cropped) 2.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "20171114 AUT URU 7801.jpg",
+   "its text names another player",
+   "\"giorgian de arrascaeta\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0265-jikatu (37580550576).jpg",
+   "its text names another player",
+   "\"jose maria gimenez\""
+  ],
+  [
+   "Uruguay 4 - Bolivia 2 - Camino a Rusia! - 171011-0268-jikatu (37580551656).jpg",
+   "its text names another player",
+   "\"jose maria gimenez\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20171114 AUT URU 4513.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4513.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/20171114_AUT_URU_4513.jpg/500px-20171114_AUT_URU_4513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1519,
+    "h": 1013,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/20171114_AUT_URU_4513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 20:41:51",
+   "object": "20171114 AUT URU 4513",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Gaston Silva (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Gastón Silva"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gastón Silva"
+    ]
+   ],
+   "photoKey": "20171114auturu4513",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1519 x 1013: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "20171114 AUT URU 4810.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20171114_AUT_URU_4810.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/20171114_AUT_URU_4810.jpg/500px-20171114_AUT_URU_4810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1925,
+    "h": 2567,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/20171114_AUT_URU_4810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2017-11-14 21:13:15",
+   "object": "20171114 AUT URU 4810",
+   "desc": "Wien, Österreich, 14.11.2017, Sport, Fussball, OEFB Freundschaftliches Laenderspiel - Österreich vs Uruguay. Bild zeigt Gaston Silva (URU).",
+   "cats": [
+    "AUT vs. URU 2017-11-14",
+    "Gastón Silva"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gastón Silva"
+    ]
+   ],
+   "photoKey": "20171114auturu4810",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gastón Silva\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1925 x 2567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:33:32.566Z"
+}

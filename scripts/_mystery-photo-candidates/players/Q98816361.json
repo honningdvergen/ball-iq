@@ -1,0 +1,55 @@
+{
+ "id": "Q98816361",
+ "name": "Ardon Jashari",
+ "era": "playing now",
+ "rank": 4361,
+ "category": "Ardon Jashari",
+ "categoriesOnRecord": [
+  "Ardon Jashari"
+ ],
+ "p18": [
+  "Ardon Jashari.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "description: another player's whole name": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ardon Jashari"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Ali Maamar RSCA 2025 (cropped).jpg",
+   "another player's whole name",
+   "ali maamar"
+  ],
+  [
+   "Ali Maamar RSCA 2025.jpg",
+   "another player's whole name",
+   "ali maamar"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ardon Jashari.jpg",
+   "description: another player's whole name",
+   "ali maamar"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:29:48.444Z"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "Q40352866",
+ "name": "Michaël Cuisance",
+ "era": "playing now",
+ "rank": 5335,
+ "category": "Michaël Cuisance",
+ "categoriesOnRecord": [
+  "Michaël Cuisance"
+ ],
+ "p18": [
+  "Cuisance 20250416.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michaël Cuisance"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Cuisance (Lens) (Michał Skóraś).jpg",
+   "another player's whole name",
+   "michal skoras"
+  ],
+  [
+   "Cuisance (Lens).jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cuisance 20250416.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuisance_20250416.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cuisance_20250416.jpg/500px-Cuisance_20250416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 1496,
+    "h": 1984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Cuisance_20250416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Metroit1984",
+   "date": "2025-04-16",
+   "object": "Cuisance 20250416",
+   "desc": "Michaël Cuisance 2025",
+   "cats": [
+    "Michaël Cuisance"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Michaël Cuisance"
+    ]
+   ],
+   "photoKey": "cuisance20250416",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1496 x 1984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:32:24.477Z"
+}

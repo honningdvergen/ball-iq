@@ -1,0 +1,138 @@
+{
+ "id": "Q380830",
+ "name": "Mattia Destro",
+ "era": "playing now",
+ "rank": 4446,
+ "category": "Mattia Destro",
+ "categoriesOnRecord": [
+  "Mattia Destro"
+ ],
+ "p18": [
+  "Mattia Destro.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mattia Destro"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Mattia Destro - AS Roma - Ritiro 2014 (Bad Waltersdorf) - Edited (2).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Mattia Destro - AS Roma - Ritiro 2014 (Bad Waltersdorf) - Edited.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "Mattia Destro - AS Roma - Ritiro 2014 (Bad Waltersdorf).jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mattia Destro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mattia_Destro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Mattia_Destro.jpg/500px-Mattia_Destro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2534,
+    "h": 3801,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mattia_Destro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biser Todorov",
+   "date": "2012-09-07 21:38:06",
+   "object": "Mattia Destro",
+   "desc": "Mattia Destro, Italian footballer.",
+   "cats": [
+    "Mattia Destro"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mattia Destro"
+    ]
+   ],
+   "photoKey": "mattiadestro",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2534 x 3801: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mattia Destro (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mattia_Destro_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Mattia_Destro_%28cropped%29.jpg/500px-Mattia_Destro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 412,
+    "original": false
+   },
+   "original": {
+    "w": 2100,
+    "h": 1730,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Mattia_Destro_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biser Todorov",
+   "date": "2012-09-07 21:38:06",
+   "object": "Mattia Destro (cropped)",
+   "desc": "Mattia Destro, Italian footballer.",
+   "cats": [
+    "Mattia Destro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mattia Destro"
+    ]
+   ],
+   "photoKey": "mattiadestro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mattia Destro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2100 x 1730: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:29:52.476Z"
+}

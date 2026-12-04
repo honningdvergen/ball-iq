@@ -1,0 +1,741 @@
+{
+ "id": "Q108491198",
+ "name": "Federico Gatti",
+ "era": "playing now",
+ "rank": 4688,
+ "category": "Federico Gatti",
+ "categoriesOnRecord": [
+  "Federico Gatti"
+ ],
+ "p18": [
+  "Frosinone Calcio - Federico Gatti - MS 1 cut.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Federico Gatti"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Frosinone Calcio - Federico Gatti - MS 1 cut.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_MS_1_cut.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Frosinone_Calcio_-_Federico_Gatti_-_MS_1_cut.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_-_MS_1_cut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 647,
+    "h": 886,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Frosinone_Calcio_-_Federico_Gatti_-_MS_1_cut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mario Salati",
+   "date": "2021-10-02",
+   "object": "Frosinone Calcio - Federico Gatti - MS 1 cut",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v Cittadella",
+    "Federico Gatti",
+    "Stadio Benito Stirpe"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattims1cut",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "647 x 886: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Frosinone Calcio - Federico Gatti - MS 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_MS_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Frosinone_Calcio_-_Federico_Gatti_-_MS_1.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_-_MS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Frosinone_Calcio_-_Federico_Gatti_-_MS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mario Salati",
+   "date": "2021-10-02",
+   "object": "Frosinone Calcio - Federico Gatti - MS 1",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v Cittadella",
+    "Federico Gatti",
+    "Stadio Benito Stirpe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattims1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1280 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Frosinone Calcio - Federico Gatti - MS 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_MS_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Frosinone_Calcio_-_Federico_Gatti_-_MS_2.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_-_MS_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1826,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Frosinone_Calcio_-_Federico_Gatti_-_MS_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mario Salati",
+   "date": "2021-10-23",
+   "object": "Frosinone Calcio - Federico Gatti - MS 2",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v Ascoli",
+    "Federico Gatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattims2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1826 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Frosinone Calcio - Federico Gatti - SDM 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_SDM_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Frosinone_Calcio_-_Federico_Gatti_-_SDM_2.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_-_SDM_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1939,
+    "h": 2910,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Frosinone_Calcio_-_Federico_Gatti_-_SDM_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Salvatore Di Monaco",
+   "date": "2021-12-18",
+   "object": "Frosinone Calcio - Federico Gatti - SDM 2",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v SPAL",
+    "Federico Gatti",
+    "Stadio Benito Stirpe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattisdm2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1939 x 2910: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Frosinone Calcio - Federico Gatti DSC 1003 AF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_DSC_1003_AF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Frosinone_Calcio_-_Federico_Gatti_DSC_1003_AF.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_DSC_1003_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 1663,
+    "h": 2498,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Frosinone_Calcio_-_Federico_Gatti_DSC_1003_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Antonio Fraioli",
+   "date": "2022-02-05",
+   "object": "Frosinone Calcio - Federico Gatti DSC 1003 AF",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "Federico Gatti",
+    "Frosinone Calcio v L.R. Vicenza, 5 February 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattidsc1003af",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1663 x 2498: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Frosinone Calcio - Federico Gatti DSC 4350 AF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_DSC_4350_AF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Frosinone_Calcio_-_Federico_Gatti_DSC_4350_AF.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_DSC_4350_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1838,
+    "h": 2757,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Frosinone_Calcio_-_Federico_Gatti_DSC_4350_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Antonio Fraioli",
+   "date": "2021-08-07",
+   "object": "Frosinone Calcio - Federico Gatti DSC 4350 AF",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Amichevole - Frosinone Calcio v Benevento",
+    "Federico Gatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattidsc4350af",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1838 x 2757: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Frosinone Calcio - Federico Gatti - SDM 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_SDM_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Frosinone_Calcio_-_Federico_Gatti_-_SDM_1.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_-_SDM_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4404,
+    "h": 2935,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Frosinone_Calcio_-_Federico_Gatti_-_SDM_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Salvatore Di Monaco",
+   "date": "2021-12-18",
+   "object": "Frosinone Calcio - Federico Gatti - SDM 1",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v SPAL",
+    "Federico Gatti",
+    "Stadio Benito Stirpe"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattisdm1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4404 x 2935: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Frosinone Calcio - Federico Gatti FRO 1753 AF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_FRO_1753_AF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Frosinone_Calcio_-_Federico_Gatti_FRO_1753_AF.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_FRO_1753_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2889,
+    "h": 1926,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Frosinone_Calcio_-_Federico_Gatti_FRO_1753_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Antonio Fraioli",
+   "date": "2022-02-05",
+   "object": "Frosinone Calcio - Federico Gatti FRO 1753 AF",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v SPAL",
+    "Federico Gatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattifro1753af",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2889 x 1926: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Frosinone Calcio - Federico Gatti FRO 1772 AF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_FRO_1772_AF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Frosinone_Calcio_-_Federico_Gatti_FRO_1772_AF.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_FRO_1772_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2731,
+    "h": 1821,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Frosinone_Calcio_-_Federico_Gatti_FRO_1772_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Antonio Fraioli",
+   "date": "2022-02-05",
+   "object": "Frosinone Calcio - Federico Gatti FRO 1772 AF",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v SPAL",
+    "Federico Gatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattifro1772af",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2731 x 1821: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Frosinone Calcio - Federico Gatti - MS 4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_MS_4.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Frosinone_Calcio_-_Federico_Gatti_-_MS_4.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_-_MS_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1076,
+    "h": 1615,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Frosinone_Calcio_-_Federico_Gatti_-_MS_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mario Salati",
+   "date": "2021-10-23",
+   "object": "Frosinone Calcio - Federico Gatti - MS 4",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v Ascoli",
+    "Federico Gatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattims4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1076 x 1615: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Frosinone Calcio - Federico Gatti DSC 4415 AF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_DSC_4415_AF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Frosinone_Calcio_-_Federico_Gatti_DSC_4415_AF.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_DSC_4415_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2424,
+    "h": 3641,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Frosinone_Calcio_-_Federico_Gatti_DSC_4415_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Antonio Fraioli",
+   "date": "2022-02-05",
+   "object": "Frosinone Calcio - Federico Gatti DSC 4415 AF",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "Federico Gatti",
+    "Frosinone Calcio v L.R. Vicenza, 5 February 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattidsc4415af",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2424 x 3641: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Frosinone Calcio - Federico Gatti - MS 6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_MS_6.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Frosinone_Calcio_-_Federico_Gatti_-_MS_6.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_-_MS_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1724,
+    "h": 2586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Frosinone_Calcio_-_Federico_Gatti_-_MS_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mario Salati",
+   "date": "2021-12-18",
+   "object": "Frosinone Calcio - Federico Gatti - MS 6",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v SPAL",
+    "Federico Gatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattims6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1724 x 2586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Frosinone Calcio - Federico Gatti DSC 4432 AF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_DSC_4432_AF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Frosinone_Calcio_-_Federico_Gatti_DSC_4432_AF.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_DSC_4432_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2424,
+    "h": 3641,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Frosinone_Calcio_-_Federico_Gatti_DSC_4432_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Antonio Fraioli",
+   "date": "2022-02-05",
+   "object": "Frosinone Calcio - Federico Gatti DSC 4432 AF",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "Federico Gatti",
+    "Frosinone Calcio v L.R. Vicenza, 5 February 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattidsc4432af",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2424 x 3641: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Frosinone Calcio - Federico Gatti - MS 5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_MS_5.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Frosinone_Calcio_-_Federico_Gatti_-_MS_5.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_-_MS_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 962,
+    "h": 1443,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Frosinone_Calcio_-_Federico_Gatti_-_MS_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mario Salati",
+   "date": "2021-12-18",
+   "object": "Frosinone Calcio - Federico Gatti - MS 5",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v SPAL",
+    "Federico Gatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattims5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "962 x 1443: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Frosinone Calcio - Federico Gatti DSC 6347 AF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_DSC_6347_AF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Frosinone_Calcio_-_Federico_Gatti_DSC_6347_AF.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_DSC_6347_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3936,
+    "h": 2624,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Frosinone_Calcio_-_Federico_Gatti_DSC_6347_AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Antonio Fraioli",
+   "date": "2021-09-20",
+   "object": "Frosinone Calcio - Federico Gatti DSC 6347 AF",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v Brescia",
+    "Federico Gatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattidsc6347af",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3936 x 2624: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Frosinone Calcio - Federico Gatti - MS 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Frosinone_Calcio_-_Federico_Gatti_-_MS_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Frosinone_Calcio_-_Federico_Gatti_-_MS_3.jpg/500px-Frosinone_Calcio_-_Federico_Gatti_-_MS_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 776,
+    "h": 1164,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Frosinone_Calcio_-_Federico_Gatti_-_MS_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mario Salati",
+   "date": "2021-10-23",
+   "object": "Frosinone Calcio - Federico Gatti - MS 3",
+   "desc": "Federico Gatti, Frosinone football player.",
+   "cats": [
+    "2021-22 Serie B - Frosinone Calcio v Ascoli",
+    "Federico Gatti"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Federico Gatti"
+    ]
+   ],
+   "photoKey": "frosinonecalciofedericogattims3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Federico Gatti\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "776 x 1164: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 16,
+ "at": "2026-12-04T02:30:34.493Z"
+}

@@ -1,0 +1,80 @@
+{
+ "id": "Q11931",
+ "name": "Tim Matavž",
+ "era": "playing now",
+ "rank": 4999,
+ "category": "Tim Matavž",
+ "categoriesOnRecord": [
+  "Tim Matavž"
+ ],
+ "p18": [
+  "Matavz PSV 2011.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tim Matavž"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tim Matavž.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tim_Matav%C5%BE.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Tim_Matav%C5%BE.jpg/500px-Tim_Matav%C5%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 718,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Tim_Matav%C5%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "nikontino",
+   "date": "2011-09-21 17:04:04",
+   "object": "Tim Matavž",
+   "desc": "Tim Matavž",
+   "cats": [
+    "Tim Matavž",
+    "VVSB v PSV, 21 September 2011"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tim Matavž"
+    ]
+   ],
+   "photoKey": "timmatavz",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tim Matavž\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "718 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:31:18.529Z"
+}

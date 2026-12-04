@@ -1,0 +1,344 @@
+{
+ "id": "Q1101455",
+ "name": "Neal Maupay",
+ "era": "playing now",
+ "rank": 5299,
+ "category": "Neal Maupay",
+ "categoriesOnRecord": [
+  "Neal Maupay"
+ ],
+ "p18": [
+  "Maupay asse om 2425.png"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 7,
+  "its text names another player": 4,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Neal Maupay"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "someoneElse": [
+  [
+   "Deniz Undav (middle) at BHA 5 v Espanyol 1 pre season 30 07 2022 39 (cropped).jpg",
+   "another player's whole name",
+   "deniz undav"
+  ],
+  [
+   "WWFC vs Brighton & Hove Albion 4.3.2022 (1).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "France - England U19, 20150331 33.JPG",
+   "its text names another player",
+   "\"ben chilwell\""
+  ],
+  [
+   "France - England U19, 20150331 41.JPG",
+   "its text names another player",
+   "\"ben chilwell\""
+  ],
+  [
+   "France - England U19, 20150331 60.JPG",
+   "its text names another player",
+   "\"ben chilwell\""
+  ],
+  [
+   "France - England U19, 20150331 62.JPG",
+   "its text names another player",
+   "\"ben chilwell\""
+  ],
+  [
+   "France - England U19, 20150331 67.JPG",
+   "also in another person's category",
+   "also in a category of another player (\"Joe Gomez (footballer)\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "France - England U19, 20150331 11.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_11.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/France_-_England_U19%2C_20150331_11.JPG/500px-France_-_England_U19%2C_20150331_11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 644,
+    "original": false
+   },
+   "original": {
+    "w": 1158,
+    "h": 1491,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/France_-_England_U19%2C_20150331_11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-03-31 19:25:58",
+   "object": "France - England U19, 20150331 11",
+   "desc": "Photographie prise lors du match opposant la France à l' Angleterre pour les qualifications du championnat d'Europe de football des moins de 19 ans 2015 au stade Louis-Villemer de Saint-Lô le 31 mars 2015. Ici, Neal Maupay .",
+   "cats": [
+    "France vs England U19, 31st March 2015",
+    "Neal Maupay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Neal Maupay"
+    ]
+   ],
+   "photoKey": "franceenglandu192015033111",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Neal Maupay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1158 x 1491: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "France - England U19, 20150331 12.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_12.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/France_-_England_U19%2C_20150331_12.JPG/500px-France_-_England_U19%2C_20150331_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 684,
+    "original": false
+   },
+   "original": {
+    "w": 1057,
+    "h": 1446,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/France_-_England_U19%2C_20150331_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-03-31 19:37:34",
+   "object": "France - England U19, 20150331 12",
+   "desc": "Photographie prise lors du match opposant la France à l' Angleterre pour les qualifications du championnat d'Europe de football des moins de 19 ans 2015 au stade Louis-Villemer de Saint-Lô le 31 mars 2015. Ici, Neal Maupay .",
+   "cats": [
+    "France vs England U19, 31st March 2015",
+    "Neal Maupay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Neal Maupay"
+    ]
+   ],
+   "photoKey": "franceenglandu192015033112",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Neal Maupay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1057 x 1446: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "France - England U19, 20150331 24.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_24.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/France_-_England_U19%2C_20150331_24.JPG/500px-France_-_England_U19%2C_20150331_24.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 1626,
+    "h": 2256,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/France_-_England_U19%2C_20150331_24.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-03-31 19:21:19",
+   "object": "France - England U19, 20150331 24",
+   "desc": "Photographie prise lors du match opposant la France à l' Angleterre pour les qualifications du championnat d'Europe de football des moins de 19 ans 2015 au stade Louis-Villemer de Saint-Lô le 31 mars 2015. Ici, Neal Maupay .",
+   "cats": [
+    "France vs England U19, 31st March 2015",
+    "Neal Maupay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Neal Maupay"
+    ]
+   ],
+   "photoKey": "franceenglandu192015033124",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Neal Maupay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1626 x 2256: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "France - England U19, 20150331 37.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_37.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/France_-_England_U19%2C_20150331_37.JPG/500px-France_-_England_U19%2C_20150331_37.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 4928,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/France_-_England_U19%2C_20150331_37.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-03-31 19:27:23",
+   "object": "France - England U19, 20150331 37",
+   "desc": "Photographie prise lors du match opposant la France à l' Angleterre pour les qualifications du championnat d'Europe de football des moins de 19 ans 2015 au stade Louis-Villemer de Saint-Lô le 31 mars 2015. Ici, Neal Maupay balle au pied.",
+   "cats": [
+    "France vs England U19, 31st March 2015",
+    "Neal Maupay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Neal Maupay"
+    ]
+   ],
+   "photoKey": "franceenglandu192015033137",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Neal Maupay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4928 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "France - England U19, 20150331 40.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_40.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/France_-_England_U19%2C_20150331_40.JPG/500px-France_-_England_U19%2C_20150331_40.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 4335,
+    "h": 3120,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/France_-_England_U19%2C_20150331_40.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-03-31 19:25:54",
+   "object": "France - England U19, 20150331 40",
+   "desc": "Photographie prise lors du match opposant la France à l' Angleterre pour les qualifications du championnat d'Europe de football des moins de 19 ans 2015 au stade Louis-Villemer de Saint-Lô le 31 mars 2015. Ici, Neal Maupay balle au pied.",
+   "cats": [
+    "France vs England U19, 31st March 2015",
+    "Neal Maupay"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Neal Maupay"
+    ]
+   ],
+   "photoKey": "franceenglandu192015033140",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Neal Maupay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4335 x 3120: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "France - England U19, 20150331 46.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_46.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/France_-_England_U19%2C_20150331_46.JPG/500px-France_-_England_U19%2C_20150331_46.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3993,
+    "h": 2994,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/France_-_England_U19%2C_20150331_46.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-03-31 19:21:30",
+   "object": "France - England U19, 20150331 46",
+   "desc": "Photographie prise lors du match opposant la France à l' Angleterre pour les qualifications du championnat d'Europe de football des moins de 19 ans 2015 au stade Louis-Villemer de Saint-Lô le 31 mars 2015. Ici, Neal Maupay .",
+   "cats": [
+    "France vs England U19, 31st March 2015",
+    "Neal Maupay",
+    "Number 11 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Neal Maupay"
+    ]
+   ],
+   "photoKey": "franceenglandu192015033146",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Neal Maupay\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3993 x 2994: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T02:32:02.552Z"
+}

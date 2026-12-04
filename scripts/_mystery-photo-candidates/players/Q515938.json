@@ -1,0 +1,217 @@
+{
+ "id": "Q515938",
+ "name": "Alex Teixeira",
+ "era": "playing now",
+ "rank": 5565,
+ "category": "Alex Teixeira Santos",
+ "categoriesOnRecord": [
+  "Alex Teixeira Santos"
+ ],
+ "p18": [
+  "Alex Teixeira Santos2015.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "file name: a joining word": 3,
+  "shown for another player": 1,
+  "its text names another player": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 21,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alex Teixeira Santos"
+   ],
+   "files": 35,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 35,
+ "someoneElse": [
+  [
+   "Alex Teixeira Santos 2014.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Alex Teixeira Santos 2015.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Alex Teixeira Santos.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Алекс Тейшейра и Андрей Ярмоленко - Alex Teixeira and Andriy Yarmolenko (21617714423).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Алекс Тейшейра и Андрей Ярмоленко - Alex Teixeira and Andriy Yarmolenko (22212667746).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Бернард и Алекс Тейшейра- Bernard Anício Caldeira Duarte and Alex Teixeira (22051880409).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "2016 - R.S.C. Anderlecht - FC Shakhtar Donetsk - 0-1 (Alex Teixeira).jpg",
+   "its text names another player",
+   "\"besnik hasi\""
+  ],
+  [
+   "Алекс Тейшейра - Alex Teixeira (21615984884).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Domagoj Vida\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex Teixeira Santos2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Teixeira_Santos2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Alex_Teixeira_Santos2015.jpg/500px-Alex_Teixeira_Santos2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 455,
+    "original": false
+   },
+   "original": {
+    "w": 659,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Alex_Teixeira_Santos2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олександр Осіпов",
+   "date": "2015-09-11",
+   "object": "Alex Teixeira Santos2015",
+   "desc": "Алекс Тейшейра під час виступів за Шахтар",
+   "cats": [
+    "2015-09-11 Metalist Kharkiv vs Shakhtar Donetsk",
+    "Alex Teixeira Santos"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alex Teixeira Santos"
+    ]
+   ],
+   "photoKey": "alexteixeirasantos2015",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "659 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Alex Teixeira 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_Teixeira_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Alex_Teixeira_2015.jpg/500px-Alex_Teixeira_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 516,
+    "original": false
+   },
+   "original": {
+    "w": 578,
+    "h": 596,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Alex_Teixeira_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2015-04-09",
+   "object": "Alex Teixeira 2015",
+   "desc": "Алекс Тейшейра",
+   "cats": [
+    "2015-04-08 Shakhtar Donetsk vs Metalist Kharkiv",
+    "Alex Teixeira Santos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Teixeira Santos"
+    ]
+   ],
+   "photoKey": "alexteixeira2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alex Teixeira Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "578 x 596: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Алекс Тейшейра - Alex Teixeira (22050691770).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B5%D0%BA%D1%81_%D0%A2%D0%B5%D0%B9%D1%88%D0%B5%D0%B9%D1%80%D0%B0_-_Alex_Teixeira_(22050691770).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%90%D0%BB%D0%B5%D0%BA%D1%81_%D0%A2%D0%B5%D0%B9%D1%88%D0%B5%D0%B9%D1%80%D0%B0_-_Alex_Teixeira_%2822050691770%29.jpg/500px-%D0%90%D0%BB%D0%B5%D0%BA%D1%81_%D0%A2%D0%B5%D0%B9%D1%88%D0%B5%D0%B9%D1%80%D0%B0_-_Alex_Teixeira_%2822050691770%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%90%D0%BB%D0%B5%D0%BA%D1%81_%D0%A2%D0%B5%D0%B9%D1%88%D0%B5%D0%B9%D1%80%D0%B0_-_Alex_Teixeira_%2822050691770%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Aleksandr Osipov from Ukraine",
+   "date": "2015-10-17 09:25",
+   "object": "Алекс Тейшейра - Alex Teixeira (22050691770)",
+   "desc": "16.10.2015 г.Киев. НСК \"Олимпийский\". 11-й тур Лиги Пари-Матч. Динамо Киев - Шахтер Донецк - 0:3",
+   "cats": [
+    "2015-10-16 Dynamo Kyiv vs Shakhtar Donetsk",
+    "Alex Teixeira Santos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alex Teixeira Santos"
+    ]
+   ],
+   "photoKey": "alexteixeira22050691770",
+   "photoNumber": "22050691770",
+   "passed": [
+    "in his own category \"Alex Teixeira Santos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:33:00.650Z"
+}

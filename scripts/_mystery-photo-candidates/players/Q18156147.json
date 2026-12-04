@@ -1,0 +1,35 @@
+{
+ "id": "Q18156147",
+ "name": "Pierluigi Gollini",
+ "era": "playing now",
+ "rank": 5558,
+ "category": "Pierluigi Gollini",
+ "categoriesOnRecord": [
+  "Pierluigi Gollini"
+ ],
+ "p18": [
+  "Pierluigi Gollini 01.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pierluigi Gollini"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:32:56.470Z"
+}

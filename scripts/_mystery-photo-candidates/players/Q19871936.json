@@ -1,0 +1,124 @@
+{
+ "id": "Q19871936",
+ "name": "Alfonso Pedraza",
+ "era": "playing now",
+ "rank": 6724,
+ "category": "Alfonso Pedraza",
+ "categoriesOnRecord": [
+  "Alfonso Pedraza"
+ ],
+ "p18": [
+  "Alfonso Pedraza.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alfonso Pedraza"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alfonso Pedraza.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alfonso_Pedraza.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Alfonso_Pedraza.jpg/500px-Alfonso_Pedraza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 770,
+    "original": false
+   },
+   "original": {
+    "w": 504,
+    "h": 776,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Alfonso_Pedraza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-04 16:26:22",
+   "object": "Alfonso Pedraza",
+   "desc": "Битва на «Открытие-Арене». «Спартак» поделил очки с «Вильярреалом»",
+   "cats": [
+    "Alfonso Pedraza",
+    "Spartak Moscow VS. Villarreal CF 4 October 2018"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Alfonso Pedraza"
+    ]
+   ],
+   "photoKey": "alfonsopedraza",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "504 x 776: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "SM-Villareal (9) (Alfonso Pedraza).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-Villareal_(9)_(Alfonso_Pedraza).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/SM-Villareal_%289%29_%28Alfonso_Pedraza%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 490,
+    "h": 711,
+    "original": true
+   },
+   "original": {
+    "w": 490,
+    "h": 711,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/SM-Villareal_%289%29_%28Alfonso_Pedraza%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-05 11:21:45",
+   "object": "SM-Villareal (9) (Alfonso Pedraza)",
+   "desc": "Spartak Moscow VS. Villarreal CF 4 October 2018",
+   "cats": [
+    "Alfonso Pedraza",
+    "Spartak Moscow VS. Villarreal CF 4 October 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Alfonso Pedraza"
+    ]
+   ],
+   "photoKey": "smvillareal9alfonsopedraza",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Alfonso Pedraza\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "490 x 711: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:40:14.041Z"
+}

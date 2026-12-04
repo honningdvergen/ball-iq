@@ -1,0 +1,52 @@
+{
+ "id": "Q1059176",
+ "name": "Mehdi Abeid",
+ "era": "playing now",
+ "rank": 5297,
+ "category": "Mehdi Abeid",
+ "categoriesOnRecord": [
+  "Mehdi Abeid"
+ ],
+ "p18": [
+  "RC Lens - Dijon FCO (30-05-2019) 59.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mehdi Abeid"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "RC Lens - Dijon FCO (30-05-2019) 24.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Dijon FCO (30-05-2019) 59.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Dijon FCO (30-05-2019) 66.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:31:58.437Z"
+}

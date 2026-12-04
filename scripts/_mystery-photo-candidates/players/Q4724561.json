@@ -1,0 +1,87 @@
+{
+ "id": "Q4724561",
+ "name": "Ali Adnan Kadhim",
+ "era": "playing now",
+ "rank": 5818,
+ "category": "Ali Adnan Kadhim",
+ "categoriesOnRecord": [
+  "Ali Adnan Kadhim"
+ ],
+ "p18": [
+  "Ali Adnan Kadhim.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ali Adnan Kadhim"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Futebol masculino da Dinamarca e Iraque se enfrentam em BSB (28151141703).jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ali Adnan Kadhim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ali_Adnan_Kadhim.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ali_Adnan_Kadhim.jpg/500px-Ali_Adnan_Kadhim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ali_Adnan_Kadhim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Al rasssam10",
+   "date": "2016-02-06",
+   "object": "Ali Adnan Kadhim",
+   "desc": "علي",
+   "cats": [
+    "Ali Adnan Kadhim"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ali Adnan Kadhim"
+    ]
+   ],
+   "photoKey": "aliadnankadhim",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "640 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:33:36.494Z"
+}

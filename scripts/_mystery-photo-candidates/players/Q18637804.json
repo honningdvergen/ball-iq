@@ -1,0 +1,287 @@
+{
+ "id": "Q18637804",
+ "name": "Moussa Niakhaté",
+ "era": "playing now",
+ "rank": 4836,
+ "category": "Moussa Niakhaté",
+ "categoriesOnRecord": [
+  "Moussa Niakhaté"
+ ],
+ "p18": [
+  "Moussa Niakhate France v Senegal 16 June 2026-343.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Moussa Niakhaté"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Jules Kounde Moussa Niakhate France v Senegal 16 June 2026-317.jpg",
+   "another player's whole name",
+   "jules kounde"
+  ],
+  [
+   "Pathé Ciss France v Senegal 16 June 2026-489.jpg",
+   "another player's whole name",
+   "pathe ciss"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 40 (cropped) 2.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Moussa Niakhate France v Senegal 16 June 2026-323.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Aurélien Tchouaméni\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Moussa Niakhate France v Senegal 16 June 2026-343.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Niakhate_France_v_Senegal_16_June_2026-343.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Moussa_Niakhate_France_v_Senegal_16_June_2026-343.jpg/500px-Moussa_Niakhate_France_v_Senegal_16_June_2026-343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Moussa_Niakhate_France_v_Senegal_16_June_2026-343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:23:51",
+   "object": "Moussa Niakhate France v Senegal 16 June 2026-343",
+   "desc": "Moussa Niakhate during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Moussa Niakhaté",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Moussa Niakhaté"
+    ]
+   ],
+   "photoKey": "moussaniakhatefrancevsenegal16june2026343",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Moussa Niakhate France v Senegal 16 June 2026-238.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Niakhate_France_v_Senegal_16_June_2026-238.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Moussa_Niakhate_France_v_Senegal_16_June_2026-238.jpg/500px-Moussa_Niakhate_France_v_Senegal_16_June_2026-238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Moussa_Niakhate_France_v_Senegal_16_June_2026-238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 14:27:58",
+   "object": "Moussa Niakhate France v Senegal 16 June 2026-238",
+   "desc": "Moussa Niakhate during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Moussa Niakhaté",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Niakhaté"
+    ]
+   ],
+   "photoKey": "moussaniakhatefrancevsenegal16june2026238",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Niakhaté\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Valenciennes - UNFP FC (02-07-2016) 13 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Valenciennes_-_UNFP_FC_(02-07-2016)_13_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Valenciennes_-_UNFP_FC_%2802-07-2016%29_13_%28cropped%29.jpg/500px-Valenciennes_-_UNFP_FC_%2802-07-2016%29_13_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 643,
+    "original": false
+   },
+   "original": {
+    "w": 1240,
+    "h": 1595,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Valenciennes_-_UNFP_FC_%2802-07-2016%29_13_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Supporterhéninois",
+   "date": "2016-07-02 17:52:48",
+   "object": "Valenciennes - UNFP FC (02-07-2016) 13 (cropped)",
+   "desc": "Moussa Niakhaté avant le match amical Valenciennes / UNFP FC, le 2 juillet 2016, au Stade des Navarres à Aniche.",
+   "cats": [
+    "Moussa Niakhaté",
+    "Valenciennes - UNFP FC (02-07-2016)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Niakhaté"
+    ]
+   ],
+   "photoKey": "valenciennesunfpfc0207201613",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Niakhaté\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1240 x 1595: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Moussa Niakhate France v Senegal 16 June 2026-421.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Niakhate_France_v_Senegal_16_June_2026-421.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Moussa_Niakhate_France_v_Senegal_16_June_2026-421.jpg/500px-Moussa_Niakhate_France_v_Senegal_16_June_2026-421.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Moussa_Niakhate_France_v_Senegal_16_June_2026-421.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 16:19:25",
+   "object": "Moussa Niakhate France v Senegal 16 June 2026-421",
+   "desc": "Moussa Niakhate during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Moussa Niakhaté",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Niakhaté"
+    ]
+   ],
+   "photoKey": "moussaniakhatefrancevsenegal16june2026421",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Niakhaté\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Moussa Niakhate France v Senegal 16 June 2026-383.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moussa_Niakhate_France_v_Senegal_16_June_2026-383.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Moussa_Niakhate_France_v_Senegal_16_June_2026-383.jpg/500px-Moussa_Niakhate_France_v_Senegal_16_June_2026-383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Moussa_Niakhate_France_v_Senegal_16_June_2026-383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 15:48:24",
+   "object": "Moussa Niakhate France v Senegal 16 June 2026-383",
+   "desc": "Moussa Niakhate during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Moussa Niakhaté",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Moussa Niakhaté"
+    ]
+   ],
+   "photoKey": "moussaniakhatefrancevsenegal16june2026383",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Moussa Niakhaté\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T02:30:46.507Z"
+}

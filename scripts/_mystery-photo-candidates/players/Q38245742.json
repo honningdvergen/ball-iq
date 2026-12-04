@@ -1,0 +1,119 @@
+{
+ "id": "Q38245742",
+ "name": "Mile Svilar",
+ "era": "playing now",
+ "rank": 4971,
+ "category": "Mile Svilar",
+ "categoriesOnRecord": [
+  "Mile Svilar"
+ ],
+ "p18": [
+  "Web Summit 2017 - Press Conferences CG1 7321 (38213808892) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 6,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mile Svilar"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Web Summit 2017 - Press Conferences CG1 7321 (38213808892) (cropped).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences CG1 7321 (38213808892).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences COD 3448 (38213814152).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences COD 3471 (26469781279).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences COD 3474 (26469782609).jpg",
+   "another player's last name",
+   "press"
+  ],
+  [
+   "Web Summit 2017 - Press Conferences COD 3482 (38213813562).jpg",
+   "another player's last name",
+   "press"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mile Svilar (cropped).jpeg",
+   "description: another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mile Svilar.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mile_Svilar.jpeg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mile_Svilar.jpeg/500px-Mile_Svilar.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 807,
+    "original": false
+   },
+   "original": {
+    "w": 2495,
+    "h": 4027,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mile_Svilar.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "LittleWhites",
+   "date": "2 ottobre 2025",
+   "object": "Mile Svilar",
+   "desc": "Mile Svilar nella fase di riscaldamento",
+   "cats": [
+    "AS Roma v Lille OSC, 2 October 2025",
+    "Mile Svilar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mile Svilar"
+    ]
+   ],
+   "photoKey": "milesvilar",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mile Svilar\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2495 x 4027: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:31:14.463Z"
+}

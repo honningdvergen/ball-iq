@@ -1,0 +1,86 @@
+{
+ "id": "Q29988852",
+ "name": "Angel Gomes",
+ "era": "playing now",
+ "rank": 5337,
+ "category": "Angel Gomes",
+ "categoriesOnRecord": [
+  "Angel Gomes"
+ ],
+ "p18": [
+  "RC Lens - Lille OSC (17-09-2021) 40 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 5,
+  "description: another player's last name": 4,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Angel Gomes"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "RC Lens - Lille OSC (08-10-2023) 37 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 37.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 16.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 40 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 40.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Angel Gomes Manchester United U18 (cropped)2.jpg",
+   "description: another player's last name",
+   "north"
+  ],
+  [
+   "Angel Gomes Manchester United U18 2017-11-19 (cropped).jpg",
+   "description: another player's last name",
+   "north"
+  ],
+  [
+   "Angel Gomes Manchester United U18 2017-11-19.jpg",
+   "description: another player's last name",
+   "north"
+  ],
+  [
+   "Angel Gomes.png",
+   "description: another player's last name",
+   "north"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:32:28.519Z"
+}

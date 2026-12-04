@@ -1,0 +1,35 @@
+{
+ "id": "Q21573188",
+ "name": "Jhon Lucumí",
+ "era": "playing now",
+ "rank": 6130,
+ "category": "Jhon Lucumí",
+ "categoriesOnRecord": [
+  "Jhon Lucumí"
+ ],
+ "p18": [
+  "Jhon Lucumí September 2019.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 8
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jhon Lucumí"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:39:38.048Z"
+}

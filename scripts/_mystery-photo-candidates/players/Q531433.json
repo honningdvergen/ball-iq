@@ -1,0 +1,87 @@
+{
+ "id": "Q531433",
+ "name": "Samir Ujkani",
+ "era": "playing now",
+ "rank": 5571,
+ "category": "Samir Ujkani",
+ "categoriesOnRecord": [
+  "Samir Ujkani"
+ ],
+ "p18": [
+  "Samir Ujkani.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Samir Ujkani"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Hekuran Kryeziu and Samir Ujkani (cropped).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Samir Ujkani.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Samir_Ujkani.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Samir_Ujkani.JPG/500px-Samir_Ujkani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 816,
+    "h": 1119,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Samir_Ujkani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Bart ryker",
+   "date": "2011-07-18",
+   "object": "Samir Ujkani",
+   "desc": "Samir Ujkani",
+   "cats": [
+    "Players of Kosovo national association football team",
+    "Samir Ujkani"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Samir Ujkani"
+    ]
+   ],
+   "photoKey": "samirujkani",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "816 x 1119: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:33:04.467Z"
+}

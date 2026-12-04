@@ -1,0 +1,56 @@
+{
+ "id": "Q51389133",
+ "name": "Alessandro Buongiorno",
+ "era": "playing now",
+ "rank": 5725,
+ "category": "Alessandro Buongiorno",
+ "categoriesOnRecord": [
+  "Alessandro Buongiorno"
+ ],
+ "p18": [
+  "Lens - Torino FC (02-08-2023) 47 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Alessandro Buongiorno"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Lens - Torino FC (02-08-2023) 13.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 32.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 47 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 47.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:33:19.555Z"
+}

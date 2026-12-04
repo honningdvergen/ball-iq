@@ -1,0 +1,88 @@
+{
+ "id": "Q2113669",
+ "name": "Essaïd Belkalem",
+ "era": "playing now",
+ "rank": 5755,
+ "category": "Essaïd Belkalem",
+ "categoriesOnRecord": [
+  "Essaïd Belkalem"
+ ],
+ "p18": [
+  "Algérie - Arménie - 20140531 - Essaid Belkalem.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Essaïd Belkalem"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Algérie - Arménie - 20140531 - Adlan Guedioura (17), Essaid Belkalem (4) et Aissa Mandi (20).jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Algérie - Arménie - 20140531 - Essaid Belkalem.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Essaid_Belkalem.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Essaid_Belkalem.jpg/500px-Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Essaid_Belkalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 1706,
+    "h": 2576,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Alg%C3%A9rie_-_Arm%C3%A9nie_-_20140531_-_Essaid_Belkalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-05-31 17:01:24",
+   "object": "Algérie - Arménie - 20140531 - Essaid Belkalem",
+   "desc": "Algérie - Arménie - 20140531 - Essaid Belkalem",
+   "cats": [
+    "Algeria - Armenia, 31 May 2014",
+    "Essaïd Belkalem"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Essaïd Belkalem"
+    ]
+   ],
+   "photoKey": "algeriearmenie20140531essaidbelkalem",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1706 x 2576: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:33:28.814Z"
+}

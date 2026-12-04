@@ -1,0 +1,43 @@
+{
+ "id": "Q611923",
+ "name": "Pizzi",
+ "era": "playing now",
+ "rank": 5626,
+ "category": "Luís Miguel Afonso Fernandes",
+ "categoriesOnRecord": [
+  "Luís Miguel Afonso Fernandes"
+ ],
+ "p18": [
+  "Pizzi Celta-Depor.JPG"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luís Miguel Afonso Fernandes"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Benf-Zen 2016 (6).jpg",
+   "description: another player's last name",
+   "luis"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:33:08.606Z"
+}

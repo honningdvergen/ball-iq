@@ -1,0 +1,329 @@
+{
+ "id": "Q20641574",
+ "name": "Lucas Tousart",
+ "era": "playing now",
+ "rank": 6096,
+ "category": "Lucas Tousart",
+ "categoriesOnRecord": [
+  "Lucas Tousart"
+ ],
+ "p18": [
+  "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0300.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 12,
+  "a scene, by its text": 1,
+  "its text names another player": 1,
+  "also in another person's category": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Lucas Tousart"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "doubts": [
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0172.jpg",
+   "its text names another player",
+   "\"konrad laimer\""
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0261.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Lukas Klostermann\")"
+  ],
+  [
+   "France - England U19, 20150331 61.JPG",
+   "also in another person's category",
+   "also in a category of another player (\"Izzy Brown\")"
+  ],
+  [
+   "France - England U19, 20150331 63.JPG",
+   "also in another person's category",
+   "also in a category of another player (\"Izzy Brown\")"
+  ],
+  [
+   "France - England U19, 20150331 68.JPG",
+   "also in another person's category",
+   "also in a category of another player (\"Izzy Brown\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0300.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0300.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0300.jpg/500px-20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-02",
+   "object": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0300",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais; Lucas Tousart (Olympique Lyonnais, 29); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2019/20 CL Match RB Leipzig - Olympique Lyonnais",
+    "Lucas Tousart"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Lucas Tousart"
+    ]
+   ],
+   "photoKey": "20191002fussballmanneruefachampionsleaguerbleipzigolympiquelyonnaisbysteprostp0300",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "France - England U19, 20150331 53.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_53.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/France_-_England_U19%2C_20150331_53.jpg/500px-France_-_England_U19%2C_20150331_53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 693,
+    "original": false
+   },
+   "original": {
+    "w": 712,
+    "h": 987,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/France_-_England_U19%2C_20150331_53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Buff",
+   "date": "2015-03-31 20:26:57",
+   "object": "France - England U19, 20150331 53",
+   "desc": "Photographie prise lors du match opposant la France à l' Angleterre pour les qualifications du championnat d'Europe de football des moins de 19 ans 2015 au stade Louis-Villemer de Saint-Lô le 31 mars 2015. Ici, Lucas Tousart .",
+   "cats": [
+    "France vs England U19, 31st March 2015",
+    "Lucas Tousart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Tousart"
+    ]
+   ],
+   "photoKey": "franceenglandu192015033153",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Tousart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "712 x 987: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "France - England U19, 20150331 01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:France_-_England_U19,_20150331_01.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/France_-_England_U19%2C_20150331_01.JPG/500px-France_-_England_U19%2C_20150331_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 624,
+    "h": 872,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/France_-_England_U19%2C_20150331_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "S. Plaine",
+   "date": "2015-03-31 18:35:58",
+   "object": "France - England U19, 20150331 01",
+   "desc": "Photographie prise lors du match opposant la France à l' Angleterre pour les qualifications du championnat d'Europe de football des moins de 19 ans 2015 au stade Louis-Villemer de Saint-Lô le 31 mars 2015. Ici, Lucas Tousart .",
+   "cats": [
+    "France vs England U19, 31st March 2015",
+    "Lucas Tousart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Tousart"
+    ]
+   ],
+   "photoKey": "franceenglandu192015033101",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Tousart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "624 x 872: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0258.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0258.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0258.jpg/500px-20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-02",
+   "object": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0258",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais; Lucas Tousart (Olympique Lyonnais, 29); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2019/20 CL Match RB Leipzig - Olympique Lyonnais",
+    "Lucas Tousart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Tousart"
+    ]
+   ],
+   "photoKey": "20191002fussballmanneruefachampionsleaguerbleipzigolympiquelyonnaisbysteprostp0258",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Tousart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0259.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0259.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0259.jpg/500px-20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0259.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0259.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-02",
+   "object": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0259",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais; Lucas Tousart (Olympique Lyonnais, 29); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2019/20 CL Match RB Leipzig - Olympique Lyonnais",
+    "Lucas Tousart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Tousart"
+    ]
+   ],
+   "photoKey": "20191002fussballmanneruefachampionsleaguerbleipzigolympiquelyonnaisbysteprostp0259",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Tousart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0332.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20191002_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0332.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0332.jpg/500px-20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/20191002_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Olympique_Lyonnais_by_Stepro_StP_0332.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-10-02",
+   "object": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0332",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais; Lucas Tousart (Olympique Lyonnais, 29); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2019/20 CL Match RB Leipzig - Olympique Lyonnais",
+    "Lucas Tousart"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Lucas Tousart"
+    ]
+   ],
+   "photoKey": "20191002fussballmanneruefachampionsleaguerbleipzigolympiquelyonnaisbysteprostp0332",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Lucas Tousart\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T02:39:34.089Z"
+}

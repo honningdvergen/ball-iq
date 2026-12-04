@@ -1,0 +1,108 @@
+{
+ "id": "Q17350546",
+ "name": "Famara Diedhiou",
+ "era": "playing now",
+ "rank": 6004,
+ "category": "Famara Diédhiou",
+ "categoriesOnRecord": [
+  "Famara Diédhiou"
+ ],
+ "p18": [
+  "Famara Diédhiou 2019.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 42,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Famara Diédhiou"
+   ],
+   "files": 50,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 50,
+ "someoneElse": [
+  [
+   "Cafouillage entre sénégalais et guinéens.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Célébrations CAN 2021 au Cameroun, Aliou Cissé.jpg",
+   "another player's whole name",
+   "aliou cisse"
+  ],
+  [
+   "Entrée des équipes du Senegal et du Burkina.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Phase de match entre la Guinee Equatoriale et le Senegal.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Phase de match entre le Senegal et la Guinee Equatoriale.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Famara Diédhiou 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Famara_Di%C3%A9dhiou_2019.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Famara_Di%C3%A9dhiou_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 413,
+    "h": 540,
+    "original": true
+   },
+   "original": {
+    "w": 413,
+    "h": 540,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Famara_Di%C3%A9dhiou_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "DAKARACTU TV HD",
+   "date": "2019-11-11",
+   "object": "Famara Diédhiou 2019",
+   "desc": "Famara Diédhiou in 2019",
+   "cats": [
+    "Famara Diédhiou"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Famara Diédhiou"
+    ]
+   ],
+   "photoKey": "famaradiedhiou2019",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "413 x 540: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:34:34.546Z"
+}

@@ -1,0 +1,339 @@
+{
+ "id": "Q77538",
+ "name": "Fatmire Alushi",
+ "era": "playing now",
+ "rank": 5936,
+ "category": "Fatmire Bajramaj",
+ "categoriesOnRecord": [
+  "Fatmire Bajramaj"
+ ],
+ "p18": [
+  "Fatmire Bajramaj 2013 1.jpg",
+  "20150426 PSG vs Wolfsburg 194.jpg",
+  "Fatmire Bajramaj 02.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 7,
+  "under 400 px, or very wide": 6,
+  "his whole name is not in its name or description": 11,
+  "its text names another player": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fatmire Bajramaj"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fatmire Bajramaj",
+    "Fatmire Bajramaj by year"
+   ],
+   "files": 0,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fatmire Bajramaj",
+    "Fatmire Bajramaj by year",
+    "Fatmire Bajramaj in 2009"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fatmire Bajramaj",
+    "Fatmire Bajramaj by year",
+    "Fatmire Bajramaj in 2010"
+   ],
+   "files": 1,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fatmire Bajramaj",
+    "Fatmire Bajramaj by year",
+    "Fatmire Bajramaj in 2011"
+   ],
+   "files": 13,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fatmire Bajramaj",
+    "Fatmire Bajramaj by year",
+    "Fatmire Bajramaj in 2013"
+   ],
+   "files": 2,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fatmire Bajramaj",
+    "Fatmire Bajramaj by year",
+    "Fatmire Bajramaj in 2014"
+   ],
+   "files": 3,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Fatmire Bajramaj",
+    "Fatmire Bajramaj by year",
+    "Fatmire Bajramaj in 2015"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 32,
+ "someoneElse": [
+  [
+   "20150426 PSG vs Wolfsburg 180.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "20150426 PSG vs Wolfsburg 190.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "20150426 PSG vs Wolfsburg 191.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "20150426 PSG vs Wolfsburg 194.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "20150426 PSG vs Wolfsburg 197.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "20150426 PSG vs Wolfsburg 199.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "20150503 PSG vs Rodez 003.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "FFWM2011 FRA-GER 20110705 imBorussiapark006.jpg",
+   "its text names another player",
+   "\"celia sasic\""
+  ],
+  [
+   "20141015 - PSG-Twente - PSG 01 (cropped).jpg",
+   "its text names another player",
+   "\"caroline seger\""
+  ],
+  [
+   "20141015 - PSG-Twente - PSG 01.jpg",
+   "its text names another player",
+   "\"caroline seger\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fatmire Bajramaj 2013 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fatmire_Bajramaj_2013_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fatmire_Bajramaj_2013_1.jpg/500px-Fatmire_Bajramaj_2013_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 667,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Fatmire_Bajramaj_2013_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas Rodenbücher",
+   "date": "2013-06-15 17:36:18",
+   "object": "Fatmire Bajramaj 2013 1",
+   "desc": "German international footballer Fatmire Bajramaj",
+   "cats": [
+    "Fatmire Bajramaj in 2013",
+    "Photographs by Thomas Rodenbücher"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Fatmire Bajramaj",
+     "Fatmire Bajramaj by year",
+     "Fatmire Bajramaj in 2013"
+    ]
+   ],
+   "photoKey": "fatmirebajramaj20131",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "667 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Fatmire Bajramaj 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fatmire_Bajramaj_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fatmire_Bajramaj_2011.jpg/500px-Fatmire_Bajramaj_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Fatmire_Bajramaj_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "xtranews.de",
+   "date": "2011-12-10 14:28:26",
+   "object": "Fatmire Bajramaj 2011",
+   "desc": "Fatmire Bajramaj, 1. FFC Frankfurt",
+   "cats": [
+    "Fatmire Bajramaj in 2011"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fatmire Bajramaj",
+     "Fatmire Bajramaj by year",
+     "Fatmire Bajramaj in 2011"
+    ]
+   ],
+   "photoKey": "fatmirebajramaj2011",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fatmire Bajramaj > Fatmire Bajramaj by year > Fatmire Bajramaj in 2011\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15, agreeing with its subcategory's year",
+    "2592 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "20141015 - PSG-Twente - Fatmire Alushi 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20141015_-_PSG-Twente_-_Fatmire_Alushi_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/20141015_-_PSG-Twente_-_Fatmire_Alushi_01.jpg/500px-20141015_-_PSG-Twente_-_Fatmire_Alushi_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/20141015_-_PSG-Twente_-_Fatmire_Alushi_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pierre-Yves Beaudouin",
+   "date": "2014-10-15 20:19:30",
+   "object": "20141015 - PSG-Twente - Fatmire Alushi 01",
+   "desc": "UEFA Women's Champions League, PSG - Twente, 15 October 2014",
+   "cats": [
+    "Fatmire Bajramaj in 2014",
+    "PSG - Twente, 15 October 2014"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fatmire Bajramaj",
+     "Fatmire Bajramaj by year",
+     "Fatmire Bajramaj in 2014"
+    ]
+   ],
+   "photoKey": "20141015psgtwentefatmirealushi01",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fatmire Bajramaj > Fatmire Bajramaj by year > Fatmire Bajramaj in 2014\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15, agreeing with its subcategory's year",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Fatmire Bajramaj.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fatmire_Bajramaj.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Fatmire_Bajramaj.jpg/500px-Fatmire_Bajramaj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 418,
+    "original": false
+   },
+   "original": {
+    "w": 3328,
+    "h": 2779,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Fatmire_Bajramaj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bundeswehr-Fotos",
+   "date": "2009-11-06 17:06",
+   "object": "Fatmire Bajramaj",
+   "desc": "Die Hauptgefreite Lira Bajramaj, Fußballerin bei Turbine Potsdam und Nationalspielerin während des Trainings. ©Bundeswehr/Bienert",
+   "cats": [
+    "Fatmire Bajramaj in 2010"
+   ],
+   "how": "subcategory",
+   "paths": [
+    [
+     "Fatmire Bajramaj",
+     "Fatmire Bajramaj by year",
+     "Fatmire Bajramaj in 2010"
+    ]
+   ],
+   "photoKey": "fatmirebajramaj",
+   "photoNumber": null,
+   "passed": [
+    "in \"Fatmire Bajramaj > Fatmire Bajramaj by year > Fatmire Bajramaj in 2010\", a subcategory whose title names him",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15, agreeing with its subcategory's year",
+    "3328 x 2779: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T02:34:10.759Z"
+}

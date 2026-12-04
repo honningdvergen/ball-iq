@@ -1,0 +1,35 @@
+{
+ "id": "Q15694381",
+ "name": "Hans Hateboer",
+ "era": "playing now",
+ "rank": 5016,
+ "category": "Hans Hateboer",
+ "categoriesOnRecord": [
+  "Hans Hateboer"
+ ],
+ "p18": [
+  "Hanshateboer.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "a scene, by its text": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hans Hateboer"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:31:24.473Z"
+}

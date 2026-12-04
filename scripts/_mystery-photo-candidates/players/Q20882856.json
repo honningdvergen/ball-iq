@@ -1,0 +1,162 @@
+{
+ "id": "Q20882856",
+ "name": "Andrea Conti",
+ "era": "playing now",
+ "rank": 4881,
+ "category": "Andrea Conti (footballer, born 1994)",
+ "categoriesOnRecord": [
+  "Andrea Conti (footballer, born 1994)"
+ ],
+ "p18": [
+  "Andrea Conti 01.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andrea Conti (footballer, born 1994)"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andrea Conti 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrea_Conti_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Andrea_Conti_01.jpg/500px-Andrea_Conti_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1192,
+    "original": false
+   },
+   "original": {
+    "w": 832,
+    "h": 1984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Andrea_Conti_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-10-30 14:20:48",
+   "object": "Andrea Conti 01",
+   "desc": "Andrea Conti, calciatore italiano",
+   "cats": [
+    "Andrea Conti (footballer, born 1994)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Andrea Conti (footballer, born 1994)"
+    ]
+   ],
+   "photoKey": "andreaconti01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "832 x 1984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Andrea Conti 01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrea_Conti_01_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Andrea_Conti_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 420,
+    "h": 560,
+    "original": true
+   },
+   "original": {
+    "w": 420,
+    "h": 560,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Andrea_Conti_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-10-30 14:20:48",
+   "object": "Andrea Conti 01 (cropped)",
+   "desc": "Andrea Conti, calciatore italiano",
+   "cats": [
+    "Andrea Conti (footballer, born 1994)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrea Conti (footballer, born 1994)"
+    ]
+   ],
+   "photoKey": "andreaconti01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrea Conti (footballer, born 1994)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "420 x 560: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Andrea Conti 01 (edited).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrea_Conti_01_(edited).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Andrea_Conti_01_%28edited%29.jpg/500px-Andrea_Conti_01_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1323,
+    "h": 1984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Andrea_Conti_01_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-10-30 14:20:48",
+   "object": "Andrea Conti 01 (edited)",
+   "desc": "Andrea Conti, calciatore italiano",
+   "cats": [
+    "Andrea Conti (footballer, born 1994)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrea Conti (footballer, born 1994)"
+    ]
+   ],
+   "photoKey": "andreaconti01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrea Conti (footballer, born 1994)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1323 x 1984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:30:50.459Z"
+}

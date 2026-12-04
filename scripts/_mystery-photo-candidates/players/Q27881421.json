@@ -1,0 +1,123 @@
+{
+ "id": "Q27881421",
+ "name": "Riccardo Orsolini",
+ "era": "playing now",
+ "rank": 5664,
+ "category": "Riccardo Orsolini",
+ "categoriesOnRecord": [
+  "Riccardo Orsolini"
+ ],
+ "p18": [
+  "Riccardo Orsolini.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Riccardo Orsolini"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Riccardo Orsolini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Riccardo_Orsolini.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Riccardo_Orsolini.jpg/500px-Riccardo_Orsolini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 520,
+    "original": false
+   },
+   "original": {
+    "w": 5304,
+    "h": 5517,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Riccardo_Orsolini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pietro Luca Cassarino",
+   "date": "2025-05-25 16:28:49",
+   "object": "Riccardo Orsolini",
+   "desc": "Bologna FC player Riccardo Orsolini with the Coppa Italia in May 2025",
+   "cats": [
+    "Riccardo Orsolini"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Riccardo Orsolini"
+    ]
+   ],
+   "photoKey": "riccardoorsolini",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5304 x 5517: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Coppa Italia Bologna.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Coppa_Italia_Bologna.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Coppa_Italia_Bologna.jpg/500px-Coppa_Italia_Bologna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Coppa_Italia_Bologna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Pietro Luca Cassarino",
+   "date": "2025-05-25 16:28:49",
+   "object": "Coppa Italia Bologna",
+   "desc": "Bologna FC player Riccardo Orsolini and owner Joey Saputo with the Coppa Italia during the parade in Bologna",
+   "cats": [
+    "2024-2025 Coppa Italia",
+    "Bologna FC 1909",
+    "Giovanni Fabbian",
+    "Joey Saputo",
+    "Riccardo Orsolini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Riccardo Orsolini"
+    ]
+   ],
+   "photoKey": "coppaitaliabologna",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Riccardo Orsolini\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:33:12.472Z"
+}

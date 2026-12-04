@@ -1,0 +1,49 @@
+{
+ "id": "Q60407856",
+ "name": "Saud Abdulhamid",
+ "era": "playing now",
+ "rank": 5732,
+ "category": "Saud Abdulhamid",
+ "categoriesOnRecord": [
+  "Saud Abdulhamid"
+ ],
+ "p18": [
+  "Saudi Arabia v Oman (2) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 1,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Saud Abdulhamid"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Chris Richards, 2025 CONCACAF Gold Cup, 01.jpg",
+   "another player's whole name",
+   "chris richards"
+  ],
+  [
+   "Saud Abdulhamid and Rodrigo Bentancur (Saudi Arabia v Uruguay, 2026 FIFA World Cup).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:33:24.493Z"
+}

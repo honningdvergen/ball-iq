@@ -1,0 +1,121 @@
+{
+ "id": "Q422012",
+ "name": "Andrea Petagna",
+ "era": "playing now",
+ "rank": 5982,
+ "category": "Andrea Petagna",
+ "categoriesOnRecord": [
+  "Andrea Petagna"
+ ],
+ "p18": [
+  "AndreaPetagna 02.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Andrea Petagna"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Andrea Petagna 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrea_Petagna_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Andrea_Petagna_02.jpg/500px-Andrea_Petagna_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1158,
+    "original": false
+   },
+   "original": {
+    "w": 774,
+    "h": 1792,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Andrea_Petagna_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-10-30 14:17:34",
+   "object": "Andrea Petagna 02",
+   "desc": "Andrea Petagna, calciatore italiano",
+   "cats": [
+    "Andrea Petagna"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrea Petagna"
+    ]
+   ],
+   "photoKey": "andreapetagna02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrea Petagna\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "774 x 1792: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Andrea Petagna 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andrea_Petagna_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Andrea_Petagna_01.jpg/500px-Andrea_Petagna_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1030,
+    "original": false
+   },
+   "original": {
+    "w": 674,
+    "h": 1389,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Andrea_Petagna_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ago76",
+   "date": "2016-10-30 15:25:58",
+   "object": "Andrea Petagna 01",
+   "desc": "Andrea Petagna, calciatore italiano",
+   "cats": [
+    "Andrea Petagna"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Andrea Petagna"
+    ]
+   ],
+   "photoKey": "andreapetagna01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Andrea Petagna\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "674 x 1389: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:34:22.525Z"
+}

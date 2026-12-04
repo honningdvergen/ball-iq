@@ -1,0 +1,352 @@
+{
+ "id": "Q18402294",
+ "name": "Rolando Mandragora",
+ "era": "playing now",
+ "rank": 5169,
+ "category": "Rolando Mandragora",
+ "categoriesOnRecord": [
+  "Rolando Mandragora"
+ ],
+ "p18": [
+  "Mandragora Udinese (cropped).png"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Rolando Mandragora"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Rolando Mandragora, Alessandro Perrotti and Lapo Deli 25072026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mandragora Udinese (cropped).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Mandragora_Udinese_(cropped).png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Mandragora_Udinese_%28cropped%29.png/500px-Mandragora_Udinese_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 673,
+    "h": 910,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Mandragora_Udinese_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Photo by Fuarceudin1896 Cropped by Serg Stallone",
+   "date": "2018-07-10",
+   "object": "Mandragora Udinese (cropped)",
+   "desc": "Italian footballer Rolando Mandragora with Udinese Calcio in the 2018–19 season.",
+   "cats": [
+    "Rolando Mandragora"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Rolando Mandragora"
+    ]
+   ],
+   "photoKey": "mandragoraudinese",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "673 x 910: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Rolando Mandragora 25072026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolando_Mandragora_25072026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Rolando_Mandragora_25072026_%281%29.jpg/500px-Rolando_Mandragora_25072026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 616,
+    "original": false
+   },
+   "original": {
+    "w": 1671,
+    "h": 2059,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Rolando_Mandragora_25072026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 13:38:46",
+   "object": "Rolando Mandragora 25072026 (1)",
+   "desc": "Rolando Mandragora arriving at Loftus Road prior to the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026",
+    "Rolando Mandragora"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rolando Mandragora"
+    ]
+   ],
+   "photoKey": "rolandomandragora250720261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rolando Mandragora\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1671 x 2059: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Rolando Mandragora 25072026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolando_Mandragora_25072026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Rolando_Mandragora_25072026_%282%29.jpg/500px-Rolando_Mandragora_25072026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 942,
+    "original": false
+   },
+   "original": {
+    "w": 2063,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Rolando_Mandragora_25072026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 14:29:39",
+   "object": "Rolando Mandragora 25072026 (2)",
+   "desc": "Rolando Mandragora warming up at Loftus Road prior to the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026",
+    "Rolando Mandragora"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rolando Mandragora"
+    ]
+   ],
+   "photoKey": "rolandomandragora250720262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rolando Mandragora\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2063 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mandragora Udinese.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Mandragora_Udinese.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Mandragora_Udinese.png/500px-Mandragora_Udinese.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 716,
+    "original": false
+   },
+   "original": {
+    "w": 899,
+    "h": 1288,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Mandragora_Udinese.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fuarceudin1896",
+   "date": "2018-07-10",
+   "object": "Mandragora Udinese",
+   "desc": "Italian footballer Rolando Mandragora with Udinese Calcio in the 2018–19 season.",
+   "cats": [
+    "Rolando Mandragora"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rolando Mandragora"
+    ]
+   ],
+   "photoKey": "mandragoraudinese",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rolando Mandragora\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "899 x 1288: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Rolando Mandragora 25072026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolando_Mandragora_25072026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rolando_Mandragora_25072026_%283%29.jpg/500px-Rolando_Mandragora_25072026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 638,
+    "original": false
+   },
+   "original": {
+    "w": 3047,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Rolando_Mandragora_25072026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 14:35:25",
+   "object": "Rolando Mandragora 25072026 (3)",
+   "desc": "warming up at Loftus Road prior to the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026",
+    "Rolando Mandragora"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rolando Mandragora"
+    ]
+   ],
+   "photoKey": "rolandomandragora250720263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rolando Mandragora\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3047 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Rolando Mandragora 25072026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolando_Mandragora_25072026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rolando_Mandragora_25072026_%284%29.jpg/500px-Rolando_Mandragora_25072026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 565,
+    "original": false
+   },
+   "original": {
+    "w": 3053,
+    "h": 3451,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Rolando_Mandragora_25072026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 14:35:40",
+   "object": "Rolando Mandragora 25072026 (4)",
+   "desc": "Rolando Mandragora warming up at Loftus Road prior to the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026",
+    "Rolando Mandragora"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rolando Mandragora"
+    ]
+   ],
+   "photoKey": "rolandomandragora250720264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rolando Mandragora\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3053 x 3451: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Rolando Mandragora 25072026 (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rolando_Mandragora_25072026_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Rolando_Mandragora_25072026_%286%29.jpg/500px-Rolando_Mandragora_25072026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3463,
+    "h": 2295,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Rolando_Mandragora_25072026_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 16:39:20",
+   "object": "Rolando Mandragora 25072026 (6)",
+   "desc": "Rolando Mandragora about to take a throw-in during the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Brando Mazzeo",
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026",
+    "Rolando Mandragora",
+    "Ziyad Larkeche"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Rolando Mandragora"
+    ]
+   ],
+   "photoKey": "rolandomandragora250720266",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Rolando Mandragora\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3463 x 2295: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T02:31:50.514Z"
+}

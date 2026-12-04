@@ -1,0 +1,71 @@
+{
+ "id": "Q59915117",
+ "name": "Mohammed Salisu",
+ "era": "playing now",
+ "rank": 4330,
+ "category": "Mohammed Salisu",
+ "categoriesOnRecord": [
+  "Mohammed Salisu"
+ ],
+ "p18": [
+  "Salisu asse asm 2425.png"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "file name: another player's last name": 4,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mohammed Salisu"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Manchester United v Southampton, 12 February 2022 (23) (Tino Livramento cropped).jpg",
+   "another player's whole name",
+   "tino livramento"
+  ],
+  [
+   "Mohammed Salisu, Real Valladolid-Valencia CF, 2019-05-18 (53) (cropped).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (128).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (129).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (53).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mohammed Salisu 2022.jpg",
+   "description: another player's last name",
+   "mohamed"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:29:40.485Z"
+}
