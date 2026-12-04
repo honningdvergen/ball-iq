@@ -293,5 +293,21 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:35:44.336Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 44,
+  "removed": {
+   "already in his lists": 28,
+   "a scene, by its name": 11,
+   "also in another person's category": 4,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:50:59.898Z",
+  "sharpFloor": 600
  }
 }

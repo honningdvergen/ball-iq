@@ -940,5 +940,696 @@
   },
   "added": 0,
   "at": "2026-12-04T07:35:38.312Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 99,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 14,
+   "its text names another player": 2,
+   "description: another player's last name": 3,
+   "not sharp enough (under 600)": 4,
+   "face: soft or blurred face": 9,
+   "face: low face confidence": 5,
+   "face: profile: not facing the camera": 17,
+   "face: more than one face": 12,
+   "face: no face": 12,
+   "face: dark, lookingDown": 1,
+   "face: lookingDown": 1,
+   "face: wide": 1
+  },
+  "measured": 70,
+  "kept": 8,
+  "list": [
+   {
+    "order": 15,
+    "file": "B24AMSM0152 (53464613300).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0152_(53464613300).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/B24AMSM0152_%2853464613300%29.jpg/500px-B24AMSM0152_%2853464613300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 654,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2196,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/B24AMSM0152_%2853464613300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2024-01-14 23:14",
+    "object": "B24AMSM0152 (53464613300)",
+    "desc": "B24AMSM0152",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Serhou Guirassy in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Serhou Guirassy",
+      "Serhou Guirassy by year",
+      "Serhou Guirassy in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm015253464613300",
+    "photoNumber": "53464613300",
+    "passed": [
+     "in his own year folder \"Serhou Guirassy in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2196: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 1,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.008,
+      "sharp": 1013,
+      "quality": null,
+      "lum": 175,
+      "faceShare": 0.42,
+      "pitch": -1,
+      "faces": 1,
+      "facePx": 96
+     },
+     "face": {
+      "x": 0.3645270764827728,
+      "y": 0.14756251871585846,
+      "w": 0.19165685772895813,
+      "h": 0.14652462303638458,
+      "conf": 0.9303207993507385
+     },
+     "crop": {
+      "x": 0.2305,
+      "y": 0.028,
+      "s": 0.4563,
+      "side": 767,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 80,
+     "rank": 1
+    }
+   },
+   {
+    "order": 30,
+    "file": "0K8A7282.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:0K8A7282.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/0K8A7282.jpg/500px-0K8A7282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 552,
+     "original": false
+    },
+    "original": {
+     "w": 3022,
+     "h": 3337,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/0K8A7282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2025-09-05 13:34:31",
+    "object": "0K8A7282",
+    "desc": "Eliminatoria Copa del Mundo 2026: Somalia 0-3 Guinea",
+    "cats": [
+     "Guinea v Somalia, 5 September 2025",
+     "Serhou Guirassy in 2025"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Serhou Guirassy",
+      "Serhou Guirassy by year",
+      "Serhou Guirassy in 2025"
+     ]
+    ],
+    "photoKey": "0k8a7282",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Serhou Guirassy in 2025\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2025, after he was 15",
+     "3022 x 3337: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 5,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.042,
+      "sharp": 823,
+      "quality": null,
+      "lum": 161,
+      "faceShare": 0.42,
+      "pitch": -7,
+      "faces": 1,
+      "facePx": 101
+     },
+     "face": {
+      "x": 0.40221935510635376,
+      "y": 0.1815740168094635,
+      "w": 0.20208793878555298,
+      "h": 0.18312138319015503,
+      "conf": 0.8838545680046082
+     },
+     "crop": {
+      "x": 0.2544,
+      "y": 0.0324,
+      "s": 0.4812,
+      "side": 1454,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 80,
+     "rank": 2
+    }
+   },
+   {
+    "order": 4,
+    "file": "B24AMSM0057 (53464614230).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0057_(53464614230).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/B24AMSM0057_%2853464614230%29.jpg/500px-B24AMSM0057_%2853464614230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 622,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2090,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/B24AMSM0057_%2853464614230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2024-01-14 23:14",
+    "object": "B24AMSM0057 (53464614230)",
+    "desc": "B24AMSM0057",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Serhou Guirassy in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Serhou Guirassy",
+      "Serhou Guirassy by year",
+      "Serhou Guirassy in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm005753464614230",
+    "photoNumber": "53464614230",
+    "passed": [
+     "in his own year folder \"Serhou Guirassy in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2090: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 1,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.007,
+      "sharp": 1276,
+      "quality": null,
+      "lum": 196,
+      "faceShare": 0.42,
+      "pitch": -1,
+      "faces": 1,
+      "facePx": 86
+     },
+     "face": {
+      "x": 0.3938635289669037,
+      "y": 0.15395447611808777,
+      "w": 0.17288628220558167,
+      "h": 0.1389784812927246,
+      "conf": 0.8716305494308472
+     },
+     "crop": {
+      "x": 0.2729,
+      "y": 0.0406,
+      "s": 0.4116,
+      "side": 692,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 79,
+     "rank": 3
+    }
+   },
+   {
+    "order": 13,
+    "file": "B24AMSM0060 (53464328173).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0060_(53464328173).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/B24AMSM0060_%2853464328173%29.jpg/500px-B24AMSM0060_%2853464328173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 625,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2100,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/B24AMSM0060_%2853464328173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2024-01-14 23:14",
+    "object": "B24AMSM0060 (53464328173)",
+    "desc": "B24AMSM0060",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Serhou Guirassy in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Serhou Guirassy",
+      "Serhou Guirassy by year",
+      "Serhou Guirassy in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm006053464328173",
+    "photoNumber": "53464328173",
+    "passed": [
+     "in his own year folder \"Serhou Guirassy in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2100: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 0,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.002,
+      "sharp": 1084,
+      "quality": null,
+      "lum": 200,
+      "faceShare": 0.42,
+      "pitch": 5,
+      "faces": 1,
+      "facePx": 81
+     },
+     "face": {
+      "x": 0.4079517126083374,
+      "y": 0.15869450569152832,
+      "w": 0.16286003589630127,
+      "h": 0.13029038906097412,
+      "conf": 0.7682678699493408
+     },
+     "crop": {
+      "x": 0.2961,
+      "y": 0.0524,
+      "s": 0.3878,
+      "side": 651,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 79,
+     "rank": 4
+    }
+   },
+   {
+    "order": 29,
+    "file": "0K8A7213 (53437319742).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:0K8A7213_(53437319742).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/0K8A7213_%2853437319742%29.jpg/500px-0K8A7213_%2853437319742%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 589,
+     "original": false
+    },
+    "original": {
+     "w": 3098,
+     "h": 3648,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/0K8A7213_%2853437319742%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2024-01-02 13:50",
+    "object": "0K8A7213 (53437319742)",
+    "desc": "0K8A7213",
+    "cats": [
+     "Guinea Training Sessions on 2 January 2024",
+     "José Kanté",
+     "Serhou Guirassy in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Serhou Guirassy",
+      "Serhou Guirassy by year",
+      "Serhou Guirassy in 2024"
+     ]
+    ],
+    "photoKey": "0k8a721353437319742",
+    "photoNumber": "53437319742",
+    "passed": [
+     "in his own year folder \"Serhou Guirassy in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "3098 x 3648: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 7,
+      "roll": 0,
+      "eyes": 2,
+      "noseOffset": 0.076,
+      "sharp": 948,
+      "quality": null,
+      "lum": 100,
+      "faceShare": 0.42,
+      "pitch": -1,
+      "faces": 1,
+      "facePx": 79
+     },
+     "face": {
+      "x": 0.397876501083374,
+      "y": 0.1427028477191925,
+      "w": 0.15851151943206787,
+      "h": 0.13456574082374573,
+      "conf": 0.884704053401947
+     },
+     "crop": {
+      "x": 0.2781,
+      "y": 0.0329,
+      "s": 0.3774,
+      "side": 1169,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 76,
+     "rank": 5
+    }
+   },
+   {
+    "order": 3,
+    "file": "B24AMSM0056.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0056.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/B24AMSM0056.jpg/500px-B24AMSM0056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 632,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2123,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/B24AMSM0056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "feguifoot",
+    "date": "2024-01-14",
+    "object": "B24AMSM0056",
+    "desc": "Сборная Гвинеи",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Serhou Guirassy in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Serhou Guirassy",
+      "Serhou Guirassy by year",
+      "Serhou Guirassy in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm0056",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Serhou Guirassy in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2123: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 3,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.028,
+      "sharp": 1517,
+      "quality": null,
+      "lum": 204,
+      "faceShare": 0.42,
+      "pitch": -2,
+      "faces": 1,
+      "facePx": 93
+     },
+     "face": {
+      "x": 0.3915218412876129,
+      "y": 0.15957212448120117,
+      "w": 0.18651041388511658,
+      "h": 0.14754334092140198,
+      "conf": 0.9362424612045288
+     },
+     "crop": {
+      "x": 0.2586,
+      "y": 0.0392,
+      "s": 0.4441,
+      "side": 746,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 73,
+     "rank": 6
+    }
+   },
+   {
+    "order": 11,
+    "file": "B24AMSM0059 (53464328178).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0059_(53464328178).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/B24AMSM0059_%2853464328178%29.jpg/500px-B24AMSM0059_%2853464328178%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 612,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2056,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/B24AMSM0059_%2853464328178%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2024-01-14 23:14",
+    "object": "B24AMSM0059 (53464328178)",
+    "desc": "B24AMSM0059",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Serhou Guirassy in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Serhou Guirassy",
+      "Serhou Guirassy by year",
+      "Serhou Guirassy in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm005953464328178",
+    "photoNumber": "53464328178",
+    "passed": [
+     "in his own year folder \"Serhou Guirassy in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2056: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -8,
+      "roll": 2,
+      "eyes": 2,
+      "noseOffset": 0.069,
+      "sharp": 1372,
+      "quality": null,
+      "lum": 195,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 94
+     },
+     "face": {
+      "x": 0.37292659282684326,
+      "y": 0.15909898281097412,
+      "w": 0.1872273087501526,
+      "h": 0.15296444296836853,
+      "conf": 0.8642648458480835
+     },
+     "crop": {
+      "x": 0.2566,
+      "y": 0.0343,
+      "s": 0.4458,
+      "side": 749,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 72,
+     "rank": 7
+    }
+   },
+   {
+    "order": 9,
+    "file": "B24AMSM0058 (53464328183).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0058_(53464328183).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/B24AMSM0058_%2853464328183%29.jpg/500px-B24AMSM0058_%2853464328183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 627,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2107,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/B24AMSM0058_%2853464328183%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2024-01-14 23:14",
+    "object": "B24AMSM0058 (53464328183)",
+    "desc": "B24AMSM0058",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Serhou Guirassy in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Serhou Guirassy",
+      "Serhou Guirassy by year",
+      "Serhou Guirassy in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm005853464328183",
+    "photoNumber": "53464328183",
+    "passed": [
+     "in his own year folder \"Serhou Guirassy in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2107: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 8,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.081,
+      "sharp": 1312,
+      "quality": null,
+      "lum": 195,
+      "faceShare": 0.42,
+      "pitch": 1,
+      "faces": 1,
+      "facePx": 90
+     },
+     "face": {
+      "x": 0.38954636454582214,
+      "y": 0.14732444286346436,
+      "w": 0.18091824650764465,
+      "h": 0.14428120851516724,
+      "conf": 0.934741735458374
+     },
+     "crop": {
+      "x": 0.2528,
+      "y": 0.0297,
+      "s": 0.4308,
+      "side": 724,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 71,
+     "rank": 8
+    }
+   }
+  ],
+  "at": "2026-12-04T08:50:08.035Z",
+  "sharpFloor": 600
  }
 }

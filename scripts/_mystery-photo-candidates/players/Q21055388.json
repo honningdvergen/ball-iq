@@ -154,5 +154,23 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:35:45.738Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 6,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 1,
+   "description: another player's last name": 1,
+   "under 400 px, or very wide": 1,
+   "no standard-width thumbnail": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:51:13.805Z",
+  "sharpFloor": 600
  }
 }
