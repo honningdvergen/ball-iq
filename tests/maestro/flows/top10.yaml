@@ -12,9 +12,11 @@ tags: [daily]
 - extendedWaitUntil:
     visible: "Show me the list"
     timeout: 20000
+- takeScreenshot: "top10-1-board"
 - tapOn: "Show me the list"
 - tapOn: "Tap again to end the game.*"
 - extendedWaitUntil:
     visible: ".*(filled in above|A hard one today|The list, in full).*"
     timeout: 20000
+- takeScreenshot: "top10-9-finish"
 - runFlow: ../subflows/assert-alive.yaml

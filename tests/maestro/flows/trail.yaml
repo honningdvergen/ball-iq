@@ -7,6 +7,7 @@ tags: [daily]
 - extendedWaitUntil:
     visible: "Skip a guess.*"
     timeout: 20000
+- takeScreenshot: "trail-1-first-club"
 - repeat:
     while:
       visible: "Skip a guess.*"
@@ -16,4 +17,5 @@ tags: [daily]
 - extendedWaitUntil:
     visible: ".*(It was|Out of guesses).*"
     timeout: 20000
+- takeScreenshot: "trail-9-finish"
 - runFlow: ../subflows/assert-alive.yaml

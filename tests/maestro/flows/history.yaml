@@ -5,6 +5,7 @@ tags: [shell]
 - runFlow: ../subflows/fresh-guest.yaml
 - runFlow: { file: ../subflows/tab.yaml, env: { TAB: "history" } }
 - extendedWaitUntil: { visible: "New puzzles in.*", timeout: 15000 }
+- takeScreenshot: "history-1"
 - runFlow: ../subflows/assert-alive.yaml
 - runFlow: { file: ../subflows/tab.yaml, env: { TAB: "home" } }
 - extendedWaitUntil: { visible: "Today.s puzzles", timeout: 15000 }

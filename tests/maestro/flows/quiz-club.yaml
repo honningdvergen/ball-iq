@@ -10,4 +10,5 @@ tags: [quiz]
 - tapOn: "Wrexham.*"
 - tapOn: "Start quiz"
 - runFlow: ../subflows/answer-ten.yaml
+- takeScreenshot: "quiz-club-9-finish"
 - runFlow: ../subflows/assert-alive.yaml

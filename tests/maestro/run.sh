@@ -17,6 +17,10 @@
 #
 # One simulator OR one emulator at a time on this Mac, never beside a build.
 # Results: tests/maestro/out/<platform>-<time>/ (not committed).
+# Every iOS flow is also filmed (<flow>.mp4, the simulator's own recording) and
+# its takeScreenshot moments land in shots/. timing.py reads each film frame by
+# frame and writes timing.jsonl: how long the screen moves after each tap, to
+# the frame (about 17 ms), which a screenshot cannot show.
 set -u
 PLATFORM=${1:?ios or android}; TARGET=${2:?path to the .app or .apk}; shift 2
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -28,7 +32,7 @@ export MAESTRO_DRIVER_STARTUP_TIMEOUT=${MAESTRO_DRIVER_STARTUP_TIMEOUT:-180000}
 ADB=${ADB:-$HOME/Library/Android/sdk/platform-tools/adb}
 APP_ID=app.balliq
 FLOWS=("$@"); [ ${#FLOWS[@]} -eq 0 ] && FLOWS=("$HERE"/flows/*.yaml)
-FAILS=0; SUMMARY="$OUT/SUMMARY.txt"
+FAILS=0; SUMMARY="$OUT/SUMMARY.txt"; mkdir -p "$OUT/shots"
 say() { echo "$*" | tee -a "$SUMMARY"; }
 
 if [ "$PLATFORM" = ios ]; then
@@ -54,8 +58,17 @@ for f in "${FLOWS[@]}"; do
   if [ "$PLATFORM" = ios ] && grep -q "android-only" "$f"; then say "  $name: skipped (Android only)"; continue; fi
   if [ "${PREVIEW:-0}" != 1 ] && grep -q "preview-build-only" "$f"; then say "  $name: skipped (preview builds only; PREVIEW=1 to run)"; continue; fi
   [ "$PLATFORM" = android ] && "$ADB" logcat -b crash -c 2>/dev/null
-  "$MAESTRO" "${DEV[@]}" test "$f" --format junit --output "$OUT/$name.xml" --debug-output "$OUT/$name" > "$OUT/$name.log" 2>&1
+  abs="$(cd "$(dirname "$f")" && pwd)/$(basename "$f")"
+  rec=""
+  if [ "$PLATFORM" = ios ] && [ "${FILM:-1}" = 1 ]; then
+    xcrun simctl io "$D" recordVideo --codec=h264 --force "$OUT/$name.mp4" > "$OUT/$name.rec.log" 2>&1 & rec=$!
+    sleep 2
+  fi
+  # takeScreenshot lands under the debug output; it is copied to shots/ below.
+  (cd "$OUT/shots" && "$MAESTRO" "${DEV[@]}" test "$abs" --format junit --output "$OUT/$name.xml" --debug-output "$OUT/$name") > "$OUT/$name.log" 2>&1
   code=$?
+  [ -n "$rec" ] && { kill -INT "$rec" 2>/dev/null; wait "$rec" 2>/dev/null; }
+  find "$OUT/$name" -path "*takeScreenshot/*.png" -exec cp {} "$OUT/shots/" \; 2>/dev/null
   sleep 2
   crash=$(crashes_since "$mark")
   state="PASS"
@@ -86,5 +99,8 @@ if [ "$PLATFORM" = android ]; then
   say "  push-register: $st"
 fi
 
+if ls "$OUT"/*.mp4 >/dev/null 2>&1; then
+  python3 -I "$HERE/timing.py" "$OUT"/*.mp4 > "$OUT/timing.jsonl" 2>/dev/null && say "  timing: $OUT/timing.jsonl"
+fi
 say "Done: $FAILS problem(s). Results in $OUT"
 [ $FAILS -eq 0 ]

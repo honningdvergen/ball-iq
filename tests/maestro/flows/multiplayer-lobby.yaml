@@ -7,6 +7,7 @@ tags: [social]
 - scrollUntilVisible: { element: "Play online.*", direction: DOWN, centerElement: true }
 - tapOn: "Play online.*"
 - extendedWaitUntil: { visible: "Challenge your mates", timeout: 15000 }
+- takeScreenshot: "lobby-1"
 - runFlow: ../subflows/assert-alive.yaml
 - runFlow: { file: ../subflows/tab.yaml, env: { TAB: "home" } }
 - extendedWaitUntil: { visible: "Today.s puzzles", timeout: 15000 }

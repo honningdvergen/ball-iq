@@ -8,6 +8,7 @@ tags: [daily]
 - extendedWaitUntil:
     visible: "Enter key.*"
     timeout: 20000
+- takeScreenshot: "footle-1-board"
 - repeat:
     times: 6
     commands:
@@ -16,7 +17,9 @@ tags: [daily]
           commands:
             - tapOn: { text: "Q(,.*)?", leftOf: "W(,.*)?" }
       - tapOn: "Enter key.*"
+      - takeScreenshot: "footle-2-row-just-entered"
 - extendedWaitUntil:
     visible: ".*answer was.*"
     timeout: 20000
+- takeScreenshot: "footle-9-finish"
 - runFlow: ../subflows/assert-alive.yaml

@@ -9,6 +9,8 @@ tags: [modes]
 - scrollUntilVisible: { element: "Draft.*", direction: DOWN, centerElement: true }
 - tapOn: "Draft.*"
 - tapOn: "Spin"
+- extendedWaitUntil: { visible: ".*[0-9]+ of 38.*", timeout: 15000 }
+- takeScreenshot: "draft-1-first-spin"
 - repeat:
     while:
       notVisible: "(Skip to the end.*|Share the season)"
@@ -23,4 +25,5 @@ tags: [modes]
 - extendedWaitUntil:
     visible: "Share the season"
     timeout: 60000
+- takeScreenshot: "draft-9-finish"
 - runFlow: ../subflows/assert-alive.yaml

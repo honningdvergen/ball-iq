@@ -4,8 +4,16 @@ tags: [daily]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
 - tapOn: "Daily 7.*"
+- extendedWaitUntil: { visible: "A .*", timeout: 20000 }
+- takeScreenshot: "daily7-1-question"
+- tapOn: { text: "A .*", index: 0 }
+- takeScreenshot: "daily7-2-just-tapped"
+- extendedWaitUntil: { visible: "(Next|Results).*", timeout: 10000, optional: true }
+- takeScreenshot: "daily7-3-reveal"
+- tapOn: { text: "(Next|Results).*", optional: true }
 - runFlow: ../subflows/answer-ten.yaml
 - extendedWaitUntil:
     visible: ".*of 7.*"
     timeout: 20000
+- takeScreenshot: "daily7-9-finish"
 - runFlow: ../subflows/assert-alive.yaml

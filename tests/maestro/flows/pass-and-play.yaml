@@ -7,4 +7,5 @@ tags: [social]
 - extendedWaitUntil: { visible: "Challenge your mates", timeout: 15000 }
 - tapOn: "Pass and play.*"
 - extendedWaitUntil: { visible: ".*Player 1.*", timeout: 15000 }
+- takeScreenshot: "pass-and-play-1"
 - runFlow: ../subflows/assert-alive.yaml

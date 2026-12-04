@@ -11,4 +11,5 @@ tags: [shell]
 - extendedWaitUntil: { visible: "Today.s puzzles", timeout: 15000 }
 - tapOn: "Settings"
 - scrollUntilVisible: { element: "v.* · test device", direction: DOWN }
+- takeScreenshot: "settings-1"
 - runFlow: ../subflows/assert-alive.yaml

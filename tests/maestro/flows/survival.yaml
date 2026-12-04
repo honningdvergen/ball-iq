@@ -6,6 +6,12 @@ tags: [modes]
 - scrollUntilVisible: { element: "Survival.*", direction: DOWN, centerElement: true }
 - tapOn: "Survival.*"
 - extendedWaitUntil: { visible: "A .*", timeout: 20000 }
+- takeScreenshot: "survival-1-question"
+- tapOn: { text: "A .*", index: 0 }
+- takeScreenshot: "survival-2-just-tapped"
+- extendedWaitUntil: { visible: "(Next|Results).*", timeout: 10000, optional: true }
+- takeScreenshot: "survival-3-reveal"
+- tapOn: { text: "(Next|Results).*", optional: true }
 - repeat:
     while:
       visible: "A .*"
@@ -18,4 +24,5 @@ tags: [modes]
 - extendedWaitUntil:
     visible: ".*(Play again|Back to Home).*"
     timeout: 20000
+- takeScreenshot: "survival-9-finish"
 - runFlow: ../subflows/assert-alive.yaml
