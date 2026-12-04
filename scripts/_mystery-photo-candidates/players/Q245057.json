@@ -78,9 +78,59 @@
     "1800 x 2400: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 1392,
+     "quality": null,
+     "lum": 90,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.3342301845550537,
+     "y": 0.17724736034870148,
+     "w": 0.3333624601364136,
+     "h": 0.24990637600421906,
+     "conf": 0.9449799656867981
+    },
+    "crop": {
+     "x": 0.0979,
+     "y": 0,
+     "s": 0.7937,
+     "side": 1429,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T16:50:12.888Z"
+ "at": "2026-12-04T16:50:12.888Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:49:24.162Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Anders Lindegaard 2016.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

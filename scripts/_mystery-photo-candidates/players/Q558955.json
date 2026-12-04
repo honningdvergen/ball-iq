@@ -52,9 +52,59 @@
     "720 x 881: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -20,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.131,
+     "sharp": 476,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.492,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 246
+    },
+    "face": {
+     "x": 0.1785993129014969,
+     "y": 0.23774400353431702,
+     "w": 0.49237483739852905,
+     "h": 0.40228042006492615,
+     "conf": 0.8291895389556885
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 720,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 27,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T16:51:12.870Z"
+ "at": "2026-12-04T16:51:12.870Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:50:31.963Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Julio César Baldivieso en noviembre de 2015.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

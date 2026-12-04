@@ -192,7 +192,47 @@
     "614 x 986: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.144,
+     "sharp": 730,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.2056959569454193,
+     "y": 0.13041196763515472,
+     "w": 0.13818132877349854,
+     "h": 0.08602651953697205,
+     "conf": 0.9598429799079895
+    },
+    "crop": {
+     "x": 0.0873,
+     "y": 0.0602,
+     "s": 0.329,
+     "side": 202,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -236,7 +276,11 @@
     "477 x 758: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -282,9 +326,46 @@
     "3472 x 2314: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 39,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.485,
+     "sharp": 302,
+     "quality": null,
+     "lum": 156,
+     "pitch": -13,
+     "faces": 1,
+     "facePx": 44
+    },
+    "face": {
+     "x": 0.4421430230140686,
+     "y": 0.12539058923721313,
+     "w": 0.08806514739990234,
+     "h": 0.13225850462913513,
+     "conf": 0.865932822227478
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:53:05.069Z"
+ "at": "2026-12-04T16:53:05.069Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:53:06.156Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Mohamed Elneny in World Cup 2018.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

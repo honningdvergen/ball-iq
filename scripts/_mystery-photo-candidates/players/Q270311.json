@@ -86,7 +86,34 @@
     "1805 x 1720: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": 16,
+     "eyes": 2,
+     "noseOffset": 0.285,
+     "sharp": 577,
+     "quality": null,
+     "lum": 122,
+     "pitch": 22,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.4199461340904236,
+     "y": 0.19732849299907684,
+     "w": 0.21018803119659424,
+     "h": 0.22076846659183502,
+     "conf": 0.8441119194030762
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -130,7 +157,19 @@
     "3888 x 2592: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Rally\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -174,7 +213,19 @@
     "3888 x 2592: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Rally\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -221,9 +272,59 @@
     "1550 x 1724: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 1177,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 128
+    },
+    "face": {
+     "x": 0.3495192527770996,
+     "y": 0.1769813597202301,
+     "w": 0.2566685676574707,
+     "h": 0.23081722855567932,
+     "conf": 0.8242935538291931
+    },
+    "crop": {
+     "x": 0.1636,
+     "y": 0,
+     "s": 0.6111,
+     "side": 947,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T16:50:24.969Z"
+ "at": "2026-12-04T16:50:24.969Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:49:41.989Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 0,
+  "best": "Santiago Cañizares (Tio Pep 2019).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
