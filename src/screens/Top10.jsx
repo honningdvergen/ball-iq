@@ -56,7 +56,9 @@ const SKIN = { "--t10": MODE_ACCENT.top10, "--t10-rgb": MODE_RGB.top10 };
 // you get when you see, oh thank God that Chad was at number seven". Relief
 // needs a moment of not knowing first; long enough to feel, short enough that
 // ten picks do not drag.
-const BEAT_MS = 380;
+// Alex, 4 Dec, playing 213: "the reveal ... is a bit slow". 380 to 220: still a
+// beat of not knowing, about a quarter less wait (the 260ms flip is unchanged).
+const BEAT_MS = 220;
 const isCalm = () => {
   try { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return false; }
 };

@@ -1,7 +1,7 @@
 /* Top 10: the daily list game (screens/Top10.jsx).
    Motion uses the three house timings: press 90ms, state 180ms, entrance
    260ms. Transform and opacity, nothing that lays the board out again.
-   One thing runs longer on purpose: the reveal. A pick is held for 380ms
+   One thing runs longer on purpose: the reveal. A pick is held for 220ms
    (BEAT_MS in the screen) while the open ranks ripple, then its cell turns
    over in 260ms and a ring fades off it over 520ms. That held moment is the
    game; do not trim it to match the rest. */
@@ -258,7 +258,7 @@
    board were looking for it; then the one it belongs to turns over (the
    ring of light that used to fade off it is gone with the redraw: a plain
    tile, no glow). */
-.t10-board.is-wait .t10-cell.is-open { animation: t10Wait 380ms ease-in-out both; animation-delay: calc(var(--t10-i, 0) * 20ms); }
+.t10-board.is-wait .t10-cell.is-open { animation: t10Wait 220ms ease-in-out both; animation-delay: calc(var(--t10-i, 0) * 20ms); }
 .t10-cell.is-new { animation: t10Flip 260ms cubic-bezier(0.2, 0.9, 0.3, 1.15) both; }
 
 /* Names tried that are not in the ten: one plain line, newest first (the
