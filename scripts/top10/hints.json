@@ -1,0 +1,99 @@
+{
+  "_note": "Written Top 10 hints (4 Dec 2026). One fact-checked line per slot, keyed by list id and slot key; 40 characters at most, never any part of the answer. Each line was drafted with a source and then checked again by an independent fact-checker before it was added. A slot without a line shows the first letter.",
+  "euro-matches-won": {
+    "germany": "Won it in 1972, 1980 and 1996",
+    "spain": "Won it in 1964, 2008, 2012 and 2024",
+    "france": "Won it in 1984 and 2000, hosted 2016",
+    "netherlands": "Won 1988, Van Basten volleyed in final",
+    "italy": "Won it in 1968 and at Euro 2020",
+    "portugal": "Won it in 2016, hosted it in 2004",
+    "england": "Hosted 1996, lost 2020 and 2024 finals",
+    "czech republic": "Won 1976 via Panenka's chipped penalty",
+    "russia": "Won the first edition, in 1960",
+    "belgium": "Runners-up in 1980, co-hosts in 2000"
+  },
+  "tottenham-premier-league-goals": {
+    "Q969725": "Striker, left for Bayern Munich in 2023",
+    "Q439722": "Korean, lifted the Europa League in 2025",
+    "Q234576": "Striker, won the 1999 treble at United",
+    "Q188746": "Hit five in a 9-1 win over Wigan in 2009",
+    "Q184612": "Irish striker, won 3 MLS Cups in LA",
+    "Q184586": "Welsh winger, left for Madrid in 2013",
+    "Q10553748": "Midfielder, signed from MK Dons in 2015",
+    "Q294951": "Danish playmaker, left for Inter in 2020",
+    "x:chris armstrong:1971": "Striker, signed from Crystal Palace 1995",
+    "Q311659": "Norwegian striker, signed from Rosenborg"
+  },
+  "real-madrid-la-liga-goals": {
+    "Q11571": "Forward, joined from Man United in 2009",
+    "Q1912": "French striker, Ballon d'Or winner 2022",
+    "Q11576": "Wore 7, left for Schalke in 2010",
+    "Q164546": "Argentine-born, won five European Cups",
+    "Q32763": "Hit four in Spain's 12-1 win v Malta",
+    "Q487155": "Mexican striker known for his backflip",
+    "Q482931": "Hit four in the 1960 European Cup final",
+    "Q493081": "Winger, won six European Cups",
+    "Q41235": "Four goals v Denmark at 1986 World Cup",
+    "Q442441": "Midfielder, later qualified as a doctor"
+  },
+  "scotland-caps": {
+    "Q187198": "Striker, Celtic to Liverpool in 1977",
+    "Q15915040": "Left-back, Hull to Liverpool in 2017",
+    "Q352209": "Keeper, axed for the 1990 FA Cup replay",
+    "Q10547335": "Midfielder, Hibs to Villa in 2018",
+    "Q177331": "Keeper, Hearts to Sunderland in 2007",
+    "Q172792": "United midfielder, joined West Brom 2015",
+    "Q316701": "Aberdeen defender, later Rangers manager",
+    "x:paul mcstay:1964": "Midfielder, played only for Celtic",
+    "Q29624459": "Left Man United for Napoli in 2024",
+    "x:tom boyd:1965": "Own goal v Brazil at the 1998 World Cup"
+  },
+  "chelsea-premier-league-goals": {
+    "Q41533": "Midfielder, joined from West Ham in 2001",
+    "Q48892": "Ivorian, won the 2012 final on a penalty",
+    "Q214204": "Belgian, left for Real Madrid in 2019",
+    "Q223176": "Dutch striker, ex-Atlético, signed 2000",
+    "Q9354": "Scored the 1998 Cup Winners' Cup winner",
+    "Q187396": "Icelandic, left for Barcelona in 2006",
+    "Q459707": "Spain striker, joined from Atlético 2014",
+    "Q99760796": "Signed from Man City for £40m in 2023",
+    "Q83456": "Captain, led them to five league titles",
+    "Q1939": "French striker, Golden Boot in 2008-09"
+  },
+  "premier-league-2025-26-club-goals": {
+    "manchester city": "Runners-up, won FA Cup and League Cup",
+    "arsenal": "Champions for the first time since 2004",
+    "manchester united": "Amorim sacked in January, finished third",
+    "liverpool": "Arne Slot's defending champions",
+    "bournemouth": "Andoni Iraola's last season in charge",
+    "chelsea": "Club World Cup winners in July 2025",
+    "aston villa": "Won the Europa League that season",
+    "brentford": "Keith Andrews' first season in charge",
+    "newcastle united": "Won the 2025 League Cup, then sold Isak",
+    "brighton hove albion": "Fabian Hürzeler's side, finished eighth"
+  },
+  "barcelona-la-liga-goals": {
+    "Q615": "Argentine, left for PSG in 2021",
+    "x:cesar rodriguez": "Forward from León, Pichichi in 1948-49",
+    "Q26517": "Uruguayan, joined from Liverpool in 2014",
+    "Q295732": "Hungarian-born, seven goals in one game",
+    "Q1255625": "Cameroonian striker, left for Inter 2009",
+    "x:mariano martin": "1940s striker, Pichichi in 1942-43",
+    "Q455814": "Winger, scored in 1949 Latin Cup final",
+    "Q189686": "Dutch, scored in Ajax's 1995 final win",
+    "Q483577": "Brazilian, Ballon d'Or winner in 1999",
+    "x:josep escola": "Forward, two goals in the 1942 Cup final"
+  },
+  "newcastle-premier-league-appearances": {
+    "Q215812": "Irish keeper, left for Man City in 2009",
+    "Q483583": "Striker, joined from Blackburn in 1996",
+    "Q313085": "Nigeria-born striker, at 2014 World Cup",
+    "x:rob lee": "Midfielder, signed from Charlton in 1992",
+    "Q378005": "Peruvian, joined from Boca in 1998",
+    "x:jacob murphy": "Winger, twin of Josh, ex-Norwich",
+    "Q202153": "Welsh midfielder, title winner at Leeds",
+    "Q20047360": "Brazilian, striker turned midfielder",
+    "Q215831": "Argentine centre-back, captain from 2011",
+    "Q673691": "Swiss, joined from Deportivo in 2018"
+  }
+}
