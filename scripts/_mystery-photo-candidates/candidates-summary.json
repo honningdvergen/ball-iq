@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:20:29.403Z",
+ "generated": "2026-12-04T07:20:33.870Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -1910,8 +1910,8 @@
   }
  ],
  "requests": {
-  "lines": 21181,
-  "ok": 20914,
+  "lines": 21182,
+  "ok": 20915,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1943,9 +1943,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1304,
+  "measuredPlayers": 1305,
   "withCleanFrame": 427,
-  "withPassingFrame": 628,
+  "withPassingFrame": 629,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -19907,7 +19907,9 @@
    "category": "Pierluigi Gollini",
    "listed": 3,
    "candidates": 1,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q515938",
