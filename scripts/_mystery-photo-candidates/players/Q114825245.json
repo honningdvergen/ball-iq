@@ -56,9 +56,57 @@
     "2570 x 3854: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.004,
+     "sharp": 991,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 207
+    },
+    "face": {
+     "x": 0.291890025138855,
+     "y": 0.17843016982078552,
+     "w": 0.4146994948387146,
+     "h": 0.27654778957366943,
+     "conf": 0.9139561057090759
+    },
+    "crop": {
+     "x": 0.0044,
+     "y": 0,
+     "s": 0.9874,
+     "side": 2538,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 94,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T00:06:44.877Z"
+ "at": "2026-12-04T00:06:44.877Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:59:56.699Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Assan Ouedraogo Ecuador v Germany 25 June 2026-155 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

@@ -71,7 +71,34 @@
     "2142 x 2855: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 91,
+     "quality": null,
+     "lum": 94,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.45492178201675415,
+     "y": 0.07892679423093796,
+     "w": 0.09959524869918823,
+     "h": 0.07478959113359451,
+     "conf": 0.7826628088951111
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -115,9 +142,59 @@
     "668 x 951: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 1,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.013,
+     "sharp": 666,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.42,
+     "pitch": 29,
+     "faces": 1,
+     "facePx": 182
+    },
+    "face": {
+     "x": 0.3279378414154053,
+     "y": 0.1992979198694229,
+     "w": 0.36360615491867065,
+     "h": 0.2553483247756958,
+     "conf": 0.9134044647216797
+    },
+    "crop": {
+     "x": 0.0722,
+     "y": 0,
+     "s": 0.8657,
+     "side": 578,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T00:07:28.881Z"
+ "at": "2026-12-04T00:07:28.881Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:01:38.735Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Kleindienst, Tim Heidenheim 16-17 (3) WP (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

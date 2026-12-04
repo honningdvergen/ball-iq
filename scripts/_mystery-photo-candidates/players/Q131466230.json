@@ -57,7 +57,45 @@
     "2311 x 2909: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.125,
+     "sharp": 674,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 97
+    },
+    "face": {
+     "x": 0.2726092040538788,
+     "y": 0.1535053253173828,
+     "w": 0.19455096125602722,
+     "h": 0.15460991859436035,
+     "conf": 0.9280850291252136
+    },
+    "crop": {
+     "x": 0.1641,
+     "y": 0.0275,
+     "s": 0.4632,
+     "side": 1070,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 57,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -97,7 +135,34 @@
     "5184 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.284,
+     "sharp": 31,
+     "quality": null,
+     "lum": 113,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 53
+    },
+    "face": {
+     "x": 0.38835760951042175,
+     "y": 0.2087545394897461,
+     "w": 0.10662257671356201,
+     "h": 0.16007676720619202,
+     "conf": 0.9458016753196716
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -137,9 +202,46 @@
     "5184 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.174,
+     "sharp": 46,
+     "quality": null,
+     "lum": 114,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 45
+    },
+    "face": {
+     "x": 0.48354119062423706,
+     "y": 0.2137029469013214,
+     "w": 0.09092140197753906,
+     "h": 0.136491596698761,
+     "conf": 0.928921103477478
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T00:06:54.869Z"
+ "at": "2026-12-04T00:06:54.869Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:00:04.786Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Rio Ngumoha 04012026 (6).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
