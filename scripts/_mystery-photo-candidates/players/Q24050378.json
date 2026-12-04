@@ -314,6 +314,36 @@
    "Tammy brightonoct 2019-1.jpg",
    "also in another person's category",
    "also in a category of another player (\"Dan Burn\")"
+  ],
+  [
+   "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643864.jpg",
+   "depicts: also in a category of another player (\"Fikayo Tomori\")",
+   ""
+  ],
+  [
+   "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643920.jpg",
+   "depicts: also in a category of another player (\"Fikayo Tomori\")",
+   ""
+  ],
+  [
+   "Norwich 2 Chelsea 3 (48616834153).jpg",
+   "depicts: also in a category of another player (\"Moritz Leitner (born 1992)\")",
+   ""
+  ],
+  [
+   "Chelsea 1 Leicester 1 (48574751711).jpg",
+   "depicts: also in a category of another player (\"James Maddison\")",
+   ""
+  ],
+  [
+   "Norwich 2 Chelsea 3 (48617191636).jpg",
+   "depicts: also in a category of another player (\"Max Aarons\")",
+   ""
+  ],
+  [
+   "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643900.jpg",
+   "depicts: also in a category of another player (\"Ola Aina\")",
+   ""
   ]
  ],
  "candidates": [
@@ -462,20 +492,634 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "Everton 3 Chelsea 1 (49195488941).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Everton_3_Chelsea_1_(49195488941).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Everton_3_Chelsea_1_%2849195488941%29.jpg/500px-Everton_3_Chelsea_1_%2849195488941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2117,
+    "h": 3175,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Everton_3_Chelsea_1_%2849195488941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-12-07 14:29:45",
+   "object": "Everton 3 Chelsea 1 (49195488941)",
+   "desc": "Everton vs. Chelsea on 7 December 2019",
+   "cats": [
+    "Tammy Abraham in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "everton3chelsea149195488941",
+   "photoNumber": "49195488941",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2117 x 3175: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Abraham in Milan-Cagliari.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abraham_in_Milan-Cagliari.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Abraham_in_Milan-Cagliari.jpg/500px-Abraham_in_Milan-Cagliari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Abraham_in_Milan-Cagliari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Supercafone89",
+   "date": "2025-01-11",
+   "object": "Abraham in Milan-Cagliari",
+   "desc": "Abraham in Milan-Cagliari",
+   "cats": [
+    "AC Milan v Cagliari Calcio, 11 January 2025",
+    "Tammy Abraham in 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "abrahaminmilancagliari",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655106153).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655106153).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Chelsea_2_Sheffield_Utd_2_%2848655106153%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655106153%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3332,
+    "h": 3332,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Chelsea_2_Sheffield_Utd_2_%2848655106153%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 15:23",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655106153)",
+   "desc": "31.8.19",
+   "cats": [
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Photographs by Chelsea Debs in August 2019",
+    "Tammy Abraham in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655106153",
+   "photoNumber": "48655106153",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3332 x 3332: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655464661).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655464661).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Chelsea_2_Sheffield_Utd_2_%2848655464661%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655464661%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3888,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Chelsea_2_Sheffield_Utd_2_%2848655464661%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 14:44",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655464661)",
+   "desc": "31.8.19",
+   "cats": [
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Photographs by Chelsea Debs in August 2019",
+    "Tammy Abraham in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655464661",
+   "photoNumber": "48655464661",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3888 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Norwich 2 Chelsea 3 (48617180661).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norwich_2_Chelsea_3_(48617180661).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Norwich_2_Chelsea_3_%2848617180661%29.jpg/500px-Norwich_2_Chelsea_3_%2848617180661%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 2707,
+    "h": 2166,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Norwich_2_Chelsea_3_%2848617180661%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-24 13:29",
+   "object": "Norwich 2 Chelsea 3 (48617180661)",
+   "desc": "24.8.19",
+   "cats": [
+    "Norwich vs. Chelsea - 24 August 2019",
+    "Photographs by Chelsea Debs in August 2019",
+    "Tammy Abraham in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "norwich2chelsea348617180661",
+   "photoNumber": "48617180661",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2707 x 2166: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643680.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643680.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643680.jpg/500px-%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643680.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643680.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-10-20",
+   "object": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643680",
+   "desc": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv U-19 vs Chelsea U-19",
+    "Isaac Christie-Davies",
+    "Mykyta Kravchenko",
+    "Oleksandr Tymchyk in 2015",
+    "Serhiy Chobotenko",
+    "Tammy Abraham in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02202015643680",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643716.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643716.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643716.jpg/500px-%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643716.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643716.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-10-20",
+   "object": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643716",
+   "desc": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv U-19 vs Chelsea U-19",
+    "Ivan Kalyuzhnyi",
+    "Jake Clarke-Salter",
+    "Oleksiy Shchebetun",
+    "Tammy Abraham in 2015",
+    "Volodymyr Shepelyev in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02202015643716",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "TammyAbraham.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TammyAbraham.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/TammyAbraham.jpg/500px-TammyAbraham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 409,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/TammyAbraham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "MackFuller98",
+   "date": "2016-10-22",
+   "object": "TammyAbraham",
+   "desc": "Abraham celebrates goal against fulham",
+   "cats": [
+    "Tammy Abraham in 2016"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "tammyabraham",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "615 x 409: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655613532).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655613532).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Chelsea_2_Sheffield_Utd_2_%2848655613532%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655613532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Chelsea_2_Sheffield_Utd_2_%2848655613532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 14:44",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655613532)",
+   "desc": "31.8.19",
+   "cats": [
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Photographs by Chelsea Debs in August 2019",
+    "Tammy Abraham in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655613532",
+   "photoNumber": "48655613532",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2592 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643736.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643736.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643736.jpg/500px-%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-10-20",
+   "object": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643736",
+   "desc": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv U-19 vs Chelsea U-19",
+    "Ivan Kalyuzhnyi",
+    "Tammy Abraham in 2015",
+    "Vadym Soldatenko"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02202015643736",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643740.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643740.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643740.jpg/500px-%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643740.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643740.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-10-20",
+   "object": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643740",
+   "desc": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv U-19 vs Chelsea U-19",
+    "Artem Kozak",
+    "Ivan Kalyuzhnyi",
+    "Tammy Abraham in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02202015643740",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643760.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643760.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643760.jpg/500px-%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643760.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643760.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-10-20",
+   "object": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643760",
+   "desc": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv U-19 vs Chelsea U-19",
+    "Oleksandr Tymchyk",
+    "Tammy Abraham in 2015",
+    "Vadym Soldatenko"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02202015643760",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643832.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643832.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643832.jpg/500px-%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-10-20",
+   "object": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643832",
+   "desc": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv U-19 vs Chelsea U-19",
+    "Ivan Kalyuzhnyi",
+    "Tammy Abraham in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02202015643832",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643848.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643848.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643848.jpg/500px-%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-10-20",
+   "object": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643848",
+   "desc": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv U-19 vs Chelsea U-19",
+    "Kyle Scott",
+    "Pavlo Lukyanchuk",
+    "Serhiy Chobotenko",
+    "Tammy Abraham in 2015",
+    "Vadym Soldatenko"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02202015643848",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643856.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643856.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643856.jpg/500px-%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/%D0%AE%D0%BD%D0%BE%D1%88%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%B3%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%A7%D0%B5%D0%BB%D1%81%D0%B8%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_643856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-10-20",
+   "object": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года — 643856",
+   "desc": "Юношеская лига УЕФА. «Динамо» - «Челси» 0-2. 20 октября 2015 года",
+   "cats": [
+    "2015-10-20 Dynamo Kyiv U-19 vs Chelsea U-19",
+    "Mykyta Kravchenko",
+    "Oleksandr Tymchyk in 2015",
+    "Serhiy Chobotenko",
+    "Tammy Abraham in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02202015643856",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-03T18:16:36.312Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:11:58.216Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -566,5 +1210,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:24:41.298Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q24050378 filetype:bitmap filew:>499",
+  "found": 88,
+  "removed": {
+   "already in his list, or already set aside there": 43,
+   "it depicts another player too": 24,
+   "also in another person's category": 6
+  },
+  "added": 15,
+  "at": "2026-12-04T20:18:27.444Z"
  }
 }

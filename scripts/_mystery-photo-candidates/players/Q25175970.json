@@ -1044,20 +1044,49 @@
     "score": 62,
     "rank": 8
    }
+  },
+  {
+   "order": 13,
+   "file": "Gabriel (LOSC).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_(LOSC).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Gabriel_%28LOSC%29.jpg/500px-Gabriel_%28LOSC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 873,
+    "original": false
+   },
+   "original": {
+    "w": 958,
+    "h": 1672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Gabriel_%28LOSC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2019-10-02 21:37:24",
+   "object": "Gabriel (LOSC)",
+   "desc": "Gabriel (LOSC)",
+   "cats": [
+    "Gabriel (footballer, born 1997)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gabriellosc",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "958 x 1672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 12,
  "at": "2026-12-03T18:16:44.258Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:12:22.259Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 12,
-  "pass": 9,
-  "clean": 6,
-  "best": "1 Gabriel Magalhães 2026 (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -1087,5 +1116,16 @@
   },
   "added": 0,
   "at": "2026-12-04T07:34:50.787Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q25175970 filetype:bitmap filew:>499",
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "it depicts another player too": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T20:18:33.377Z"
  }
 }

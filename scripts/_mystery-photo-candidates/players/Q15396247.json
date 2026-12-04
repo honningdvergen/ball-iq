@@ -104,6 +104,11 @@
    "José Luis Gayà VCF.JPG",
    "description: another player's last name",
    "valencia"
+  ],
+  [
+   "Jose Gaya 2015.jpg",
+   "depicts: description: another player's last name",
+   "valencia"
   ]
  ],
  "candidates": [
@@ -269,5 +274,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:24:06.719Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15396247 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "it depicts another player too": 2,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:15:39.375Z"
  }
 }

@@ -88,6 +88,31 @@
    "Ben Davies Oldham.jpg",
    "also in another person's category",
    "also in a namesake's category (\"Ben Davies (rugby league)\")"
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (121).jpg",
+   "depicts: its text names another player",
+   "ernst happel"
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (119).jpg",
+   "depicts: its text names another player",
+   "ernst happel"
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (118).jpg",
+   "depicts: its text names another player",
+   "ernst happel"
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (120).jpg",
+   "depicts: its text names another player",
+   "ernst happel"
+  ],
+  [
+   "BenDavies01LB.jpg",
+   "depicts: also in a namesake's category (\"Ben Davies (footballer, born 1993)\")",
+   ""
   ]
  ],
  "wider": {
@@ -157,5 +182,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:24:16.758Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q93555 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "it depicts another player too": 4,
+   "already in his list, or already set aside there": 2,
+   "its text names another player": 4,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:16:23.412Z"
  }
 }

@@ -63,6 +63,16 @@
    "England U19 squad v Greece U19.jpg",
    "its text names another player",
    "\"sam johnstone\""
+  ],
+  [
+   "Manchester United v Everton, 17 September 2017 (32).jpg",
+   "depicts: also in a category of another player (\"Marouane Fellaini in 2017\")",
+   ""
+  ],
+  [
+   "Everton 0 Chelsea 0 (27471937519).jpg",
+   "depicts: also in a category of another player (\"Eden Hazard in 2017\")",
+   ""
   ]
  ],
  "candidates": [
@@ -556,5 +566,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:24:24.733Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q80712 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "it depicts another player too": 2,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T20:17:03.386Z"
  }
 }

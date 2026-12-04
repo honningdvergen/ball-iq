@@ -309,20 +309,50 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 5,
+   "file": "Premier League Newcastle-Arsenal 2023-05-07 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Premier_League_Newcastle-Arsenal_2023-05-07_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Premier_League_Newcastle-Arsenal_2023-05-07_01.jpg/500px-Premier_League_Newcastle-Arsenal_2023-05-07_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 575,
+    "original": false
+   },
+   "original": {
+    "w": 1170,
+    "h": 1345,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Premier_League_Newcastle-Arsenal_2023-05-07_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "SonoGrazy",
+   "date": "2023-05-07",
+   "object": "Premier League Newcastle-Arsenal 2023-05-07 01",
+   "desc": "Premier League match between Newcastle-Arsenal 2023-05-07",
+   "cats": [
+    "Martin Dúbravka",
+    "Newcastle United vs Arsenal, 7 May 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "premierleaguenewcastlearsenal2023050701",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1170 x 1345: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-03T18:15:24.093Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:11:08.200Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 0,
-  "best": "Martin Dúbravka 29112025 (1).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -380,5 +410,29 @@
   "list": [],
   "at": "2026-12-04T08:30:37.985Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Cup Winners (geograph 8011437) (cropped).jpg",
+   "depicts: also in a category of another player (\"Alexander Isak\")",
+   ""
+  ],
+  [
+   "Cup Winners (geograph 8011437).jpg",
+   "depicts: also in a category of another player (\"Alexander Isak\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q510401 filetype:bitmap filew:>499",
+  "found": 32,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "it depicts another player too": 19,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T20:18:05.397Z"
  }
 }

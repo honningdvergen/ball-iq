@@ -354,20 +354,132 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "Chelsea 1 Spurs 3 (39394611760).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Spurs_3_(39394611760).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Chelsea_1_Spurs_3_%2839394611760%29.jpg/500px-Chelsea_1_Spurs_3_%2839394611760%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2013,
+    "h": 3019,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Chelsea_1_Spurs_3_%2839394611760%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2018-04-01 17:24",
+   "object": "Chelsea 1 Spurs 3 (39394611760)",
+   "desc": "1.4.18",
+   "cats": [
+    "Callum Hudson-Odoi",
+    "FA Premier League season 2017-2018",
+    "Photographs by Chelsea Debs in April 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1spurs339394611760",
+   "photoNumber": "39394611760",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2013 x 3019: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Chelsea 1 Spurs 3 (41159851822).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Spurs_3_(41159851822).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Chelsea_1_Spurs_3_%2841159851822%29.jpg/500px-Chelsea_1_Spurs_3_%2841159851822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1957,
+    "h": 2936,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Chelsea_1_Spurs_3_%2841159851822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2018-04-01 17:24",
+   "object": "Chelsea 1 Spurs 3 (41159851822)",
+   "desc": "1.4.18",
+   "cats": [
+    "Callum Hudson-Odoi",
+    "FA Premier League season 2017-2018",
+    "Photographs by Chelsea Debs in April 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1spurs341159851822",
+   "photoNumber": "41159851822",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1957 x 2936: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Lewes 0 Chelsea DS 1 Pre Season 22 07 2017-599 (36103251735) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewes_0_Chelsea_DS_1_Pre_Season_22_07_2017-599_(36103251735)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Lewes_0_Chelsea_DS_1_Pre_Season_22_07_2017-599_%2836103251735%29_%28cropped%29.jpg/500px-Lewes_0_Chelsea_DS_1_Pre_Season_22_07_2017-599_%2836103251735%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 2037,
+    "h": 2828,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Lewes_0_Chelsea_DS_1_Pre_Season_22_07_2017-599_%2836103251735%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes from UK",
+   "date": "2017-07-22 15:50",
+   "object": "Lewes 0 Chelsea DS 1 Pre Season 22 07 2017-599 (36103251735) (cropped)",
+   "desc": "Lewes 0 Chelsea DS 1 Pre Season 22 07 2017-599.jpg",
+   "cats": [
+    "Callum Hudson-Odoi",
+    "Lewes v Chelsea U23, 22 July 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lewes0chelseads1preseason2207201759936103251735",
+   "photoNumber": "36103251735",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2037 x 2828: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-03T18:14:36.204Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:10:42.329Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 1,
-  "clean": 1,
-  "best": "Chelsea 2 Brighton 0 (48814715013).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -434,5 +546,17 @@
   "list": [],
   "at": "2026-12-04T08:30:09.978Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q42396622 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 1,
+   "the same photograph twice": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T20:17:33.404Z"
  }
 }

@@ -35,6 +35,21 @@
    "Jurrien Timber Celebrates.jpg",
    "also in another person's category",
    "also in a category of another player (\"Bukayo Saka\")"
+  ],
+  [
+   "GAE - Ajax - 52788309814.jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
+  ],
+  [
+   "GAE - Ajax - 52788075131.jpg",
+   "depicts: also in a category of another player (\"Mohammed Kudus\")",
+   ""
+  ],
+  [
+   "GAE - Ajax - 52788302879.jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
   ]
  ],
  "candidates": [
@@ -271,5 +286,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:24:45.363Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q53952196 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 1,
+   "also in another person's category": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:18:45.408Z"
  }
 }

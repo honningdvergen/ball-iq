@@ -343,6 +343,16 @@
    "Tom Heaton 2021.jpg",
    "description: another player's last name",
    "trafford"
+  ],
+  [
+   "Manchester United v Brentford, 28 July 2021 (12).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Burnley, October 2016 (07).JPG",
+   "depicts: also in a category of another player (\"Juan Mata in 2016\")",
+   ""
   ]
  ],
  "wider": {
@@ -441,5 +451,18 @@
   "list": [],
   "single": false,
   "at": "2026-12-03T20:22:09.038Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q357912 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "it depicts another player too": 2,
+   "description: another player's last name": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:17:59.425Z"
  }
 }

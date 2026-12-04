@@ -398,5 +398,24 @@
   "list": [],
   "at": "2026-12-04T08:32:13.906Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Manchester United v Crystal Palace, 5 December 2021 (18).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q44737408 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "a scene, by its text": 2,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:18:39.396Z"
  }
 }

@@ -96,5 +96,22 @@
   "list": [],
   "at": "2026-12-04T08:32:57.851Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "METZ RAON.jpg",
+   "depicts: also in a category of another player (\"Ismaël Traoré\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q78541955 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:18:55.385Z"
  }
 }

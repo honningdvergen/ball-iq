@@ -185,5 +185,15 @@
   },
   "added": 0,
   "at": "2026-12-04T07:34:50.185Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15427728 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:18:14.535Z"
  }
 }

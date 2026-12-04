@@ -203,6 +203,51 @@
    "Brazil World Cup Roster Brazil V Morocco 13 June 2026-72 (Endrick).jpg",
    "its date and its subcategory's year disagree",
    "2026 in \"Endrick (footballer, born 2006) in 2026\""
+  ],
+  [
+   "Palmeiras-bragantino-fev2023-05.jpg",
+   "depicts: description: another player's last name",
+   "paulista"
+  ],
+  [
+   "Palmeiras-bragantino-fev2023-04.jpg",
+   "depicts: description: another player's last name",
+   "paulista"
+  ],
+  [
+   "Palmeiras-bragantino-fev2023-08.jpg",
+   "depicts: also in a category of another player (\"Ronielson da Silva Barbosa\")",
+   ""
+  ],
+  [
+   "Palmeiras-bragantino-fev2023-07.jpg",
+   "depicts: description: another player's last name",
+   "paulista"
+  ],
+  [
+   "Palmeiras-bragantino-fev2023-03.jpg",
+   "depicts: description: another player's last name",
+   "paulista"
+  ],
+  [
+   "Palmeiras-bragantino-fev2023-09.jpg",
+   "depicts: also in a category of another player (\"Joaquín Piquerez\")",
+   ""
+  ],
+  [
+   "Palmeiras-bragantino-fev2023-01.jpg",
+   "depicts: description: another player's last name",
+   "paulista"
+  ],
+  [
+   "Palmeiras-bragantino-fev2023-02.jpg",
+   "depicts: description: another player's last name",
+   "paulista"
+  ],
+  [
+   "Palmeiras-bragantino-fev2023-06.jpg",
+   "depicts: description: another player's last name",
+   "paulista"
   ]
  ],
  "candidates": [
@@ -335,5 +380,18 @@
   },
   "added": 0,
   "at": "2026-12-04T07:29:21.782Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q110644260 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "description: another player's last name": 7,
+   "also in another person's category": 2,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T20:15:53.412Z"
  }
 }

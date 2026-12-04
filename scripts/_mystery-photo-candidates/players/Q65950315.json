@@ -462,19 +462,2551 @@
    "roma"
   ]
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 41.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_41.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sweden-Slovenia_Nations_League_2022-09-27_41.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 461,
+    "original": false
+   },
+   "original": {
+    "w": 3233,
+    "h": 2981,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sweden-Slovenia_Nations_League_2022-09-27_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:57:17",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 41",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Benjamin Šeško in 2022",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092741",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3233 x 2981: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 51.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_51.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sweden-Slovenia_Nations_League_2022-09-27_51.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 513,
+    "original": false
+   },
+   "original": {
+    "w": 4768,
+    "h": 4894,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Sweden-Slovenia_Nations_League_2022-09-27_51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 21:22:10",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 51",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Benjamin Šeško in 2022",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092751",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4768 x 4894: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FC Liefering gegen AC Sparta Praha U23 (7. Februar 2020) 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_AC_Sparta_Praha_U23_(7._Februar_2020)_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/FC_Liefering_gegen_AC_Sparta_Praha_U23_%287._Februar_2020%29_14.jpg/500px-FC_Liefering_gegen_AC_Sparta_Praha_U23_%287._Februar_2020%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 579,
+    "original": false
+   },
+   "original": {
+    "w": 2180,
+    "h": 2526,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/FC_Liefering_gegen_AC_Sparta_Praha_U23_%287._Februar_2020%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-02-07 15:05:41",
+   "object": "FC Liefering gegen AC Sparta Praha U23 (7. Februar 2020) 14",
+   "desc": "Freundschaftspiel vor der Frühjahrssaison 2019/20",
+   "cats": [
+    "Benjamin Šeško in 2020",
+    "FC Liefering gegen AC Sparta Praha U23 (7. Februar 2020)",
+    "Lukáš Vácha",
+    "Milan Piško"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenacspartaprahau237februar202014",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2180 x 2526: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "FC Liefering gegen AC Sparta Praha U23 (7. Februar 2020) 23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_AC_Sparta_Praha_U23_(7._Februar_2020)_23.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/FC_Liefering_gegen_AC_Sparta_Praha_U23_%287._Februar_2020%29_23.jpg/500px-FC_Liefering_gegen_AC_Sparta_Praha_U23_%287._Februar_2020%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 508,
+    "original": false
+   },
+   "original": {
+    "w": 2549,
+    "h": 2588,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/FC_Liefering_gegen_AC_Sparta_Praha_U23_%287._Februar_2020%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-02-07 15:05:41",
+   "object": "FC Liefering gegen AC Sparta Praha U23 (7. Februar 2020) 23",
+   "desc": "Freundschaftspiel vor der Frühjahrssaison 2019/20",
+   "cats": [
+    "Benjamin Šeško in 2020",
+    "FC Liefering gegen AC Sparta Praha U23 (7. Februar 2020)",
+    "Milan Piško"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenacspartaprahau237februar202023",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2549 x 2588: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "FC Liefering gegen FC Wacker Innsbruck (21. September 2019) 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_FC_Wacker_Innsbruck_(21._September_2019)_10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FC_Liefering_gegen_FC_Wacker_Innsbruck_%2821._September_2019%29_10.jpg/500px-FC_Liefering_gegen_FC_Wacker_Innsbruck_%2821._September_2019%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 1351,
+    "h": 1907,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/FC_Liefering_gegen_FC_Wacker_Innsbruck_%2821._September_2019%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-09-21 14:31:45",
+   "object": "FC Liefering gegen FC Wacker Innsbruck (21. September 2019) 10",
+   "desc": "League match Austria 2nd league",
+   "cats": [
+    "Benjamin Šeško in 2019",
+    "FC Liefering gegen FC Wacker Innsbruck (21. September 2019)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenfcwackerinnsbruck21september201910",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1351 x 1907: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "FC Liefering gegen SK Austria Klagenfurt (29. Februar 2020) 16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Austria_Klagenfurt_(29._Februar_2020)_16.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/FC_Liefering_gegen_SK_Austria_Klagenfurt_%2829._Februar_2020%29_16.jpg/500px-FC_Liefering_gegen_SK_Austria_Klagenfurt_%2829._Februar_2020%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 532,
+    "original": false
+   },
+   "original": {
+    "w": 2095,
+    "h": 2230,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/FC_Liefering_gegen_SK_Austria_Klagenfurt_%2829._Februar_2020%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-02-29 17:04:07",
+   "object": "FC Liefering gegen SK Austria Klagenfurt (29. Februar 2020) 16",
+   "desc": "Ligamatch Österreich 2. Liga",
+   "cats": [
+    "Benjamin Šeško in 2020",
+    "Daniel Antosch in 2020",
+    "FC Liefering gegen SK Austria Klagenfurt (29. Februar 2020)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskaustriaklagenfurt29februar202016",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2095 x 2230: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "FC Liefering gegen SK Austria Klagenfurt (29. Februar 2020) 36.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Austria_Klagenfurt_(29._Februar_2020)_36.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/FC_Liefering_gegen_SK_Austria_Klagenfurt_%2829._Februar_2020%29_36.jpg/500px-FC_Liefering_gegen_SK_Austria_Klagenfurt_%2829._Februar_2020%29_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 498,
+    "original": false
+   },
+   "original": {
+    "w": 3567,
+    "h": 3554,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/FC_Liefering_gegen_SK_Austria_Klagenfurt_%2829._Februar_2020%29_36.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-02-29 17:04:07",
+   "object": "FC Liefering gegen SK Austria Klagenfurt (29. Februar 2020) 36",
+   "desc": "Ligamatch Österreich 2. Liga",
+   "cats": [
+    "Benjamin Šeško in 2020",
+    "FC Liefering gegen SK Austria Klagenfurt (29. Februar 2020)",
+    "Ivan Saravanja",
+    "Kosmas Gezos",
+    "Žan Pelko"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskaustriaklagenfurt29februar202036",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "3567 x 3554: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "FC Liefering gegen SK Rapid Wien II (2020-09-13) 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Rapid_Wien_II_(2020-09-13)_10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/FC_Liefering_gegen_SK_Rapid_Wien_II_%282020-09-13%29_10.jpg/500px-FC_Liefering_gegen_SK_Rapid_Wien_II_%282020-09-13%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 2175,
+    "h": 2899,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/FC_Liefering_gegen_SK_Rapid_Wien_II_%282020-09-13%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-09-13 11:12:06",
+   "object": "FC Liefering gegen SK Rapid Wien II (2020-09-13) 10",
+   "desc": "2. Liga Österreich Match der 1. Runde 2020/21",
+   "cats": [
+    "Adrian Hajdari",
+    "Benjamin Šeško in 2020",
+    "Elias Felber",
+    "FC Liefering gegen SK Rapid Wien II (2020-09-13)",
+    "Stefan Ebner (association football referee)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskrapidwienii2020091310",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "2175 x 2899: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "FC Liefering gegen SK Rapid Wien II (2020-09-13) 16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Rapid_Wien_II_(2020-09-13)_16.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/FC_Liefering_gegen_SK_Rapid_Wien_II_%282020-09-13%29_16.jpg/500px-FC_Liefering_gegen_SK_Rapid_Wien_II_%282020-09-13%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 628,
+    "original": false
+   },
+   "original": {
+    "w": 1731,
+    "h": 2174,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/FC_Liefering_gegen_SK_Rapid_Wien_II_%282020-09-13%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-09-13 11:12:06",
+   "object": "FC Liefering gegen SK Rapid Wien II (2020-09-13) 16",
+   "desc": "2. Liga Österreich Match der 1. Runde 2020/21",
+   "cats": [
+    "Benjamin Šeško in 2020",
+    "FC Liefering gegen SK Rapid Wien II (2020-09-13)",
+    "Fabian Eggenfellner"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskrapidwienii2020091316",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1731 x 2174: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "FC Liefering gegen SV Ried (19. Oktober 2019) 61.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SV_Ried_(19._Oktober_2019)_61.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/FC_Liefering_gegen_SV_Ried_%2819._Oktober_2019%29_61.jpg/500px-FC_Liefering_gegen_SV_Ried_%2819._Oktober_2019%29_61.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 503,
+    "original": false
+   },
+   "original": {
+    "w": 1773,
+    "h": 1783,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FC_Liefering_gegen_SV_Ried_%2819._Oktober_2019%29_61.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-10-19 14:14:59",
+   "object": "FC Liefering gegen SV Ried (19. Oktober 2019) 61",
+   "desc": "League match Austria 2nd league",
+   "cats": [
+    "Benjamin Šeško in 2019",
+    "Bojan Lugonja in 2019",
+    "Constantin Reiner",
+    "FC Liefering gegen SV Ried (19. Oktober 2019)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegensvried19oktober201961",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1773 x 1783: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "FC Liefering versus FC Wacker Innsbruck (21. September 2019) 30.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_FC_Wacker_Innsbruck_(21._September_2019)_30.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/FC_Liefering_versus_FC_Wacker_Innsbruck_%2821._September_2019%29_30.jpg/500px-FC_Liefering_versus_FC_Wacker_Innsbruck_%2821._September_2019%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 742,
+    "original": false
+   },
+   "original": {
+    "w": 1329,
+    "h": 1971,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/FC_Liefering_versus_FC_Wacker_Innsbruck_%2821._September_2019%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-09-21 15:25:49",
+   "object": "FC Liefering versus FC Wacker Innsbruck (21. September 2019) 30",
+   "desc": "league match 2nd league Austria 8th round",
+   "cats": [
+    "Benjamin Šeško in 2019",
+    "Csaba Bukta in 2019",
+    "FC Liefering gegen FC Wacker Innsbruck (21. September 2019)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusfcwackerinnsbruck21september201930",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1329 x 1971: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "FC RB Salzburg gegen FK Austria Wien (2022-07-22) 27.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(2022-07-22)_27.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/FC_RB_Salzburg_gegen_FK_Austria_Wien_%282022-07-22%29_27.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%282022-07-22%29_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 2432,
+    "h": 3402,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/FC_RB_Salzburg_gegen_FK_Austria_Wien_%282022-07-22%29_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-07-22 20:03:14",
+   "object": "FC RB Salzburg gegen FK Austria Wien (2022-07-22) 27",
+   "desc": "Austrian Bundesliga 2022-23 1st round",
+   "cats": [
+    "Benjamin Šeško in 2022",
+    "FC RB Salzburg gegen FK Austria Wien (2022-07-22)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien2022072227",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2432 x 3402: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_09.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 651,
+    "original": false
+   },
+   "original": {
+    "w": 2046,
+    "h": 2664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-08 16:19:09",
+   "object": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 09",
+   "desc": "3. Runde Österreichische Bundesliga",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen FK Austria Wien (8. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien8august202109",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2046 x 2664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_15.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 617,
+    "original": false
+   },
+   "original": {
+    "w": 2424,
+    "h": 2990,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-08 16:19:09",
+   "object": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 15",
+   "desc": "3. Runde Österreichische Bundesliga",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen FK Austria Wien (8. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien8august202115",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2424 x 2990: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "FC RB Salzburg gegen Olympiakos Piräus (Testspiel, 2022-07-02) 26.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Olympiakos_Pir%C3%A4us_(Testspiel,_2022-07-02)_26.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/FC_RB_Salzburg_gegen_Olympiakos_Pir%C3%A4us_%28Testspiel%2C_2022-07-02%29_26.jpg/500px-FC_RB_Salzburg_gegen_Olympiakos_Pir%C3%A4us_%28Testspiel%2C_2022-07-02%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 656,
+    "original": false
+   },
+   "original": {
+    "w": 2269,
+    "h": 2975,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/FC_RB_Salzburg_gegen_Olympiakos_Pir%C3%A4us_%28Testspiel%2C_2022-07-02%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-07-02 15:13:27",
+   "object": "FC RB Salzburg gegen Olympiakos Piräus (Testspiel, 2022-07-02) 26",
+   "desc": "Vorbereitungsspiel für die Saison 2022/23",
+   "cats": [
+    "Benjamin Šeško in 2022",
+    "FC RB Salzburg gegen Olympiakos Piräus (Testspiel, 2022-07-02)",
+    "Gonzalo Ávila Gordón",
+    "Number 18 on association football kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenolympiakospiraustestspiel2022070226",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2269 x 2975: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_(21._August_2021)_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_03.jpg/500px-FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1009,
+    "original": false
+   },
+   "original": {
+    "w": 1711,
+    "h": 3453,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-21 16:27:56",
+   "object": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 03",
+   "desc": "Bundesliga Österreich 5. Runde 3:1",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenskaustriaklagenfurt21august202103",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1711 x 3453: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_(21._August_2021)_08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_08.jpg/500px-FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1036,
+    "original": false
+   },
+   "original": {
+    "w": 1645,
+    "h": 3409,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-21 16:27:56",
+   "object": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 08",
+   "desc": "Bundesliga Österreich 5. Runde 3:1",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenskaustriaklagenfurt21august202108",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1645 x 3409: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "FC RB Salzburg gegen SK Sturm Graz (2022-03-13) 86.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Sturm_Graz_(2022-03-13)_86.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/FC_RB_Salzburg_gegen_SK_Sturm_Graz_%282022-03-13%29_86.jpg/500px-FC_RB_Salzburg_gegen_SK_Sturm_Graz_%282022-03-13%29_86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 682,
+    "original": false
+   },
+   "original": {
+    "w": 2135,
+    "h": 2914,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/FC_RB_Salzburg_gegen_SK_Sturm_Graz_%282022-03-13%29_86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-03-13 17:23:38",
+   "object": "FC RB Salzburg gegen SK Sturm Graz (2022-03-13) 86",
+   "desc": "23. Runde Österreichische Bundesliga 1:0",
+   "cats": [
+    "Andreas Kuen",
+    "Benjamin Šeško in 2022",
+    "FC RB Salzburg gegen SK Sturm Graz (2022-03-13)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegensksturmgraz2022031386",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2135 x 2914: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_01.jpg/500px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1241,
+    "original": false
+   },
+   "original": {
+    "w": 1139,
+    "h": 2826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-04 17:32:01",
+   "object": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 01",
+   "desc": "Testspiel gegen den spanischen Spitzenklub CF Barcelona",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencfbarcelonatestspiel4august202101",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1139 x 2826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_CF_Barcelona_(Testspiel_4._August_2021)_22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_22.jpg/500px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 999,
+    "original": false
+   },
+   "original": {
+    "w": 1298,
+    "h": 2594,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-04 17:32:01",
+   "object": "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 22",
+   "desc": "Testspiel gegen den spanischen Spitzenklub CF Barcelona",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021)",
+    "Number 30 on association football kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencfbarcelonatestspiel4august202122",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1298 x 2594: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 41.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_(Testspiel,_10._Juli_2021)_41.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_41.jpg/500px-FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 460,
+    "original": false
+   },
+   "original": {
+    "w": 2472,
+    "h": 2273,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-10 14:39:48",
+   "object": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 41",
+   "desc": "Testspiel Saison 2021/22",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021)",
+    "Mateusz Wdowiak",
+    "Zoran Arsenić"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenrakowczestochowatestspiel10juli202141",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2472 x 2273: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 47.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_(Testspiel,_10._Juli_2021)_47.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_47.jpg/500px-FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 489,
+    "original": false
+   },
+   "original": {
+    "w": 2563,
+    "h": 2506,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-10 14:39:48",
+   "object": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 47",
+   "desc": "Testspiel Saison 2021/22",
+   "cats": [
+    "Andrzej Niewulis",
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021)",
+    "Kacper Trelowski"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenrakowczestochowatestspiel10juli202147",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2563 x 2506: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(1._August_2021)_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_14.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 627,
+    "original": false
+   },
+   "original": {
+    "w": 2087,
+    "h": 2619,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-08-01 16:00:21",
+   "object": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 14",
+   "desc": "Bundesliga Österreich 2. Runde 2021/22",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen SV Ried (1. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegensvried1august202114",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2087 x 2619: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 41.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(1._August_2021)_41.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_41.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 995,
+    "original": false
+   },
+   "original": {
+    "w": 1988,
+    "h": 3958,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-08-01 16:00:21",
+   "object": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 41",
+   "desc": "Bundesliga Österreich 2. Runde 2021/22",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen SV Ried (1. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegensvried1august202141",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1988 x 3958: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "FC Salzburg (U19) versus KRC Genk (U19) (UEFA Youth League 17. September 2019) 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_(U19)_versus_KRC_Genk_(U19)_(UEFA_Youth_League_17._September_2019)_10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/FC_Salzburg_%28U19%29_versus_KRC_Genk_%28U19%29_%28UEFA_Youth_League_17._September_2019%29_10.jpg/500px-FC_Salzburg_%28U19%29_versus_KRC_Genk_%28U19%29_%28UEFA_Youth_League_17._September_2019%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 540,
+    "original": false
+   },
+   "original": {
+    "w": 2306,
+    "h": 2491,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/FC_Salzburg_%28U19%29_versus_KRC_Genk_%28U19%29_%28UEFA_Youth_League_17._September_2019%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-09-17 15:57:56",
+   "object": "FC Salzburg (U19) versus KRC Genk (U19) (UEFA Youth League 17. September 2019) 10",
+   "desc": "League match Groupstage First round group E",
+   "cats": [
+    "Benjamin Šeško in 2019",
+    "FC Salzburg (U19) gegen KRC Genk (U19) (UEFA Youth League 17. September 2019)",
+    "Ilias Takidine",
+    "Maurits Kjaergaard in 2019",
+    "Siebe Vandermeulen"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgu19versuskrcgenku19uefayouthleague17september201910",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2306 x 2491: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "FC Salzburg (U19) versus KRC Genk (U19) (UEFA Youth League 17. September 2019) 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_(U19)_versus_KRC_Genk_(U19)_(UEFA_Youth_League_17._September_2019)_11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/FC_Salzburg_%28U19%29_versus_KRC_Genk_%28U19%29_%28UEFA_Youth_League_17._September_2019%29_11.jpg/500px-FC_Salzburg_%28U19%29_versus_KRC_Genk_%28U19%29_%28UEFA_Youth_League_17._September_2019%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 676,
+    "original": false
+   },
+   "original": {
+    "w": 1964,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/FC_Salzburg_%28U19%29_versus_KRC_Genk_%28U19%29_%28UEFA_Youth_League_17._September_2019%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-09-17 15:57:56",
+   "object": "FC Salzburg (U19) versus KRC Genk (U19) (UEFA Youth League 17. September 2019) 11",
+   "desc": "League match Groupstage First round group E",
+   "cats": [
+    "Benjamin Šeško in 2019",
+    "FC Salzburg (U19) gegen KRC Genk (U19) (UEFA Youth League 17. September 2019)",
+    "Ilias Takidine",
+    "Maurits Kjaergaard in 2019",
+    "Siebe Vandermeulen"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgu19versuskrcgenku19uefayouthleague17september201911",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1964 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "FC Salzburg U19 gegen Derby County U19 (4. März 2020 UEFA Youth League Achtelfinale) 59.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_U19_gegen_Derby_County_U19_(4._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale)_59.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/FC_Salzburg_U19_gegen_Derby_County_U19_%284._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale%29_59.jpg/500px-FC_Salzburg_U19_gegen_Derby_County_U19_%284._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale%29_59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 3974,
+    "h": 3980,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/FC_Salzburg_U19_gegen_Derby_County_U19_%284._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale%29_59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-03-04 15:42:47",
+   "object": "FC Salzburg U19 gegen Derby County U19 (4. März 2020 UEFA Youth League Achtelfinale) 59",
+   "desc": "Uefa Youth League 2019/20 Achtelfinalspiel",
+   "cats": [
+    "Benjamin Šeško in 2020",
+    "FC Salzburg U19 gegen Derby County U19 (4. März 2020 UEFA Youth League Achtelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgu19gegenderbycountyu194marz2020uefayouthleagueachtelfinale59",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "3974 x 3980: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "FC Salzburg U19 gegen Derby County U19 (4. März 2020 UEFA Youth League Achtelfinale) 61.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_U19_gegen_Derby_County_U19_(4._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale)_61.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/FC_Salzburg_U19_gegen_Derby_County_U19_%284._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale%29_61.jpg/500px-FC_Salzburg_U19_gegen_Derby_County_U19_%284._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale%29_61.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 3840,
+    "h": 3999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/FC_Salzburg_U19_gegen_Derby_County_U19_%284._M%C3%A4rz_2020_UEFA_Youth_League_Achtelfinale%29_61.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-03-04 15:42:47",
+   "object": "FC Salzburg U19 gegen Derby County U19 (4. März 2020 UEFA Youth League Achtelfinale) 61",
+   "desc": "Uefa Youth League 2019/20 Achtelfinalspiel",
+   "cats": [
+    "Benjamin Šeško in 2020",
+    "FC Salzburg U19 gegen Derby County U19 (4. März 2020 UEFA Youth League Achtelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgu19gegenderbycountyu194marz2020uefayouthleagueachtelfinale61",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "3840 x 3999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019) 06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_U19_gegen_Liverpool_FC_U19(UEFA_Youth_League_10.Dezember_2019)_06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/FC_Salzburg_U19_gegen_Liverpool_FC_U19%28UEFA_Youth_League_10.Dezember_2019%29_06.jpg/500px-FC_Salzburg_U19_gegen_Liverpool_FC_U19%28UEFA_Youth_League_10.Dezember_2019%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1460,
+    "h": 1949,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/FC_Salzburg_U19_gegen_Liverpool_FC_U19%28UEFA_Youth_League_10.Dezember_2019%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-12-10 14:19:42",
+   "object": "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019) 06",
+   "desc": "Group stage 6th round",
+   "cats": [
+    "Benjamin Šeško in 2019",
+    "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgu19gegenliverpoolfcu19uefayouthleague10dezember201906",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1460 x 1949: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Atletico_Madrid_(Testspiel_28._Juli_2021)_21.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_21.jpg/500px-FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 987,
+    "original": false
+   },
+   "original": {
+    "w": 1810,
+    "h": 3572,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-28 18:23:11",
+   "object": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 21",
+   "desc": "Freundschaftsspiel",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenatleticomadridtestspiel28juli202121",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1810 x 3572: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Atletico_Madrid_(Testspiel_28._Juli_2021)_22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_22.jpg/500px-FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 820,
+    "original": false
+   },
+   "original": {
+    "w": 1876,
+    "h": 3076,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-28 18:23:11",
+   "object": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 22",
+   "desc": "Freundschaftsspiel",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenatleticomadridtestspiel28juli202122",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1876 x 3076: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2021) 82.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Br%C3%B8ndby_IF_(Championsleague_Play_off_Hinspiel_17._August_2021)_82.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/FC_Salzburg_gegen_Br%C3%B8ndby_IF_%28Championsleague_Play_off_Hinspiel_17._August_2021%29_82.jpg/500px-FC_Salzburg_gegen_Br%C3%B8ndby_IF_%28Championsleague_Play_off_Hinspiel_17._August_2021%29_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 477,
+    "original": false
+   },
+   "original": {
+    "w": 3811,
+    "h": 3633,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/FC_Salzburg_gegen_Br%C3%B8ndby_IF_%28Championsleague_Play_off_Hinspiel_17._August_2021%29_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-08-17 19:27:10",
+   "object": "FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2021) 82",
+   "desc": "Championsleague Play off Hinspiel 17. August 2021)",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2021)",
+    "Kevin Mensah"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenbrondbyifchampionsleagueplayoffhinspiel17august202182",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3811 x 3633: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2021) 99.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Br%C3%B8ndby_IF_(Championsleague_Play_off_Hinspiel_17._August_2021)_99.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/FC_Salzburg_gegen_Br%C3%B8ndby_IF_%28Championsleague_Play_off_Hinspiel_17._August_2021%29_99.jpg/500px-FC_Salzburg_gegen_Br%C3%B8ndby_IF_%28Championsleague_Play_off_Hinspiel_17._August_2021%29_99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 987,
+    "original": false
+   },
+   "original": {
+    "w": 1764,
+    "h": 3482,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/FC_Salzburg_gegen_Br%C3%B8ndby_IF_%28Championsleague_Play_off_Hinspiel_17._August_2021%29_99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-08-17 19:27:10",
+   "object": "FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2021) 99",
+   "desc": "Championsleague Play off Hinspiel 17. August 2021)",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenbrondbyifchampionsleagueplayoffhinspiel17august202199",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1764 x 3482: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019) 73.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_U19_gegen_Liverpool_FC_U19(UEFA_Youth_League_10.Dezember_2019)_73.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/FC_Salzburg_U19_gegen_Liverpool_FC_U19%28UEFA_Youth_League_10.Dezember_2019%29_73.jpg/500px-FC_Salzburg_U19_gegen_Liverpool_FC_U19%28UEFA_Youth_League_10.Dezember_2019%29_73.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 648,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 1244,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/FC_Salzburg_U19_gegen_Liverpool_FC_U19%28UEFA_Youth_League_10.Dezember_2019%29_73.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-12-10 14:19:42",
+   "object": "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019) 73",
+   "desc": "Group stage 6th round",
+   "cats": [
+    "Benjamin Šeško in 2019",
+    "Csaba Bukta in 2019",
+    "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgu19gegenliverpoolfcu19uefayouthleague10dezember201973",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "960 x 1244: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "FC Liefering gegen SV Grödig (Testspiel 16. Juli 2019) 22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SV_Gr%C3%B6dig_(Testspiel_16._Juli_2019)_22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/FC_Liefering_gegen_SV_Gr%C3%B6dig_%28Testspiel_16._Juli_2019%29_22.jpg/500px-FC_Liefering_gegen_SV_Gr%C3%B6dig_%28Testspiel_16._Juli_2019%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 390,
+    "original": false
+   },
+   "original": {
+    "w": 4097,
+    "h": 3194,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/FC_Liefering_gegen_SV_Gr%C3%B6dig_%28Testspiel_16._Juli_2019%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-07-16 18:22:01",
+   "object": "FC Liefering gegen SV Grödig (Testspiel 16. Juli 2019) 22",
+   "desc": "Preseason match FC Liefering",
+   "cats": [
+    "Benjamin Šeško in 2019",
+    "FC Liefering gegen SV Grödig (Testspiel 16. Juli 2019)",
+    "Julian Vincetic",
+    "Lazar Ristovski (footballer)",
+    "Paul Mayerhofer",
+    "Sebastian Rauter"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegensvgrodigtestspiel16juli201922",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4097 x 3194: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "FC Liefering gegen SV Grödig (Testspiel 16. Juli 2019) 29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SV_Gr%C3%B6dig_(Testspiel_16._Juli_2019)_29.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/FC_Liefering_gegen_SV_Gr%C3%B6dig_%28Testspiel_16._Juli_2019%29_29.jpg/500px-FC_Liefering_gegen_SV_Gr%C3%B6dig_%28Testspiel_16._Juli_2019%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 380,
+    "original": false
+   },
+   "original": {
+    "w": 3644,
+    "h": 2773,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/FC_Liefering_gegen_SV_Gr%C3%B6dig_%28Testspiel_16._Juli_2019%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-07-16 18:22:01",
+   "object": "FC Liefering gegen SV Grödig (Testspiel 16. Juli 2019) 29",
+   "desc": "Preseason match FC Liefering",
+   "cats": [
+    "Alois Oroz in 2019",
+    "Benjamin Šeško in 2019",
+    "FC Liefering gegen SV Grödig (Testspiel 16. Juli 2019)",
+    "Julian Vincetic",
+    "Sebastian Rauter"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegensvgrodigtestspiel16juli201929",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3644 x 2773: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "FC RB Salzburg gegen FK Austria Wien (2022-07-22) 34.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(2022-07-22)_34.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/FC_RB_Salzburg_gegen_FK_Austria_Wien_%282022-07-22%29_34.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%282022-07-22%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 317,
+    "original": false
+   },
+   "original": {
+    "w": 4438,
+    "h": 2812,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/FC_RB_Salzburg_gegen_FK_Austria_Wien_%282022-07-22%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-07-22 20:03:14",
+   "object": "FC RB Salzburg gegen FK Austria Wien (2022-07-22) 34",
+   "desc": "Austrian Bundesliga 2022-23 1st round",
+   "cats": [
+    "Benjamin Šeško in 2022",
+    "FC RB Salzburg gegen FK Austria Wien (2022-07-22)",
+    "Marvin Martins",
+    "Number 30 on sportswear"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien2022072234",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4438 x 2812: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 38,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 16.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_16.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Sweden-Slovenia_Nations_League_2022-09-27_16.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 365,
+    "original": false
+   },
+   "original": {
+    "w": 3308,
+    "h": 2414,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Sweden-Slovenia_Nations_League_2022-09-27_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 20:56:42",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 16",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Benjamin Šeško in 2022",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092716",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3308 x 2414: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 39,
+   "file": "FC Liefering gegen SK Rapid Wien II (2020-09-13) 28.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Rapid_Wien_II_(2020-09-13)_28.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/FC_Liefering_gegen_SK_Rapid_Wien_II_%282020-09-13%29_28.jpg/500px-FC_Liefering_gegen_SK_Rapid_Wien_II_%282020-09-13%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 978,
+    "original": false
+   },
+   "original": {
+    "w": 1912,
+    "h": 3740,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/FC_Liefering_gegen_SK_Rapid_Wien_II_%282020-09-13%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-09-13 11:12:06",
+   "object": "FC Liefering gegen SK Rapid Wien II (2020-09-13) 28",
+   "desc": "2. Liga Österreich Match der 1. Runde 2020/21",
+   "cats": [
+    "Benjamin Šeško in 2020",
+    "FC Liefering gegen SK Rapid Wien II (2020-09-13)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskrapidwienii2020091328",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1912 x 3740: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 40,
+   "file": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 35.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_35.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_35.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 977,
+    "original": false
+   },
+   "original": {
+    "w": 1792,
+    "h": 3500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-08 16:19:09",
+   "object": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 35",
+   "desc": "3. Runde Österreichische Bundesliga",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen FK Austria Wien (8. August 2021)",
+    "Number 30 on association football kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien8august202135",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1792 x 3500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 41,
+   "file": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_(21._August_2021)_11.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_11.jpg/500px-FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 2435,
+    "h": 3467,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-21 16:27:56",
+   "object": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 11",
+   "desc": "Bundesliga Österreich 5. Runde 3:1",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenskaustriaklagenfurt21august202111",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2435 x 3467: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 42,
+   "file": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 53.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_(Testspiel,_10._Juli_2021)_53.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_53.jpg/500px-FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 458,
+    "original": false
+   },
+   "original": {
+    "w": 1875,
+    "h": 1719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-10 14:39:48",
+   "object": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 53",
+   "desc": "Testspiel Saison 2021/22",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021)",
+    "Tomáš Petrášek"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenrakowczestochowatestspiel10juli202153",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1875 x 1719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 43,
+   "file": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 81.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(1._August_2021)_81.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_81.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 512,
+    "original": false
+   },
+   "original": {
+    "w": 3797,
+    "h": 3891,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-08-01 16:00:21",
+   "object": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 81",
+   "desc": "Bundesliga Österreich 2. Runde 2021/22",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen SV Ried (1. August 2021)",
+    "Nico Mantl in 2021"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegensvried1august202181",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3797 x 3891: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 44,
+   "file": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 53.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Atletico_Madrid_(Testspiel_28._Juli_2021)_53.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_53.jpg/500px-FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 2033,
+    "h": 2117,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-28 18:23:11",
+   "object": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 53",
+   "desc": "Freundschaftsspiel",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021)",
+    "Fernando Medrano"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenatleticomadridtestspiel28juli202153",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2033 x 2117: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 45,
+   "file": "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019) 79.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_U19_gegen_Liverpool_FC_U19(UEFA_Youth_League_10.Dezember_2019)_79.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/FC_Salzburg_U19_gegen_Liverpool_FC_U19%28UEFA_Youth_League_10.Dezember_2019%29_79.jpg/500px-FC_Salzburg_U19_gegen_Liverpool_FC_U19%28UEFA_Youth_League_10.Dezember_2019%29_79.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 493,
+    "original": false
+   },
+   "original": {
+    "w": 909,
+    "h": 897,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/FC_Salzburg_U19_gegen_Liverpool_FC_U19%28UEFA_Youth_League_10.Dezember_2019%29_79.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-12-10 14:19:42",
+   "object": "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019) 79",
+   "desc": "Group stage 6th round",
+   "cats": [
+    "Benjamin Šeško in 2019",
+    "Csaba Bukta in 2019",
+    "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019)",
+    "Junior Adamu in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgu19gegenliverpoolfcu19uefayouthleague10dezember201979",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "909 x 897: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 46,
+   "file": "FC Liefering gegen AC Sparta Praha U23 (7. Februar 2020) 19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_AC_Sparta_Praha_U23_(7._Februar_2020)_19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/FC_Liefering_gegen_AC_Sparta_Praha_U23_%287._Februar_2020%29_19.jpg/500px-FC_Liefering_gegen_AC_Sparta_Praha_U23_%287._Februar_2020%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 397,
+    "original": false
+   },
+   "original": {
+    "w": 1680,
+    "h": 1335,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/FC_Liefering_gegen_AC_Sparta_Praha_U23_%287._Februar_2020%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2020-02-07 15:05:41",
+   "object": "FC Liefering gegen AC Sparta Praha U23 (7. Februar 2020) 19",
+   "desc": "Freundschaftspiel vor der Frühjahrssaison 2019/20",
+   "cats": [
+    "Benjamin Šeško in 2020",
+    "FC Liefering gegen AC Sparta Praha U23 (7. Februar 2020)",
+    "Milan Piško",
+    "Zdeněk Hucek"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenacspartaprahau237februar202019",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1680 x 1335: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 47,
+   "file": "Sweden-Slovenia Nations League 2022-09-27 35.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sweden-Slovenia_Nations_League_2022-09-27_35.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sweden-Slovenia_Nations_League_2022-09-27_35.jpg/500px-Sweden-Slovenia_Nations_League_2022-09-27_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 418,
+    "original": false
+   },
+   "original": {
+    "w": 2170,
+    "h": 1815,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Sweden-Slovenia_Nations_League_2022-09-27_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2022-09-27 22:00:00",
+   "object": "Sweden-Slovenia Nations League 2022-09-27 35",
+   "desc": "Sweden-Slovenia Nations League 2022-09-27",
+   "cats": [
+    "Benjamin Šeško in 2022",
+    "Sweden-Slovenia Nations League 2022-09-27"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swedenslovenianationsleague2022092735",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2170 x 1815: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 48,
+   "file": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 44.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_44.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_44.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 3360,
+    "h": 3473,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-08 16:19:09",
+   "object": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 44",
+   "desc": "3. Runde Österreichische Bundesliga",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "Christian Schoissengeyr in 2021",
+    "FC RB Salzburg gegen FK Austria Wien (8. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien8august202144",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3360 x 3473: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 49,
+   "file": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_(21._August_2021)_13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_13.jpg/500px-FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 874,
+    "original": false
+   },
+   "original": {
+    "w": 1660,
+    "h": 2901,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-21 16:27:56",
+   "object": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 13",
+   "desc": "Bundesliga Österreich 5. Runde 3:1",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenskaustriaklagenfurt21august202113",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1660 x 2901: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 50,
+   "file": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 82.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(1._August_2021)_82.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_82.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 480,
+    "original": false
+   },
+   "original": {
+    "w": 3900,
+    "h": 3743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-08-01 16:00:21",
+   "object": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 82",
+   "desc": "Bundesliga Österreich 2. Runde 2021/22",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen SV Ried (1. August 2021)",
+    "Nico Mantl in 2021"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegensvried1august202182",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3900 x 3743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 51,
+   "file": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 55.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Atletico_Madrid_(Testspiel_28._Juli_2021)_55.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_55.jpg/500px-FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 824,
+    "original": false
+   },
+   "original": {
+    "w": 2353,
+    "h": 3878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-28 18:23:11",
+   "object": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 55",
+   "desc": "Freundschaftsspiel",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenatleticomadridtestspiel28juli202155",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2353 x 3878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 52,
+   "file": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 40.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_(Testspiel,_10._Juli_2021)_40.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_40.jpg/500px-FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 407,
+    "original": false
+   },
+   "original": {
+    "w": 3309,
+    "h": 2691,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-10 14:39:48",
+   "object": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 40",
+   "desc": "Testspiel Saison 2021/22",
+   "cats": [
+    "Andrzej Niewulis",
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021)",
+    "Patryk Kun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenrakowczestochowatestspiel10juli202140",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3309 x 2691: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 53,
+   "file": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 46.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_46.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_46.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1144,
+    "original": false
+   },
+   "original": {
+    "w": 1720,
+    "h": 3937,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-08 16:19:09",
+   "object": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 46",
+   "desc": "3. Runde Österreichische Bundesliga",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen FK Austria Wien (8. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien8august202146",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1720 x 3937: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 54,
+   "file": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 83.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_(21._August_2021)_83.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_83.jpg/500px-FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 2909,
+    "h": 3889,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/FC_RB_Salzburg_gegen_SK_Austria_Klagenfurt_%2821._August_2021%29_83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-21 16:27:56",
+   "object": "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021) 83",
+   "desc": "Bundesliga Österreich 5. Runde 3:1",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen SK Austria Klagenfurt (21. August 2021)",
+    "Maurits Kjaergaard in 2021",
+    "Number 14 on association football kits",
+    "Number 30 on association football kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenskaustriaklagenfurt21august202183",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2909 x 3889: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 55,
+   "file": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 83.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(1._August_2021)_83.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_83.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 524,
+    "original": false
+   },
+   "original": {
+    "w": 3172,
+    "h": 3324,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-08-01 16:00:21",
+   "object": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 83",
+   "desc": "Bundesliga Österreich 2. Runde 2021/22",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen SV Ried (1. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegensvried1august202183",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3172 x 3324: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 56,
+   "file": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 49.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_(Testspiel,_10._Juli_2021)_49.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_49.jpg/500px-FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 402,
+    "original": false
+   },
+   "original": {
+    "w": 1900,
+    "h": 1526,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/FC_Red_Bull_Salzburg_gegen_Rakow_Czestochowa_%28Testspiel%2C_10._Juli_2021%29_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-10 14:39:48",
+   "object": "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021) 49",
+   "desc": "Testspiel Saison 2021/22",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen Rakow Czestochowa (Testspiel, 10. Juli 2021)",
+    "Marko Poletanović"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenrakowczestochowatestspiel10juli202149",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1900 x 1526: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 57,
+   "file": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 18.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Atletico_Madrid_(Testspiel_28._Juli_2021)_18.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_18.jpg/500px-FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 386,
+    "original": false
+   },
+   "original": {
+    "w": 4312,
+    "h": 3332,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/FC_Salzburg_gegen_Atletico_Madrid_%28Testspiel_28._Juli_2021%29_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-07-28 18:23:11",
+   "object": "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021) 18",
+   "desc": "Freundschaftsspiel",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Salzburg gegen Atletico Madrid (Testspiel 28. Juli 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenatleticomadridtestspiel28juli202118",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4312 x 3332: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 58,
+   "file": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 54.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_54.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_54.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 2901,
+    "h": 3025,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-08 16:19:09",
+   "object": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 54",
+   "desc": "3. Runde Österreichische Bundesliga",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC RB Salzburg gegen FK Austria Wien (8. August 2021)",
+    "Johannes Handl"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien8august202154",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2901 x 3025: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 59,
+   "file": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 84.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(1._August_2021)_84.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_84.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 372,
+    "original": false
+   },
+   "original": {
+    "w": 5223,
+    "h": 3882,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/FC_Red_Bull_Salzburg_gegen_SV_Ried_%281._August_2021%29_84.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2021-08-01 16:00:21",
+   "object": "FC Red Bull Salzburg gegen SV Ried (1. August 2021) 84",
+   "desc": "Bundesliga Österreich 2. Runde 2021/22",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "FC Red Bull Salzburg gegen SV Ried (1. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegensvried1august202184",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "5223 x 3882: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 60,
+   "file": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 61.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_61.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_61.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_61.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 2778,
+    "h": 2784,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_61.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-08 16:19:09",
+   "object": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 61",
+   "desc": "3. Runde Österreichische Bundesliga",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "Christian Schoissengeyr in 2021",
+    "FC RB Salzburg gegen FK Austria Wien (8. August 2021)",
+    "Lukas Mühl"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien8august202161",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2778 x 2784: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 61,
+   "file": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 62.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_62.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_62.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_62.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 408,
+    "original": false
+   },
+   "original": {
+    "w": 3376,
+    "h": 2753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_62.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-08 16:19:09",
+   "object": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 62",
+   "desc": "3. Runde Österreichische Bundesliga",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "Christian Schoissengeyr in 2021",
+    "FC RB Salzburg gegen FK Austria Wien (8. August 2021)",
+    "Number 30 on association football kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien8august202162",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3376 x 2753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 62,
+   "file": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 66.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_FK_Austria_Wien_(8._August_2021)_66.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_66.jpg/500px-FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 448,
+    "original": false
+   },
+   "original": {
+    "w": 3679,
+    "h": 3300,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/FC_RB_Salzburg_gegen_FK_Austria_Wien_%288._August_2021%29_66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Werner100359",
+   "date": "2021-08-08 16:19:09",
+   "object": "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 66",
+   "desc": "3. Runde Österreichische Bundesliga",
+   "cats": [
+    "Benjamin Šeško in 2021",
+    "Christian Schoissengeyr in 2021",
+    "FC RB Salzburg gegen FK Austria Wien (8. August 2021)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfkaustriawien8august202166",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3679 x 3300: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-03T17:56:26.194Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-03T17:59:55.259Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -574,5 +3106,41 @@
   "list": [],
   "single": true,
   "at": "2026-12-03T20:15:44.777Z"
+ },
+ "doubts": [
+  [
+   "FC Red Bull Salzburg gegen CF Barcelona (Testspiel 4. August 2021) 69.jpg",
+   "depicts: also in a category of another player (\"Clément Lenglet\")",
+   ""
+  ],
+  [
+   "FC Salzburg U19 gegen Liverpool FC U19(UEFA Youth League 10.Dezember 2019) 84.jpg",
+   "depicts: also in a category of another player (\"Neco Williams\")",
+   ""
+  ],
+  [
+   "FC RB Salzburg gegen FK Austria Wien (8. August 2021) 47.jpg",
+   "depicts: also in a category of another player (\"Rasmus Kristensen in 2021\")",
+   ""
+  ],
+  [
+   "RB Salzburg gegen AS Monaco (Testspiel, 3. Juli 2021) 30.jpg",
+   "depicts: also in a category of another player (\"Karim Adeyemi in 2021\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q65950315 filetype:bitmap filew:>499",
+  "found": 100,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "it depicts another player too": 21,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 1,
+   "the same photograph twice": 1
+  },
+  "added": 62,
+  "at": "2026-12-04T20:16:17.557Z"
  }
 }

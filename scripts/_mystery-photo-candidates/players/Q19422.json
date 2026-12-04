@@ -49,6 +49,21 @@
    "Sergio-Canales.jpg",
    "its text names another player",
    "\"franz beckenbauer\""
+  ],
+  [
+   "Real Sociedad - Red Bull Salzburgo 52 (39408621605).jpg",
+   "depicts: also in a category of another player (\"Adnan Januzaj\")",
+   ""
+  ],
+  [
+   "FC Salzburg gegen Real Sociedad San Sebastian (22. Februar 2018, EL Sechzehntelfinale) 24.jpg",
+   "depicts: also in a category of another player (\"Xaver Schlager in 2018\")",
+   ""
+  ],
+  [
+   "Real Sociedad - Red Bull Salzburgo 49 (25435127137).jpg",
+   "depicts: also in a category of another player (\"Adnan Januzaj\")",
+   ""
   ]
  ],
  "candidates": [
@@ -319,20 +334,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 6,
+   "file": "Canales.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Canales.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Canales.jpg/500px-Canales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 595,
+    "original": false
+   },
+   "original": {
+    "w": 1075,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Canales.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2010-09-15 22:44:53",
+   "object": "Canales",
+   "desc": "Primer partido de la Champions Legue Real Madrid 2 - Ajax 0 15 septiembre 2010",
+   "cats": [
+    "Real Madrid v AFC Ajax, 15 September 2010",
+    "Sergio Canales"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "canales",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1075 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-03T17:55:00.400Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:05:18.124Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -411,5 +456,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:24:04.866Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19422 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "also in another person's category": 3
+  },
+  "added": 1,
+  "at": "2026-12-04T20:15:33.412Z"
  }
 }

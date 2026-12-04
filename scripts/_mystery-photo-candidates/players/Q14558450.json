@@ -58,6 +58,21 @@
    "Adnan Januzaj scores.jpg",
    "also in another person's category",
    "also in a category of another player (\"Jan Vertonghen\")"
+  ],
+  [
+   "Real Sociedad - Red Bull Salzburgo 165 (39408563105).jpg",
+   "depicts: also in a category of another player (\"Aritz Elustondo\")",
+   ""
+  ],
+  [
+   "Real Sociedad - Red Bull Salzburgo 168 (25435032327).jpg",
+   "depicts: also in a category of another player (\"Marco Rose in 2018\")",
+   ""
+  ],
+  [
+   "Real Sociedad - Red Bull Salzburgo 166 (25435033197).jpg",
+   "depicts: also in a category of another player (\"Igor Zubeldia\")",
+   ""
   ]
  ],
  "candidates": [
@@ -263,20 +278,376 @@
     "score": 29,
     "rank": 1
    }
+  },
+  {
+   "order": 4,
+   "file": "FC Salzburg vs.Real Sociedad San Sebastian (22. Februar 2018, EL Sechzehntelfinale) 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_vs.Real_Sociedad_San_Sebastian_(22._Februar_2018,_EL_Sechzehntelfinale)_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/FC_Salzburg_vs.Real_Sociedad_San_Sebastian_%2822._Februar_2018%2C_EL_Sechzehntelfinale%29_02.jpg/500px-FC_Salzburg_vs.Real_Sociedad_San_Sebastian_%2822._Februar_2018%2C_EL_Sechzehntelfinale%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 773,
+    "original": false
+   },
+   "original": {
+    "w": 1203,
+    "h": 1860,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/FC_Salzburg_vs.Real_Sociedad_San_Sebastian_%2822._Februar_2018%2C_EL_Sechzehntelfinale%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-02-22 23:33:08",
+   "object": "FC Salzburg vs.Real Sociedad San Sebastian (22. Februar 2018, EL Sechzehntelfinale) 02",
+   "desc": "UEFA Europaleague round of 32",
+   "cats": [
+    "Adnan Januzaj",
+    "FC Salzburg gegen Real Sociedad San Sebastian (22. Februar 2018, EL Sechzehntelfinale)",
+    "Reinhold Yabo in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgvsrealsociedadsansebastian22februar2018elsechzehntelfinale02",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1203 x 1860: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Real Sociedad - Red Bull Salzburgo 126 (39594347484).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_126_(39594347484).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Real_Sociedad_-_Red_Bull_Salzburgo_126_%2839594347484%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_126_%2839594347484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Real_Sociedad_-_Red_Bull_Salzburgo_126_%2839594347484%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 21:27",
+   "object": "Real Sociedad - Red Bull Salzburgo 126 (39594347484)",
+   "desc": "126",
+   "cats": [
+    "Adnan Januzaj",
+    "Kévin Rodrigues",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo12639594347484",
+   "photoNumber": "39594347484",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Real Sociedad - Red Bull Salzburgo 129 (40260888132).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_129_(40260888132).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Real_Sociedad_-_Red_Bull_Salzburgo_129_%2840260888132%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_129_%2840260888132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Real_Sociedad_-_Red_Bull_Salzburgo_129_%2840260888132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 21:04",
+   "object": "Real Sociedad - Red Bull Salzburgo 129 (40260888132)",
+   "desc": "129",
+   "cats": [
+    "Adnan Januzaj",
+    "Graeme Stewart (referee)",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo12940260888132",
+   "photoNumber": "40260888132",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Real Sociedad - Red Bull Salzburgo 130 (38496600330).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_130_(38496600330).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Real_Sociedad_-_Red_Bull_Salzburgo_130_%2838496600330%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_130_%2838496600330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Real_Sociedad_-_Red_Bull_Salzburgo_130_%2838496600330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 21:04",
+   "object": "Real Sociedad - Red Bull Salzburgo 130 (38496600330)",
+   "desc": "130",
+   "cats": [
+    "Adnan Januzaj",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo13038496600330",
+   "photoNumber": "38496600330",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Real Sociedad - Red Bull Salzburgo 131 (40260887962).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_131_(40260887962).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Real_Sociedad_-_Red_Bull_Salzburgo_131_%2840260887962%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_131_%2840260887962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Real_Sociedad_-_Red_Bull_Salzburgo_131_%2840260887962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 21:05",
+   "object": "Real Sociedad - Red Bull Salzburgo 131 (40260887962)",
+   "desc": "131",
+   "cats": [
+    "Adnan Januzaj",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo13140260887962",
+   "photoNumber": "40260887962",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Real Sociedad - Red Bull Salzburgo 136 (40306051161).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_136_(40306051161).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Real_Sociedad_-_Red_Bull_Salzburgo_136_%2840306051161%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_136_%2840306051161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Real_Sociedad_-_Red_Bull_Salzburgo_136_%2840306051161%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 21:13",
+   "object": "Real Sociedad - Red Bull Salzburgo 136 (40306051161)",
+   "desc": "136",
+   "cats": [
+    "Adnan Januzaj",
+    "Fredrik Gulbrandsen in 2018",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo13640306051161",
+   "photoNumber": "40306051161",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Real Sociedad - Red Bull Salzburgo 148 (40306024431).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_148_(40306024431).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Real_Sociedad_-_Red_Bull_Salzburgo_148_%2840306024431%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_148_%2840306024431%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Real_Sociedad_-_Red_Bull_Salzburgo_148_%2840306024431%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 21:22",
+   "object": "Real Sociedad - Red Bull Salzburgo 148 (40306024431)",
+   "desc": "148",
+   "cats": [
+    "Adnan Januzaj",
+    "Kévin Rodrigues",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)",
+    "Reinhold Yabo in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo14840306024431",
+   "photoNumber": "40306024431",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Real Sociedad - Red Bull Salzburgo 163 (25435034387).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_163_(25435034387).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Real_Sociedad_-_Red_Bull_Salzburgo_163_%2825435034387%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_163_%2825435034387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Real_Sociedad_-_Red_Bull_Salzburgo_163_%2825435034387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 21:39",
+   "object": "Real Sociedad - Red Bull Salzburgo 163 (25435034387)",
+   "desc": "163",
+   "cats": [
+    "Adnan Januzaj",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo16325435034387",
+   "photoNumber": "25435034387",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Real Sociedad - Red Bull Salzburgo 164 (25435034207).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Real_Sociedad_-_Red_Bull_Salzburgo_164_(25435034207).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Real_Sociedad_-_Red_Bull_Salzburgo_164_%2825435034207%29.jpg/500px-Real_Sociedad_-_Red_Bull_Salzburgo_164_%2825435034207%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Real_Sociedad_-_Red_Bull_Salzburgo_164_%2825435034207%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-02-15 21:39",
+   "object": "Real Sociedad - Red Bull Salzburgo 164 (25435034207)",
+   "desc": "164",
+   "cats": [
+    "Adnan Januzaj",
+    "Real Sociedad San Sebastian gegen FC Salzburg (15. Februar 2018, EL Sechzehntelfinale)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "realsociedadredbullsalzburgo16425435034207",
+   "photoNumber": "25435034207",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-03T17:56:47.431Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:07:06.240Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 0,
-  "best": "Adnan Januzaj.JPG",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -360,5 +731,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:24:18.720Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q14558450 filetype:bitmap filew:>499",
+  "found": 34,
+  "removed": {
+   "it depicts another player too": 18,
+   "already in his list, or already set aside there": 4,
+   "also in another person's category": 3
+  },
+  "added": 9,
+  "at": "2026-12-04T20:16:35.409Z"
  }
 }
