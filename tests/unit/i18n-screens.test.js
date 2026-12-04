@@ -624,6 +624,12 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // and the 'font-size:11px;font-weight:800;letter-spacing:1.4px;' caption go to 12px. Thirteen entries
 // (twelve Profile, one friend). The golden after the weight note above, rewritten by them, equals
 // the new render byte for byte; the other 83 entries are byte-identical.
+// INTENDED CHANGE, 4 Dec 2026 (round 11, type group 2, desktop History). Four History entries, and
+// only they: the score chips 'font-family:var(--font);font-size:11.5px;font-weight:800;' become
+// 'font-family:var(--font);font-size:12px;line-height:14px;font-weight:800;' (the chip's box held),
+// the Play buttons' 'font-size:11.5px;' before 'font-weight:800;color:<c>;letter-spacing:0.1px;cursor:pointer;'
+// becomes 12px, and the date 'style="font-size:11px;color:var(--t3)"' becomes 12px. The old golden
+// rewritten by those three rules equals the new render byte for byte; 92 entries are byte-identical.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
