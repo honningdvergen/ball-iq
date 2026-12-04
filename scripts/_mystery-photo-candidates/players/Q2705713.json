@@ -296,5 +296,18 @@
   "clean": 1,
   "best": "Allan Nyom.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"allan nyom\" filetype:bitmap filew:>499"
+  ],
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 11
+  },
+  "added": 0,
+  "at": "2026-12-04T06:25:23.014Z"
  }
 }
