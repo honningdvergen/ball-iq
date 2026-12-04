@@ -105,9 +105,57 @@
     "642 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.033,
+     "sharp": 647,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 185
+    },
+    "face": {
+     "x": 0.3293488621711731,
+     "y": 0.20294415950775146,
+     "w": 0.36997509002685547,
+     "h": 0.2969486117362976,
+     "conf": 0.7580240368843079
+    },
+    "crop": {
+     "x": 0.0858,
+     "y": 0,
+     "s": 0.8809,
+     "side": 566,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-03T23:38:24.505Z"
+ "at": "2026-12-03T23:38:24.505Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:59:58.489Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Ozan kabak.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
