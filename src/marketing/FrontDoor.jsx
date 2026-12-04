@@ -228,6 +228,15 @@ export default function FrontDoor() {
   const [allClubs, setAllClubs] = useState(false);
 
   useEffect(() => { marketingEvent('fd-view'); }, []);
+  // Land on the section the link named (4 Dec 2026). 650 static-page links
+  // point at /#clubs, but this page renders after the browser has looked for
+  // the anchor, so a cold load stayed at the top with the clubs 845px down.
+  useEffect(() => {
+    let id = '';
+    try { id = decodeURIComponent(window.location.hash.slice(1)); } catch { /* bad hash */ }
+    const el = id && document.getElementById(id);
+    if (el) requestAnimationFrame(() => el.scrollIntoView({ block: 'start' }));
+  }, []);
 
   const dailies = [
     { k: 'footle', n: 'Footle', no: getFootleNumber(today), line: 'Guess the surname in six', st: state.footle, done: state.footle === 'done', doneText: state.footleWon ? 'Solved' : 'Missed it', lost: state.footle === 'done' && !state.footleWon, href: '/football-wordle/' },
