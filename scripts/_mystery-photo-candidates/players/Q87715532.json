@@ -225,7 +225,7 @@
      }
     },
     "score": 74,
-    "rank": 2
+    "rank": 3
    }
   },
   {
@@ -736,7 +736,7 @@
      }
     },
     "score": 45,
-    "rank": 1
+    "rank": 2
    }
   },
   {
@@ -1177,7 +1177,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.056,
+     "sharp": 383,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 66
+    },
+    "face": {
+     "x": 0.460605263710022,
+     "y": 0.13157719373703003,
+     "w": 0.13103479146957397,
+     "h": 0.08735476434230804,
+     "conf": 0.8786777257919312
+    },
+    "crop": {
+     "x": 0.3769,
+     "y": 0.0603,
+     "s": 0.312,
+     "side": 1040,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 1
+   }
   },
   {
    "order": 16,
@@ -1217,7 +1255,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 134,
+     "quality": null,
+     "lum": 99,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4627563953399658,
+     "y": 0.1536708027124405,
+     "w": 0.1143997311592102,
+     "h": 0.07626029849052429,
+     "conf": 0.8333306312561035
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 17,
@@ -1257,7 +1322,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 895,
+     "quality": null,
+     "lum": 153,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.4797289967536926,
+     "y": 0.16775566339492798,
+     "w": 0.19010066986083984,
+     "h": 0.1267644166946411,
+     "conf": 0.6488215923309326
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 14,
@@ -1276,5 +1368,15 @@
   },
   "added": 3,
   "at": "2026-12-04T05:43:59.944Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:47:59.544Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 17,
+  "pass": 3,
+  "clean": 2,
+  "best": "Moises Caicedo Ecuador v Germany 25 June 2026-089.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
