@@ -124,4 +124,33 @@ describe('toast queue: one spot, one toast at a time (design ruling 3 Dec 2026)'
     r.advance(10000);
     expect(r.log.filter((l) => l.startsWith('show plain'))).toEqual([]);
   });
+
+  it('a plain toast replacing a plain toast keeps the cut for the waiting streak toast (round 13)', () => {
+    const r = rig();
+    r.q.push('plain', 'Saved', 2800);
+    r.advance(300);
+    r.q.push('streak', 4, 3000);
+    r.advance(500);
+    r.q.push('plain', 'Copied', 2800);
+    expect(r.shown.plain).toBe('Copied');
+    r.advance(CUT_SHORT_MS - 1);
+    expect(r.shown.plain).toBe('Copied');
+    expect(r.shown.streak).toBe(null);
+    r.advance(1);
+    expect(r.shown.plain).toBe(null);
+    expect(r.shown.streak).toBe(4);
+    expect(r.both()).toBe(false);
+  });
+
+  it('with no streak waiting, a plain toast replacing a plain toast still gets its full time', () => {
+    const r = rig();
+    r.q.push('plain', 'Saved', 2800);
+    r.advance(500);
+    r.q.push('plain', 'Copied', 2800);
+    r.advance(2799);
+    expect(r.shown.plain).toBe('Copied');
+    r.advance(1);
+    expect(r.shown.plain).toBe(null);
+  });
 });
+

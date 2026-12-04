@@ -25,7 +25,10 @@ describe('the sign-in path after design batch 4', () => {
     const i = login.indexOf("const { data: taken } = await supabase.from('profiles').select('id').eq('username', username.trim()).maybeSingle()");
     const j = login.indexOf('const { data, error } = await signUp(email, password, username.trim())');
     expect(i).toBeGreaterThan(0); expect(j).toBeGreaterThan(i);
-    expect(login).toContain("if (taken) { fail('au.userTaken'); setLoading(false); return }");
+    // INTENDED CHANGE (4 Dec 2026, round 13): a taken name no longer returns before sign-up, so an
+    // existing email still reaches "You already have an account". It decides what an error means.
+    expect(login).toContain('nameTaken = !!taken');
+    expect(login).toMatch(/if \(error && nameTaken\) \{\n\s*fail\('au\.userTaken'\)/);
   });
   it('a field error from a submit focuses that field, caret at the end, every field reachable', async () => {
     const { ERROR_FIELD } = await import('../../src/lib/signinErrors.js');

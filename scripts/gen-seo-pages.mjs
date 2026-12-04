@@ -80,6 +80,7 @@ import { QUOTES } from './seo/quotes.mjs';
 import { NICKNAMES, NICK_REGIONS } from './seo/nicknames.mjs';
 import { pageNameFor } from './seo/club-alias.mjs';
 import { mysteryBoardHtml, MYSTERY_BOARD_CSS, MYSTERY_BOARD_JS } from './seo/mysteryBoard.mjs';
+import { tileName } from './seo/tileName.mjs';
 // The store glyphs the badges draw — shared with the app's StoreBadge.jsx.
 import { gradeGuess } from '../src/marketing/footlePractice.js';
 import { fileURLToPath } from 'node:url';
@@ -862,7 +863,7 @@ function renderTiles(pages, { collapseAfter = 24 } = {}) {
     const chip = b.emoji
       ? `<span class="tbadge emoji">${b.text}</span>`
       : `<span class="tbadge" style="${clubBadgeStyle(p.slug)}">${esc(b.text)}</span>`;
-    return `<a class="tile" href="${href}">${chip}<span class="tname">${esc(p.name)}</span></a>`;
+    return `<a class="tile" href="${href}">${chip}<span class="tname">${tileName(p.name)}</span></a>`;
   };
 
   if (pages.length <= collapseAfter + 6) {
@@ -1838,7 +1839,12 @@ ${SHELL_CSS}
      Every link is kept — the internal mesh is doing real crawl work. Only the
      box around each one shrinks: 3 columns on a 390px phone instead of 2, and
      ~44px tall instead of 76px (still at the 44px touch-target norm). */
-  .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+  /* Two columns on a phone (4 Dec 2026). Three at 390 left each name 56px,
+     so 60 of the hub's 190 names were cut mid-word ("Champ... League quiz")
+     and the cut ones ran up to 127px tall beside 49px neighbours. Two columns
+     of 48px tiles, names on up to two lines broken between words, keep every
+     row the same height. The 24-tile head is 12 rows; the rest stay folded. */
+  .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px}
   /* Desktop ran nine 116px columns and cut names to "Manch... United quiz" (critique, 16 Oct). */
   @media(min-width:721px){.tiles{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
   .tiles-more{margin-top:10px}
@@ -1847,11 +1853,15 @@ ${SHELL_CSS}
   .tiles-more[open]>summary{margin-bottom:10px}
   .tiles-more[open]>summary .ind{transform:rotate(45deg)}
   .tiles-more>summary .ind{display:inline-block;transition:transform .18s;font-size:17px;color:var(--tx4)}
-  .tile{display:flex;align-items:center;gap:8px;padding:8px 10px;min-height:44px;background:var(--card2);border:1px solid var(--bd);border-radius:11px;transition:border-color .16s,transform .16s}
+  .tile{display:flex;align-items:center;gap:8px;padding:8px 10px;min-height:48px;background:var(--card2);border:1px solid var(--bd);border-radius:11px;transition:border-color .16s,transform .16s}
   .tile:hover{text-decoration:none;border-color:var(--bd3);transform:translateY(-2px)}
   .tbadge{width:26px;height:26px;flex:0 0 auto;border-radius:8px;background:#1F2430;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:800;color:#fff;letter-spacing:.02em}
   .tbadge.emoji{background:rgba(255,255,255,.04);font-size:15px}
-  .tname{font-size:12.5px;font-weight:700;color:var(--tx);line-height:1.25;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .tname{font-size:12.5px;font-weight:700;color:var(--tx);line-height:1.2;min-width:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;-webkit-hyphens:auto;hyphens:auto}
+  /* Under 360 a tile has 80px for its name, less than "Mönchengladbach" or
+     "Independiente" needs. The badge is decoration, so it gives way there. */
+  @media(max-width:359px){.tbadge{display:none}}
+  @media(max-width:720px){.tq{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}}
   /* faq */
   .faq{border-top:1px solid #1A1D27}
   .faq details{border-bottom:1px solid #1A1D27}
