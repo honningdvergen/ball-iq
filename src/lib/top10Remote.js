@@ -85,7 +85,7 @@ export function acceptRemote(r) {
       if (!Array.isArray(l.slots) || l.slots.length !== TOP10_SIZE || !Array.isArray(l.near || [])) return null;
       const keys = new Set();
       for (const s of l.slots) {
-        if (!s || !isStr(s.key) || !isStr(s.name) || !strOrAbsent(s.clue) || (s.also != null && !strList(s.also))) return null;
+        if (!s || !isStr(s.key) || !isStr(s.name) || !strOrAbsent(s.clue) || !strOrAbsent(s.hint) || (s.also != null && !strList(s.also))) return null;
         if (keys.has(s.key)) return null;
         keys.add(s.key);
       }

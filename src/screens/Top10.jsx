@@ -667,7 +667,10 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
               <span className="t10-rank">{i + 1}</span>
               <span className="t10-body">
                 {found && <span className={`t10-name${hasLongWord(s.name) ? " is-long" : ""}${s.name.length >= 15 ? " is-wide" : ""}`}>{s.name}</span>}
-                {!found && hints.includes(i) && <span className="t10-name is-hint">{`${s.name.charAt(0)}…`}</span>}
+                {/* A written line when the list has one (4 Dec), the first letter otherwise. */}
+                {!found && hints.includes(i) && (s.hint
+                  ? <span className="t10-name is-hint is-line">{s.hint}</span>
+                  : <span className="t10-name is-hint">{`${s.name.charAt(0)}…`}</span>)}
                 {s.clue ? <span className="t10-clue">{s.clue}</span> : null}
               </span>
             </div>

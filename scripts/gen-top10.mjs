@@ -301,6 +301,33 @@ for (const spec of TOP10_SPECS) {
   untilOf[spec.id] = spec.until || null;
 }
 
+// WRITTEN HINTS (Alex, 4 Dec: a first letter alone is "a bit boring"; flags
+// were rejected because on a country list a flag IS the answer). One short,
+// fact-checked line per slot in scripts/top10/hints.json, keyed by list id and
+// slot key. A slot without a line keeps the first letter. The line rides in the
+// list itself, so it reaches installed apps through /data/top10.json the same
+// day it lands. It may never contain any part of the answer's name.
+const HINTS_FILE = new URL('./top10/hints.json', import.meta.url);
+let hintsIn = {};
+try { hintsIn = JSON.parse(readFileSync(HINTS_FILE, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') fail(`top10/hints.json: ${e.message}`); }
+const HINT_MAX = 40;
+for (const [id, byKey] of Object.entries(hintsIn)) {
+  if (id.startsWith('_')) continue;
+  const l = lists[id];
+  if (!l) { fail(`hints.json names "${id}", which is not a list`); continue; }
+  for (const [key, line] of Object.entries(byKey)) {
+    const s = l.slots.find((x) => x.key === key);
+    if (!s) { fail(`hints.json: "${key}" is not a slot of ${id}`); continue; }
+    if (typeof line !== 'string' || !line.trim()) { fail(`hints.json: ${id}/${key} is empty`); continue; }
+    if (line.length > HINT_MAX) fail(`hints.json: ${id}/${key} is ${line.length} characters, ${HINT_MAX} at most`);
+    const low = line.toLowerCase();
+    const parts = [s.name, ...(s.also || [])].flatMap((n) => String(n).toLowerCase().split(/[\s\-'.]+/)).filter((w) => w.length >= 3);
+    const hit = parts.find((w) => low.includes(w));
+    if (hit) fail(`hints.json: ${id}/${key} gives the answer away ("${hit}")`);
+    s.hint = line.trim();
+  }
+}
+
 const ymdOfDay = (day) => new Date(day * 86400000).toISOString().slice(0, 10);
 TOP10_LOG.forEach((id, i) => {
   if (!lists[id]) { fail(`schedule names "${id}", which is not a list`); return; }

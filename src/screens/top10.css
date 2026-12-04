@@ -383,3 +383,8 @@
   background: rgba(255, 255, 255, 0.09); color: #fff; font: 700 16px/1 var(--font);
 }
 .t10 .t10-sheet-ok:focus-visible { outline: 2px solid rgba(var(--t10-rgb), 0.75); outline-offset: 2px; }
+
+/* A written hint (4 Dec): a short line in the name's place, smaller than a
+   name and allowed to wrap, even on the tight board, so it is never cut. */
+.t10-name.is-hint.is-line { font-size: 12px; line-height: 1.2; font-weight: 600; letter-spacing: 0; opacity: 0.95; }
+.t10-board .t10-name.is-hint.is-line { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: break-word; }
