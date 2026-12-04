@@ -6,7 +6,7 @@ appId: app.balliq
 tags: [modes]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
-- scrollUntilVisible: { element: "Ballpark.*", direction: DOWN }
+- scrollUntilVisible: { element: "Ballpark.*", direction: DOWN, centerElement: true }
 - tapOn: "Ballpark.*"
 - repeat:
     times: 3

@@ -1,25 +1,19 @@
-# Top 10 to its finish by the losing path: take the first suggestion for a few
-# letters until the three lives are gone (a lucky hit only costs a turn).
+# Top 10 from Home to its finish by the give-up path: "Show me the list", then
+# "Tap again to end the game and see the list" (top10.showList, top10.giveUpArmed),
+# and the finish says the ten are filled in (top10.zero / top10.out / top10.found).
+# Typed guesses were dropped (4 Dec 2026): the suggestion list could not be told
+# apart from the board by text, so each "Ma" piled onto the last in the box.
 appId: app.balliq
 tags: [daily]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
 - tapOn: "Top 10.*"
 - extendedWaitUntil:
-    visible: "Type a .*"
+    visible: "Show me the list"
     timeout: 20000
-- repeat:
-    while:
-      notVisible: ".*Out of lives.*"
-    times: 14
-    commands:
-      - tapOn: "Type a .*"
-      - inputText: "Ma"
-      - tapOn:
-          text: ".*"
-          below: "Type a .*"
-          index: 0
+- tapOn: "Show me the list"
+- tapOn: "Tap again to end the game.*"
 - extendedWaitUntil:
-    visible: ".*Out of lives.*"
+    visible: ".*filled in above.*"
     timeout: 20000
 - runFlow: ../subflows/assert-alive.yaml

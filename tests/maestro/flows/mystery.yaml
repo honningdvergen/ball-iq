@@ -6,13 +6,13 @@ tags: [daily]
 - runFlow: ../subflows/fresh-guest.yaml
 - tapOn: "Mystery Player.*"
 - extendedWaitUntil:
-    visible: "Type a player.*"
+    visible: "Guess a player"
     timeout: 20000
-- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Kan" } }
-- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Mod" } }
-- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Leva" } }
-- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Rona" } }
-- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Haal" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Harry Kane" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Luka Modric" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Robert Lewandowski" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Cristiano Ronaldo" } }
+- runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Erling Haaland" } }
 - scrollUntilVisible:
     element: "Give up and reveal"
     direction: DOWN

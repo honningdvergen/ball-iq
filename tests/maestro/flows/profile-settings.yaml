@@ -4,9 +4,11 @@ appId: app.balliq
 tags: [shell]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
-- tapOn: "Profile"
+- runFlow: { file: ../subflows/tab.yaml, env: { TAB: "profile" } }
+- extendedWaitUntil: { visible: ".*Keeps your card.*", timeout: 15000 }
 - runFlow: ../subflows/assert-alive.yaml
-- tapOn: "Home"
+- runFlow: { file: ../subflows/tab.yaml, env: { TAB: "home" } }
+- extendedWaitUntil: { visible: "Today.s puzzles", timeout: 15000 }
 - tapOn: "Settings"
 - scrollUntilVisible: { element: "v.* · test device", direction: DOWN }
 - runFlow: ../subflows/assert-alive.yaml

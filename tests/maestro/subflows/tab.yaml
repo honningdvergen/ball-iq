@@ -1,0 +1,66 @@
+# Tap one tab of the bottom bar by where it is drawn: TAB = home | multiplayer |
+# history | profile.
+# WHY BY POINT (4 Dec 2026, App-9906c79c): the tab buttons' accessibility
+# frames are wrong in the iOS WebView. Maestro read Home as x 0-254 and History
+# as 39-297 on a 402pt screen, so tapOn: "Home" landed on Multiplayer and the
+# History flow ended on the wrong tab. The bar is centred with
+# left:50% + transform:translateX(-50%), which WebKit leaves out of the frames
+# it reports. Four equal tabs across the bar: 14%, 38%, 62%, 86% of the width,
+# at 94% of the height on an iPhone. Android's bar sits higher (bottom:56px over
+# the system navigation), so there the tab is tapped by its label. The caller
+# asserts the screen it expected after every tab tap: a point tap that misses
+# (the bar tucked away after a scroll) must not pass silently.
+appId: app.balliq
+---
+- runFlow:
+    when:
+      platform: iOS
+      true: "${TAB == 'home'}"
+    commands:
+      - tapOn:
+          point: "14%,94%"
+- runFlow:
+    when:
+      platform: iOS
+      true: "${TAB == 'multiplayer'}"
+    commands:
+      - tapOn:
+          point: "38%,94%"
+- runFlow:
+    when:
+      platform: iOS
+      true: "${TAB == 'history'}"
+    commands:
+      - tapOn:
+          point: "62%,94%"
+- runFlow:
+    when:
+      platform: iOS
+      true: "${TAB == 'profile'}"
+    commands:
+      - tapOn:
+          point: "86%,94%"
+- runFlow:
+    when:
+      platform: Android
+      true: "${TAB == 'home'}"
+    commands:
+      - tapOn: "Home"
+- runFlow:
+    when:
+      platform: Android
+      true: "${TAB == 'multiplayer'}"
+    commands:
+      - tapOn: "Multiplayer"
+- runFlow:
+    when:
+      platform: Android
+      true: "${TAB == 'history'}"
+    commands:
+      - tapOn: "History"
+- runFlow:
+    when:
+      platform: Android
+      true: "${TAB == 'profile'}"
+    commands:
+      - tapOn: "Profile"

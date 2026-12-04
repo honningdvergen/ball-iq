@@ -1,8 +1,11 @@
-# One Mystery Player guess: type the start of a name, take the first suggestion.
+# One Mystery Player guess: a full name typed into the search box ("Guess a
+# player", mp.guessAria) and sent with the keyboard's return key. The form
+# submit (MysteryPlayer.jsx onSubmitText) takes a name matchGuess knows; a
+# suggestion tap was flaky on the simulator (4 Dec 2026: the box kept the old
+# text and the next name was appended to it), so the box is cleared first.
 appId: app.balliq
 ---
-- tapOn: "Type a player.*"
+- tapOn: "Guess a player"
+- eraseText: 40
 - inputText: ${Q}
-- tapOn:
-    text: "Guess .*"
-    index: 0
+- pressKey: Enter

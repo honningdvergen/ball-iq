@@ -3,7 +3,8 @@ appId: app.balliq
 tags: [shell]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
-- tapOn: "History"
+- runFlow: { file: ../subflows/tab.yaml, env: { TAB: "history" } }
+- extendedWaitUntil: { visible: "New puzzles in.*", timeout: 15000 }
 - runFlow: ../subflows/assert-alive.yaml
-- tapOn: "Home"
-- assertVisible: "Today.s puzzles.*"
+- runFlow: { file: ../subflows/tab.yaml, env: { TAB: "home" } }
+- extendedWaitUntil: { visible: "Today.s puzzles", timeout: 15000 }

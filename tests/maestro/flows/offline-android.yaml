@@ -5,7 +5,8 @@ tags: [android-only]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
 - setAirplaneMode: enabled
-- tapOn: "Quiz.*"
+- scrollUntilVisible: { element: ".*Any club or league.*", direction: DOWN, centerElement: true }
+- tapOn: ".*Any club or league.*"
 - tapOn: "Start quiz"
 - runFlow: ../subflows/assert-alive.yaml
 - takeScreenshot: offline-quiz

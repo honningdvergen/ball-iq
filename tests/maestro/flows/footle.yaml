@@ -6,7 +6,7 @@ tags: [daily]
 - runFlow: ../subflows/fresh-guest.yaml
 - tapOn: "Footle.*"
 - extendedWaitUntil:
-    visible: "ENTER.*"
+    visible: "Enter key.*"
     timeout: 20000
 - repeat:
     times: 6
@@ -14,8 +14,8 @@ tags: [daily]
       - repeat:
           times: 14
           commands:
-            - tapOn: "Q(,.*)?"
-      - tapOn: "ENTER.*"
+            - tapOn: { text: "Q(,.*)?", leftOf: "W(,.*)?" }
+      - tapOn: "Enter key.*"
 - extendedWaitUntil:
     visible: ".*answer was.*"
     timeout: 20000

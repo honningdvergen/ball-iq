@@ -4,9 +4,9 @@ appId: app.balliq
 tags: [social]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
-- scrollUntilVisible: { element: "Play online.*", direction: DOWN }
+- scrollUntilVisible: { element: "Play online.*", direction: DOWN, centerElement: true }
 - tapOn: "Play online.*"
-- extendedWaitUntil: { visible: "Multiplayer.*", timeout: 15000 }
+- extendedWaitUntil: { visible: "Challenge your mates", timeout: 15000 }
 - runFlow: ../subflows/assert-alive.yaml
-- tapOn: "Home"
-- assertVisible: "Today.s puzzles.*"
+- runFlow: { file: ../subflows/tab.yaml, env: { TAB: "home" } }
+- extendedWaitUntil: { visible: "Today.s puzzles", timeout: 15000 }

@@ -3,7 +3,7 @@ appId: app.balliq
 tags: [modes]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
-- scrollUntilVisible: { element: "Survival.*", direction: DOWN }
+- scrollUntilVisible: { element: "Survival.*", direction: DOWN, centerElement: true }
 - tapOn: "Survival.*"
 - extendedWaitUntil: { visible: "A .*", timeout: 20000 }
 - repeat:
@@ -15,4 +15,7 @@ tags: [modes]
       - runFlow:
           when: { visible: "(Next|Results).*" }
           commands: [ { tapOn: "(Next|Results).*" } ]
+- extendedWaitUntil:
+    visible: ".*(Play again|Back to Home).*"
+    timeout: 20000
 - runFlow: ../subflows/assert-alive.yaml

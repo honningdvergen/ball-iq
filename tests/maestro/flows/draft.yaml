@@ -1,25 +1,26 @@
-# Draft from More modes to its finished season: today's board, eleven spins,
-# the first player each time, kick-off, skip to the end.
+# Draft from More modes to its finished season: Spin on the intro card, then
+# eleven picks (the first open player, then "Take <name>"), skip the season's
+# 38 matches to the end, and the share button is there.
+# Words from src/i18n/en.js (dr.spin, dr.take, dr.of, dr.skipAria, dr.share).
 appId: app.balliq
 tags: [modes]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
-- scrollUntilVisible: { element: "Draft.*", direction: DOWN }
+- scrollUntilVisible: { element: "Draft.*", direction: DOWN, centerElement: true }
 - tapOn: "Draft.*"
-- tapOn: "Today.s board.*"
+- tapOn: "Spin"
 - repeat:
     while:
-      notVisible: "Kick-off.*"
+      notVisible: "(Skip to the end.*|Share the season)"
     times: 12
     commands:
-      - tapOn: "Spin"
-      - tapOn: { text: "Take .*", index: 0 }
-- tapOn: "Kick-off.*"
+      - tapOn: { text: ".*[0-9]+ of 38.*", enabled: true, index: 0 }
+      - tapOn: "Take .*"
 - runFlow:
     when: { visible: "Skip to the end.*" }
     commands:
       - tapOn: "Skip to the end.*"
 - extendedWaitUntil:
-    visible: "(Share the season|Play another board).*"
+    visible: "Share the season"
     timeout: 60000
 - runFlow: ../subflows/assert-alive.yaml

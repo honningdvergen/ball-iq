@@ -3,7 +3,8 @@ appId: app.balliq
 tags: [quiz]
 ---
 - runFlow: ../subflows/fresh-guest.yaml
-- tapOn: "Quiz.*"
+- scrollUntilVisible: { element: ".*Any club or league.*", direction: DOWN, centerElement: true }
+- tapOn: ".*Any club or league.*"
 - scrollUntilVisible:
     element: "Premier League.*"
     direction: DOWN

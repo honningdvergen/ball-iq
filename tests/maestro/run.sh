@@ -22,6 +22,9 @@ PLATFORM=${1:?ios or android}; TARGET=${2:?path to the .app or .apk}; shift 2
 HERE=$(cd "$(dirname "$0")" && pwd)
 OUT="$HERE/out/$PLATFORM-$(date +%Y%m%d-%H%M%S)"; mkdir -p "$OUT"
 MAESTRO=${MAESTRO:-$HOME/.maestro/bin/maestro}
+# The iOS driver needs longer than its default on a loaded Mac: on 4 Dec 2026
+# the first flow of two runs died in driver start-up before the app opened.
+export MAESTRO_DRIVER_STARTUP_TIMEOUT=${MAESTRO_DRIVER_STARTUP_TIMEOUT:-180000}
 ADB=${ADB:-$HOME/Library/Android/sdk/platform-tools/adb}
 APP_ID=app.balliq
 FLOWS=("$@"); [ ${#FLOWS[@]} -eq 0 ] && FLOWS=("$HERE"/flows/*.yaml)
