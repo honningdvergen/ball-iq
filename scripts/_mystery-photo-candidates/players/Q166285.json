@@ -43,6 +43,11 @@
    "Fabian Delph 2017.jpg",
    "description: another player's last name",
    "trafford"
+  ],
+  [
+   "Manchester United v Everton, 7 August 2021 (43).jpg",
+   "depicts: also in a category of another player (\"James Garner (footballer)\")",
+   ""
   ]
  ],
  "candidates": [
@@ -247,5 +252,17 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q166285 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "it depicts another player too": 7,
+   "already in his list, or already set aside there": 3,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:17:45.949Z"
  }
 }

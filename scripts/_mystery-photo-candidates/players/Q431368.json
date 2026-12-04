@@ -85,6 +85,16 @@
    "Asmir Begović 23082025 (7).jpg",
    "also in another person's category",
    "also in a category of another player (\"Oliver Skipp\")"
+  ],
+  [
+   "20150331 2140 AUT BIH 2447.jpg",
+   "depicts: also in a category of another player (\"Stefan Ilsanker in 2015\")",
+   ""
+  ],
+  [
+   "20150331 2104 AUT BIH 2344.jpg",
+   "depicts: also in a category of another player (\"Marc Janko in 2015\")",
+   ""
   ]
  ],
  "candidates": [
@@ -995,18 +1005,100 @@
     "score": 69,
     "rank": 1
    }
+  },
+  {
+   "order": 14,
+   "file": "20150331 2026 AUT BIH 2176.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150331_2026_AUT_BIH_2176.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20150331_2026_AUT_BIH_2176.jpg/500px-20150331_2026_AUT_BIH_2176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 643,
+    "h": 966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/20150331_2026_AUT_BIH_2176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2015-03-31",
+   "object": "20150331 2026 AUT BIH 2176",
+   "desc": "International friendly Austria vs. Bosnia and Herzegovina, 2015-03-31, Vienna",
+   "cats": [
+    "Asmir Begović",
+    "Austria vs. Bosnia and Herzegovina 2015-03-31"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "201503312026autbih2176",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "643 x 966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "20150331 2024 AUT BIH 2110.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20150331_2024_AUT_BIH_2110.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/20150331_2024_AUT_BIH_2110.jpg/500px-20150331_2024_AUT_BIH_2110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 593,
+    "h": 891,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/20150331_2024_AUT_BIH_2110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2015-03-31",
+   "object": "20150331 2024 AUT BIH 2110",
+   "desc": "International friendly Austria vs. Bosnia and Herzegovina, 2015-03-31, Vienna",
+   "cats": [
+    "Asmir Begović",
+    "Austria vs. Bosnia and Herzegovina 2015-03-31"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "201503312024autbih2110",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "593 x 891: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 13,
  "at": "2026-12-04T16:27:32.600Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:27:28.170Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 13,
-  "pass": 2,
-  "clean": 1,
-  "best": "Asmir Begović 23082025 (8).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q431368 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 2,
+   "also in another person's category": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T22:19:37.917Z"
  }
 }

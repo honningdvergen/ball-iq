@@ -371,18 +371,98 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 6,
+   "file": "Pirata (5275973988).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pirata_(5275973988).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Pirata_%285275973988%29.jpg/500px-Pirata_%285275973988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 329,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 657,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Pirata_%285275973988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2010-12-19 23:38",
+   "object": "Pirata (5275973988)",
+   "desc": "La liga 19-12-2010 Real Madrid 1 - Sevilla 0",
+   "cats": [
+    "Esteban Granero",
+    "Real Madrid v Sevilla FC, 19 December 2010"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "pirata5275973988",
+   "photoNumber": "5275973988",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1000 x 657: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Granero al corner (5275975398).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Granero_al_corner_(5275975398).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Granero_al_corner_%285275975398%29.jpg/500px-Granero_al_corner_%285275975398%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 337,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Granero_al_corner_%285275975398%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2010-12-19 23:38",
+   "object": "Granero al corner (5275975398)",
+   "desc": "La liga 19-12-2010 Real Madrid 1 - Sevilla 0",
+   "cats": [
+    "Esteban Granero",
+    "Real Madrid v Sevilla FC, 19 December 2010"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "graneroalcorner5275975398",
+   "photoNumber": "5275975398",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1000 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T16:27:12.477Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:26:42.179Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 1,
-  "clean": 1,
-  "best": "Esteban Granero - Real Sociedad 2016-17.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q282990 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 2,
+  "at": "2026-12-04T22:19:11.905Z"
  }
 }

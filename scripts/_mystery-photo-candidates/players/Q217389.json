@@ -1568,5 +1568,16 @@
   "clean": 4,
   "best": "Valon Behrami 12072025 (1).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q217389 filetype:bitmap filew:>499",
+  "found": 51,
+  "removed": {
+   "already in his list, or already set aside there": 49,
+   "it depicts another player too": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:17:14.989Z"
  }
 }

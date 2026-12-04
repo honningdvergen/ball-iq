@@ -209,18 +209,140 @@
     "score": 35,
     "rank": 1
    }
+  },
+  {
+   "order": 3,
+   "file": "20130814 AT-GR Vassilis Torosidis 2361 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20130814_AT-GR_Vassilis_Torosidis_2361_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/20130814_AT-GR_Vassilis_Torosidis_2361_%28cropped%29.jpg/500px-20130814_AT-GR_Vassilis_Torosidis_2361_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 570,
+    "original": false
+   },
+   "original": {
+    "w": 699,
+    "h": 797,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/20130814_AT-GR_Vassilis_Torosidis_2361_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2013-08-14 19:27:43",
+   "object": "20130814 AT-GR Vassilis Torosidis 2361 (cropped)",
+   "desc": "Freundschaftliches Länderspiel Österreich - Griechenland am 14. August 2013 in Salzburg: Vassilis Torosidis",
+   "cats": [
+    "Austria - Greece, August 14 2013",
+    "Vassilios Torossidis"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20130814atgrvassilistorosidis2361",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "699 x 797: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "20130814 AT-GR Vassilis Torosidis 2451.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20130814_AT-GR_Vassilis_Torosidis_2451.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/20130814_AT-GR_Vassilis_Torosidis_2451.jpg/500px-20130814_AT-GR_Vassilis_Torosidis_2451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1803,
+    "h": 2705,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/20130814_AT-GR_Vassilis_Torosidis_2451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2013-08-14 19:43:45",
+   "object": "20130814 AT-GR Vassilis Torosidis 2451",
+   "desc": "Freundschaftliches Länderspiel Österreich - Griechenland am 14. August 2013 in Salzburg: Vassilis Torosidis",
+   "cats": [
+    "Austria - Greece, August 14 2013",
+    "Vassilios Torossidis"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20130814atgrvassilistorosidis2451",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1803 x 2705: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "20130814 AT-GR Vassilis Torosidis 2711.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20130814_AT-GR_Vassilis_Torosidis_2711.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/20130814_AT-GR_Vassilis_Torosidis_2711.jpg/500px-20130814_AT-GR_Vassilis_Torosidis_2711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1081,
+    "h": 1622,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/20130814_AT-GR_Vassilis_Torosidis_2711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 at",
+   "author": "Ailura",
+   "date": "2013-08-14 20:41:46",
+   "object": "20130814 AT-GR Vassilis Torosidis 2711",
+   "desc": "Freundschaftliches Länderspiel Österreich - Griechenland am 14. August 2013 in Salzburg: Vassilis Torosidis",
+   "cats": [
+    "Austria - Greece, August 14 2013",
+    "Vassilios Torossidis"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20130814atgrvassilistorosidis2711",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1081 x 1622: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-04T16:25:20.446Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:23:42.197Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 0,
-  "best": "Vasilis Torosidis Greece.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q201776 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 2,
+   "the same photograph twice": 2
+  },
+  "added": 3,
+  "at": "2026-12-04T22:17:09.892Z"
  }
 }

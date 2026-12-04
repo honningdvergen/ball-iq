@@ -336,6 +336,16 @@
    "Galatasaray-Fenerbahçe derbi maç başlamadan önce (2017-18 Süper Lig Sezonu, Kasim 2017).jpg",
    "its text names another player",
    "\"ozan tufan\""
+  ],
+  [
+   "Chelsea 2 QPR 1 (15686314395).jpg",
+   "depicts: also in a category of another player (\"Eden Hazard in 2014\")",
+   ""
+  ],
+  [
+   "FC Nordsjælland - Juventus FC, 23 October 2012.jpg",
+   "depicts: also in a category of another player (\"Mikkel Beckmann\")",
+   ""
   ]
  ],
  "candidates": [
@@ -538,18 +548,140 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (101).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(101).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28101%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sakhalinio",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (101)",
+   "desc": "File:Fenerbahçe - Cagliari Calcio.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Mauricio Isla"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fenerbahcecagliaricalcio20170807101",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (102).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(102).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28102%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%28102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sakhalinio",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (102)",
+   "desc": "File:Fenerbahçe - Cagliari Calcio.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Mauricio Isla"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fenerbahcecagliaricalcio20170807102",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Fenerbahçe - Cagliari Calcio 20170807 (66).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_(66).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%2866%29.jpg/500px-Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%2866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 5184,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Fenerbah%C3%A7e_-_Cagliari_Calcio_20170807_%2866%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sakhalinio",
+   "date": "2017-08-07",
+   "object": "Fenerbahçe - Cagliari Calcio 20170807 (66)",
+   "desc": "File:Fenerbahçe - Cagliari Calcio.",
+   "cats": [
+    "Fenerbahçe - Cagliari Calcio 20170807",
+    "Mauricio Isla"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fenerbahcecagliaricalcio2017080766",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3456 x 5184: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T16:25:56.567Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:24:52.136Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 1,
-  "best": "2017 Confederation Cup - CHIAUS - Mauricio Isla.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q296222 filetype:bitmap filew:>499",
+  "found": 60,
+  "removed": {
+   "already in his list, or already set aside there": 46,
+   "it depicts another player too": 9,
+   "also in another person's category": 2
+  },
+  "added": 3,
+  "at": "2026-12-04T22:17:57.959Z"
  }
 }

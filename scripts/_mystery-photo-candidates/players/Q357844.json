@@ -114,6 +114,16 @@
    "Renato-Augusto-Corinthians.jpg",
    "description: another player's last name",
    "fabio"
+  ],
+  [
+   "SÉRIE A - CORINTHIANS 1 X 0 GOIÁS - IMG 2179.jpg",
+   "depicts: description: another player's last name",
+   "fabio"
+  ],
+  [
+   "Brasil conquista primeiro ouro olímpico nos penaltis 1039269-20082016- mg 4494.jpg",
+   "depicts: description: another player's last name",
+   "fernando"
   ]
  ],
  "candidates": [
@@ -389,5 +399,17 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q357844 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "it depicts another player too": 6,
+   "description: another player's last name": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:19:23.923Z"
  }
 }
