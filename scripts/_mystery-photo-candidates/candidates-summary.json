@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:34:34.873Z",
+ "generated": "2026-12-04T07:40:04.653Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -12,7 +12,7 @@
  "done": 1305,
  "notDone": [],
  "candidates": {
-  "total": 6479,
+  "total": 6493,
   "min": 0,
   "median": 3,
   "max": 126
@@ -1896,8 +1896,8 @@
   }
  ],
  "requests": {
-  "lines": 21447,
-  "ok": 21180,
+  "lines": 21543,
+  "ok": 21276,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1929,9 +1929,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1305,
-  "withCleanFrame": 429,
-  "withPassingFrame": 630,
+  "measuredPlayers": 1298,
+  "withCleanFrame": 422,
+  "withPassingFrame": 623,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -5317,9 +5317,9 @@
   "kept": 9
  },
  "photographers": {
-  "looked": 372,
-  "withNew": 10,
-  "added": 24,
+  "looked": 974,
+  "withNew": 17,
+  "added": 38,
   "uploaders": [
    "Berlination",
    "Serg Stallone",
@@ -7287,10 +7287,8 @@
    "rank": 2202,
    "category": "Piero Hincapié",
    "listed": 38,
-   "candidates": 12,
-   "measuredOnMac": 12,
-   "cloudPass": 7,
-   "cloudClean": 4
+   "candidates": 16,
+   "measuredOnMac": 12
   },
   {
    "id": "Q54060",
@@ -7971,10 +7969,8 @@
    "rank": 2702,
    "category": "Morgan Rogers",
    "listed": 19,
-   "candidates": 10,
-   "measuredOnMac": 10,
-   "cloudPass": 4,
-   "cloudClean": 4
+   "candidates": 11,
+   "measuredOnMac": 10
   },
   {
    "id": "Q65675442",
@@ -8595,10 +8591,8 @@
    "rank": 3282,
    "category": "Felix Nmecha",
    "listed": 37,
-   "candidates": 5,
-   "measuredOnMac": 5,
-   "cloudPass": 3,
-   "cloudClean": 3
+   "candidates": 7,
+   "measuredOnMac": 5
   },
   {
    "id": "Q61439485",
@@ -9687,10 +9681,8 @@
    "rank": 4072,
    "category": null,
    "listed": 1,
-   "candidates": 1,
-   "measuredOnMac": 1,
-   "cloudPass": 1,
-   "cloudClean": 1
+   "candidates": 2,
+   "measuredOnMac": 1
   },
   {
    "id": "Q51855361",
@@ -10431,10 +10423,8 @@
    "rank": 4643,
    "category": "Marin Pongracic",
    "listed": 1,
-   "candidates": 1,
-   "measuredOnMac": 1,
-   "cloudPass": 1,
-   "cloudClean": 1
+   "candidates": 3,
+   "measuredOnMac": 1
   },
   {
    "id": "Q29962926",
@@ -12879,10 +12869,8 @@
    "rank": 7431,
    "category": null,
    "listed": 1,
-   "candidates": 1,
-   "measuredOnMac": 1,
-   "cloudPass": 1,
-   "cloudClean": 1
+   "candidates": 2,
+   "measuredOnMac": 1
   },
   {
    "id": "Q114826394",
@@ -12951,10 +12939,8 @@
    "rank": 7708,
    "category": "Junior Alonso",
    "listed": 5,
-   "candidates": 3,
-   "measuredOnMac": 3,
-   "cloudPass": 2,
-   "cloudClean": 2
+   "candidates": 6,
+   "measuredOnMac": 3
   },
   {
    "id": "Q15917247",
