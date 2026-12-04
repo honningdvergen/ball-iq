@@ -314,7 +314,7 @@
      "noseOffset": 0.141,
      "sharp": 150,
      "quality": null,
-     "lum": 133,
+     "lum": 104,
      "faceShare": 0.42,
      "pitch": 17,
      "faces": 1,
@@ -1014,7 +1014,19 @@
     "2224 x 3359: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 13,
@@ -1054,7 +1066,19 @@
     "4462 x 2973: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 11,
@@ -1157,5 +1181,15 @@
   },
   "added": 2,
   "at": "2026-12-04T21:19:37.392Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:50:01.000Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 13,
+  "pass": 2,
+  "clean": 0,
+  "best": "Santi Cazorla.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
