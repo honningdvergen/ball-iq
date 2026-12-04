@@ -99,7 +99,45 @@
     "1256 x 1884: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.002,
+     "sharp": 1266,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 160
+    },
+    "face": {
+     "x": 0.3289479613304138,
+     "y": 0.1751679629087448,
+     "w": 0.32058221101760864,
+     "h": 0.21371544897556305,
+     "conf": 0.8175501227378845
+    },
+    "crop": {
+     "x": 0.1076,
+     "y": 0.0009,
+     "s": 0.7633,
+     "side": 959,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 78,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -142,7 +180,19 @@
     "819 x 901: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -187,7 +237,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.001,
+     "sharp": 764,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 69
+    },
+    "face": {
+     "x": 0.45070987939834595,
+     "y": 0.10329797118902206,
+     "w": 0.13775187730789185,
+     "h": 0.09186176210641861,
+     "conf": 0.6574626564979553
+    },
+    "crop": {
+     "x": 0.3559,
+     "y": 0.0284,
+     "s": 0.328,
+     "side": 1093,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 79,
+    "rank": 1
+   }
   },
   {
    "order": 4,
@@ -232,9 +320,57 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 0,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.002,
+     "sharp": 285,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 52
+    },
+    "face": {
+     "x": 0.42074739933013916,
+     "y": 0.13547055423259735,
+     "w": 0.10437780618667603,
+     "h": 0.0696011632680893,
+     "conf": 0.654289722442627
+    },
+    "crop": {
+     "x": 0.3491,
+     "y": 0.0787,
+     "s": 0.2485,
+     "side": 828,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 3
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T17:57:03.371Z"
+ "at": "2026-12-03T17:57:03.371Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:07:14.300Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 3,
+  "clean": 3,
+  "best": "Ismaila Sarr France v Senegal 16 June 2026-348.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
