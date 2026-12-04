@@ -630,5 +630,24 @@
   "list": [],
   "at": "2026-12-04T07:53:35.273Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Manchester United v Everton, 17 September 2017 (35) cropped.jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19956709 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 1,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:13:59.354Z"
  }
 }

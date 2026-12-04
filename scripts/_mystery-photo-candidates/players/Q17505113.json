@@ -65,6 +65,16 @@
    "Liver-SM 2017 (12).jpg",
    "its text names another player",
    "\"georgi dzhikiya\""
+  ],
+  [
+   "France - England U19, 20150331 70.jpg",
+   "depicts: description: another player's last name",
+   "joseph"
+  ],
+  [
+   "France - England U19, 20150331 67.JPG",
+   "depicts: its text names another player",
+   "neal maupay"
   ]
  ],
  "candidates": [
@@ -591,5 +601,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:23:38.706Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17505113 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 7,
+   "description: another player's last name": 1,
+   "its text names another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T20:13:33.366Z"
  }
 }
