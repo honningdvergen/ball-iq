@@ -54,9 +54,57 @@
     "825 x 1100: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.025,
+     "sharp": 171,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 111
+    },
+    "face": {
+     "x": 0.3814737796783447,
+     "y": 0.10812263190746307,
+     "w": 0.22134220600128174,
+     "h": 0.16593728959560394,
+     "conf": 0.8968734741210938
+    },
+    "crop": {
+     "x": 0.236,
+     "y": 0,
+     "s": 0.527,
+     "side": 435,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 34,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T00:08:41.208Z"
+ "at": "2026-12-04T00:08:41.208Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:02:08.639Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Nathan-Tella-2025.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

@@ -78,7 +78,34 @@
     "593 x 889: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.257,
+     "sharp": 845,
+     "quality": null,
+     "lum": 147,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 168
+    },
+    "face": {
+     "x": 0.27550238370895386,
+     "y": 0.2752293646335602,
+     "w": 0.335796058177948,
+     "h": 0.2238554060459137,
+     "conf": 0.8725112080574036
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -122,7 +149,34 @@
     "569 x 654: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -27,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.254,
+     "sharp": 405,
+     "quality": null,
+     "lum": 140,
+     "pitch": -5,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.23727326095104218,
+     "y": 0.22769534587860107,
+     "w": 0.3448512554168701,
+     "h": 0.2997592091560364,
+     "conf": 0.8589580059051514
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -166,9 +220,60 @@
     "6169 x 4113: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.112,
+     "sharp": 890,
+     "quality": null,
+     "lum": 120,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 110
+    },
+    "face": {
+     "x": 0.428935706615448,
+     "y": 0.15044859051704407,
+     "w": 0.22091388702392578,
+     "h": 0.33158421516418457,
+     "conf": 0.862716794013977
+    },
+    "crop": {
+     "x": 0.2983,
+     "y": 0,
+     "s": 0.526,
+     "side": 3245,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T00:07:53.261Z"
+ "at": "2026-12-04T00:07:53.261Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:01:52.816Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "20180327 UEFA Euro 2019 Qualifiers AUT-MKD Dorian Babunski 850 5100.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

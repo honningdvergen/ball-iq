@@ -70,9 +70,57 @@
     "868 x 1024: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -14,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 202,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 163
+    },
+    "face": {
+     "x": 0.2987866997718811,
+     "y": 0.18262013792991638,
+     "w": 0.3265630602836609,
+     "h": 0.27683717012405396,
+     "conf": 0.9410431981086731
+    },
+    "crop": {
+     "x": 0.1114,
+     "y": 0,
+     "s": 0.7775,
+     "side": 675,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T00:08:45.219Z"
+ "at": "2026-12-04T00:08:45.219Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:02:10.668Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Alvaro Fidalgo.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
