@@ -21,6 +21,7 @@
 # its takeScreenshot moments land in shots/. timing.py reads each film frame by
 # frame and writes timing.jsonl: how long the screen moves after each tap, to
 # the frame (about 17 ms), which a screenshot cannot show.
+# TOP10_ANSWER=<one of the day's ten> makes the Top 10 flow play one right answer first.
 set -u
 PLATFORM=${1:?ios or android}; TARGET=${2:?path to the .app or .apk}; shift 2
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -73,7 +74,7 @@ for f in "${FLOWS[@]}"; do
     sleep 2
   fi
   # takeScreenshot lands under the debug output; it is copied to shots/ below.
-  (cd "$OUT/shots" && "$MAESTRO" ${DEV[@]+"${DEV[@]}"} test "$abs" --format junit --output "$OUT/$name.xml" --debug-output "$OUT/$name") > "$OUT/$name.log" 2>&1
+  (cd "$OUT/shots" && "$MAESTRO" ${DEV[@]+"${DEV[@]}"} test -e ANSWER="${TOP10_ANSWER:-}" "$abs" --format junit --output "$OUT/$name.xml" --debug-output "$OUT/$name") > "$OUT/$name.log" 2>&1
   code=$?
   [ -n "$rec" ] && { kill -INT "$rec" 2>/dev/null; wait "$rec" 2>/dev/null; }
   find "$OUT/$name" -path "*takeScreenshot/*.png" -exec cp {} "$OUT/shots/" \; 2>/dev/null

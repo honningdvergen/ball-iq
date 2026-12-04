@@ -13,6 +13,19 @@ tags: [daily]
     visible: "Show me the list"
     timeout: 20000
 - takeScreenshot: "top10-1-board"
+# One right answer first, when the run is given today's (run.sh -e ANSWER=...,
+# read from src/data/top10Lists.json for the day): the tile opens, the rows
+# slide and nothing flickers (b9d3594e). The film shows it frame by frame.
+- runFlow:
+    when: { true: "${ANSWER != null && ANSWER != ''}" }
+    commands:
+      - tapOn: "Your guess"
+      - inputText: "${ANSWER}"
+      - pressKey: Enter
+      - waitForAnimationToEnd: { timeout: 4000 }
+      - takeScreenshot: "top10-2-right-answer"
+      - assertVisible: ".*${ANSWER}.*"
+      - hideKeyboard
 - tapOn: "Show me the list"
 - tapOn: "Tap again to end the game.*"
 - extendedWaitUntil:
