@@ -172,5 +172,19 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"davide zappacosta\" filetype:bitmap filew:>499"
+  ],
+  "found": 31,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "outside his category: his whole name not in its file name or title": 20,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:52:22.378Z"
  }
 }
