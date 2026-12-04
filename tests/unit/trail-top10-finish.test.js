@@ -242,7 +242,7 @@ describe('Top 10: the ten are on the card, in one column', () => {
     const html = top10();
     expect(html).not.toMatch(/t10-board|t10-cell|t10-q"|t10-q-title|t10-wrong/);
     expect((html.match(/<section class="rc/g) || []).length).toBe(1);
-    expect(html).toContain('<section class="rc is-bare" aria-label="Top 10: 7 out of 10">');
+    expect(html).toContain('<section class="rc is-bare is-top10" aria-label="Top 10: 7 out of 10">');
     expect(html).toContain('<div class="rc-hero is-foot"><div class="rc-num"><b>7</b><span>/10</span></div>');
     expect(html).toContain('<div class="rc-v">Past halfway</div>');
     // the XP is the card under the list since 28 Nov 2026, not a line on the result card

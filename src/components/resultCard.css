@@ -79,6 +79,16 @@
 /* The smallest phones: the discs and the score step down so nothing wraps. */
 @media (max-width: 359px){.rc{padding:18px 16px 20px;}.rc-num b{font-size:60px;}.rc-num > span{font-size:23px;}.rc-v{font-size:18px;}.rc-hero{gap:12px;}.rc-k{width:26px;}.rc-k i{width:22px;height:22px;}}
 @media (prefers-reduced-motion: reduce){.rc,.rc-say{animation:none;}}
+/* TOP 10'S SCORE IS SMALLER (Alex, 4 Dec 2026: "the 1 is quite big here";
+   HQ: about 56px, Top 10 only, the other cards one at a time if he likes it).
+   Top 10's card is the tallest, as it carries all ten, so its hero gives up
+   16px: the number, its "/10" and the row's floor scale together (72 to 56,
+   27 to 21, min-height 72 to 56), and the same ratio under 360pt. The shared
+   rules above are untouched, so no other game's card moves. */
+.rc.is-top10 .rc-hero:not(.is-name){min-height:56px;}
+.rc.is-top10 .rc-num b{font-size:56px;}
+.rc.is-top10 .rc-num > span{font-size:21px;}
+@media (max-width: 359px){.rc.is-top10 .rc-num b{font-size:47px;}.rc.is-top10 .rc-num > span{font-size:18px;}}
 /* ROUND TWO OF THE FINISH (24 Nov 2026, Footle and the Daily 7). The screen's
    header names the game, so the card has no top line (.is-bare) and starts at
    the score: 4px above the headline in place of the line and its 20px.

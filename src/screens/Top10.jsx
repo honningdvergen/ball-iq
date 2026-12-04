@@ -554,6 +554,8 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
     // it was) and any hints used are one quiet line under the ten.
     sub: null,
     pinSub: true,
+    // .rc.is-top10: a smaller score (resultCard.css), Top 10's card only.
+    kind: "top10",
     note: [
       g.perfect ? (g.lives === TOP10_LIVES ? t("rc.t10Clean") : t("rc.t10Spare", { count: g.lives })) : null,
       hints.length > 0 ? t(hints.length === 1 ? "top10.hintsOne" : "top10.hintsN", { n: hints.length }) : null,
