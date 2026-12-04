@@ -203,5 +203,19 @@
   "clean": 0,
   "best": "Ralf Fährmann 2013-06-29.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ralf fahrmann\" filetype:bitmap filew:>499"
+  ],
+  "found": 31,
+  "removed": {
+   "a scene, by its name": 24,
+   "already in his list, or already set aside there": 3,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T06:05:34.864Z"
  }
 }
