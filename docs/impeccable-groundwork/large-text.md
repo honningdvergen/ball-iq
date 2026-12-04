@@ -44,7 +44,7 @@ Also changed at 100%, because each was broken there too: the Top 10 in turns tai
 
 ## Still open
 
-- The Mystery Player race's score strip still runs past the right edge with three players, at 100% as at 120%: a sideways scroller by design, which scrolls to the player who is up (`src/screens/MysteryRace.jsx`, the effect after the comment "The player who is up keeps their chip in view"). Round 11 did not change it, and only Player 1's turn was captured. Whether it should wrap instead is the owner's call.
+- The Mystery Player race's score strip no longer scrolls sideways (fixed after round 11, 4 December 2026). Three, five and six players sit three across in a grid, and four sit two by two, so every chip is in view and nothing runs past the edge, at 100% as at 120%. In the three-across chip the name is 12.5 under the disc and the number. A 15-letter name at 320 and 120% still breaks before its last letter.
 - The race's prompt with a 16-letter player name is still cut at 320 with Larger Text: at 11 it needs 185 of 172.
 - In Spanish at 320 the race's title and the line under it take two lines each with Larger Text, and the line under it takes two at 100%: one line would need less than 11.
 - In the Multiplayer vs card, a name of 24 letters with no space breaks mid-word rather than going under 11, and with Larger Text at 393 Kristoffer Haugland-Johansen takes three lines at 11 (the floor) rather than two.

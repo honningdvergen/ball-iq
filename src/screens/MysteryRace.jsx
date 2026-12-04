@@ -228,7 +228,10 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
     .map((x) => ({ id: x.id, name: byId.get(x.id)?.name || x.id, rank: x.rank, band: bandFor(x.rank, pool.length), by: x.by }))
     .sort((a, b) => a.rank - b.rank), [game.guesses, byId, pool.length]);
   const closest = closestBy(game);
-  const many = players.length > 2;
+  // Three to six players sit in a grid that never scrolls (round 11): three
+  // across for three, five and six, two by two for four.
+  const grid = players.length > 2;
+  const three = grid && players.length !== 4;
 
   // The names offered: never a player already guessed (as in the daily). The
   // grey line is the birth year and the club of the longest senior spell, as
@@ -248,16 +251,6 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
     noteTimer.current = setTimeout(() => setNote(null), wait.note);
   };
 
-  // The player who is up keeps their chip in view when the chips scroll sideways.
-  useEffect(() => {
-    const row = chipsRef.current;
-    const on = row?.querySelector(".is-turn");
-    if (!row || !on || row.scrollWidth <= row.clientWidth) return;
-    const l = on.offsetLeft - row.offsetLeft;
-    if (l < row.scrollLeft || l + on.offsetWidth > row.scrollLeft + row.clientWidth) {
-      row.scrollTo({ left: Math.max(0, l - 8), behavior: isCalm() ? "auto" : "smooth" });
-    }
-  }, [game.turn]);
 
   // After a guess: back to the top when the newest row shows from there (it is
   // the closest, or near it), else that row comes in just under the pinned top.
@@ -435,16 +428,16 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
             a screen reader would say it twice in a row. */}
         <p className="mq-label mpr-cap" aria-hidden="true">{t("race.closestSoFar")}</p>
         {/* One chip per player: the disc, then the name over their best rank
-            so far in their colour. The ring is on whoever is up; three to six
-            scroll sideways and can be reached from the keyboard. */}
-        <div ref={chipsRef} className={`tt-scs mpr-scs${many ? " is-many" : ""}`} role="group" aria-label={t("race.closestSoFar")}
-          tabIndex={many ? 0 : undefined}>
+            so far in their colour. The ring is on whoever is up. Three to six
+            sit in a grid, every chip in view (round 11: the sideways strip
+            ran past the edge with three). */}
+        <div ref={chipsRef} className={`tt-scs mpr-scs${grid ? " is-grid" : ""}${three ? " is-three" : ""}`} role="group" aria-label={t("race.closestSoFar")}>
           {players.map((p) => {
             const c = closest[p.id];
             const on = game.turn === p.id;
             return (
               <div key={p.id} className={`tt-sc mpr-sc${on ? " is-turn" : ""}`} style={playerVars(p)}>
-                <PlayerDisc p={p} size={28} />
+                <PlayerDisc p={p} size={three ? 22 : 28} />
                 <span className="tt-sc-t mpr-sc-t">
                   <b>{p.name}</b>
                   <span key={c ?? "none"} className={`tt-sc-n mpr-sc-n${bump === p.id ? " is-nudge" : ""}${c == null ? " is-none" : ""}`}
