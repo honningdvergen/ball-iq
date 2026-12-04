@@ -25,7 +25,21 @@
 .mpr .mpr-pin { padding-bottom: 10px; }
 .mpr .mpr-cap { margin: 0; padding: 16px 4px 8px; }
 .mpr .mpr-scs { padding-top: 14px; }
-.mpr .mpr-scs.is-many { padding-top: 14px; }
+/* Three to six players (round 11, 4 Dec 2026): a grid in place of the
+   sideways strip, which ran past the right edge with three and hid whoever
+   was not up. Two across for four, three across for three, five and six;
+   every chip in a row takes the row's height. */
+.mpr .mpr-scs.is-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.mpr .mpr-scs.is-three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+/* Three across: the disc and the number on one line, the name under them. */
+.mpr .mpr-scs.is-three .mpr-sc { grid-template-columns: 22px minmax(0, 1fr); grid-template-areas: "d n" "t t"; gap: 7px 6px; padding: 10px 8px 11px; min-height: 0; border-radius: 16px; }
+.mpr .mpr-scs.is-three .mpr-sc > .pp-disc { grid-area: d; }
+.mpr .mpr-scs.is-three .mpr-sc-t { display: contents; }
+.mpr .mpr-scs.is-three .mpr-sc-t b { grid-area: t; }
+/* 12.5 in the narrow chip, so an 11-letter word ("Maximiliano") stays whole
+   at 320; 11 where the fitter (lib/fitNames.js) still has to step down. */
+.mpr .mpr-scs.is-three .mpr-sc-t b:not([data-fit="x"]) { font-size: 12.5px; }
+.mpr .mpr-scs.is-three .mpr-sc-n { grid-area: n; justify-self: end; align-self: center; font-size: 18px; transform-origin: right center; }
 /* The name and the number are one column, 2 apart, centred up and down in a
    chip that keeps its 65. */
 .mpr .mpr-sc { grid-template-columns: 28px minmax(0, 1fr); min-height: 65px; }
@@ -110,8 +124,8 @@
 /* The smallest phones (under 360): the two-player chips as Top 10 in turns
    draws them there, the number a step smaller. */
 @media (max-width: 359px) {
-  .mpr .mpr-scs:not(.is-many) .mpr-sc { grid-template-columns: 24px minmax(0, 1fr); }
-  .mpr .mpr-scs:not(.is-many) .mpr-sc-n { font-size: 18px; }
+  .mpr .mpr-scs:not(.is-three) .mpr-sc { grid-template-columns: 24px minmax(0, 1fr); }
+  .mpr .mpr-scs:not(.is-three) .mpr-sc-n { font-size: 18px; }
   /* A step smaller there ("Mystery Player race" at 320). */
   .mpr .mpr-h1 { font-size: 18px; }
   .mpr-reveal { padding-left: 10px; padding-right: 10px; }
