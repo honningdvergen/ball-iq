@@ -524,5 +524,28 @@
   },
   "added": 0,
   "at": "2026-12-04T07:29:12.419Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 87,
+  "removed": {
+   "already in his lists": 26,
+   "under 400 px, or very wide": 3,
+   "description: another player's last name": 13,
+   "its text names another player": 1,
+   "also in another person's category": 28,
+   "the same photograph twice": 1,
+   "no standard-width thumbnail": 2,
+   "face: low face confidence": 1,
+   "face: more than one face": 2,
+   "face: profile: not facing the camera": 4,
+   "face: no face": 6
+  },
+  "measured": 13,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:03:57.154Z",
+  "sharpFloor": 600
  }
 }
