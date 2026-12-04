@@ -382,20 +382,2762 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "FC Liefering versusKapfenberger SV (12. September 2017) 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versusKapfenberger_SV_(12._September_2017)_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/FC_Liefering_versusKapfenberger_SV_%2812._September_2017%29_02.jpg/500px-FC_Liefering_versusKapfenberger_SV_%2812._September_2017%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1082,
+    "original": false
+   },
+   "original": {
+    "w": 1032,
+    "h": 2234,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/FC_Liefering_versusKapfenberger_SV_%2812._September_2017%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-12 19:38:09",
+   "object": "FC Liefering versusKapfenberger SV (12. September 2017) 02",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (12. September 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversuskapfenbergersv12september201702",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1032 x 2234: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "FC Liefering versusKapfenberger SV (12. September 2017) 22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versusKapfenberger_SV_(12._September_2017)_22.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/FC_Liefering_versusKapfenberger_SV_%2812._September_2017%29_22.jpg/500px-FC_Liefering_versusKapfenberger_SV_%2812._September_2017%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 991,
+    "original": false
+   },
+   "original": {
+    "w": 1234,
+    "h": 2445,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/FC_Liefering_versusKapfenberger_SV_%2812._September_2017%29_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-12 19:38:09",
+   "object": "FC Liefering versusKapfenberger SV (12. September 2017) 22",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (12. September 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversuskapfenbergersv12september201722",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1234 x 2445: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Floridsdorfer_AC_(16._M%C3%A4rz_2018)_15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_15.jpg/500px-FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 1941,
+    "h": 2382,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-16 19:41:41",
+   "object": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 15",
+   "desc": "Austria 2nd league match",
+   "cats": [
+    "FC Liefering gegen Floridsdorfer AC (16. März 2018)",
+    "Kim Jung-min (footballer, born 1999) in 2018",
+    "Nicolas Meister in 2018",
+    "Number 24 on association football kits",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenfloridsdorferac16marz201815",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1941 x 2382: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 28.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Floridsdorfer_AC_(16._M%C3%A4rz_2018)_28.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_28.jpg/500px-FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 1365,
+    "h": 1937,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-16 19:41:41",
+   "object": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 28",
+   "desc": "Austria 2nd league match",
+   "cats": [
+    "FC Liefering gegen Floridsdorfer AC (16. März 2018)",
+    "Robert Völkl in 2018",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenfloridsdorferac16marz201828",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1365 x 1937: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "FC Liefering gegen Kapfenberger SV (12. September 2017) 27.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Kapfenberger_SV_(12._September_2017)_27.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/FC_Liefering_gegen_Kapfenberger_SV_%2812._September_2017%29_27.jpg/500px-FC_Liefering_gegen_Kapfenberger_SV_%2812._September_2017%29_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 571,
+    "original": false
+   },
+   "original": {
+    "w": 1955,
+    "h": 2234,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/FC_Liefering_gegen_Kapfenberger_SV_%2812._September_2017%29_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-12 18:20:15",
+   "object": "FC Liefering gegen Kapfenberger SV (12. September 2017) 27",
+   "desc": "Austria 2nd league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (12. September 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenkapfenbergersv12september201727",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1955 x 2234: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "FC Liefering gegen Kapfenberger SV (12. September 2017) 28.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Kapfenberger_SV_(12._September_2017)_28.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/FC_Liefering_gegen_Kapfenberger_SV_%2812._September_2017%29_28.jpg/500px-FC_Liefering_gegen_Kapfenberger_SV_%2812._September_2017%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 930,
+    "original": false
+   },
+   "original": {
+    "w": 1104,
+    "h": 2053,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/FC_Liefering_gegen_Kapfenberger_SV_%2812._September_2017%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-12 18:20:15",
+   "object": "FC Liefering gegen Kapfenberger SV (12. September 2017) 28",
+   "desc": "Austria 2nd league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (12. September 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenkapfenbergersv12september201728",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1104 x 2053: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "FC Liefering gegen Kapfenberger SV (13. April 2018) 24.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Kapfenberger_SV_(13._April_2018)_24.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_24.jpg/500px-FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 638,
+    "original": false
+   },
+   "original": {
+    "w": 1932,
+    "h": 2467,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-13 18:41:54",
+   "object": "FC Liefering gegen Kapfenberger SV (13. April 2018) 24",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (13. April 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenkapfenbergersv13april201824",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1932 x 2467: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "FC Liefering gegen Kapfenberger SV (13. April 2018) 38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Kapfenberger_SV_(13._April_2018)_38.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_38.jpg/500px-FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 578,
+    "original": false
+   },
+   "original": {
+    "w": 1703,
+    "h": 1968,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-13 18:41:54",
+   "object": "FC Liefering gegen Kapfenberger SV (13. April 2018) 38",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (13. April 2018)",
+    "Manuel Haas",
+    "Mladen Jutric",
+    "Philipp Plank",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenkapfenbergersv13april201838",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1703 x 1968: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_(3._August_2018)_29.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_29.jpg/500px-FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 493,
+    "original": false
+   },
+   "original": {
+    "w": 1685,
+    "h": 1662,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-08-03 18:52:51",
+   "object": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 29",
+   "desc": "2nd league leaguematch 2nd round",
+   "cats": [
+    "FC Liefering gegen SK Vorwärts Steyr (3. August 2018)",
+    "Jasper van der Werff in 2018",
+    "Peter Pokorny in 2018",
+    "Romano Schmid in 2018",
+    "Simon Gasperlmair"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskvorwartssteyr3august201829",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1685 x 1662: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 30.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_(3._August_2018)_30.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_30.jpg/500px-FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 478,
+    "original": false
+   },
+   "original": {
+    "w": 2185,
+    "h": 2089,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-08-03 18:52:51",
+   "object": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 30",
+   "desc": "2nd league leaguematch 2nd round",
+   "cats": [
+    "Abdourahmane Barry in 2018",
+    "FC Liefering gegen SK Vorwärts Steyr (3. August 2018)",
+    "Romano Schmid in 2018",
+    "Simon Gasperlmair"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskvorwartssteyr3august201830",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2185 x 2089: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "FC Liefering gegen SKU Amstetten (14. September 2018) 24.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SKU_Amstetten_(14._September_2018)_24.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/FC_Liefering_gegen_SKU_Amstetten_%2814._September_2018%29_24.jpg/500px-FC_Liefering_gegen_SKU_Amstetten_%2814._September_2018%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 504,
+    "original": false
+   },
+   "original": {
+    "w": 2378,
+    "h": 2395,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/FC_Liefering_gegen_SKU_Amstetten_%2814._September_2018%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-09-14 18:34:02",
+   "object": "FC Liefering gegen SKU Amstetten (14. September 2018) 24",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen SKU Amstetten (14. September 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskuamstetten14september201824",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2378 x 2395: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "FC Liefering gegen TSV Hartberg (4. Mai 2018) 48.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_TSV_Hartberg_(4._Mai_2018)_48.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/FC_Liefering_gegen_TSV_Hartberg_%284._Mai_2018%29_48.jpg/500px-FC_Liefering_gegen_TSV_Hartberg_%284._Mai_2018%29_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 465,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1396,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/FC_Liefering_gegen_TSV_Hartberg_%284._Mai_2018%29_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-05-04 18:38:20",
+   "object": "FC Liefering gegen TSV Hartberg (4. Mai 2018) 48",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen TSV Hartberg (4. Mai 2018)",
+    "Manfred Fischer in 2018",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegentsvhartberg4mai201848",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 1396: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "FC Liefering gegen WSG Wattens (1. Dezember 2017) 12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_WSG_Wattens_(1._Dezember_2017)_12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_12.jpg/500px-FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 504,
+    "original": false
+   },
+   "original": {
+    "w": 1937,
+    "h": 1954,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-12-01 19:32:52",
+   "object": "FC Liefering gegen WSG Wattens (1. Dezember 2017) 12",
+   "desc": "League match 20th round Austria 2nd league",
+   "cats": [
+    "FC Liefering gegen WSG Wattens (1. Dezember 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenwsgwattens1dezember201712",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1937 x 1954: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "FC Liefering gegen WSG Wattens (1. Dezember 2017) 44.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_WSG_Wattens_(1._Dezember_2017)_44.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_44.jpg/500px-FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 710,
+    "original": false
+   },
+   "original": {
+    "w": 1316,
+    "h": 1869,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-12-01 19:32:52",
+   "object": "FC Liefering gegen WSG Wattens (1. Dezember 2017) 44",
+   "desc": "League match 20th round Austria 2nd league",
+   "cats": [
+    "FC Liefering gegen WSG Wattens (1. Dezember 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenwsgwattens1dezember201744",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1316 x 1869: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "FC Liefering versus Floridsdorfer AC (16. März 2018) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_Floridsdorfer_AC_(16._M%C3%A4rz_2018)_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/FC_Liefering_versus_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_01.jpg/500px-FC_Liefering_versus_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 535,
+    "original": false
+   },
+   "original": {
+    "w": 1528,
+    "h": 1635,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/FC_Liefering_versus_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-16 21:12:45",
+   "object": "FC Liefering versus Floridsdorfer AC (16. März 2018) 01",
+   "desc": "league match Austria 2nd league",
+   "cats": [
+    "FC Liefering gegen Floridsdorfer AC (16. März 2018)",
+    "Romano Schmid in 2018",
+    "Stefan Ebner (association football referee)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusfloridsdorferac16marz201801",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1528 x 1635: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "FC Liefering versus Kapfenberger SV (13. April 2018) 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_Kapfenberger_SV_(13._April_2018)_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Liefering_versus_Kapfenberger_SV_%2813._April_2018%29_03.jpg/500px-FC_Liefering_versus_Kapfenberger_SV_%2813._April_2018%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 461,
+    "original": false
+   },
+   "original": {
+    "w": 2279,
+    "h": 2103,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/FC_Liefering_versus_Kapfenberger_SV_%2813._April_2018%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-13 19:38:24",
+   "object": "FC Liefering versus Kapfenberger SV (13. April 2018) 03",
+   "desc": "Austria 2nd league leaguematch",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (13. April 2018)",
+    "Jorge González Moral",
+    "Manuel Haas",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversuskapfenbergersv13april201803",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2279 x 2103: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "FC Liefering versus Kapfenberger SV (13. April 2018) 33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_Kapfenberger_SV_(13._April_2018)_33.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/FC_Liefering_versus_Kapfenberger_SV_%2813._April_2018%29_33.jpg/500px-FC_Liefering_versus_Kapfenberger_SV_%2813._April_2018%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 553,
+    "original": false
+   },
+   "original": {
+    "w": 2342,
+    "h": 2588,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/FC_Liefering_versus_Kapfenberger_SV_%2813._April_2018%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-13 19:38:24",
+   "object": "FC Liefering versus Kapfenberger SV (13. April 2018) 33",
+   "desc": "Austria 2nd league leaguematch",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (13. April 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversuskapfenbergersv13april201833",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2342 x 2588: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "FC Liefering versus SC Austria Lustenau (3. April 2018) 23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SC_Austria_Lustenau_(3._April_2018)_23.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/FC_Liefering_versus_SC_Austria_Lustenau_%283._April_2018%29_23.jpg/500px-FC_Liefering_versus_SC_Austria_Lustenau_%283._April_2018%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 845,
+    "original": false
+   },
+   "original": {
+    "w": 1513,
+    "h": 2557,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/FC_Liefering_versus_SC_Austria_Lustenau_%283._April_2018%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-03 19:29:24",
+   "object": "FC Liefering versus SC Austria Lustenau (3. April 2018) 23",
+   "desc": "league match 26th round Austria 2nd league",
+   "cats": [
+    "FC Liefering gegen SC Austria Lustenau (3. April 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusscaustrialustenau3april201823",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1513 x 2557: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "FC Liefering versus SC Austria Lustenau (3. April 2018) 24.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SC_Austria_Lustenau_(3._April_2018)_24.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/FC_Liefering_versus_SC_Austria_Lustenau_%283._April_2018%29_24.jpg/500px-FC_Liefering_versus_SC_Austria_Lustenau_%283._April_2018%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 563,
+    "original": false
+   },
+   "original": {
+    "w": 2059,
+    "h": 2318,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/FC_Liefering_versus_SC_Austria_Lustenau_%283._April_2018%29_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-03 19:29:24",
+   "object": "FC Liefering versus SC Austria Lustenau (3. April 2018) 24",
+   "desc": "league match 26th round Austria 2nd league",
+   "cats": [
+    "FC Liefering gegen SC Austria Lustenau (3. April 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusscaustrialustenau3april201824",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2059 x 2318: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "FC Liefering versus SKU Amstetten (14. September 2018) 09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SKU_Amstetten_(14._September_2018)_09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_09.jpg/500px-FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 453,
+    "original": false
+   },
+   "original": {
+    "w": 2221,
+    "h": 2013,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-09-14 19:40:49",
+   "object": "FC Liefering versus SKU Amstetten (14. September 2018) 09",
+   "desc": "Austria 2nd league league match 7th round",
+   "cats": [
+    "Abdourahmane Barry in 2018",
+    "FC Liefering gegen SKU Amstetten (14. September 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusskuamstetten14september201809",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2221 x 2013: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "FC Liefering versus SKU Amstetten (14. September 2018) 15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SKU_Amstetten_(14._September_2018)_15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_15.jpg/500px-FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 538,
+    "original": false
+   },
+   "original": {
+    "w": 1770,
+    "h": 1905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-09-14 19:40:49",
+   "object": "FC Liefering versus SKU Amstetten (14. September 2018) 15",
+   "desc": "Austria 2nd league league match 7th round",
+   "cats": [
+    "Daniel Scharner",
+    "FC Liefering gegen SKU Amstetten (14. September 2018)",
+    "Lorenz Leskosek in 2018",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusskuamstetten14september201815",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1770 x 1905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "FC Liefering versus SV Ried (3. März 2018) 06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SV_Ried_(3._M%C3%A4rz_2018)_06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/FC_Liefering_versus_SV_Ried_%283._M%C3%A4rz_2018%29_06.jpg/500px-FC_Liefering_versus_SV_Ried_%283._M%C3%A4rz_2018%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 513,
+    "original": false
+   },
+   "original": {
+    "w": 1847,
+    "h": 1896,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/FC_Liefering_versus_SV_Ried_%283._M%C3%A4rz_2018%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-03 16:32:06",
+   "object": "FC Liefering versus SV Ried (3. März 2018) 06",
+   "desc": "league match Austria 2nd league",
+   "cats": [
+    "FC Liefering gegen SV Ried (3. März 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversussvried3marz201806",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1847 x 1896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "FC Liefering versus WSG Wattens (1. Dezember 2017) 06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_WSG_Wattens_(1._Dezember_2017)_06.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_06.jpg/500px-FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 580,
+    "original": false
+   },
+   "original": {
+    "w": 2014,
+    "h": 2336,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-12-01 20:41:43",
+   "object": "FC Liefering versus WSG Wattens (1. Dezember 2017) 06",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen WSG Wattens (1. Dezember 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversuswsgwattens1dezember201706",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2014 x 2336: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "FC Liefering versus WSG Wattens (1. Dezember 2017) 31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_WSG_Wattens_(1._Dezember_2017)_31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_31.jpg/500px-FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 451,
+    "original": false
+   },
+   "original": {
+    "w": 1738,
+    "h": 1567,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-12-01 20:41:43",
+   "object": "FC Liefering versus WSG Wattens (1. Dezember 2017) 31",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen WSG Wattens (1. Dezember 2017)",
+    "Jérôme Onguéné in 2017",
+    "Luca Meisl in 2017",
+    "Lukas Katnik",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversuswsgwattens1dezember201731",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1738 x 1567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel) 20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_(Testspiel)_20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_20.jpg/500px-FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 795,
+    "original": false
+   },
+   "original": {
+    "w": 1261,
+    "h": 2004,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-07-25 18:13:32",
+   "object": "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel) 20",
+   "desc": "last preseason match FC RB Salzburg",
+   "cats": [
+    "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel, 25. Juli 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencaykurrizesportestspiel20",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1261 x 2004: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "FC Red Bull Salzburg versus SV Ried (Testspiel 27. Jänner 2018) 13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_versus_SV_Ried_(Testspiel_27._J%C3%A4nner_2018)_13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/FC_Red_Bull_Salzburg_versus_SV_Ried_%28Testspiel_27._J%C3%A4nner_2018%29_13.jpg/500px-FC_Red_Bull_Salzburg_versus_SV_Ried_%28Testspiel_27._J%C3%A4nner_2018%29_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 2238,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/FC_Red_Bull_Salzburg_versus_SV_Ried_%28Testspiel_27._J%C3%A4nner_2018%29_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-01-27 17:04:01",
+   "object": "FC Red Bull Salzburg versus SV Ried (Testspiel 27. Jänner 2018) 13",
+   "desc": "pre season friendly match",
+   "cats": [
+    "FC Red Bull Salzburg gegen SV Ried (Testspiel 27. Jänner 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburgversussvriedtestspiel27janner201813",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2238 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "FC Red Bull Salzburg versus Wolfsberger AC (2. März 2019) 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_versus_Wolfsberger_AC_(2._M%C3%A4rz_2019)_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/FC_Red_Bull_Salzburg_versus_Wolfsberger_AC_%282._M%C3%A4rz_2019%29_17.jpg/500px-FC_Red_Bull_Salzburg_versus_Wolfsberger_AC_%282._M%C3%A4rz_2019%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 798,
+    "original": false
+   },
+   "original": {
+    "w": 1332,
+    "h": 2126,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/FC_Red_Bull_Salzburg_versus_Wolfsberger_AC_%282._M%C3%A4rz_2019%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2019-03-02 18:45:43",
+   "object": "FC Red Bull Salzburg versus Wolfsberger AC (2. März 2019) 17",
+   "desc": "Austrian Bundesliga league match 20th round",
+   "cats": [
+    "FC Red Bull Salzburg gegen Wolfsberger AC (2. März 2019)",
+    "Mario Leitgeb",
+    "Romano Schmid in 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburgversuswolfsbergerac2marz201917",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1332 x 2126: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "FC Salzburg gegen AC Sparta Prag (UEFA Youth-League 21. November 2017) 27.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_AC_Sparta_Prag_(UEFA_Youth-League_21._November_2017)_27.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/FC_Salzburg_gegen_AC_Sparta_Prag_%28UEFA_Youth-League_21._November_2017%29_27.jpg/500px-FC_Salzburg_gegen_AC_Sparta_Prag_%28UEFA_Youth-League_21._November_2017%29_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 780,
+    "original": false
+   },
+   "original": {
+    "w": 1126,
+    "h": 1756,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/FC_Salzburg_gegen_AC_Sparta_Prag_%28UEFA_Youth-League_21._November_2017%29_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-11-21 19:17:57",
+   "object": "FC Salzburg gegen AC Sparta Prag (UEFA Youth-League 21. November 2017) 27",
+   "desc": "uefa youth league match",
+   "cats": [
+    "FC Salzburg gegen AC Sparta Prag (UEFA Youth-League 21. November 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenacspartapraguefayouthleague21november201727",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1126 x 1756: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "FC Salzburg gegen AC Sparta Prag (UEFA Youth-League 21. November 2017) 29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_AC_Sparta_Prag_(UEFA_Youth-League_21._November_2017)_29.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/FC_Salzburg_gegen_AC_Sparta_Prag_%28UEFA_Youth-League_21._November_2017%29_29.jpg/500px-FC_Salzburg_gegen_AC_Sparta_Prag_%28UEFA_Youth-League_21._November_2017%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 596,
+    "original": false
+   },
+   "original": {
+    "w": 1576,
+    "h": 1878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/FC_Salzburg_gegen_AC_Sparta_Prag_%28UEFA_Youth-League_21._November_2017%29_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-11-21 19:17:57",
+   "object": "FC Salzburg gegen AC Sparta Prag (UEFA Youth-League 21. November 2017) 29",
+   "desc": "uefa youth league match",
+   "cats": [
+    "Daniel Hložek",
+    "FC Salzburg gegen AC Sparta Prag (UEFA Youth-League 21. November 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenacspartapraguefayouthleague21november201729",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1576 x 1878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "FC Salzburg versus Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018).jpg 27.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_Sporting_Lissabon_(UEFA_Youth_League_Play_off,_7._Februar_2018).jpg_27.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/FC_Salzburg_versus_Sporting_Lissabon_%28UEFA_Youth_League_Play_off%2C_7._Februar_2018%29.jpg_27.jpg/500px-FC_Salzburg_versus_Sporting_Lissabon_%28UEFA_Youth_League_Play_off%2C_7._Februar_2018%29.jpg_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 764,
+    "original": false
+   },
+   "original": {
+    "w": 1411,
+    "h": 2156,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/FC_Salzburg_versus_Sporting_Lissabon_%28UEFA_Youth_League_Play_off%2C_7._Februar_2018%29.jpg_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-02-07 19:50:24",
+   "object": "FC Salzburg versus Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018).jpg 27",
+   "desc": "UEFA Youth League 2017/18 play off match",
+   "cats": [
+    "FC Salzburg gegen Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgversussportinglissabonuefayouthleagueplayoff7februar2018jpg27",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1411 x 2156: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "FC Salzburg versus Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018).jpg 31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_Sporting_Lissabon_(UEFA_Youth_League_Play_off,_7._Februar_2018).jpg_31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/FC_Salzburg_versus_Sporting_Lissabon_%28UEFA_Youth_League_Play_off%2C_7._Februar_2018%29.jpg_31.jpg/500px-FC_Salzburg_versus_Sporting_Lissabon_%28UEFA_Youth_League_Play_off%2C_7._Februar_2018%29.jpg_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 820,
+    "original": false
+   },
+   "original": {
+    "w": 1401,
+    "h": 2297,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/FC_Salzburg_versus_Sporting_Lissabon_%28UEFA_Youth_League_Play_off%2C_7._Februar_2018%29.jpg_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-02-07 19:50:24",
+   "object": "FC Salzburg versus Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018).jpg 31",
+   "desc": "UEFA Youth League 2017/18 play off match",
+   "cats": [
+    "FC Salzburg gegen Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgversussportinglissabonuefayouthleagueplayoff7februar2018jpg31",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1401 x 2297: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018) 48.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_(Testspiel_29._Juni_2018)_48.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_48.jpg/500px-SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 545,
+    "original": false
+   },
+   "original": {
+    "w": 1910,
+    "h": 2081,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-06-29 18:51:55",
+   "object": "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018) 48",
+   "desc": "first preseason match 2018/19",
+   "cats": [
+    "Romano Schmid in 2018",
+    "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "svseekirchengegenfcredbullsalzburgtestspiel29juni201848",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1910 x 2081: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "SV Seekirchen ver.FC Red Bull Salzburg (Testspiel 29. Juni 2018) 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SV_Seekirchen_ver.FC_Red_Bull_Salzburg_(Testspiel_29._Juni_2018)_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/SV_Seekirchen_ver.FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_04.jpg/500px-SV_Seekirchen_ver.FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 1396,
+    "h": 1860,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/SV_Seekirchen_ver.FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-06-29 20:14:26",
+   "object": "SV Seekirchen ver.FC Red Bull Salzburg (Testspiel 29. Juni 2018) 04",
+   "desc": "First preseason match",
+   "cats": [
+    "Felix Eliasch",
+    "Romano Schmid in 2018",
+    "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "svseekirchenverfcredbullsalzburgtestspiel29juni201804",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1396 x 1860: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "FC Liefering gegen SC Austria Lustenau (3. April 2018) 34.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SC_Austria_Lustenau_(3._April_2018)_34.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/FC_Liefering_gegen_SC_Austria_Lustenau_%283._April_2018%29_34.jpg/500px-FC_Liefering_gegen_SC_Austria_Lustenau_%283._April_2018%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 593,
+    "original": false
+   },
+   "original": {
+    "w": 1037,
+    "h": 1230,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/FC_Liefering_gegen_SC_Austria_Lustenau_%283._April_2018%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-03 18:28:04",
+   "object": "FC Liefering gegen SC Austria Lustenau (3. April 2018) 34",
+   "desc": "league match 26th round Austria 2nd league",
+   "cats": [
+    "Christoph Kobleder",
+    "FC Liefering gegen SC Austria Lustenau (3. April 2018)",
+    "Marco Krainz",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenscaustrialustenau3april201834",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1037 x 1230: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "FC Liefering gegen TSV Hartberg (4. Mai 2018) 26.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_TSV_Hartberg_(4._Mai_2018)_26.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/FC_Liefering_gegen_TSV_Hartberg_%284._Mai_2018%29_26.jpg/500px-FC_Liefering_gegen_TSV_Hartberg_%284._Mai_2018%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 862,
+    "original": false
+   },
+   "original": {
+    "w": 946,
+    "h": 1630,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/FC_Liefering_gegen_TSV_Hartberg_%284._Mai_2018%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-05-04 18:38:20",
+   "object": "FC Liefering gegen TSV Hartberg (4. Mai 2018) 26",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen TSV Hartberg (4. Mai 2018)",
+    "Romano Schmid in 2018",
+    "Zakaria Sanogo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegentsvhartberg4mai201826",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "946 x 1630: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 38,
+   "file": "FC Liefering versus SV Ried (3. März 2018) 19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SV_Ried_(3._M%C3%A4rz_2018)_19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/FC_Liefering_versus_SV_Ried_%283._M%C3%A4rz_2018%29_19.jpg/500px-FC_Liefering_versus_SV_Ried_%283._M%C3%A4rz_2018%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 806,
+    "original": false
+   },
+   "original": {
+    "w": 973,
+    "h": 1568,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/FC_Liefering_versus_SV_Ried_%283._M%C3%A4rz_2018%29_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-03 16:32:06",
+   "object": "FC Liefering versus SV Ried (3. März 2018) 19",
+   "desc": "league match Austria 2nd league",
+   "cats": [
+    "FC Liefering gegen SV Ried (3. März 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversussvried3marz201819",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "973 x 1568: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 39,
+   "file": "FC Salzburg versus AC Sparta Prag (UEFA Youth-League 21. November 2017) 30.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versus_AC_Sparta_Prag_(UEFA_Youth-League_21._November_2017)_30.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/FC_Salzburg_versus_AC_Sparta_Prag_%28UEFA_Youth-League_21._November_2017%29_30.jpg/500px-FC_Salzburg_versus_AC_Sparta_Prag_%28UEFA_Youth-League_21._November_2017%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 991,
+    "original": false
+   },
+   "original": {
+    "w": 992,
+    "h": 1967,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/FC_Salzburg_versus_AC_Sparta_Prag_%28UEFA_Youth-League_21._November_2017%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-11-21 20:38:27",
+   "object": "FC Salzburg versus AC Sparta Prag (UEFA Youth-League 21. November 2017) 30",
+   "desc": "uefa youth league match",
+   "cats": [
+    "FC Salzburg gegen AC Sparta Prag (UEFA Youth-League 21. November 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgversusacspartapraguefayouthleague21november201730",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "992 x 1967: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 40,
+   "file": "FC Red Bull Salzburg gegen SV Ried (Testspiel 27. Jänner 2018) 46.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_SV_Ried_(Testspiel_27._J%C3%A4nner_2018)_46.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/FC_Red_Bull_Salzburg_gegen_SV_Ried_%28Testspiel_27._J%C3%A4nner_2018%29_46.jpg/500px-FC_Red_Bull_Salzburg_gegen_SV_Ried_%28Testspiel_27._J%C3%A4nner_2018%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 320,
+    "original": false
+   },
+   "original": {
+    "w": 2972,
+    "h": 1905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/FC_Red_Bull_Salzburg_gegen_SV_Ried_%28Testspiel_27._J%C3%A4nner_2018%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-01-27 15:25:17",
+   "object": "FC Red Bull Salzburg gegen SV Ried (Testspiel 27. Jänner 2018) 46",
+   "desc": "pre-season friendly match",
+   "cats": [
+    "Arne Ammerer",
+    "FC Red Bull Salzburg gegen SV Ried (Testspiel 27. Jänner 2018)",
+    "Mahamadou Dembele in 2018",
+    "Manuel Kerhe",
+    "Romano Schmid in 2018",
+    "Thomas Mayer (footballplayer)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegensvriedtestspiel27janner201846",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2972 x 1905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 41,
+   "file": "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel) 12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_(Testspiel)_12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_12.jpg/500px-FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 421,
+    "original": false
+   },
+   "original": {
+    "w": 2080,
+    "h": 1752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-07-25 18:13:32",
+   "object": "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel) 12",
+   "desc": "last preseason match FC RB Salzburg",
+   "cats": [
+    "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel, 25. Juli 2018)",
+    "Mehmet Uslu",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencaykurrizesportestspiel12",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2080 x 1752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 42,
+   "file": "FC Salzburg gegen Girondins Bordeaux (UEFA Youth League 17. Oktober 2017) 09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Girondins_Bordeaux_(UEFA_Youth_League_17._Oktober_2017)_09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/FC_Salzburg_gegen_Girondins_Bordeaux_%28UEFA_Youth_League_17._Oktober_2017%29_09.jpg/500px-FC_Salzburg_gegen_Girondins_Bordeaux_%28UEFA_Youth_League_17._Oktober_2017%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 428,
+    "original": false
+   },
+   "original": {
+    "w": 2851,
+    "h": 2440,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/FC_Salzburg_gegen_Girondins_Bordeaux_%28UEFA_Youth_League_17._Oktober_2017%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-10-17 17:41:55",
+   "object": "FC Salzburg gegen Girondins Bordeaux (UEFA Youth League 17. Oktober 2017) 09",
+   "desc": "Uefa youth league match",
+   "cats": [
+    "Alexander Schmidt (footballer, born 1998) in 2017",
+    "FC Salzburg gegen Girondins Bordeaux (UEFA Youth League 17. Oktober 2017)",
+    "Philipp Sturm in 2017",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegengirondinsbordeauxuefayouthleague17oktober201709",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2851 x 2440: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 43,
+   "file": "FC Salzburg gegen Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018) 46.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Sporting_Lissabon_(UEFA_Youth_League_Play_off,_7._Februar_2018)_46.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/FC_Salzburg_gegen_Sporting_Lissabon_%28UEFA_Youth_League_Play_off%2C_7._Februar_2018%29_46.jpg/500px-FC_Salzburg_gegen_Sporting_Lissabon_%28UEFA_Youth_League_Play_off%2C_7._Februar_2018%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 394,
+    "original": false
+   },
+   "original": {
+    "w": 2427,
+    "h": 1914,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/FC_Salzburg_gegen_Sporting_Lissabon_%28UEFA_Youth_League_Play_off%2C_7._Februar_2018%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-02-07 19:06:03",
+   "object": "FC Salzburg gegen Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018) 46",
+   "desc": "UEFA Youth League 2017/18 Play off match",
+   "cats": [
+    "Bojan Pandžić",
+    "FC Salzburg gegen Sporting Lissabon (UEFA Youth League Play off, 7. Februar 2018)",
+    "Nicolas Meister in 2018",
+    "Romano Schmid in 2018",
+    "Tiago Djaló"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegensportinglissabonuefayouthleagueplayoff7februar201846",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2427 x 1914: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 44,
+   "file": "SV Ried gegen FC Liefering (27. April 2018) 37.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SV_Ried_gegen_FC_Liefering_(27._April_2018)_37.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/SV_Ried_gegen_FC_Liefering_%2827._April_2018%29_37.jpg/500px-SV_Ried_gegen_FC_Liefering_%2827._April_2018%29_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 408,
+    "original": false
+   },
+   "original": {
+    "w": 2486,
+    "h": 2027,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/SV_Ried_gegen_FC_Liefering_%2827._April_2018%29_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-27 18:34:26",
+   "object": "SV Ried gegen FC Liefering (27. April 2018) 37",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "Christian Schilling",
+    "Mohamed Camara in 2018",
+    "Peter Haring",
+    "Romano Schmid in 2018",
+    "SV Ried gegen FC Liefering (27. April 2018)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "svriedgegenfcliefering27april201837",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2486 x 2027: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 45,
+   "file": "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018) 46.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_(Testspiel_29._Juni_2018)_46.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_46.jpg/500px-SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 394,
+    "original": false
+   },
+   "original": {
+    "w": 2148,
+    "h": 1693,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-06-29 18:51:55",
+   "object": "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018) 46",
+   "desc": "first preseason match 2018/19",
+   "cats": [
+    "Benjamin Morawitz",
+    "Michael Aigner",
+    "Philipp Köhn in 2018",
+    "Romano Schmid in 2018",
+    "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "svseekirchengegenfcredbullsalzburgtestspiel29juni201846",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2148 x 1693: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 46,
+   "file": "SV Seekirchen ver.FC Red Bull Salzburg (Testspiel 29. Juni 2018) 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SV_Seekirchen_ver.FC_Red_Bull_Salzburg_(Testspiel_29._Juni_2018)_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/SV_Seekirchen_ver.FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_03.jpg/500px-SV_Seekirchen_ver.FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 324,
+    "original": false
+   },
+   "original": {
+    "w": 2203,
+    "h": 1428,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/SV_Seekirchen_ver.FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-06-29 20:14:26",
+   "object": "SV Seekirchen ver.FC Red Bull Salzburg (Testspiel 29. Juni 2018) 03",
+   "desc": "First preseason match",
+   "cats": [
+    "Benjamin Morawitz",
+    "Bernhard Rösslhuber",
+    "Romano Schmid in 2018",
+    "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "svseekirchenverfcredbullsalzburgtestspiel29juni201803",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2203 x 1428: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 47,
+   "file": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 34.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Floridsdorfer_AC_(16._M%C3%A4rz_2018)_34.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_34.jpg/500px-FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 614,
+    "original": false
+   },
+   "original": {
+    "w": 1527,
+    "h": 1874,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-16 19:41:41",
+   "object": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 34",
+   "desc": "Austria 2nd league match",
+   "cats": [
+    "FC Liefering gegen Floridsdorfer AC (16. März 2018)",
+    "Mirnes Becirovic",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenfloridsdorferac16marz201834",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1527 x 1874: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 48,
+   "file": "FC Liefering gegen Kapfenberger SV (12. September 2017) 49.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Kapfenberger_SV_(12._September_2017)_49.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/FC_Liefering_gegen_Kapfenberger_SV_%2812._September_2017%29_49.jpg/500px-FC_Liefering_gegen_Kapfenberger_SV_%2812._September_2017%29_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 533,
+    "original": false
+   },
+   "original": {
+    "w": 2418,
+    "h": 2579,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/FC_Liefering_gegen_Kapfenberger_SV_%2812._September_2017%29_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-12 18:20:15",
+   "object": "FC Liefering gegen Kapfenberger SV (12. September 2017) 49",
+   "desc": "Austria 2nd league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (12. September 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenkapfenbergersv12september201749",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2418 x 2579: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 49,
+   "file": "FC Liefering gegen Kapfenberger SV (13. April 2018) 39.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Kapfenberger_SV_(13._April_2018)_39.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_39.jpg/500px-FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1077,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 2153,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-13 18:41:54",
+   "object": "FC Liefering gegen Kapfenberger SV (13. April 2018) 39",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (13. April 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenkapfenbergersv13april201839",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1000 x 2153: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 50,
+   "file": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 45.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_(3._August_2018)_45.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_45.jpg/500px-FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 699,
+    "original": false
+   },
+   "original": {
+    "w": 1370,
+    "h": 1914,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-08-03 18:52:51",
+   "object": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 45",
+   "desc": "2nd league leaguematch 2nd round",
+   "cats": [
+    "FC Liefering gegen SK Vorwärts Steyr (3. August 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskvorwartssteyr3august201845",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1370 x 1914: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 51,
+   "file": "FC Liefering versus SKU Amstetten (14. September 2018) 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SKU_Amstetten_(14._September_2018)_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_17.jpg/500px-FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 1311,
+    "h": 1356,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-09-14 19:40:49",
+   "object": "FC Liefering versus SKU Amstetten (14. September 2018) 17",
+   "desc": "Austria 2nd league league match 7th round",
+   "cats": [
+    "FC Liefering gegen SKU Amstetten (14. September 2018)",
+    "Lorenz Leskosek in 2018",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusskuamstetten14september201817",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1311 x 1356: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 52,
+   "file": "FC Liefering versusKapfenberger SV (12. September 2017) 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versusKapfenberger_SV_(12._September_2017)_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/FC_Liefering_versusKapfenberger_SV_%2812._September_2017%29_14.jpg/500px-FC_Liefering_versusKapfenberger_SV_%2812._September_2017%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 361,
+    "original": false
+   },
+   "original": {
+    "w": 2238,
+    "h": 1617,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/FC_Liefering_versusKapfenberger_SV_%2812._September_2017%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-09-12 19:38:09",
+   "object": "FC Liefering versusKapfenberger SV (12. September 2017) 14",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (12. September 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversuskapfenbergersv12september201714",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2238 x 1617: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 53,
+   "file": "FC Liefering versus WSG Wattens (1. Dezember 2017) 12.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_WSG_Wattens_(1._Dezember_2017)_12.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_12.jpg/500px-FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 885,
+    "original": false
+   },
+   "original": {
+    "w": 901,
+    "h": 1595,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-12-01 20:41:43",
+   "object": "FC Liefering versus WSG Wattens (1. Dezember 2017) 12",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen WSG Wattens (1. Dezember 2017)",
+    "Romano Schmid in 2017",
+    "Sebastian Santin"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversuswsgwattens1dezember201712",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "901 x 1595: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 54,
+   "file": "FC Liefering gegen WSG Wattens (1. Dezember 2017) 45.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_WSG_Wattens_(1._Dezember_2017)_45.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_45.jpg/500px-FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 354,
+    "original": false
+   },
+   "original": {
+    "w": 2725,
+    "h": 1932,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-12-01 19:32:52",
+   "object": "FC Liefering gegen WSG Wattens (1. Dezember 2017) 45",
+   "desc": "League match 20th round Austria 2nd league",
+   "cats": [
+    "FC Liefering gegen WSG Wattens (1. Dezember 2017)",
+    "Kevin Nitzlnader",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenwsgwattens1dezember201745",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2725 x 1932: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 55,
+   "file": "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel) 34.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_(Testspiel)_34.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_34.jpg/500px-FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 430,
+    "original": false
+   },
+   "original": {
+    "w": 1797,
+    "h": 1547,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/FC_Red_Bull_Salzburg_gegen_%C3%87aykur_Rizespor_%28Testspiel%29_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-07-25 18:13:32",
+   "object": "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel) 34",
+   "desc": "last preseason match FC RB Salzburg",
+   "cats": [
+    "FC Red Bull Salzburg gegen Çaykur Rizespor (Testspiel, 25. Juli 2018)",
+    "Marwane Saâdane",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegencaykurrizesportestspiel34",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1797 x 1547: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 56,
+   "file": "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018) 49.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_(Testspiel_29._Juni_2018)_49.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_49.jpg/500px-SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 434,
+    "original": false
+   },
+   "original": {
+    "w": 2647,
+    "h": 2300,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/SV_Seekirchen_gegen_FC_Red_Bull_Salzburg_%28Testspiel_29._Juni_2018%29_49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-06-29 18:51:55",
+   "object": "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018) 49",
+   "desc": "first preseason match 2018/19",
+   "cats": [
+    "Romano Schmid in 2018",
+    "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "svseekirchengegenfcredbullsalzburgtestspiel29juni201849",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2647 x 2300: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 57,
+   "file": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 47.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Floridsdorfer_AC_(16._M%C3%A4rz_2018)_47.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_47.jpg/500px-FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 1365,
+    "h": 1810,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-16 19:41:41",
+   "object": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 47",
+   "desc": "Austria 2nd league match",
+   "cats": [
+    "FC Liefering gegen Floridsdorfer AC (16. März 2018)",
+    "Number 28 on association football kits",
+    "Romano Schmid in 2018",
+    "Stefan Bergmeister"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenfloridsdorferac16marz201847",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1365 x 1810: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 58,
+   "file": "FC Liefering gegen Kapfenberger SV (13. April 2018) 43.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Kapfenberger_SV_(13._April_2018)_43.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_43.jpg/500px-FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 591,
+    "original": false
+   },
+   "original": {
+    "w": 1410,
+    "h": 1667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-13 18:41:54",
+   "object": "FC Liefering gegen Kapfenberger SV (13. April 2018) 43",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "Carlos Miguel Coronel in 2018",
+    "FC Liefering gegen Kapfenberger SV (13. April 2018)",
+    "Nico Gorzel in 2018",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenkapfenbergersv13april201843",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1410 x 1667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 59,
+   "file": "FC Liefering versus SKU Amstetten (14. September 2018) 25.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SKU_Amstetten_(14._September_2018)_25.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_25.jpg/500px-FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 643,
+    "original": false
+   },
+   "original": {
+    "w": 1410,
+    "h": 1813,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-09-14 19:40:49",
+   "object": "FC Liefering versus SKU Amstetten (14. September 2018) 25",
+   "desc": "Austria 2nd league league match 7th round",
+   "cats": [
+    "FC Liefering gegen SKU Amstetten (14. September 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusskuamstetten14september201825",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1410 x 1813: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 60,
+   "file": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 48.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_(3._August_2018)_48.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_48.jpg/500px-FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 567,
+    "original": false
+   },
+   "original": {
+    "w": 1144,
+    "h": 1297,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-08-03 18:52:51",
+   "object": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 48",
+   "desc": "2nd league leaguematch 2nd round",
+   "cats": [
+    "FC Liefering gegen SK Vorwärts Steyr (3. August 2018)",
+    "Nicolas Wimmer",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskvorwartssteyr3august201848",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1144 x 1297: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 61,
+   "file": "FC Liefering gegen WSG Wattens (1. Dezember 2017) 46.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_WSG_Wattens_(1._Dezember_2017)_46.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_46.jpg/500px-FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 408,
+    "original": false
+   },
+   "original": {
+    "w": 2599,
+    "h": 2121,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/FC_Liefering_gegen_WSG_Wattens_%281._Dezember_2017%29_46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-12-01 19:32:52",
+   "object": "FC Liefering gegen WSG Wattens (1. Dezember 2017) 46",
+   "desc": "League match 20th round Austria 2nd league",
+   "cats": [
+    "FC Liefering gegen WSG Wattens (1. Dezember 2017)",
+    "Kevin Nitzlnader",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenwsgwattens1dezember201746",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2599 x 2121: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 62,
+   "file": "FC Liefering versus WSG Wattens (1. Dezember 2017) 42.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_WSG_Wattens_(1._Dezember_2017)_42.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_42.jpg/500px-FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3984,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/FC_Liefering_versus_WSG_Wattens_%281._Dezember_2017%29_42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-12-01 20:41:43",
+   "object": "FC Liefering versus WSG Wattens (1. Dezember 2017) 42",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen WSG Wattens (1. Dezember 2017)",
+    "Romano Schmid in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversuswsgwattens1dezember201742",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3984 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 63,
+   "file": "FC Liefering gegen Kapfenberger SV (13. April 2018) 44.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Kapfenberger_SV_(13._April_2018)_44.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_44.jpg/500px-FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 1153,
+    "h": 1630,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-13 18:41:54",
+   "object": "FC Liefering gegen Kapfenberger SV (13. April 2018) 44",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "FC Liefering gegen Kapfenberger SV (13. April 2018)",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenkapfenbergersv13april201844",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1153 x 1630: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 64,
+   "file": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 50.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Floridsdorfer_AC_(16._M%C3%A4rz_2018)_50.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_50.jpg/500px-FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 381,
+    "original": false
+   },
+   "original": {
+    "w": 2792,
+    "h": 2126,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/FC_Liefering_gegen_Floridsdorfer_AC_%2816._M%C3%A4rz_2018%29_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-03-16 19:41:41",
+   "object": "FC Liefering gegen Floridsdorfer AC (16. März 2018) 50",
+   "desc": "Austria 2nd league match",
+   "cats": [
+    "Daniel Raischl in 2018",
+    "FC Liefering gegen Floridsdorfer AC (16. März 2018)",
+    "Mohamed Camara in 2018",
+    "Romano Schmid in 2018",
+    "Sports officials with yellow card",
+    "Stefan Ebner (association football referee)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenfloridsdorferac16marz201850",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2792 x 2126: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 65,
+   "file": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_(3._August_2018)_10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_10.jpg/500px-FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 446,
+    "original": false
+   },
+   "original": {
+    "w": 1964,
+    "h": 1752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-08-03 18:52:51",
+   "object": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 10",
+   "desc": "2nd league leaguematch 2nd round",
+   "cats": [
+    "FC Liefering gegen SK Vorwärts Steyr (3. August 2018)",
+    "Jasper van der Werff in 2018",
+    "Nicolas Wimmer",
+    "Romano Schmid in 2018",
+    "Thomas Himmelfreundpointner"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskvorwartssteyr3august201810",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1964 x 1752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 66,
+   "file": "FC Liefering versus SKU Amstetten (14. September 2018) 18.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SKU_Amstetten_(14._September_2018)_18.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_18.jpg/500px-FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 342,
+    "original": false
+   },
+   "original": {
+    "w": 3044,
+    "h": 2081,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-09-14 19:40:49",
+   "object": "FC Liefering versus SKU Amstetten (14. September 2018) 18",
+   "desc": "Austria 2nd league league match 7th round",
+   "cats": [
+    "FC Liefering gegen SKU Amstetten (14. September 2018)",
+    "Lukas Deinhofer",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusskuamstetten14september201818",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3044 x 2081: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 67,
+   "file": "FC Liefering gegen Kapfenberger SV (13. April 2018) 40.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_Kapfenberger_SV_(13._April_2018)_40.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_40.jpg/500px-FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 422,
+    "original": false
+   },
+   "original": {
+    "w": 1761,
+    "h": 1486,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/FC_Liefering_gegen_Kapfenberger_SV_%2813._April_2018%29_40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-04-13 18:41:54",
+   "object": "FC Liefering gegen Kapfenberger SV (13. April 2018) 40",
+   "desc": "Austria 2nd league league match",
+   "cats": [
+    "Bojan Lugonja in 2018",
+    "FC Liefering gegen Kapfenberger SV (13. April 2018)",
+    "Jorge González Moral",
+    "Mohamed Camara in 2018",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenkapfenbergersv13april201840",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1761 x 1486: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 68,
+   "file": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 47.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_(3._August_2018)_47.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_47.jpg/500px-FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 353,
+    "original": false
+   },
+   "original": {
+    "w": 1761,
+    "h": 1244,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/FC_Liefering_gegen_SK_Vorw%C3%A4rts_Steyr_%283._August_2018%29_47.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-08-03 18:52:51",
+   "object": "FC Liefering gegen SK Vorwärts Steyr (3. August 2018) 47",
+   "desc": "2nd league leaguematch 2nd round",
+   "cats": [
+    "FC Liefering gegen SK Vorwärts Steyr (3. August 2018)",
+    "Lukas Gabriel",
+    "Nicolas Wimmer",
+    "Romano Schmid in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferinggegenskvorwartssteyr3august201847",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1761 x 1244: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 69,
+   "file": "FC Liefering versus SKU Amstetten (14. September 2018) 20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Liefering_versus_SKU_Amstetten_(14._September_2018)_20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_20.jpg/500px-FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 354,
+    "original": false
+   },
+   "original": {
+    "w": 1999,
+    "h": 1415,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/FC_Liefering_versus_SKU_Amstetten_%2814._September_2018%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-09-14 19:40:49",
+   "object": "FC Liefering versus SKU Amstetten (14. September 2018) 20",
+   "desc": "Austria 2nd league league match 7th round",
+   "cats": [
+    "Ahmet Muhamedbegovic",
+    "FC Liefering gegen SKU Amstetten (14. September 2018)",
+    "Romano Schmid in 2018",
+    "Sékou Koïta in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fclieferingversusskuamstetten14september201820",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1999 x 1415: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-03T18:49:16.241Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T03:49:05.724Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 0,
-  "best": "RomanoSchmid.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -627,5 +3369,41 @@
   ],
   "at": "2026-12-04T09:10:03.339Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC RB Salzburg v. Wolfsberger AC (10. August 2019) 38.jpg",
+   "depicts: also in a category of another player (\"Masaya Okugawa in 2019\")",
+   ""
+  ],
+  [
+   "FC Red Bull Salzburg gegen SV Ried (Testspiel 27. Jänner 2018) 48.jpg",
+   "depicts: also in a category of another player (\"Amadou Haidara in 2018\")",
+   ""
+  ],
+  [
+   "FC Red Bull Salzburg gegen SV Ried (Testspiel 27. Jänner 2018) 47.jpg",
+   "depicts: also in a category of another player (\"Christoph Leitgeb in 2018\")",
+   ""
+  ],
+  [
+   "SV Seekirchen gegen FC Red Bull Salzburg (Testspiel 29. Juni 2018) 31.jpg",
+   "depicts: also in a category of another player (\"Andreas Ulmer in 2018\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q30080273 filetype:bitmap filew:>499",
+  "found": 108,
+  "removed": {
+   "it depicts another player too": 8,
+   "already in his list, or already set aside there": 26,
+   "under 400 px, or very wide": 2,
+   "also in another person's category": 4,
+   "a scene, by its text": 1
+  },
+  "added": 67,
+  "at": "2026-12-04T20:25:27.578Z"
  }
 }
