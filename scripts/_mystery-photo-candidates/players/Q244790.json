@@ -220,18 +220,102 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 2,
+   "file": "Lech - Manchester 041.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lech_-_Manchester_041.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Lech_-_Manchester_041.jpg/500px-Lech_-_Manchester_041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Lech_-_Manchester_041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Goraczniak",
+   "date": "2010-11-04",
+   "object": "Lech - Manchester 041",
+   "desc": "Man City go onto pitch Lech Poznań vs Manchester City FC, 4 November, 2010",
+   "cats": [
+    "Jasmin Burić",
+    "Lech Poznań vs Manchester City FC, 4 November, 2010",
+    "Pablo Zabaleta"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lechmanchester041",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2011 FA Cup Final Victory Parade (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2011_FA_Cup_Final_Victory_Parade_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2011_FA_Cup_Final_Victory_Parade_%283%29.jpg/500px-2011_FA_Cup_Final_Victory_Parade_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2011_FA_Cup_Final_Victory_Parade_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "David from Stockport, UK",
+   "date": "2011-05-23 18:41",
+   "object": "2011 FA Cup Final Victory Parade (3)",
+   "desc": "Manchester City FC. FA Cup Winners 2011",
+   "cats": [
+    "Association football victory parades in the United Kingdom",
+    "FA Cup Final 2011",
+    "May 2011 in the City of Manchester",
+    "Pablo Zabaleta"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2011facupfinalvictoryparade3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T15:54:29.170Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:10:25.381Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q244790 filetype:bitmap filew:>499",
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "it depicts another player too": 4
+  },
+  "added": 2,
+  "at": "2026-12-04T21:35:03.503Z"
  }
 }

@@ -123,5 +123,16 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:41:09.882Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q467210 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 4,
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:31:48.604Z"
  }
 }

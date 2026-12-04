@@ -325,6 +325,11 @@
    "Vincent Aboubakar 2.jpg",
    "also in another person's category",
    "also in a category of another player (\"Nicolas Moumi Ngamaleu\")"
+  ],
+  [
+   "Cam-Com 8e de finale-122.jpg",
+   "depicts: description: another player's last name",
+   "paul"
   ]
  ],
  "candidates": [
@@ -1007,18 +1012,307 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 11,
+   "file": "Cameroon-Chilie (17) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cameroon-Chilie_(17)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cameroon-Chilie_%2817%29_%28cropped%29.jpg/500px-Cameroon-Chilie_%2817%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 486,
+    "original": false
+   },
+   "original": {
+    "w": 906,
+    "h": 880,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Cameroon-Chilie_%2817%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовник",
+   "date": "2017-06-19",
+   "object": "Cameroon-Chilie (17) (cropped)",
+   "desc": "Cameroon vs Chile (0-2). FIFA Confederations Cup 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 3, Cameroon v Chile",
+    "Vincent Aboubakar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "cameroonchilie17",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "906 x 880: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Vincent Aboubakar2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vincent_Aboubakar2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Vincent_Aboubakar2014.jpg/500px-Vincent_Aboubakar2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 596,
+    "h": 769,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Vincent_Aboubakar2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2014-09-30",
+   "object": "Vincent Aboubakar2014",
+   "desc": "Вінсен Абубакар під час виступів за ФК Порту",
+   "cats": [
+    "2014-09-30 Shakhtar Donetsk vs Porto",
+    "Vincent Aboubakar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "vincentaboubakar2014",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "596 x 769: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Finales CAN 2021 (47).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(47).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Finales_CAN_2021_%2847%29.jpg/500px-Finales_CAN_2021_%2847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Finales_CAN_2021_%2847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (47)",
+   "desc": "remise du trophé de meilleur buteur de la CAN 2021 à Aboubakar Vincent",
+   "cats": [
+    "Augustin Senghor",
+    "Gianni Infantino",
+    "Patrice Motsepe",
+    "Senegal vs. Egypt, 6 February 2022",
+    "Vincent Aboubakar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202147",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Finales CAN 2021 (48).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(48).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Finales_CAN_2021_%2848%29.jpg/500px-Finales_CAN_2021_%2848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 383,
+    "original": false
+   },
+   "original": {
+    "w": 1468,
+    "h": 1125,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Finales_CAN_2021_%2848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (48)",
+   "desc": "remise du trophé de meilleur buteur de la CAN 2021 à Aboubakar Vincent",
+   "cats": [
+    "Senegal vs. Egypt, 6 February 2022",
+    "Vincent Aboubakar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202148",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1468 x 1125: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "N* 10, capitaine du Cameroun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:N*_10,_capitaine_du_Cameroun.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/N%2A_10%2C_capitaine_du_Cameroun.jpg/500px-N%2A_10%2C_capitaine_du_Cameroun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/N%2A_10%2C_capitaine_du_Cameroun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 21:01:03",
+   "object": "N* 10, capitaine du Cameroun",
+   "desc": "N* 10, capitaine du Cameroun, Aboubacar Vincent",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Vincent Aboubakar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "n10capitaineducameroun",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Les temps forts du match d'ouverture (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_temps_forts_du_match_d%27ouverture_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Les_temps_forts_du_match_d%27ouverture_%286%29.jpg/500px-Les_temps_forts_du_match_d%27ouverture_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3088,
+    "h": 2056,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Les_temps_forts_du_match_d%27ouverture_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Effathéophile105",
+   "date": "2022-01-06",
+   "object": "Les temps forts du match d'ouverture (6)",
+   "desc": "un acte d'anti jeux sur Ntollo",
+   "cats": [
+    "Cameroon vs. Burkina Faso, 9 January 2022",
+    "Nouhou Tolo",
+    "Samuel Gouet",
+    "Vincent Aboubakar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lestempsfortsdumatchdouverture6",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3088 x 2056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Finales CAN 2021 (49).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Finales_CAN_2021_(49).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Finales_CAN_2021_%2849%29.jpg/500px-Finales_CAN_2021_%2849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1920,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Finales_CAN_2021_%2849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-02-06",
+   "object": "Finales CAN 2021 (49)",
+   "desc": "remise du trophé de meilleur buteur de la CAN 2021 à Aboubakar Vincent",
+   "cats": [
+    "Senegal vs. Egypt, 6 February 2022",
+    "Vincent Aboubakar"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "finalescan202149",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1920 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 10,
  "at": "2026-12-04T15:53:45.436Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:09:53.679Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 9,
-  "pass": 3,
-  "clean": 1,
-  "best": "Vincent Aboubakar 10.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q116743 filetype:bitmap filew:>499",
+  "found": 106,
+  "removed": {
+   "it depicts another player too": 34,
+   "already in his list, or already set aside there": 59,
+   "a scene, by its name": 3,
+   "under 400 px, or very wide": 2,
+   "description: another player's last name": 1
+  },
+  "added": 7,
+  "at": "2026-12-04T21:34:33.484Z"
  }
 }

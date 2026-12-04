@@ -443,6 +443,71 @@
    "Ander Herrera - ManUtd.jpg",
    "description: another player's last name",
    "trafford"
+  ],
+  [
+   "Manchester United v Hull City, February 2017 (20).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Crystal Palace, 30 September 2017 (35).jpg",
+   "depicts: also in a category of another player (\"Nemanja Matić in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Manchester City, October 2016 (24).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Manchester City, October 2016 (30).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Burton Albion, 20 September 2017 (02).jpg",
+   "depicts: also in a category of another player (\"Matteo Darmian in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Watford, 13 May 2018 (58).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Crystal Palace, 30 September 2017 (30).jpg",
+   "depicts: also in a category of another player (\"Juan Mata in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Hull City, January 2017 (17).JPG",
+   "depicts: also in a category of another player (\"Wayne Rooney in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Everton, 17 September 2017 (36).jpg",
+   "depicts: also in a category of another player (\"Juan Mata in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Watford, 13 May 2018 (39).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Crystal Palace, 30 September 2017 (37).jpg",
+   "depicts: also in a category of another player (\"Anthony Martial in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Wigan Athletic, January 2017 (36).JPG",
+   "depicts: also in a category of another player (\"Anthony Martial in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Arsenal, November 2016 (11).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
   ]
  ],
  "candidates": [
@@ -693,5 +758,18 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1639968 filetype:bitmap filew:>499",
+  "found": 120,
+  "removed": {
+   "it depicts another player too": 40,
+   "already in his list, or already set aside there": 67,
+   "description: another player's last name": 6,
+   "also in another person's category": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T21:36:37.548Z"
  }
 }

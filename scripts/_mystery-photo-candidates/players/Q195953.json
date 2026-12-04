@@ -36,6 +36,11 @@
    "Stefan De Vrij.JPG",
    "its text names another player",
    "\"tim de cler\""
+  ],
+  [
+   "FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08) 35.jpg",
+   "depicts: also in a category of another player (\"Marko Arnautović\")",
+   ""
   ]
  ],
  "candidates": [
@@ -283,20 +288,51 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08) 65.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_Inter_Mailand_(UEFA_Championsleague_2023-11-08)_65.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/FC_Salzburg_gegen_Inter_Mailand_%28UEFA_Championsleague_2023-11-08%29_65.jpg/500px-FC_Salzburg_gegen_Inter_Mailand_%28UEFA_Championsleague_2023-11-08%29_65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 439,
+    "original": false
+   },
+   "original": {
+    "w": 3070,
+    "h": 2697,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/FC_Salzburg_gegen_Inter_Mailand_%28UEFA_Championsleague_2023-11-08%29_65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2023-11-08",
+   "object": "FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08) 65",
+   "desc": "UEFA-Championsleague, Gruppe D-4. Runde",
+   "cats": [
+    "FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08)",
+    "Roko Šimić in 2023",
+    "Stefan de Vrij"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburggegenintermailanduefachampionsleague2023110865",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3070 x 2697: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-02T20:16:54.897Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:39:20.877Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -376,5 +412,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:35:50.089Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q195953 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "it depicts another player too": 5,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:30:57.471Z"
  }
 }

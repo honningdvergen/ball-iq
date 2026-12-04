@@ -350,5 +350,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:35:31.610Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q191492 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "art, by its name": 1,
+   "art, by its text or categories": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:28:35.438Z"
  }
 }

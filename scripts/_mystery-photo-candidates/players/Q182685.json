@@ -76,6 +76,16 @@
    "NED-DEN Euro 2012 (12).jpg",
    "its text names another player",
    "\"michael krohn dehli\""
+  ],
+  [
+   "Stekelenburg Audi quattro-Cup 44.JPG",
+   "depicts: description: another player's last name",
+   "valencia"
+  ],
+  [
+   "Audi- quattro-Cup 30.JPG",
+   "depicts: description: another player's last name",
+   "valencia"
   ]
  ],
  "candidates": [
@@ -387,20 +397,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 6,
+   "file": "GAE - Ajax - 52788476990.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788476990.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/GAE_-_Ajax_-_52788476990.jpg/500px-GAE_-_Ajax_-_52788476990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 2667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/GAE_-_Ajax_-_52788476990.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Carlo Bruil Fotografie",
+   "date": "2023-04-02 10:31:15",
+   "object": "GAE - Ajax - 52788476990",
+   "desc": "Deventer, Sunday 2 April, 2023, season 2022 / 2023 , match between Go Ahead Eagles and Ajax , Final result 0-0",
+   "cats": [
+    "Go Ahead Eagles v AFC Ajax, 2 April 2023",
+    "Maarten Stekelenburg"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gaeajax52788476990",
+   "photoNumber": "52788476990",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "4000 x 2667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-02T20:38:06.928Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T22:18:37.641Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 5,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -479,5 +519,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:35:40.452Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q182685 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "it depicts another player too": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "description: another player's last name": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:30:01.472Z"
  }
 }

@@ -260,5 +260,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:35:14.774Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q348557 filetype:bitmap filew:>499",
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "licence or author": 6,
+   "under 400 px, or very wide": 4,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:27:29.453Z"
  }
 }

@@ -1620,20 +1620,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 25,
+   "file": "Partido Galicia - Panamá en Balaídos 38.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_38.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_38.jpg/500px-Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Partido_Galicia_-_Panam%C3%A1_en_Bala%C3%ADdos_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Estevoaei",
+   "date": "2024-05-31 19:52:25",
+   "object": "Partido Galicia - Panamá en Balaídos 38",
+   "desc": "Partido Galicia - Panamá en Balaídos",
+   "cats": [
+    "Galicia - Panamá, 2024-05-31",
+    "Iago Aspas"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "partidogaliciapanamaenbalaidos38",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "6000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 24,
  "at": "2026-12-02T20:17:33.157Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:42:32.790Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 24,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -1716,5 +1746,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:36:08.181Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q26380 filetype:bitmap filew:>499",
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 33,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:32:35.486Z"
  }
 }

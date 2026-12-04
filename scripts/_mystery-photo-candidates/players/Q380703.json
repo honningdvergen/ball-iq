@@ -106,5 +106,15 @@
   "list": [],
   "at": "2026-12-03T10:43:24.310Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q380703 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:27:32.549Z"
  }
 }

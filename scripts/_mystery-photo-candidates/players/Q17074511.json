@@ -143,19 +143,233 @@
    "Zenit-Benf (1).jpg",
    "a namesake",
    "a namesake is in the game and the date fits both"
+  ],
+  [
+   "ManCity20240722-043.jpg",
+   "depicts: description: another player's last name",
+   "north"
   ]
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ederson Brazil V Morocco 13 June 2026-14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ederson_Brazil_V_Morocco_13_June_2026-14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ederson_Brazil_V_Morocco_13_June_2026-14.jpg/500px-Ederson_Brazil_V_Morocco_13_June_2026-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ederson_Brazil_V_Morocco_13_June_2026-14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-13 17:25:06",
+   "object": "Ederson Brazil V Morocco 13 June 2026-14",
+   "desc": "Ederson during Brazil v Morocco on 13 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 7, Brazil v Morocco",
+    "Ederson Moraes in 2026",
+    "WikiPortraits at 2026 FIFA World Cup (Brazil v Morocco, 13 June 2026)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "edersonbrazilvmorocco13june202614",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (14).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_Saint-Germain_-_Manchester_City_FC,_22_January_2025_(14).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%2814%29.jpg/500px-Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Like tears in rain",
+   "date": "2025-01-22 20:32:05",
+   "object": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (14)",
+   "desc": "Paris Saint-Germain - Manchester City FC, 22 January 2025",
+   "cats": [
+    "Ederson Moraes in 2025",
+    "Paris Saint-Germain - Manchester City FC, 22 January 2025",
+    "Xabier Mancisidor"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "parissaintgermainmanchestercityfc22january202514",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (237).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_Saint-Germain_-_Manchester_City_FC,_22_January_2025_(237).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%28237%29.jpg/500px-Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%28237%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%28237%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Like tears in rain",
+   "date": "2025-01-22 21:05:31",
+   "object": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (237)",
+   "desc": "Paris Saint-Germain - Manchester City FC, 22 January 2025",
+   "cats": [
+    "Adam Kupsik",
+    "Ederson Moraes in 2025",
+    "Paris Saint-Germain - Manchester City FC, 22 January 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "parissaintgermainmanchestercityfc22january2025237",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (427).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_Saint-Germain_-_Manchester_City_FC,_22_January_2025_(427).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%28427%29.jpg/500px-Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%28427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%28427%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Like tears in rain",
+   "date": "2025-01-22 21:20:21",
+   "object": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (427)",
+   "desc": "Paris Saint-Germain - Manchester City FC, 22 January 2025",
+   "cats": [
+    "Adam Kupsik",
+    "Ederson Moraes in 2025",
+    "Paris Saint-Germain - Manchester City FC, 22 January 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "parissaintgermainmanchestercityfc22january2025427",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (461).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_Saint-Germain_-_Manchester_City_FC,_22_January_2025_(461).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%28461%29.jpg/500px-Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%28461%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Paris_Saint-Germain_-_Manchester_City_FC%2C_22_January_2025_%28461%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Like tears in rain",
+   "date": "2025-01-22 21:23:05",
+   "object": "Paris Saint-Germain - Manchester City FC, 22 January 2025 (461)",
+   "desc": "Paris Saint-Germain - Manchester City FC, 22 January 2025",
+   "cats": [
+    "Adam Kupsik",
+    "Ederson Moraes in 2025",
+    "Paris Saint-Germain - Manchester City FC, 22 January 2025"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "parissaintgermainmanchestercityfc22january2025461",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-04T15:57:21.191Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:13:05.488Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q17074511 filetype:bitmap filew:>499",
+  "found": 263,
+  "removed": {
+   "it depicts another player too": 237,
+   "already in his list, or already set aside there": 19,
+   "the same photograph twice": 1,
+   "description: another player's last name": 1
+  },
+  "added": 5,
+  "at": "2026-12-04T21:38:41.524Z"
  }
 }

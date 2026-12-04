@@ -631,5 +631,15 @@
   "clean": 3,
   "best": "Emile Heskey at SXSW London 2026.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q191162 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 12
+  },
+  "added": 0,
+  "at": "2026-12-04T21:33:02.620Z"
  }
 }

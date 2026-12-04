@@ -526,18 +526,61 @@
     "score": 63,
     "rank": 1
    }
+  },
+  {
+   "order": 7,
+   "file": "Gilberto Interview.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gilberto_Interview.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Gilberto_Interview.jpg/500px-Gilberto_Interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Gilberto_Interview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "GilbertoSilvaFan",
+   "date": "2006-10-30",
+   "object": "Gilberto Interview",
+   "desc": "Gilberto talking during an interview for Arsenal TV on October 30 2006 .",
+   "cats": [
+    "Gilberto Silva",
+    "Interviews in sport"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gilbertointerview",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 6,
  "at": "2026-12-04T15:52:35.155Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:08:09.745Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 1,
-  "clean": 0,
-  "best": "Gilberto Silva (53572107212).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q190142 filetype:bitmap filew:>499",
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "it depicts another player too": 1,
+   "under 400 px, or very wide": 1,
+   "licence or author": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:32:59.492Z"
  }
 }

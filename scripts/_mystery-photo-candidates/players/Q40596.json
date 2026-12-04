@@ -857,20 +857,49 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 13,
+   "file": "Swansea defend.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Swansea_defend.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Swansea_defend.jpg/500px-Swansea_defend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4026,
+    "h": 2684,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Swansea_defend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2015-05-11 20:35:00",
+   "object": "Swansea defend",
+   "desc": "Fabianski swansea",
+   "cats": [
+    "Łukasz Fabiański"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "swanseadefend",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4026 x 2684: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 12,
  "at": "2026-12-02T20:37:59.531Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T22:18:19.494Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 12,
-  "pass": 1,
-  "clean": 0,
-  "best": "JAP-POL (9).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -933,5 +962,26 @@
   "list": [],
   "at": "2026-12-03T12:01:25.133Z",
   "sharpFloor": 300
+ },
+ "doubts": [
+  [
+   "Kick off (5131030998).jpg",
+   "depicts: its text names another player",
+   "alex song"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q40596 filetype:bitmap filew:>499",
+  "found": 32,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "it depicts another player too": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "under 400 px, or very wide": 2,
+   "its text names another player": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:29:49.787Z"
  }
 }

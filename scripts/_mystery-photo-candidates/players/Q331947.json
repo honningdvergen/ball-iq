@@ -310,5 +310,23 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:39:00.547Z"
+ },
+ "doubts": [
+  [
+   "2018 Kawasaki Frontale J. League title victory parade PC096803.jpg",
+   "depicts: also in a category of another player (\"Yu Kobayashi (footballer)\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q331947 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:29:31.441Z"
  }
 }

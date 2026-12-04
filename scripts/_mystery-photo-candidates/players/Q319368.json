@@ -672,5 +672,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:57.786Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q319368 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "no date, or a date outside his playing years": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:27:11.466Z"
  }
 }

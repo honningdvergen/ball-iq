@@ -544,18 +544,97 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 10,
+   "file": "HamitAltintop4.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:HamitAltintop4.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/HamitAltintop4.JPG/500px-HamitAltintop4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 785,
+    "original": false
+   },
+   "original": {
+    "w": 998,
+    "h": 1567,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/HamitAltintop4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ultraslansi",
+   "date": "2012-08-08",
+   "object": "HamitAltintop4",
+   "desc": "Hamit wearing number 4 for Gala",
+   "cats": [
+    "Hamit Altıntop"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hamitaltintop4",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "998 x 1567: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Hamitbayern.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamitbayern.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Hamitbayern.jpg/500px-Hamitbayern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 324,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Hamitbayern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "az1172",
+   "date": "2009-02-14",
+   "object": "Hamitbayern",
+   "desc": "Hertha Berlin 2 - 1 Bayern Munich (avant match)",
+   "cats": [
+    "Hamit Altıntop",
+    "Players of FC Bayern München 2008/2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hamitbayern",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1024 x 664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 9,
  "at": "2026-12-04T15:57:49.285Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:14:03.766Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 9,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q44118 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 2,
+  "at": "2026-12-04T21:39:13.519Z"
  }
 }

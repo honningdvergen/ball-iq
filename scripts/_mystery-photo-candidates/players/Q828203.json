@@ -124,6 +124,11 @@
    "Bundesarchiv Bild 183-N0716-0314, Fußball-WM, BRD - Niederlande 2-1.jpg",
    "its text names another player",
    "\"uli hoeness\""
+  ],
+  [
+   "Spelmoment, Bestanddeelnr 927-9410.jpg",
+   "depicts: also in a category of another player (\"Wolfgang Kleff\")",
+   ""
   ]
  ],
  "candidates": [
@@ -627,20 +632,97 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 8,
+   "file": "Aanvoerder Vogts (Borussia MG) met de UEFA-cup, Bestanddeelnr 927-9405.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aanvoerder_Vogts_(Borussia_MG)_met_de_UEFA-cup,_Bestanddeelnr_927-9405.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Aanvoerder_Vogts_%28Borussia_MG%29_met_de_UEFA-cup%2C_Bestanddeelnr_927-9405.jpg/500px-Aanvoerder_Vogts_%28Borussia_MG%29_met_de_UEFA-cup%2C_Bestanddeelnr_927-9405.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 756,
+    "original": false
+   },
+   "original": {
+    "w": 2436,
+    "h": 3684,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Aanvoerder_Vogts_%28Borussia_MG%29_met_de_UEFA-cup%2C_Bestanddeelnr_927-9405.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fotograaf Onbekend / Anefo",
+   "date": "1975-05-21",
+   "object": "Aanvoerder Vogts (Borussia MG) met de UEFA-cup, Bestanddeelnr 927-9405",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : FC Twente-Borussia Mönchengladbach 1-5 (returnwedstrijd finale Europa Cup 3) Beschrijving : Aanvoerder Vogts (Borussia MG) met de UEFA-cup Datum : 21 mei 1975 Locatie : Enschede, Overijssel Trefwoorden : aanvoerders, bekers, spelers, sport, voetbal Persoonsnaam : Vogts, Berti Fotograaf : Fotograaf Onbekend / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 927-9405",
+   "cats": [
+    "Berti Vogts",
+    "Products of Puma AG",
+    "Twente v Borussia Mönchengladbach, 21 May 1975",
+    "UEFA Cup trophy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "aanvoerdervogtsborussiamgmetdeuefacupbestanddeelnr9279405",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1975, after he was 15",
+    "2436 x 3684: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Uitreiking van de UEFA-cup, Bestanddeelnr 927-9407.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uitreiking_van_de_UEFA-cup,_Bestanddeelnr_927-9407.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Uitreiking_van_de_UEFA-cup%2C_Bestanddeelnr_927-9407.jpg/500px-Uitreiking_van_de_UEFA-cup%2C_Bestanddeelnr_927-9407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3684,
+    "h": 2436,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Uitreiking_van_de_UEFA-cup%2C_Bestanddeelnr_927-9407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Fotograaf Onbekend / Anefo",
+   "date": "1975-05-21",
+   "object": "Uitreiking van de UEFA-cup, Bestanddeelnr 927-9407",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : FC Twente-Borussia Mönchengladbach 1-5 (returnwedstrijd finale Europa Cup 3) Beschrijving : Uitreiking van de UEFA-cup Datum : 21 mei 1975 Locatie : Enschede, Overijssel Trefwoorden : bekers, spelers, sport, voetbal Fotograaf : Fotograaf Onbekend / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 927-9407",
+   "cats": [
+    "Berti Vogts",
+    "Black and white photographs of association football",
+    "Combover",
+    "Men holding trophies",
+    "Sportspeople holding trophies",
+    "Twente v Borussia Mönchengladbach, 21 May 1975",
+    "UEFA Cup trophy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uitreikingvandeuefacupbestanddeelnr9279407",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1975, after he was 15",
+    "3684 x 2436: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-03T17:40:11.318Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-03T18:54:33.256Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 7,
-  "pass": 2,
-  "clean": 1,
-  "best": "Berti Vogts 1 (cropped).JPG",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "thirdLook": {
   "version": 2,
   "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
@@ -717,5 +799,20 @@
   },
   "added": 0,
   "at": "2026-12-04T07:41:04.875Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q828203 filetype:bitmap filew:>499",
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "it depicts another player too": 2,
+   "art, by its name": 1,
+   "licence or author": 3,
+   "art, by its text or categories": 2,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:30:31.480Z"
  }
 }

@@ -292,18 +292,110 @@
     "score": 11,
     "rank": 2
    }
+  },
+  {
+   "order": 4,
+   "file": "Mehdi Benatia (Udinese).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mehdi_Benatia_(Udinese).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mehdi_Benatia_%28Udinese%29.JPG/500px-Mehdi_Benatia_%28Udinese%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2430,
+    "h": 1824,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Mehdi_Benatia_%28Udinese%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fuzu",
+   "date": "2011-07-13",
+   "object": "Mehdi Benatia (Udinese)",
+   "desc": "Il calciatore francese, naturalizzato marocchino, Mehdi Benatia all'Udinese Calcio nel precampionato 2011-12.",
+   "cats": [
+    "Medhi Benatia"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mehdibenatiaudinese",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2430 x 1824: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Icc-25 43826040902 o (50121709982).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Icc-25_43826040902_o_(50121709982).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Icc-25_43826040902_o_%2850121709982%29.jpg/500px-Icc-25_43826040902_o_%2850121709982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 998,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Icc-25_43826040902_o_%2850121709982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "All-Pro Reels from District of Columbia, USA",
+   "date": "2018-08-04 17:53",
+   "object": "Icc-25 43826040902 o (50121709982)",
+   "desc": "All-Pro Reels",
+   "cats": [
+    "Cockades of Italy on association football jerseys",
+    "Files uploaded by NguoiDungKhongDinhDanh/Flickr/All-Pro Reels/APR Archives Vol.6",
+    "Medhi Benatia",
+    "Real Madrid CF v Juventus FC, 4 August 2018",
+    "Scudetto on association football jerseys"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "icc2543826040902o50121709982",
+   "photoNumber": "43826040902",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 998: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T15:54:59.197Z",
- "faces": {
+ "doubts": [
+  [
+   "DSC 9127 (8094728707).jpg",
+   "depicts: also in a category of another player (\"Abdelaziz Barrada\")",
+   ""
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:11:01.414Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 2,
-  "clean": 0,
-  "best": "Medhi Benatia.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q462779 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "it depicts another player too": 3,
+   "the same photograph twice": 1,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:35:43.496Z"
  }
 }

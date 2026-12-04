@@ -179,5 +179,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:35:46.994Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q188544 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:30:34.601Z"
  }
 }

@@ -278,18 +278,59 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Lennon Chelsea 3 Spurs 0 (15333040844).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lennon_Chelsea_3_Spurs_0_(15333040844).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Lennon_Chelsea_3_Spurs_0_%2815333040844%29.jpg/500px-Lennon_Chelsea_3_Spurs_0_%2815333040844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 981,
+    "h": 1269,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Lennon_Chelsea_3_Spurs_0_%2815333040844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2014-12-03 20:38",
+   "object": "Lennon Chelsea 3 Spurs 0 (15333040844)",
+   "desc": "Chelsea 3 Spurs 0",
+   "cats": [
+    "Aaron Lennon",
+    "Chelsea v Tottenham Hotspur, 3 December 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lennonchelsea3spurs015333040844",
+   "photoNumber": "15333040844",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "981 x 1269: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T15:53:19.126Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:09:01.657Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 1,
-  "clean": 1,
-  "best": "Aaron Lennon Brighton v Spurs Amex Opening 30711 2 (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q175303 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "it depicts another player too": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:33:45.467Z"
  }
 }

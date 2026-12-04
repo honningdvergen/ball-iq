@@ -158,18 +158,140 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Mexes 4 wikicommons 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mexes_4_wikicommons_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mexes_4_wikicommons_2.jpg/500px-Mexes_4_wikicommons_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 652,
+    "original": false
+   },
+   "original": {
+    "w": 1768,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Mexes_4_wikicommons_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franciaio",
+   "date": "2011-12-17 22:56:07",
+   "object": "Mexes 4 wikicommons 2",
+   "desc": "Mexes cambia maglia. Partita Milan-Siena stagione 2011-2012",
+   "cats": [
+    "AC Milan vs AC Siena, December 17, 2011",
+    "Philippe Mexès"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mexes4wikicommons2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1768 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Mexes 4 wikicommons.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mexes_4_wikicommons.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mexes_4_wikicommons.jpg/500px-Mexes_4_wikicommons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 372,
+    "original": false
+   },
+   "original": {
+    "w": 2304,
+    "h": 1712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mexes_4_wikicommons.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franciaio",
+   "date": "2011-12-17 22:16:36",
+   "object": "Mexes 4 wikicommons",
+   "desc": "Mexes crossa. Partita Milan-Siena stagione 2011-2012",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "AC Milan vs AC Siena, December 17, 2011",
+    "Philippe Mexès"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mexes4wikicommons",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2304 x 1712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Mexes playing for Milan in 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mexes_playing_for_Milan_in_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Mexes_playing_for_Milan_in_2011.jpg/500px-Mexes_playing_for_Milan_in_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 1026,
+    "h": 1370,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Mexes_playing_for_Milan_in_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Franciaio",
+   "date": "2011-12-17 22:16:36",
+   "object": "Mexes playing for Milan in 2011",
+   "desc": "Mexes crossa. Partita Milan-Siena stagione 2011-2012",
+   "cats": [
+    "A.C. Milan team jerseys (adidas)",
+    "AC Milan vs AC Siena, December 17, 2011",
+    "Philippe Mexès"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mexesplayingformilanin2011",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1026 x 1370: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T15:57:31.208Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:13:19.484Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q1917 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 8
+  },
+  "added": 3,
+  "at": "2026-12-04T21:38:51.560Z"
  }
 }

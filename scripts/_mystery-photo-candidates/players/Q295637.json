@@ -95,6 +95,16 @@
    "Chelsea FC 2012 Club World Cup Final starting XI.jpg",
    "its text names another player",
    "\"juan mata\""
+  ],
+  [
+   "Moses goal (KRA-SPA 10.20).jpg",
+   "depicts: description: another player's last name",
+   "viktor"
+  ],
+  [
+   "Chelsea 1 Liverpool 0 (41273282324).jpg",
+   "depicts: also in a category of another player (\"Dejan Lovren in 2018\")",
+   ""
   ]
  ],
  "candidates": [
@@ -606,18 +616,143 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 10,
+   "file": "Chelsea 1 Liverpool 0 (27122991037).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Liverpool_0_(27122991037).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Chelsea_1_Liverpool_0_%2827122991037%29.jpg/500px-Chelsea_1_Liverpool_0_%2827122991037%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1864,
+    "h": 2330,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Chelsea_1_Liverpool_0_%2827122991037%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2018-05-06 17:24",
+   "object": "Chelsea 1 Liverpool 0 (27122991037)",
+   "desc": "6.5.18",
+   "cats": [
+    "Chelsea v Liverpool, 6 May 2018",
+    "Victor Moses"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1liverpool027122991037",
+   "photoNumber": "27122991037",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1864 x 2330: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 38 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_38_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_38_%28cropped%29.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_38_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 786,
+    "original": false
+   },
+   "original": {
+    "w": 1759,
+    "h": 2765,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_38_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Oleg Bkhambri (Voltmetro)",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 38 (cropped)",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Victor Moses"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto38",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1759 x 2765: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "FWC 2018 - Group D - NGA v ISL - Photo 37.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_37.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_37.jpg/500px-FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/FWC_2018_-_Group_D_-_NGA_v_ISL_-_Photo_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Voltmetro",
+   "date": "2018-06-22",
+   "object": "FWC 2018 - Group D - NGA v ISL - Photo 37",
+   "desc": "FIFA World Cup 2018, Group D, Nigeria vs. Iceland",
+   "cats": [
+    "2018 FIFA World Cup Match 24, Nigeria v Iceland",
+    "Victor Moses"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fwc2018groupdngavislphoto37",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 9,
  "at": "2026-12-04T15:54:43.226Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:10:39.475Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q295637 filetype:bitmap filew:>499",
+  "found": 57,
+  "removed": {
+   "it depicts another player too": 35,
+   "already in his list, or already set aside there": 15,
+   "the same photograph twice": 1,
+   "under 400 px, or very wide": 1,
+   "description: another player's last name": 1,
+   "also in another person's category": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T21:35:21.523Z"
  }
 }

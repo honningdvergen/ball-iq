@@ -1530,18 +1530,154 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 24,
+   "file": "Открытая тренировка «Бенфики». 18 октября 2016 года — 718355.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%91%D0%B5%D0%BD%D1%84%D0%B8%D0%BA%D0%B8%C2%BB._18_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_718355.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%91%D0%B5%D0%BD%D1%84%D0%B8%D0%BA%D0%B8%C2%BB._18_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_718355.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%91%D0%B5%D0%BD%D1%84%D0%B8%D0%BA%D0%B8%C2%BB._18_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_718355.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%C2%AB%D0%91%D0%B5%D0%BD%D1%84%D0%B8%D0%BA%D0%B8%C2%BB._18_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_718355.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2016-10-18",
+   "object": "Открытая тренировка «Бенфики». 18 октября 2016 года — 718355",
+   "desc": "Открытая тренировка «Бенфики». 18 октября 2016 года",
+   "cats": [
+    "2016-10-18 FC Benfica open training",
+    "Nélson Semedo",
+    "Paulo Lopes (footballer)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "182016718355",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Mex-por-58.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-por-58.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Mex-por-58.jpg/500px-Mex-por-58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 722,
+    "h": 943,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Mex-por-58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-07-16",
+   "object": "Mex-por-58",
+   "desc": "Portugal - Mexico, 2 Jul 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 2, Portugal v Mexico",
+    "Nélson Semedo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mexpor58",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "722 x 943: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "New Zealand-Portugal (23) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Zealand-Portugal_(23)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/New_Zealand-Portugal_%2823%29_%28cropped%29.jpg/500px-New_Zealand-Portugal_%2823%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 831,
+    "original": false
+   },
+   "original": {
+    "w": 570,
+    "h": 947,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/New_Zealand-Portugal_%2823%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-24",
+   "object": "New Zealand-Portugal (23) (cropped)",
+   "desc": "New Zealand VS. Portugal 0 - 4, 24 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 10, New Zealand v Portugal",
+    "Nélson Semedo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "newzealandportugal23",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "570 x 947: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 23,
  "at": "2026-12-04T15:57:13.294Z",
- "faces": {
+ "doubts": [
+  [
+   "Manchester United v Wolverhampton Wanderers, 3 January 2022 (08).jpg",
+   "depicts: also in a category of another player (\"Conor Coady\")",
+   ""
+  ],
+  [
+   "Manchester United v Wolverhampton Wanderers, 3 January 2022 (05).jpg",
+   "depicts: also in a category of another player (\"Francisco Trincão\")",
+   ""
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:13:05.485Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 23,
-  "pass": 3,
-  "clean": 3,
-  "best": "Nelson Semedo Croatia v Portugal 2 July 2026-227.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q16235823 filetype:bitmap filew:>499",
+  "found": 37,
+  "removed": {
+   "already in his list, or already set aside there": 29,
+   "it depicts another player too": 2,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 2
+  },
+  "added": 3,
+  "at": "2026-12-04T21:38:15.534Z"
  }
 }

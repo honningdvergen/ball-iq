@@ -289,18 +289,100 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Pastore PSG 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pastore_PSG_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pastore_PSG_2018.jpg/500px-Pastore_PSG_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 965,
+    "original": false
+   },
+   "original": {
+    "w": 1172,
+    "h": 2261,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Pastore_PSG_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2018-02-03 17:48:36",
+   "object": "Pastore PSG 2018",
+   "desc": "Pastore PSG 2018",
+   "cats": [
+    "Javier Pastore"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "pastorepsg2018",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1172 x 2261: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Chelsea 2 PSG 2 (Agg 3-3) (16801401672).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_PSG_2_(Agg_3-3)_(16801401672).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chelsea_2_PSG_2_%28Agg_3-3%29_%2816801401672%29.jpg/500px-Chelsea_2_PSG_2_%28Agg_3-3%29_%2816801401672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 4180,
+    "h": 3344,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Chelsea_2_PSG_2_%28Agg_3-3%29_%2816801401672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-03-11 20:35",
+   "object": "Chelsea 2 PSG 2 (Agg 3-3) (16801401672)",
+   "desc": "Chelsea 2 PSG 2 (Agg 3-3)",
+   "cats": [
+    "Chelsea FC v Paris Saint-Germain, 11 March 2015",
+    "Javier Pastore",
+    "Photographs by Chelsea Debs in March 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2psg2agg3316801401672",
+   "photoNumber": "16801401672",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4180 x 3344: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T15:54:37.166Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:10:31.618Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 1,
-  "clean": 0,
-  "best": "Javier Pastore.png",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q276434 filetype:bitmap filew:>499",
+  "found": 21,
+  "removed": {
+   "it depicts another player too": 4,
+   "already in his list, or already set aside there": 13,
+   "under 400 px, or very wide": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T21:35:13.530Z"
  }
 }

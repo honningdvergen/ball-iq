@@ -457,18 +457,101 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 6,
+   "file": "Zdeněk Ondrášek, CZE-NIR 2019-10-14 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zden%C4%9Bk_Ondr%C3%A1%C5%A1ek,_CZE-NIR_2019-10-14_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Zden%C4%9Bk_Ondr%C3%A1%C5%A1ek%2C_CZE-NIR_2019-10-14_%283%29.jpg/500px-Zden%C4%9Bk_Ondr%C3%A1%C5%A1ek%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1123,
+    "h": 1684,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Zden%C4%9Bk_Ondr%C3%A1%C5%A1ek%2C_CZE-NIR_2019-10-14_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Tadeáš Bednarz",
+   "date": "2019-10-14 20:33",
+   "object": "Zdeněk Ondrášek, CZE-NIR 2019-10-14 (3)",
+   "desc": "Zdeněk Ondrášek in an international friendly match between Czech Republic and Northern Ireland (2:3), Stadion Letná (Prague) 2019-10-14",
+   "cats": [
+    "Czech Republic vs Northern Ireland (14 October 2019)",
+    "Jonny Evans",
+    "Sport images supported by Wikimedia Österreich",
+    "Zdeněk Ondrášek"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zdenekondrasekczenir201910143",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1123 x 1684: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Evans pictured at the Hawthorns in 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Evans_pictured_at_the_Hawthorns_in_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Evans_pictured_at_the_Hawthorns_in_2017.jpg/500px-Evans_pictured_at_the_Hawthorns_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 557,
+    "h": 743,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Evans_pictured_at_the_Hawthorns_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Peilin99",
+   "date": "2017-12-03",
+   "object": "Evans pictured at the Hawthorns in 2017",
+   "desc": "Evans pictured at the Hawthorns in 2017",
+   "cats": [
+    "Jonny Evans"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "evanspicturedatthehawthornsin2017",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "557 x 743: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T15:57:41.218Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:13:35.500Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 2,
-  "clean": 1,
-  "best": "Jonny Evans, CZE-NIR 2019-10-14 (3).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q29495 filetype:bitmap filew:>499",
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "it depicts another player too": 3,
+   "licence or author": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:39:01.540Z"
  }
 }

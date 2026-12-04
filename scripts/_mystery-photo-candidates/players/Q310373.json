@@ -161,5 +161,26 @@
   "list": [],
   "at": "2026-12-03T10:54:42.065Z",
   "sharpFloor": 300
+ },
+ "doubts": [
+  [
+   "Ardiles, speler van Tottenham Hotspur, Bestanddeelnr 931-6857.jpg",
+   "depicts: description: another player's last name",
+   "holland"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q310373 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "licence or author": 4,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:29:15.491Z"
  }
 }

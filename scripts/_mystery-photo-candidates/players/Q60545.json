@@ -1028,5 +1028,39 @@
   "clean": 2,
   "best": "Moussa Sissoko 12072025 (1).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Match Football Stade Reims x FC Nantes Stade Auguste Delaune - Reims (FR51) - 2024-01-28 - 21.jpg",
+   "depicts: also in a category of another player (\"Alban Lafont\")",
+   ""
+  ],
+  [
+   "Match Football Stade Reims x FC Nantes Stade Auguste Delaune - Reims (FR51) - 2024-01-28 - 19.jpg",
+   "depicts: also in a category of another player (\"Eray Cömert\")",
+   ""
+  ],
+  [
+   "Match Football Stade Reims x FC Nantes Stade Auguste Delaune - Reims (FR51) - 2024-01-28 - 22.jpg",
+   "depicts: also in a category of another player (\"Eray Cömert\")",
+   ""
+  ],
+  [
+   "Match Football Stade Reims x FC Nantes Stade Auguste Delaune - Reims (FR51) - 2024-01-28 - 10.jpg",
+   "depicts: also in a category of another player (\"Alban Lafont\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q60545 filetype:bitmap filew:>499",
+  "found": 61,
+  "removed": {
+   "already in his list, or already set aside there": 53,
+   "it depicts another player too": 4,
+   "also in another person's category": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T21:39:35.507Z"
  }
 }

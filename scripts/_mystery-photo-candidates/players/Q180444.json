@@ -36,6 +36,11 @@
    "Eduardo da Silva*.jpg",
    "also in another person's category",
    "also in a category of another player (\"Vedran Ćorluka\")"
+  ],
+  [
+   "16-10-2015 - Динамо Киев - Шахтер Донецк - 0-3 (22050706730).jpg",
+   "depicts: also in a category of another player (\"Facundo Ferreyra\")",
+   ""
   ]
  ],
  "candidates": [
@@ -291,18 +296,102 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 6,
+   "file": "Eduardo Da Silva3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_Da_Silva3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Eduardo_Da_Silva3.jpg/500px-Eduardo_Da_Silva3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 550,
+    "original": false
+   },
+   "original": {
+    "w": 625,
+    "h": 688,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Eduardo_Da_Silva3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Валерий Дудуш",
+   "date": "2011-08-21",
+   "object": "Eduardo Da Silva3",
+   "desc": "Eduardo of is Attacking",
+   "cats": [
+    "2011-08-21 Shakhtar Donetsk vs Illichivets Mariupol",
+    "Eduardo da Silva"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eduardodasilva3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "625 x 688: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Eduardo da Silva2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eduardo_da_Silva2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Eduardo_da_Silva2016.jpg/500px-Eduardo_da_Silva2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 447,
+    "original": false
+   },
+   "original": {
+    "w": 743,
+    "h": 664,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Eduardo_da_Silva2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Станіслав Ведмідь",
+   "date": "2016-03-13",
+   "object": "Eduardo da Silva2016",
+   "desc": "Едуардо - футболіст Шахтаря (Донецьк)",
+   "cats": [
+    "2016-03-13 Dnipro Dnipropetrovsk vs Shakhtar Donetsk",
+    "Eduardo da Silva",
+    "Sportspeople from Croatia in 2016"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eduardodasilva2016",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "743 x 664: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T15:58:31.227Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:15:07.411Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q180444 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "it depicts another player too": 1,
+   "also in another person's category": 1,
+   "a scene, by its text": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:39:51.507Z"
  }
 }
