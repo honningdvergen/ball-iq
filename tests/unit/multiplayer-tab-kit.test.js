@@ -31,7 +31,9 @@ describe('the Multiplayer tab is built on the kit', () => {
     const heads = HUB.match(/<div className="home-section-title">\{t\("oh\.(\w+)"\)\}<\/div>/g) || [];
     expect(heads.map((h) => h.match(/oh\.(\w+)/)[1]).sort()).toEqual(['challengeFriend', 'codeHead', 'more', 'recent']);
     expect(HUB, 'no heading styled inline beside them').not.toMatch(/textTransform|letterSpacing/);
-    expect(CSS).toContain('.online-hub .home-section-title{display:block;margin:26px 4px 10px;padding:0;font-size:11px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--t3);');
+    // 12 and 9 since 4 Dec 2026 (round 11: 12 is the type floor; the 1px the label gains comes off
+    // the margin under it, so the section does not move). It was 11 and 10.
+    expect(CSS).toContain('.online-hub .home-section-title{display:block;margin:26px 4px 9px;padding:0;font-size:12px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--t3);');
   });
 
   it('people are rows of one card with a round face, not a card each with a face in a square well', () => {

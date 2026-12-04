@@ -371,11 +371,13 @@ describe("the list's CSS", () => {
     expect(selectors.length).toBeGreaterThan(20);
     for (const sel of selectors) for (const one of sel.split(",")) expect(one.trim(), sel).toMatch(/^\.qz-screen\.is-list\b/);
   });
-  it("type sizes are 11, 13.5, 16 and 24 only (but a club disc's letters, 9.5 as drawn and a size down for a wide code); no amber", () => {
+  // 4 Dec 2026 (round 11, the design lead's ruling): 12 is the floor, so the small size is 12, not 11.
+  // The disc letters stay as drawn: they shrink to fit a fixed disc.
+  it("type sizes are 12, 13.5, 16 and 24 only (but a club disc's letters, 9.5 as drawn and a size down for a wide code); no amber", () => {
     const disc = list.match(/\.qz-screen\.is-list \.qz-disc[^{]*\{[^}]*\}/g);
     expect(disc.map((r) => r.match(/font-size:([\d.]+)px/)[1])).toEqual(["9.5", "8.5"]);
     const sizes = new Set([...disc.reduce((css, r) => css.replace(r, ""), list).matchAll(/font-size:\s*([\d.]+)px/g)].map((m) => m[1]));
-    for (const s of sizes) expect(["11", "13.5", "16", "24"]).toContain(s);
+    for (const s of sizes) expect(["12", "13.5", "16", "24"]).toContain(s);
     expect(CSS).not.toMatch(/amber/i);
   });
 });

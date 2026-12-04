@@ -270,7 +270,8 @@ describe('the mark a cell draws', () => {
     const rules = CSS.replace(/\/\*[\s\S]*?\*\//g, '');
     // A score is the screen's own white and grey, a tick the app's green, a cross red.
     expect(rules).toMatch(/\.hs \.hs-c > b\{[^}]*color:var\(--t1\)/);
-    expect(rules).toMatch(/\.hs \.hs-c > i\{[^}]*font-size:11px;[^}]*font-weight:600;[^}]*color:var\(--t3\)/);
+    // 12 since 4 Dec 2026 (round 11: 12 is the type floor); it was 11.
+    expect(rules).toMatch(/\.hs \.hs-c > i\{[^}]*font-size:12px;[^}]*font-weight:600;[^}]*color:var\(--t3\)/);
     expect(rules).toContain('.hs .hs-c .hs-ok{color:var(--accent);}');
     expect(rules).toContain('.hs .hs-c .hs-x{color:var(--wrong);}');
     // var(--mode) is read by the tile, the play button and the soft pill, and nothing else here.
@@ -550,9 +551,10 @@ describe('the wide window is as it was', () => {
 
 describe('the kit\'s rules on this screen', () => {
   const rules = CSS.replace(/\/\*[\s\S]*?\*\//g, '');
-  it('type at 11, 13.5 and 16 under a title of 24, and nothing between, at every width', () => {
+  // 4 Dec 2026 (round 11, the design lead's ruling): 12 is the floor, so the small size is 12, not 11.
+  it('type at 12, 13.5 and 16 under a title of 24, and nothing between, at every width', () => {
     const sizes = [...new Set([...rules.matchAll(/font-size:([\d.]+)px/g)].map((m) => m[1]))].sort((a, b) => a - b);
-    expect(sizes).toEqual(['11', '13.5', '16', '24']);
+    expect(sizes).toEqual(['12', '13.5', '16', '24']);
     // 24 is the title's alone (it was 32, on a line of its own: "a bit too large and clumsy").
     for (const m of rules.matchAll(/([^{}]+)\{[^{}]*font-size:24px[^{}]*\}/g)) expect(m[1].trim()).toBe('.hs .hs-title');
     expect(rules).toMatch(/\.hs \.hs-title\{font-size:24px;line-height:1;font-weight:800;/);
@@ -563,9 +565,11 @@ describe('the kit\'s rules on this screen', () => {
     expect(PHONE_SRC).not.toMatch(/fontSize/);
     for (const p of [fresh, gaps, swept]) expect(p).not.toMatch(/font-size:/);
   });
-  it('one rhythm: 20 between sections, 10 from the label to its card, the wells 42', () => {
+  // 4 Dec 2026 (round 11): the label is 12 in a line-height 1 box, 1px taller than at 11, so the
+  // margin under it is 9 and the label's top still sits 21 above its card, as it did.
+  it('one rhythm: 20 between sections, 9 from the 12px label to its card, the wells 42', () => {
     expect(rules).toContain('.hs .hs-top + .gp-list{margin-top:20px;}');
-    expect(rules).toMatch(/\.hs \.home-section-title\{display:block;margin:20px 4px 10px;/);
+    expect(rules).toMatch(/\.hs \.home-section-title\{display:block;margin:20px 4px 9px;padding:0;font-size:12px;line-height:1;/);
     expect(rules).toContain('.hs .t7s-icon{width:42px;height:42px;border:0;border-radius:12px;}');
     expect(rules).toContain('.hs .hs-heads{height:48px;}');
     expect(rules).toMatch(/\.hs \.hs-tile\{[^}]*width:28px;height:28px;border-radius:9px;/);
