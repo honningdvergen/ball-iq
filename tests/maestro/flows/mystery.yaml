@@ -16,12 +16,20 @@ tags: [daily]
 - runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Mohamed Salah" } }
 - runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Kevin De Bruyne" } }
 - runFlow: { file: ../subflows/mystery-guess.yaml, env: { Q: "Kylian Mbappe" } }
+- takeScreenshot: "mystery-3-seven-guesses"
 # Give up opens after five counted guesses (GIVE_UP_AFTER). Seven are sent: a
 # name missing from the day's pool does not count (4 Dec: Modric, Haaland).
+# Five guess cards stand above it (each about 170 points tall since 30 Nov),
+# so the scroll gets a minute, not the default 20 seconds, on a busy Mac.
 - scrollUntilVisible:
     element: "Give up and reveal"
     direction: DOWN
+    timeout: 60000
 - tapOn: "Give up and reveal"
+# Known in 214 (HQ fixes it in the next build): with the guess box still
+# focused from typing, the first tap jumps the page to the top, so the armed
+# "Tap again" is below the fold. A player scrolls back down to it; so does this.
+- scrollUntilVisible: { element: "Tap again to give up.*", direction: DOWN, timeout: 60000 }
 - tapOn: "Tap again to give up.*"
 - extendedWaitUntil:
     visible: ".*(Revealed after|Solved in).*"
