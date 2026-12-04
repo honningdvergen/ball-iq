@@ -1225,7 +1225,18 @@ html.native-app ::-webkit-scrollbar{display:none;}
    block below, which re-pins .tab-bar with !important — miss it and installed
    PWAs plus the native app keep the docked bar while only browsers float. */
 .tab-bar{
-  position:fixed;left:50%;transform:translateX(-50%);
+  /* ⚠️ CENTRED WITH AUTO MARGINS, NEVER left:50% + translateX(-50%).
+     The crash hunter's Maestro run on iOS (4 Dec 2026, 402pt screen) read the
+     tab buttons' accessibility frames as Home 0-254, Multiplayer 0-268,
+     History 39-297, Profile 136-392: overlapping, and nowhere near the icons.
+     Taps were fine, because WebKit hit-tests through the transform, but the
+     frames VoiceOver and Voice Control use do not always account for an
+     ancestor's transform. Auto margins between left:0 and right:0 centre the
+     same box with no transform at all, so layout and accessibility agree.
+     The tuck (.tab-bar--tucked) still uses a transform: it is only applied to
+     a hidden, non-interactive bar. Mirrored in the standalone and native
+     blocks below, which pin the geometry with !important. */
+  position:fixed;left:0;right:0;margin-inline:auto;
   /* THREADS PLACEMENT (Alex, 2026-08-14, with their app side by side: "look at
      the tab placement on threads, let us do the same placement").
      Two things were making ours read as a floating island rather than a bar
@@ -1297,7 +1308,7 @@ html.native-app ::-webkit-scrollbar{display:none;}
 /* Tucked state, toggled by the scroll effect in App.jsx. translateY beyond
    the bar's own height so the shadow clears the edge too; pointer-events off
    so a hidden bar can never eat a tap meant for content underneath. */
-.tab-bar--tucked{transform:translateX(-50%) translateY(140%);opacity:0;pointer-events:none;}
+.tab-bar--tucked{transform:translateY(140%);opacity:0;pointer-events:none;}
 /* ⚠️ ANDROID / OLD WEBVIEW FALLBACK. backdrop-filter has shipped in Chrome
    since 76 and Android WebView updates through Play, but a device without it
    would render a 55%-transparent bar with unreadable labels over content.
@@ -3029,6 +3040,7 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
     top: 52px;
     bottom: auto;
     left: auto;
+    right: auto;
     transform: none;
     width: 100%;
     max-width: none;
@@ -3501,12 +3513,12 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
        behind would have frozen the installed app and the native shell on the
        old floating-island position while the browser showed the new one. */
     bottom: max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) !important;
-    left: 50% !important;
-    transform: translateX(-50%) !important;
+    left: 0 !important;
+    right: 0 !important;
     width: calc(100% - 20px) !important;
     max-width: none !important;
     height: 56px !important;
-    margin: 0 !important;
+    margin: 0 auto !important;
     padding-top: 6px !important;
     padding-bottom: 6px !important;
     border: 0.5px solid rgba(255,255,255,0.14) !important;
@@ -3519,13 +3531,15 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
      rule above wins and drops the bar back into the system navigation on every
      installed Android client. */
   html.is-android .tab-bar { bottom: 56px !important; }
-  /* ⚠️ THE TUCK MUST BE MIRRORED TOO. The rule above pins
-     transform: translateX(-50%) !important, which outranks the base
-     .tab-bar--tucked transform — without this the scroll-away works in every
-     browser and silently does NOTHING in the installed app and native shell,
-     i.e. exactly where Alex would be looking for it. */
+  /* ⚠️ THE TUCK MUST BE MIRRORED TOO. The rule above used to pin
+     transform: translateX(-50%) !important, which outranked the base
+     .tab-bar--tucked transform — without this the scroll-away worked in every
+     browser and silently did NOTHING in the installed app and native shell,
+     i.e. exactly where Alex would be looking for it. The bar is centred with
+     auto margins now (see the base rule), but keep this: the !important
+     opacity and pointer-events still have to beat the mirror above. */
   .tab-bar--tucked {
-    transform: translateX(-50%) translateY(140%) !important;
+    transform: translateY(140%) !important;
     opacity: 0 !important;
     pointer-events: none !important;
   }
@@ -3835,15 +3849,15 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
     position: fixed !important;
     top: auto !important;
     bottom: max(calc(env(safe-area-inset-bottom, 0px) - 12px), 16px) !important;
-    left: 50% !important;
-    transform: translateX(-50%) !important;
+    left: 0 !important;
+    right: 0 !important;
     /* Capped, unlike the phone rule: a full-width bar on a 1024px+ tablet
        leaves the four tabs stranded at the far edges of the screen. 460 keeps
        them thumb-reachable and aligned with the .app content column. */
     width: calc(100% - 20px) !important;
     max-width: 460px !important;
     height: 56px !important;
-    margin: 0 !important;
+    margin: 0 auto !important;
     padding-top: 6px !important;
     padding-bottom: 6px !important;
     border: 0.5px solid rgba(255,255,255,0.14) !important;
@@ -3858,7 +3872,7 @@ html.biq-cb .fh-tile-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-c
   /* The tuck must keep working — without re-stating it the scroll-away leaves
      the bar frozen on screen at these widths. */
   html.native-app .tab-bar.tab-bar--tucked {
-    transform: translateX(-50%) translateY(140%) !important;
+    transform: translateY(140%) !important;
     opacity: 0 !important;
     pointer-events: none !important;
   }
