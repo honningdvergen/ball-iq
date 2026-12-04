@@ -18,7 +18,7 @@ import { maybeRequestReview } from '../lib/review.js';
 import { ProfilePic } from '../components/ProfilePic.jsx';
 import { FitName } from '../components/FitName.jsx';
 import { ordinalText } from '../i18n/names.js';
-import { CalendarDays, Check, Crown, DoorClosed, DoorOpen, Equal, Flag, Gamepad2, KeyRound, Link2, Medal, Pencil, Share, Skull, Swords, Target, Trophy, UserPlus, Zap } from 'lucide-react';
+import { CalendarDays, Check, Crown, DoorClosed, DoorOpen, Equal, Flag, Gamepad2, KeyRound, Link2, Medal, Pencil, Share, Heart, Skull, Swords, Target, Trophy, UserPlus, Zap } from 'lucide-react';
 // The invite and result share texts are in the sharer's language (i18n step
 // 6), and since step 7 the whole lobby, game and podium (the mp.* keys; each
 // component subscribes with useT and prints through tNow). The questions are
@@ -1072,6 +1072,26 @@ function LobbyError({ error, kind, onExit, onRetry, onPlayDaily }) {
 
 // Scoreboard count-up for the Game Over reveal — numbers tick 0→final like a
 // broadcast full-time graphic. Lands instantly for reduced-motion users.
+// Survival marks. Line icons in place of the heart and skull emoji, so
+// they match the rest of the app and read the same on every platform.
+function AliveMark({ size = 18 }) {
+  return (
+    <Heart size={size} strokeWidth={2.2} fill="currentColor" color="var(--wrong)"
+      role="img" aria-label={tNow('mp.alive')}
+      style={{ verticalAlign: '-0.12em', flex: 'none' }} />
+  );
+}
+
+function OutMark({ q }) {
+  return (
+    <span role="img" aria-label={q != null ? `${tNow('mp.eliminated')} Q${q}` : tNow('mp.eliminated')}
+      style={{ display: 'inline-flex', alignItems: 'center', gap: 4, verticalAlign: 'middle' }}>
+      <Skull size={16} strokeWidth={2.2} color="var(--t3)" aria-hidden="true" style={{ flex: 'none' }} />
+      {q != null && <span aria-hidden="true">Q{q}</span>}
+    </span>
+  );
+}
+
 function useCountUp(target, { duration = 850, delay = 400 } = {}) {
   const reduced = typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
   const [val, setVal] = useState(reduced ? target : 0);
@@ -1777,7 +1797,9 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
   const meP = myUserId ? sorted.find(p => p.user_id === myUserId) : sorted[0];
   const oppP = twoPlayer ? sorted.find(p => p !== meP) : null;
   const metricOf = (p) => isSurvival ? (p?.eliminated_at_q == null ? Infinity : p.eliminated_at_q) : (p?.score || 0);
-  const metricText = (p) => isSurvival ? (p?.eliminated_at_q == null ? '❤️' : `Q${p.eliminated_at_q + 1}`) : `${p?.score ?? 0}`;
+  const metricText = (p) => isSurvival
+    ? (p?.eliminated_at_q == null ? <AliveMark size={18} /> : `Q${p.eliminated_at_q + 1}`)
+    : `${p?.score ?? 0}`;
   const boardDraw = twoPlayer && (survivalDraw || metricOf(meP) === metricOf(oppP));
   const iWonBoard = twoPlayer && !boardDraw && metricOf(meP) > metricOf(oppP);
 
@@ -2081,7 +2103,7 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
                     fontVariantNumeric: 'tabular-nums',
                   }}>
                     {isSurvival
-                      ? (p.eliminated_at_q == null ? '❤️' : `💀 Q${p.eliminated_at_q + 1}`)
+                      ? (p.eliminated_at_q == null ? <AliveMark size={18} /> : <OutMark q={p.eliminated_at_q + 1} />)
                       : (p.score ?? 0)}
                   </div>
                   {/* Secondary stat: survival ranks on its own metric, so
@@ -3405,7 +3427,7 @@ function ScoreBar({ players, myUserId, hostId, mode }) {
               </div>
               <div style={{ fontSize: 15, fontWeight: 700, color: "var(--text)", lineHeight: 1.2 }}>
                 {mode === "survival"
-                  ? <span role="img" aria-label={p.eliminated_at_q != null ? tNow("mp.eliminated") : tNow("mp.alive")}>{p.eliminated_at_q != null ? "💀" : "❤️"}</span>
+                  ? (p.eliminated_at_q != null ? <OutMark /> : <AliveMark size={16} />)
                   : p.score}
               </div>
             </div>
