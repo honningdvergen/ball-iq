@@ -520,5 +520,25 @@
   },
   "added": 0,
   "at": "2026-12-04T07:34:56.511Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 52,
+  "removed": {
+   "already in his lists": 12,
+   "also in another person's category": 31,
+   "under 400 px, or very wide": 1,
+   "no standard-width thumbnail": 1,
+   "face: no face": 2,
+   "face: offCentre": 1,
+   "face: profile: not facing the camera": 3,
+   "face: a scene, not a portrait (\"supporters\")": 1
+  },
+  "measured": 7,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:33:38.175Z",
+  "sharpFloor": 600
  }
 }
