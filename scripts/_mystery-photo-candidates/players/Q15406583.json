@@ -1708,5 +1708,20 @@
   "clean": 1,
   "best": "Corentin Tolisso Training 2019-04-10 FC Bayern Muenchen-3.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"corentin tolisso\" filetype:bitmap filew:>499"
+  ],
+  "found": 73,
+  "removed": {
+   "already in his list, or already set aside there": 51,
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 19
+  },
+  "added": 0,
+  "at": "2026-12-04T06:47:16.254Z"
  }
 }

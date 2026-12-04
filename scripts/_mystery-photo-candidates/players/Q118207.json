@@ -861,18 +861,628 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 6,
+   "file": "Dirk Nowitzki, Kevin Trapp - 2022236182951 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2404 - B70I4414.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki,_Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2404_-_B70I4414.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Dirk_Nowitzki%2C_Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2404_-_B70I4414.jpg/500px-Dirk_Nowitzki%2C_Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2404_-_B70I4414.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3877,
+    "h": 2585,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Dirk_Nowitzki%2C_Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2404_-_B70I4414.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Dirk Nowitzki, Kevin Trapp - 2022236182951 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2404 - B70I4414",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Dirk Nowitzki - Champions for Charity 2022",
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "dirknowitzkikevintrapp202223618295120220824championsforcharitysven1dxmkii2404b70i4414",
+   "photoNumber": "2022236182951",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3877 x 2585: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Dirk Nowitzki, Kevin Trapp - 2022236182951 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2405 - B70I4415.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki,_Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2405_-_B70I4415.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dirk_Nowitzki%2C_Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2405_-_B70I4415.jpg/500px-Dirk_Nowitzki%2C_Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2405_-_B70I4415.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3877,
+    "h": 2585,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Dirk_Nowitzki%2C_Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2405_-_B70I4415.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Dirk Nowitzki, Kevin Trapp - 2022236182951 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2405 - B70I4415",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Dirk Nowitzki - Champions for Charity 2022",
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "dirknowitzkikevintrapp202223618295120220824championsforcharitysven1dxmkii2405b70i4415",
+   "photoNumber": "2022236182951",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3877 x 2585: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Kevin Trapp - 2022236182948 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2398 - B70I4408.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2398_-_B70I4408.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2398_-_B70I4408.jpg/500px-Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2398_-_B70I4408.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3719,
+    "h": 2479,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2398_-_B70I4408.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236182948 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2398 - B70I4408",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223618294820220824championsforcharitysven1dxmkii2398b70i4408",
+   "photoNumber": "2022236182948",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3719 x 2479: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Kevin Trapp - 2022236182948 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2399 - B70I4409.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2399_-_B70I4409.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2399_-_B70I4409.jpg/500px-Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2399_-_B70I4409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3877,
+    "h": 2585,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2399_-_B70I4409.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236182948 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2399 - B70I4409",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223618294820220824championsforcharitysven1dxmkii2399b70i4409",
+   "photoNumber": "2022236182948",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3877 x 2585: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Kevin Trapp, Sebastian Vettel - 2022236193140 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4146 - B70I6156.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp,_Sebastian_Vettel_-_2022236193140_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4146_-_B70I6156.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Kevin_Trapp%2C_Sebastian_Vettel_-_2022236193140_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4146_-_B70I6156.jpg/500px-Kevin_Trapp%2C_Sebastian_Vettel_-_2022236193140_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4146_-_B70I6156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3448,
+    "h": 2299,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kevin_Trapp%2C_Sebastian_Vettel_-_2022236193140_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4146_-_B70I6156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp, Sebastian Vettel - 2022236193140 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4146 - B70I6156",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022",
+    "Sebastian Vettel - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrappsebastianvettel202223619314020220824championsforcharitysven1dxmkii4146b70i6156",
+   "photoNumber": "2022236193140",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3448 x 2299: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Kevin Trapp, Sebastian Vettel - 2022236193140 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4150 - B70I6160.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp,_Sebastian_Vettel_-_2022236193140_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4150_-_B70I6160.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kevin_Trapp%2C_Sebastian_Vettel_-_2022236193140_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4150_-_B70I6160.jpg/500px-Kevin_Trapp%2C_Sebastian_Vettel_-_2022236193140_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4150_-_B70I6160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3448,
+    "h": 2299,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Kevin_Trapp%2C_Sebastian_Vettel_-_2022236193140_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4150_-_B70I6160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp, Sebastian Vettel - 2022236193140 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4150 - B70I6160",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022",
+    "Sebastian Vettel - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrappsebastianvettel202223619314020220824championsforcharitysven1dxmkii4150b70i6160",
+   "photoNumber": "2022236193140",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3448 x 2299: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Kevin Trapp - 2022236182948 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2400 - B70I4410.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2400_-_B70I4410.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2400_-_B70I4410.jpg/500px-Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2400_-_B70I4410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3877,
+    "h": 2585,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Kevin_Trapp_-_2022236182948_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2400_-_B70I4410.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236182948 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2400 - B70I4410",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223618294820220824championsforcharitysven1dxmkii2400b70i4410",
+   "photoNumber": "2022236182948",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3877 x 2585: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Kevin Trapp, Sebastian Vettel - 2022236193141 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4152 - B70I6162.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp,_Sebastian_Vettel_-_2022236193141_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4152_-_B70I6162.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Kevin_Trapp%2C_Sebastian_Vettel_-_2022236193141_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4152_-_B70I6162.jpg/500px-Kevin_Trapp%2C_Sebastian_Vettel_-_2022236193141_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4152_-_B70I6162.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3448,
+    "h": 2299,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Kevin_Trapp%2C_Sebastian_Vettel_-_2022236193141_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4152_-_B70I6162.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp, Sebastian Vettel - 2022236193141 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4152 - B70I6162",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022",
+    "Sebastian Vettel - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrappsebastianvettel202223619314120220824championsforcharitysven1dxmkii4152b70i6162",
+   "photoNumber": "2022236193141",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3448 x 2299: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Kevin Trapp - 2022236182951 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2406 - B70I4416.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2406_-_B70I4416.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2406_-_B70I4416.jpg/500px-Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2406_-_B70I4416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3877,
+    "h": 2585,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kevin_Trapp_-_2022236182951_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2406_-_B70I4416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236182951 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2406 - B70I4416",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223618295120220824championsforcharitysven1dxmkii2406b70i4416",
+   "photoNumber": "2022236182951",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3877 x 2585: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Kevin Trapp - 2022236182952 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2411 - B70I4421.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236182952_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2411_-_B70I4421.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Kevin_Trapp_-_2022236182952_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2411_-_B70I4421.jpg/500px-Kevin_Trapp_-_2022236182952_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2411_-_B70I4421.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4126,
+    "h": 2751,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kevin_Trapp_-_2022236182952_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2411_-_B70I4421.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236182952 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2411 - B70I4421",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223618295220220824championsforcharitysven1dxmkii2411b70i4421",
+   "photoNumber": "2022236182952",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4126 x 2751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Kevin Trapp - 2022236182952 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2412 - B70I4422.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236182952_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2412_-_B70I4422.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Kevin_Trapp_-_2022236182952_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2412_-_B70I4422.jpg/500px-Kevin_Trapp_-_2022236182952_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2412_-_B70I4422.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4126,
+    "h": 2751,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Kevin_Trapp_-_2022236182952_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_2412_-_B70I4422.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236182952 2022-08-24 Champions for Charity - Sven - 1D X MK II - 2412 - B70I4422",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223618295220220824championsforcharitysven1dxmkii2412b70i4422",
+   "photoNumber": "2022236182952",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4126 x 2751: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Kevin Trapp - 2022236192444 2022-08-24 Champions for Charity - Sven - 1D X MK II - 3973 - B70I5983.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236192444_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_3973_-_B70I5983.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kevin_Trapp_-_2022236192444_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_3973_-_B70I5983.jpg/500px-Kevin_Trapp_-_2022236192444_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_3973_-_B70I5983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2434,
+    "h": 1623,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Kevin_Trapp_-_2022236192444_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_3973_-_B70I5983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236192444 2022-08-24 Champions for Charity - Sven - 1D X MK II - 3973 - B70I5983",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223619244420220824championsforcharitysven1dxmkii3973b70i5983",
+   "photoNumber": "2022236192444",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2434 x 1623: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Kevin Trapp - 2022236192445 2022-08-24 Champions for Charity - Sven - 1D X MK II - 3976 - B70I5986.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236192445_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_3976_-_B70I5986.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kevin_Trapp_-_2022236192445_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_3976_-_B70I5986.jpg/500px-Kevin_Trapp_-_2022236192445_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_3976_-_B70I5986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2434,
+    "h": 1623,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kevin_Trapp_-_2022236192445_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_3976_-_B70I5986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236192445 2022-08-24 Champions for Charity - Sven - 1D X MK II - 3976 - B70I5986",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223619244520220824championsforcharitysven1dxmkii3976b70i5986",
+   "photoNumber": "2022236192445",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2434 x 1623: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Kevin Trapp - 2022236193002 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4107 - B70I6117.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236193002_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4107_-_B70I6117.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Kevin_Trapp_-_2022236193002_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4107_-_B70I6117.jpg/500px-Kevin_Trapp_-_2022236193002_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4107_-_B70I6117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3365,
+    "h": 2243,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Kevin_Trapp_-_2022236193002_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4107_-_B70I6117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236193002 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4107 - B70I6117",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223619300220220824championsforcharitysven1dxmkii4107b70i6117",
+   "photoNumber": "2022236193002",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3365 x 2243: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Kevin Trapp - 2022236193002 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4109 - B70I6119.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kevin_Trapp_-_2022236193002_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4109_-_B70I6119.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Kevin_Trapp_-_2022236193002_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4109_-_B70I6119.jpg/500px-Kevin_Trapp_-_2022236193002_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4109_-_B70I6119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3365,
+    "h": 2243,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Kevin_Trapp_-_2022236193002_2022-08-24_Champions_for_Charity_-_Sven_-_1D_X_MK_II_-_4109_-_B70I6119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2022-08-24",
+   "object": "Kevin Trapp - 2022236193002 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4109 - B70I6119",
+   "desc": "during Champions for Charity at Waldstadion, Frankfurt, Hessen, Germany on 2022-08-24, Photo: Sven Mandel",
+   "cats": [
+    "Kevin Trapp - Champions for Charity 2022"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "kevintrapp202223619300220220824championsforcharitysven1dxmkii4109b70i6119",
+   "photoNumber": "2022236193002",
+   "query": "kevin trapp",
+   "passed": [
+    "found by a search of all of Commons for \"kevin trapp\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3365 x 2243: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-03T17:44:48.968Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T05:05:19.876Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 1,
-  "clean": 1,
-  "best": "Kevin Trapp1112.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"kevin trapp\" filetype:bitmap filew:>499"
+  ],
+  "found": 128,
+  "removed": {
+   "already in his list, or already set aside there": 104,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 3,
+   "outside his category: his whole name not in its file name or title": 5
+  },
+  "added": 15,
+  "at": "2026-12-04T06:46:20.287Z"
  }
 }
