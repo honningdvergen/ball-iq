@@ -56,9 +56,57 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 16,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.154,
+     "sharp": 1189,
+     "quality": null,
+     "lum": 175,
+     "faceShare": 0.42,
+     "pitch": -1,
+     "faces": 1,
+     "facePx": 147
+    },
+    "face": {
+     "x": 0.39351552724838257,
+     "y": 0.14713822305202484,
+     "w": 0.2930666208267212,
+     "h": 0.19537369906902313,
+     "conf": 0.8987085223197937
+    },
+    "crop": {
+     "x": 0.1507,
+     "y": 0,
+     "s": 0.6978,
+     "side": 2326,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 76,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T00:01:38.772Z"
+ "at": "2026-12-04T00:01:38.772Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:50:56.598Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Mike Penders Belgium v USA 6 July 2026-155.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

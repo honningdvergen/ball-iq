@@ -71,9 +71,57 @@
     "598 x 889: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.067,
+     "sharp": 831,
+     "quality": null,
+     "lum": 176,
+     "faceShare": 0.429,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.1673809438943863,
+     "y": 0.2294725924730301,
+     "w": 0.42859864234924316,
+     "h": 0.2884063720703125,
+     "conf": 0.9084868431091309
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0013,
+     "s": 1,
+     "side": 598,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T00:02:32.872Z"
+ "at": "2026-12-04T00:02:32.872Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:51:12.537Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Ikechukwu Uche.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

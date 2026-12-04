@@ -113,7 +113,47 @@
     "505 x 600: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -12,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.072,
+     "sharp": 206,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": 23,
+     "faces": 1,
+     "facePx": 208
+    },
+    "face": {
+     "x": 0.24663886427879333,
+     "y": 0.26454806327819824,
+     "w": 0.41610464453697205,
+     "h": 0.35040998458862305,
+     "conf": 0.8585652112960815
+    },
+    "crop": {
+     "x": 0.0013,
+     "y": 0,
+     "s": 0.9907,
+     "side": 500,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 24,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -156,7 +196,11 @@
     "423 x 703: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -200,9 +244,23 @@
     "467 x 643: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T00:03:13.212Z"
+ "at": "2026-12-04T00:03:13.212Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:51:38.564Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Artem kravets.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

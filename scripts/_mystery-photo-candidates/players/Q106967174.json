@@ -72,7 +72,11 @@
     "400 x 1019: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 2,
@@ -116,7 +120,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -41,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.36,
+     "sharp": 280,
+     "quality": null,
+     "lum": 100,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.6068969368934631,
+     "y": 0.16137970983982086,
+     "w": 0.11307960748672485,
+     "h": 0.07541248202323914,
+     "conf": 0.7212749719619751
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -160,7 +191,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -15,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.135,
+     "sharp": 1381,
+     "quality": null,
+     "lum": 167,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 160
+    },
+    "face": {
+     "x": 0.2839069366455078,
+     "y": 0.18906712532043457,
+     "w": 0.3198395371437073,
+     "h": 0.21315455436706543,
+     "conf": 0.8852001428604126
+    },
+    "crop": {
+     "x": 0.1046,
+     "y": 0.0152,
+     "s": 0.7615,
+     "side": 2538,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 77,
+    "rank": 1
+   }
   },
   {
    "order": 4,
@@ -204,7 +273,45 @@
     "859 x 1425: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.097,
+     "sharp": 2515,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.4361273944377899,
+     "y": 0.12579500675201416,
+     "w": 0.28102269768714905,
+     "h": 0.16943103075027466,
+     "conf": 0.9126313328742981
+    },
+    "crop": {
+     "x": 0.2155,
+     "y": 0,
+     "s": 0.6691,
+     "side": 575,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 65,
+    "rank": 2
+   }
   },
   {
    "order": 5,
@@ -248,9 +355,23 @@
     "400 x 649: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 5,
- "at": "2026-12-04T00:01:31.078Z"
+ "at": "2026-12-04T00:01:31.078Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:50:50.666Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "Daniel Svensson France v Sweden 6.30.26-165.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

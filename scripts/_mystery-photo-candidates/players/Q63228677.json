@@ -165,7 +165,45 @@
     "1981 x 3239: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -5,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 442,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 113
+    },
+    "face": {
+     "x": 0.4423298239707947,
+     "y": 0.09887952357530594,
+     "w": 0.22600078582763672,
+     "h": 0.13812851905822754,
+     "conf": 0.817891001701355
+    },
+    "crop": {
+     "x": 0.297,
+     "y": 0,
+     "s": 0.5381,
+     "side": 1066,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 63,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -209,7 +247,34 @@
     "2299 x 3586: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.493,
+     "sharp": 49,
+     "quality": null,
+     "lum": 124,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.5367527008056641,
+     "y": 0.14151237905025482,
+     "w": 0.16018497943878174,
+     "h": 0.10269832611083984,
+     "conf": 0.6540848016738892
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -253,9 +318,31 @@
     "1863 x 3490: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T00:00:36.793Z"
+ "at": "2026-12-04T00:00:36.793Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:49:39.915Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Jacob Ramsey 24052026 (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
