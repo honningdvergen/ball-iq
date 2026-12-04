@@ -931,5 +931,29 @@
   "clean": 0,
   "best": "Adam Smith 27122025 (4).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"adam smith\" filetype:bitmap filew:>499"
+  ],
+  "found": 199,
+  "removed": {
+   "file name: another player's last name": 119,
+   "a scene, by its name": 1,
+   "file name: a joining word": 11,
+   "art, by its name": 5,
+   "not a picture": 1,
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 23,
+   "art, by its text or categories": 10,
+   "outside his category: no football word in its categories or text": 7,
+   "licence or author": 8,
+   "under 400 px, or very wide": 3,
+   "a scene, by its text": 1,
+   "outside his category: no date, or a date outside his playing years": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T06:23:03.088Z"
  }
 }

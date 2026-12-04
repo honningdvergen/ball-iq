@@ -503,5 +503,20 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nicolas seiwald\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 33,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 120,
+   "under 400 px, or very wide": 46
+  },
+  "added": 0,
+  "at": "2026-12-04T06:21:01.255Z"
  }
 }

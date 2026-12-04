@@ -343,5 +343,20 @@
   "clean": 0,
   "best": "Northern Ireland national football team in 2021 (Conor Bradley).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"conor bradley\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 4,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T06:23:07.015Z"
  }
 }
