@@ -124,7 +124,7 @@ html.native-app .qz-screen { --qz-foot-pb: var(--foot-clear, 50px); }
 .qz-screen.is-list .qz-line{margin:0 0 -3px;padding-bottom:3px;font-size:13.5px;line-height:1;font-weight:500;color:var(--t2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 
 /* A group's name: small grey capitals, 20 under what is above, 10 over its card. */
-.qz-screen.is-list .home-section-title{display:block;margin:20px 4px 10px;padding:0;font-size:11px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--t3);-webkit-text-fill-color:var(--t3);}
+.qz-screen.is-list .home-section-title{display:block;margin:20px 4px 9px;padding:0;font-size:12px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--t3);-webkit-text-fill-color:var(--t3);}
 /* Everything stands alone at the top, in a card of its own with no name over it. */
 .qz-screen.is-list .gp-list.qz-card.qz-every{margin-top:18px;}
 

@@ -616,6 +616,14 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // becomes 800). The rule, exact: 'font-weight:900' becomes 'font-weight:800'. 28 entries (twelve
 // Profile, seven friend, nine Settings), 86 weights. The old golden rewritten by it equals the new
 // render byte for byte. The Hot Streak results keep 900: that screen is not this round's to touch.
+// INTENDED CHANGE, 4 Dec 2026 (round 11, type group 2: 12 is the type floor). The Ball IQ card
+// face on Profile and the friend page: three exact substitutions. The eyebrow
+// 'font-size:11px;font-weight:800;letter-spacing:0.3em;line-height:1;' becomes
+// 'font-size:12px;font-weight:800;letter-spacing:0.3em;line-height:0.9166666666666666;' (its line
+// box held at 11), the league labels 'min-width:0;font-size:11px;font-weight:700;letter-spacing:var(--bq-ls'
+// and the 'font-size:11px;font-weight:800;letter-spacing:1.4px;' caption go to 12px. Thirteen entries
+// (twelve Profile, one friend). The golden after the weight note above, rewritten by them, equals
+// the new render byte for byte; the other 83 entries are byte-identical.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
