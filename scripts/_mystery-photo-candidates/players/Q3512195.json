@@ -1,0 +1,47 @@
+{
+ "id": "Q3512195",
+ "name": "Besart Abdurahimi",
+ "era": "stopped in 2015 or later",
+ "rank": 2007,
+ "category": "Besart Abdurahimi",
+ "categoriesOnRecord": [
+  "Besart Abdurahimi"
+ ],
+ "p18": [
+  "Ukro-Maki (21).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Besart Abdurahimi"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Ukro-Maki (12).jpg",
+   "another player's last name",
+   "maki"
+  ],
+  [
+   "Ukro-Maki (21).jpg",
+   "another player's last name",
+   "maki"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:05:45.723Z"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "Q2117509",
+ "name": "Víctor Ibarbo",
+ "era": "stopped in 2015 or later",
+ "rank": 1995,
+ "category": "Víctor Ibarbo",
+ "categoriesOnRecord": [
+  "Víctor Ibarbo"
+ ],
+ "p18": [
+  "Víctor Ibarbo.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Víctor Ibarbo"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Víctor Ibarbo (panathinaikos) being challanged by Nils-Eric Johansson (AIK) during a Europa League Qualifier (cropped).jpg",
+   "description: another player's last name",
+   "arena"
+  ],
+  [
+   "Víctor Ibarbo (panathinaikos) being challanged by Nils-Eric Johansson (AIK) during a Europa League Qualifier.jpg",
+   "description: another player's last name",
+   "arena"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Víctor Ibarbo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:V%C3%ADctor_Ibarbo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/V%C3%ADctor_Ibarbo.jpg/500px-V%C3%ADctor_Ibarbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 830,
+    "original": false
+   },
+   "original": {
+    "w": 1533,
+    "h": 2545,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/V%C3%ADctor_Ibarbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "AssassinsCreed",
+   "date": "2012-03-04",
+   "object": "Víctor Ibarbo",
+   "desc": "Víctor Ibarbo prima della partita di Serie A, Siena - Cagliari del 4 marzo 2012.",
+   "cats": [
+    "Víctor Ibarbo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Víctor Ibarbo"
+    ]
+   ],
+   "photoKey": "victoribarbo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1533 x 2545: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:05:07.701Z"
+}

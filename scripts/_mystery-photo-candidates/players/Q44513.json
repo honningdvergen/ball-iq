@@ -1,0 +1,48 @@
+{
+ "id": "Q44513",
+ "name": "Willy Sagnol",
+ "era": "everyone else",
+ "rank": 2029,
+ "category": "Willy Sagnol",
+ "categoriesOnRecord": [
+  "Willy Sagnol"
+ ],
+ "p18": [
+  "ვილი სანიოლი.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "shown for another player": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Willy Sagnol"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Gallas, Sagnol Euro 2008.png",
+   "another player's last name",
+   "gallas"
+  ],
+  [
+   "Monaco - Lens (26-03-2014) 39.JPG",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:07:19.726Z"
+}

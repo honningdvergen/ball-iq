@@ -1,0 +1,87 @@
+{
+ "id": "Q26276",
+ "name": "Klemen Lavrič",
+ "era": "everyone else",
+ "rank": 2023,
+ "category": "Klemen Lavrič",
+ "categoriesOnRecord": [
+  "Klemen Lavrič"
+ ],
+ "p18": [
+  "Klemen Lavric.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Klemen Lavrič"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "Spielszene vom Endspiel um den ÖFB-Cup 2010 (3).jpg",
+   "description: another player's last name",
+   "mario"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Klemen Lavric.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Klemen_Lavric.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Klemen_Lavric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 489,
+    "h": 500,
+    "original": true
+   },
+   "original": {
+    "w": 489,
+    "h": 500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Klemen_Lavric.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jacktd",
+   "date": "2010-03-10",
+   "object": "Klemen Lavric",
+   "desc": "Klemen Lavric",
+   "cats": [
+    "Klemen Lavrič",
+    "People of Slovenia in 2010"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Klemen Lavrič"
+    ]
+   ],
+   "photoKey": "klemenlavric",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "489 x 500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:06:35.765Z"
+}

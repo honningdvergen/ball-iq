@@ -1,0 +1,149 @@
+{
+ "id": "Q44326",
+ "name": "Günter Netzer",
+ "era": "everyone else",
+ "rank": 2028,
+ "category": "Günter Netzer",
+ "categoriesOnRecord": [
+  "Günter Netzer"
+ ],
+ "p18": [
+  "Günter Netzer.jpg",
+  "Oliver Mark - Günter Netzer, Zürich 2007.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "art, by its name": 1,
+  "art, by its text or categories": 1,
+  "under 400 px, or very wide": 1,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Günter Netzer"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Autogrammstunde mit Fußballspieler Günter Netzer (Kiel 66.107).jpg",
+   "a joining word",
+   "mit"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fußballspiel Holstein Kiel gegen Borussia Mönchengladbach in der Aufstiegsrunde (Gruppe I) zur 1. Bundesliga, 4-2 (Kiel 77.591).jpg",
+   "its text names another player",
+   "\"jupp heynckes\""
+  ],
+  [
+   "Sportpressefest 1983 in der Ostseehalle (Kiel 74.689).jpg",
+   "its text names another player",
+   "\"uwe seeler\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Günter Netzer (Kiel 69.655) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCnter_Netzer_(Kiel_69.655)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/G%C3%BCnter_Netzer_%28Kiel_69.655%29_%28cropped%29.jpg/500px-G%C3%BCnter_Netzer_%28Kiel_69.655%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 725,
+    "h": 967,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/G%C3%BCnter_Netzer_%28Kiel_69.655%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Magnussen, Friedrich (1914-1987)",
+   "date": "1979-07-24",
+   "object": "Günter Netzer (Kiel 69.655) (cropped)",
+   "desc": "Manager des Fußball-Bundesligisten Hamburger SV (HSV) beim Freundschaftsspiel gegen Holstein Kiel.",
+   "cats": [
+    "Günter Netzer",
+    "Sport images from Stadtarchiv Kiel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Günter Netzer"
+    ]
+   ],
+   "photoKey": "gunternetzerkiel69655",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Günter Netzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1979, after he was 15",
+    "725 x 967: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Günter Netzer (Kiel 69.655).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCnter_Netzer_(Kiel_69.655).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/G%C3%BCnter_Netzer_%28Kiel_69.655%29.jpg/500px-G%C3%BCnter_Netzer_%28Kiel_69.655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 752,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 1541,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/G%C3%BCnter_Netzer_%28Kiel_69.655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Magnussen, Friedrich (1914-1987)",
+   "date": "1979-07-24",
+   "object": "Günter Netzer (Kiel 69.655)",
+   "desc": "Manager des Fußball-Bundesligisten Hamburger SV (HSV) beim Freundschaftsspiel gegen Holstein Kiel.",
+   "cats": [
+    "Günter Netzer",
+    "Sport images from Stadtarchiv Kiel"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Günter Netzer"
+    ]
+   ],
+   "photoKey": "gunternetzerkiel69655",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Günter Netzer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1979, after he was 15",
+    "1024 x 1541: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:07:15.798Z"
+}

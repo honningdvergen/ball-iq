@@ -1,0 +1,137 @@
+{
+ "id": "Q489111",
+ "name": "Antonio Adán",
+ "era": "stopped in 2015 or later",
+ "rank": 2000,
+ "category": "Antonio Adán",
+ "categoriesOnRecord": [
+  "Antonio Adán"
+ ],
+ "p18": [
+  "Antonio Adán.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio Adán"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Antonio Adán at Club América & Real Madrid friendly match 2010-08-04 3 (cropped).JPG",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Antonio Adán at Club América & Real Madrid friendly match 2010-08-04 3.JPG",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 16 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 17 (2025) Tasnim.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 2 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 36 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 49 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 5 (Mehr, 2025).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 7 (2025) Tasnim.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Esteghlal and Al Wasl UAE football teams meet 9 (2025) Tasnim.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ronaldo Busquest.jpg",
+   "another player's last name",
+   "ronaldo"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Antonio Adán.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Ad%C3%A1n.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Antonio_Ad%C3%A1n.jpg/500px-Antonio_Ad%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 831,
+    "original": false
+   },
+   "original": {
+    "w": 676,
+    "h": 1124,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Antonio_Ad%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2019-09-30 20:23:05",
+   "object": "Antonio Adán",
+   "desc": "«Атлетико» готовится к матчу с «Локомотивом»",
+   "cats": [
+    "Antonio Adán"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Antonio Adán"
+    ]
+   ],
+   "photoKey": "antonioadan",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "676 x 1124: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:05:29.714Z"
+}

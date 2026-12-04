@@ -1,0 +1,148 @@
+{
+ "id": "Q1942",
+ "name": "Sébastien Squillaci",
+ "era": "stopped in 2015 or later",
+ "rank": 2022,
+ "category": "Sébastien Squillaci",
+ "categoriesOnRecord": [
+  "Sébastien Squillaci"
+ ],
+ "p18": [
+  "Sebastien Squillaci Arsenal vs Birmingham 2010-11.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 3,
+  "file name: a joining word": 8,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sébastien Squillaci"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Ben Foster (5092218685).jpg",
+   "another player's whole name",
+   "ben foster"
+  ],
+  [
+   "Celebrating Chamakh’s goal! (1) (5092765540).jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Celebrating Chamakh’s goal! (2) (5092762132).jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Celebrating Chamakh’s goal! (3) (5092758458).jpg",
+   "another player's last name",
+   "chamakh"
+  ],
+  [
+   "Emmanuel Eboue, Sebastien Squillaci and Lee Bowyer (5089407377).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Johan Djourou, Alex Song, Sebastien Squillaci and Abou Diaby.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Laurent Koscielny clashes with Heurelho Gomes 2.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Laurent Koscielny clashes with Heurelho Gomes.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Sebastien Squillaci Arsenal vs Birmingham 2010-11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sebastien Squillaci, Nikola Zigic and Alexander Song (5092127867).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sebastien Squillaci, Nikola Zigic and Alexander Song (5092134301).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sebastien Squillaci, Nikola Zigic and Alexander Song (5092733918).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sebastien Squillaci, Nikola Zigic, Alexander Song (5092131155).jpg",
+   "another player's whole name",
+   "nikola zigic"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sébastien Squillaci.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Squillaci.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/S%C3%A9bastien_Squillaci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 434,
+    "h": 601,
+    "original": true
+   },
+   "original": {
+    "w": 434,
+    "h": 601,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/S%C3%A9bastien_Squillaci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Liondartois",
+   "date": "2007-04-07",
+   "object": "Sébastien Squillaci",
+   "desc": "Il calciatore francese Sébastien Squillaci durante il suo periodo di permanenza all'OL.",
+   "cats": [
+    "Sébastien Squillaci"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sébastien Squillaci"
+    ]
+   ],
+   "photoKey": "sebastiensquillaci",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sébastien Squillaci\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "434 x 601: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:06:31.746Z"
+}

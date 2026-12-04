@@ -1,0 +1,776 @@
+{
+ "id": "Q713711",
+ "name": "Wilfried Zaha",
+ "era": "stopped in 2015 or later",
+ "rank": 2003,
+ "category": "Wilfried Zaha",
+ "categoriesOnRecord": [
+  "Wilfried Zaha"
+ ],
+ "p18": [
+  "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-022 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "his whole name is not in its name or description": 15,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wilfried Zaha"
+   ],
+   "files": 36,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 36,
+ "someoneElse": [
+  [
+   "Andrés Perea NYCFC v Charlotte 20 Sep 2025-079.jpg",
+   "another player's last name",
+   "andres"
+  ],
+  [
+   "Djibril Diani NYCFC v Charlotte 20 Sep 2025-107.jpg",
+   "another player's last name",
+   "diani"
+  ],
+  [
+   "Tayvon Gray Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-036.jpg",
+   "another player's last name",
+   "gray"
+  ],
+  [
+   "Wilfried Zaha Tayvon Gray NYCFC v Charlotte 20 Sep 2025-088.jpg",
+   "another player's last name",
+   "gray"
+  ]
+ ],
+ "doubts": [
+  [
+   "Cardiff warm up v Everton 2014.jpg",
+   "its text names another player",
+   "\"kenwyne jones\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-022 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-022_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-022_%28cropped%29.jpg/500px-Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 3036,
+    "h": 4046,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-09-20 12:05:49",
+   "object": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-022 (cropped)",
+   "desc": "Wilfried Zaha during New York City FC during Charlotte FC on 20 Sep 2025",
+   "cats": [
+    "New York City FC v Charlotte FC, 20 September 2025",
+    "Wilfried Zaha"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzahanycfcvcharlotte20sep2025022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3036 x 4046: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Wilfried Zaha 01-02-2014 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_01-02-2014_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Wilfried_Zaha_01-02-2014_1.jpg/500px-Wilfried_Zaha_01-02-2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 883,
+    "original": false
+   },
+   "original": {
+    "w": 1658,
+    "h": 2927,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Wilfried_Zaha_01-02-2014_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/joncandy/",
+   "date": "1 February 2014, 15:42:35",
+   "object": "Wilfried Zaha 01-02-2014 1",
+   "desc": "Wilfried Zaha playing for Cardiff City against Norwich City at Cardiff City Stadium 1 February 2014",
+   "cats": [
+    "Cardiff City v Norwich City, 1 February 2014",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzaha010220141",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1658 x 2927: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Wilfried Zaha 17-12-2016 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_17-12-2016_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Wilfried_Zaha_17-12-2016_1.jpg/500px-Wilfried_Zaha_17-12-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 813,
+    "original": false
+   },
+   "original": {
+    "w": 1159,
+    "h": 1885,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Wilfried_Zaha_17-12-2016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "https://www.flickr.com/photos/cfcunofficial/",
+   "date": "17 December 2016, 13:00:15",
+   "object": "Wilfried Zaha 17-12-2016 1",
+   "desc": "Wilfried Zaha playing for Crystal Palace against Chelsea at Selhurst Park , London on 17 December 2016",
+   "cats": [
+    "Crystal Palace v Chelsea, 17 December 2016",
+    "Photographs by Chelsea Debs in December 2016",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzaha171220161",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1159 x 1885: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Wilfried Zaha Cardiff 2014 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_Cardiff_2014_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Wilfried_Zaha_Cardiff_2014_%28cropped%29.jpg/500px-Wilfried_Zaha_Cardiff_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 418,
+    "original": false
+   },
+   "original": {
+    "w": 1377,
+    "h": 1151,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Wilfried_Zaha_Cardiff_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2014-02-01 15:42",
+   "object": "Wilfried Zaha Cardiff 2014 (cropped)",
+   "desc": "Wilfried Zaha playing for Cardiff City",
+   "cats": [
+    "Cardiff City v Norwich City, 1 February 2014",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzahacardiff2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1377 x 1151: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Wilfriedzaha.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfriedzaha.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wilfriedzaha.JPG/500px-Wilfriedzaha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2448,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Wilfriedzaha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Wattyboy",
+   "date": "2015-12-12",
+   "object": "Wilfriedzaha",
+   "desc": "Wilfried Zaha Against Southampton in 2015",
+   "cats": [
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzaha",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2448 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Wilfried Zaha Cardiff 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_Cardiff_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Wilfried_Zaha_Cardiff_2014.jpg/500px-Wilfried_Zaha_Cardiff_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Wilfried_Zaha_Cardiff_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2014-02-01 15:42",
+   "object": "Wilfried Zaha Cardiff 2014",
+   "desc": "Wilfried Zaha playing for Cardiff City",
+   "cats": [
+    "Cardiff City v Norwich City, 1 February 2014",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzahacardiff2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4896 x 3672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Zaha Cardiff.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zaha_Cardiff.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Zaha_Cardiff.jpg/500px-Zaha_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Zaha_Cardiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2014-02-01 16:14",
+   "object": "Zaha Cardiff",
+   "desc": "Wilfried Zaha playing for Cardiff City.",
+   "cats": [
+    "Cardiff City v Norwich City, 1 February 2014",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "zahacardiff",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4896 x 3672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-022.jpg/500px-Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-09-20 12:05:49",
+   "object": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-022",
+   "desc": "Wilfried Zaha during New York City FC during Charlotte FC on 20 Sep 2025",
+   "cats": [
+    "New York City FC v Charlotte FC, 20 September 2025",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzahanycfcvcharlotte20sep2025022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-035.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-035.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-035.jpg/500px-Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-09-20 12:11:45",
+   "object": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-035",
+   "desc": "Wilfried Zaha during New York City FC during Charlotte FC on 20 Sep 2025",
+   "cats": [
+    "New York City FC v Charlotte FC, 20 September 2025",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzahanycfcvcharlotte20sep2025035",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Zaha-Cardiff-v-Crystal-Palace-Carling-Cup-SF.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zaha-Cardiff-v-Crystal-Palace-Carling-Cup-SF.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Zaha-Cardiff-v-Crystal-Palace-Carling-Cup-SF.jpg/500px-Zaha-Cardiff-v-Crystal-Palace-Carling-Cup-SF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 881,
+    "original": false
+   },
+   "original": {
+    "w": 1068,
+    "h": 1881,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Zaha-Cardiff-v-Crystal-Palace-Carling-Cup-SF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "joncandy",
+   "date": "2012-01-24",
+   "object": "Zaha-Cardiff-v-Crystal-Palace-Carling-Cup-SF",
+   "desc": "Wilfried Zaha playing for Crystal Palace in the Football League Cup Semi-final against Cardiff City.",
+   "cats": [
+    "Cardiff City v Crystal Palace, 24 January 2012",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "zahacardiffvcrystalpalacecarlingcupsf",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1068 x 1881: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Maxi Moralez Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-040.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxi_Moralez_Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-040.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Maxi_Moralez_Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-040.jpg/500px-Maxi_Moralez_Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Maxi_Moralez_Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-040.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-09-20 12:15:42",
+   "object": "Maxi Moralez Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-040",
+   "desc": "Maxi Moralez Wilfried Zaha during New York City FC vs Charlotte FC 20 Sept 2025",
+   "cats": [
+    "Djibril Diani",
+    "Maximiliano Moralez",
+    "New York City FC v Charlotte FC, 20 September 2025",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "maximoralezwilfriedzahanycfcvcharlotte20sep2025040",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Wilfried Zaha.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Wilfried_Zaha.jpg/500px-Wilfried_Zaha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1944,
+    "h": 1296,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Wilfried_Zaha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2012-07-20 19:43:44",
+   "object": "Wilfried Zaha",
+   "desc": "Wilfried Zaha",
+   "cats": [
+    "Lewes v Crystal Palace, 20 July 2012",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzaha",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1944 x 1296: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-053.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-053.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-053.jpg/500px-Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-053.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-053.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-09-20 12:21:13",
+   "object": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-053",
+   "desc": "Wilfried Zaha during New York City FC during Charlotte FC on 20 Sep 2025",
+   "cats": [
+    "New York City FC v Charlotte FC, 20 September 2025",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzahanycfcvcharlotte20sep2025053",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Wilfried Zaha 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_2012.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Wilfried_Zaha_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 866,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 866,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Wilfried_Zaha_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "James Boyes",
+   "date": "2012-07-20 19:34:26",
+   "object": "Wilfried Zaha 2012",
+   "desc": "Уилфрид Заха",
+   "cats": [
+    "Lewes v Crystal Palace, 20 July 2012",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzaha2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "500 x 866: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-147.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-147.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-147.jpg/500px-Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-09-20 13:39:59",
+   "object": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-147",
+   "desc": "Wilfried Zaha during New York City FC during Charlotte FC on 20 Sep 2025",
+   "cats": [
+    "Justin Haak",
+    "New York City FC v Charlotte FC, 20 September 2025",
+    "Thiago Martins Bueno",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzahanycfcvcharlotte20sep2025147",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-148.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-148.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-148.jpg/500px-Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Wilfried_Zaha_NYCFC_v_Charlotte_20_Sep_2025-148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-09-20 13:40:00",
+   "object": "Wilfried Zaha NYCFC v Charlotte 20 Sep 2025-148",
+   "desc": "Wilfried Zaha during New York City FC during Charlotte FC on 20 Sep 2025",
+   "cats": [
+    "Djibril Diani",
+    "Justin Haak",
+    "New York City FC v Charlotte FC, 20 September 2025",
+    "Wilfried Zaha"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wilfried Zaha"
+    ]
+   ],
+   "photoKey": "wilfriedzahanycfcvcharlotte20sep2025148",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wilfried Zaha\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 16,
+ "at": "2026-12-04T17:05:37.941Z"
+}

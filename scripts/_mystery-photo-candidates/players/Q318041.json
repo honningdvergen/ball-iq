@@ -1,0 +1,63 @@
+{
+ "id": "Q318041",
+ "name": "Vittorio Pozzo",
+ "era": "everyone else",
+ "rank": 1999,
+ "category": "Vittorio Pozzo",
+ "categoriesOnRecord": [
+  "Vittorio Pozzo"
+ ],
+ "p18": [
+  "Vittorio Pozzo 1920 year.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's whole name": 1,
+  "licence or author": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Vittorio Pozzo"
+   ],
+   "files": 10,
+   "skipped": [
+    [
+     "Stadio Vittorio Pozzo Lamarmora",
+     "its title is about something else"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "1934 FIFA World Cup Final - Italy v Czechoslovakia - Pozzo, Monzeglio, Bertolini, Combi, Monti and Carcano.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Finale de la Coupe du monde de football 1938, Giuseppe Meazza reçoit l'accolade de Vittorio Pozzo.jpg",
+   "another player's whole name",
+   "giuseppe meazza"
+  ]
+ ],
+ "doubts": [
+  [
+   "Vittorio Pozzo 534 400 px.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:05:25.732Z"
+}

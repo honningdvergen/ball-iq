@@ -1,0 +1,147 @@
+{
+ "id": "Q27794",
+ "name": "Wahbi Khazri",
+ "era": "stopped in 2015 or later",
+ "rank": 2025,
+ "category": "Wahbi Khazri",
+ "categoriesOnRecord": [
+  "Wahbi Khazri"
+ ],
+ "p18": [
+  "Wahbi Khazri.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "not a picture": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 14,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Wahbi Khazri"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "Lens - Saint-Etienne (03-10-2020) 17.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Saint-Etienne (03-10-2020) 62.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Bel-Tun (8).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Yannick Carrasco\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wahbi Khazri Sunderland.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wahbi_Khazri_Sunderland.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Wahbi_Khazri_Sunderland.jpg/500px-Wahbi_Khazri_Sunderland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1094,
+    "original": false
+   },
+   "original": {
+    "w": 1326,
+    "h": 2902,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Wahbi_Khazri_Sunderland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2016-05-07 15:07",
+   "object": "Wahbi Khazri Sunderland",
+   "desc": "Sunderland 3 Chelsea2",
+   "cats": [
+    "Photographs by Chelsea Debs in May 2016",
+    "Sunderland v Chelsea, 7 May 2016",
+    "Wahbi Khazri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wahbi Khazri"
+    ]
+   ],
+   "photoKey": "wahbikhazrisunderland",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wahbi Khazri\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1326 x 2902: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "PAN-TUN (25).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PAN-TUN_(25).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/PAN-TUN_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 490,
+    "h": 799,
+    "original": true
+   },
+   "original": {
+    "w": 490,
+    "h": 799,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/PAN-TUN_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2018-06-29 21:12:36",
+   "object": "PAN-TUN (25)",
+   "desc": "Wahbi Khazri",
+   "cats": [
+    "2018 FIFA World Cup Match 46, Panama v Tunisia",
+    "Wahbi Khazri"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Wahbi Khazri"
+    ]
+   ],
+   "photoKey": "pantun25",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Wahbi Khazri\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "490 x 799: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:06:39.820Z"
+}

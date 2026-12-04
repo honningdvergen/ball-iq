@@ -1,0 +1,209 @@
+{
+ "id": "Q7807765",
+ "name": "Tin Jedvaj",
+ "era": "playing now",
+ "rank": 2011,
+ "category": "Tin Jedvaj",
+ "categoriesOnRecord": [
+  "Tin Jedvaj"
+ ],
+ "p18": [
+  "Tin Jedvaj 2022 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Tin Jedvaj"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Tin-Jedvaj.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tin-Jedvaj.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Tin-Jedvaj.jpg/500px-Tin-Jedvaj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 2138,
+    "h": 2851,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tin-Jedvaj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Fuguito",
+   "date": "2014-08-10 13:23:52",
+   "object": "Tin-Jedvaj",
+   "desc": "Tin Jedvaj, kroatischer Fußballspieler",
+   "cats": [
+    "Tin Jedvaj"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tin Jedvaj"
+    ]
+   ],
+   "photoKey": "tinjedvaj",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tin Jedvaj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2138 x 2851: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Tin Jedvaj.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tin_Jedvaj.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tin_Jedvaj.jpg/500px-Tin_Jedvaj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 628,
+    "h": 1116,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Tin_Jedvaj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-26 19:55:48",
+   "object": "Tin Jedvaj",
+   "desc": "Сборная Исландии уступает Хорватии и покидает ЧМ-2018",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Sportspeople from Croatia in 2018",
+    "Tin Jedvaj"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tin Jedvaj"
+    ]
+   ],
+   "photoKey": "tinjedvaj",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tin Jedvaj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "628 x 1116: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Tin Jedvaj 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tin_Jedvaj_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tin_Jedvaj_2022.jpg/500px-Tin_Jedvaj_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 829,
+    "original": false
+   },
+   "original": {
+    "w": 603,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tin_Jedvaj_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2022-10-18 16:00:57",
+   "object": "Tin Jedvaj 2022",
+   "desc": "Арбитр не удалил Ненахова, игроки чуть не подрались на поле, Zivert исполнила песню перед матчем. «Локомотив» обыграл «Химки»",
+   "cats": [
+    "Tin Jedvaj"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tin Jedvaj"
+    ]
+   ],
+   "photoKey": "tinjedvaj2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tin Jedvaj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "603 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Tin Jedvaj 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tin_Jedvaj_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Tin_Jedvaj_2021.jpg/500px-Tin_Jedvaj_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 836,
+    "original": false
+   },
+   "original": {
+    "w": 547,
+    "h": 915,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Tin_Jedvaj_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2021-08-22",
+   "object": "Tin Jedvaj 2021",
+   "desc": "Tin Jedvaj with FC Lokomotiv Moscow in a game against FC Krasnodar.",
+   "cats": [
+    "Tin Jedvaj"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Tin Jedvaj"
+    ]
+   ],
+   "photoKey": "tinjedvaj2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Tin Jedvaj\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "547 x 915: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T17:05:59.751Z"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "Q29047921",
+ "name": "Merih Demiral",
+ "era": "playing now",
+ "rank": 2037,
+ "category": "Merih Demiral",
+ "categoriesOnRecord": [
+  "Merih Demiral"
+ ],
+ "p18": [
+  "Demiral in the international match in September 2020 (Cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Merih Demiral"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Kahveci, Könyves and Demiral in the international match (November 2020).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Sallai and Demiral in the international match (September 2020).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ádám Szalai and Demiral in the international match (September 2020).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:07:31.801Z"
+}

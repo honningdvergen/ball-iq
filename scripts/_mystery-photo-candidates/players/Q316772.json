@@ -1,0 +1,138 @@
+{
+ "id": "Q316772",
+ "name": "Raúl García",
+ "era": "stopped in 2015 or later",
+ "rank": 1998,
+ "category": "Raúl García",
+ "categoriesOnRecord": [
+  "Raúl García"
+ ],
+ "p18": [
+  "Raúl García - 01 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Raúl García"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Raul Garcia Escudero 2011.jpg",
+   "another player's last name",
+   "escudero"
+  ],
+  [
+   "Raúl García y Hernán Pellerano - 01.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Raúl García - 01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Garc%C3%ADa_-_01_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ra%C3%BAl_Garc%C3%ADa_-_01_%28cropped%29.jpg/500px-Ra%C3%BAl_Garc%C3%ADa_-_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 803,
+    "original": false
+   },
+   "original": {
+    "w": 798,
+    "h": 1282,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ra%C3%BAl_Garc%C3%ADa_-_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 15:21:07",
+   "object": "Raúl García - 01 (cropped)",
+   "desc": "Raúl García, footballer of Atlético de Madrid.",
+   "cats": [
+    "Association football players in 2013",
+    "People of Spain in 2013",
+    "Raúl García"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Raúl García"
+    ]
+   ],
+   "photoKey": "raulgarcia01",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "798 x 1282: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Raúl García - 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Garc%C3%ADa_-_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ra%C3%BAl_Garc%C3%ADa_-_01.jpg/500px-Ra%C3%BAl_Garc%C3%ADa_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1728,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ra%C3%BAl_Garc%C3%ADa_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Carlos Delgado",
+   "date": "2013-09-14 15:21:07",
+   "object": "Raúl García - 01",
+   "desc": "Raúl García, footballer of Atlético de Madrid.",
+   "cats": [
+    "Association football players in 2013",
+    "People of Spain in 2013",
+    "Raúl García"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Raúl García"
+    ]
+   ],
+   "photoKey": "raulgarcia01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Raúl García\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1728 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:05:21.692Z"
+}

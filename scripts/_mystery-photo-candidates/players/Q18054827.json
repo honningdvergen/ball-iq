@@ -1,0 +1,43 @@
+{
+ "id": "Q18054827",
+ "name": "Kento Misao",
+ "era": "playing now",
+ "rank": 2016,
+ "category": "Kento Misao",
+ "categoriesOnRecord": [
+  "Kento Misao"
+ ],
+ "p18": [
+  "Kento Misao 2.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kento Misao"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "someoneElse": [
+  [
+   "Persepolis FC vs Kashima Antlers 10 November 2018 15.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:06:11.748Z"
+}

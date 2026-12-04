@@ -1,0 +1,35 @@
+{
+ "id": "Q17215988",
+ "name": "Shintaro Kurumaya",
+ "era": "playing now",
+ "rank": 2015,
+ "category": "Shintaro Kurumaya",
+ "categoriesOnRecord": [
+  "Shintaro Kurumaya"
+ ],
+ "p18": [
+  "Shintaro Kurumaya.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Shintaro Kurumaya"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:06:07.723Z"
+}

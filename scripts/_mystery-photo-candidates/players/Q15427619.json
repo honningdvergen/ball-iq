@@ -1,0 +1,212 @@
+{
+ "id": "Q15427619",
+ "name": "Kazuki Nagasawa",
+ "era": "playing now",
+ "rank": 2031,
+ "category": "Kazuki Nagasawa",
+ "categoriesOnRecord": [
+  "Kazuki Nagasawa"
+ ],
+ "p18": [
+  "Empfang für den 1. FC Köln im Rathaus-8842.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Kazuki Nagasawa"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Empfang für den 1. FC Köln im Rathaus-8842.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8842.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8842.jpg/500px-Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8842.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 471,
+    "original": false
+   },
+   "original": {
+    "w": 2577,
+    "h": 2428,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8842.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Raimond Spekking",
+   "date": "2014-05-13 15:35:35",
+   "object": "Empfang für den 1. FC Köln im Rathaus-8842",
+   "desc": "Empfang für den 1. FC Köln im Rathaus. Mittelfeldspieler Kazuki Nagasawa",
+   "cats": [
+    "Empfang für den 1. FC Köln im Rathaus",
+    "Kazuki Nagasawa"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Kazuki Nagasawa"
+    ]
+   ],
+   "photoKey": "empfangfurden1fckolnimrathaus8842",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2577 x 2428: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Kazuki Nagasawa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kazuki_Nagasawa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kazuki_Nagasawa.jpg/500px-Kazuki_Nagasawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1309,
+    "original": false
+   },
+   "original": {
+    "w": 932,
+    "h": 2440,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kazuki_Nagasawa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "JaumeBG",
+   "date": "30 January 2026 (according to Exif data)",
+   "object": "Kazuki Nagasawa",
+   "desc": "Kazuki Nagasawa, Wellington Phoenix player",
+   "cats": [
+    "Kazuki Nagasawa",
+    "Wellington Phoenix v Melbourne City, 30 January 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kazuki Nagasawa"
+    ]
+   ],
+   "photoKey": "kazukinagasawa",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kazuki Nagasawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "932 x 2440: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Kazuki Nagasawa (October 2026).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kazuki_Nagasawa_(October_2026).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Kazuki_Nagasawa_%28October_2026%29.jpg/500px-Kazuki_Nagasawa_%28October_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1002,
+    "original": false
+   },
+   "original": {
+    "w": 1232,
+    "h": 2469,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Kazuki_Nagasawa_%28October_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "JaumeBG",
+   "date": "2026-10-25 14:26:09",
+   "object": "Kazuki Nagasawa (October 2026)",
+   "desc": "Photos taken at A-League Men match between Wellington Phoenix and Central Coast Mariners at Hnry Stadium , Wellington , New Zealand, on 25 October 2026.",
+   "cats": [
+    "Kazuki Nagasawa",
+    "Wellington Phoenix v Central Coast Mariners, 25 October 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kazuki Nagasawa"
+    ]
+   ],
+   "photoKey": "kazukinagasawaoctober2026",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kazuki Nagasawa\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "1232 x 2469: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Empfang für den 1. FC Köln im Rathaus-8952.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8952.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8952.jpg/500px-Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3008,
+    "h": 3008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Empfang_f%C3%BCr_den_1._FC_K%C3%B6ln_im_Rathaus-8952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Raimond Spekking",
+   "date": "2014-05-13 15:59:35",
+   "object": "Empfang für den 1. FC Köln im Rathaus-8952",
+   "desc": "Empfang für den 1. FC Köln im Rathaus. Mittelfeldspieler Kazuki Nagasawa trägt sich in das Gästebuch der Stadt Köln ein",
+   "cats": [
+    "Empfang für den 1. FC Köln im Rathaus",
+    "Gästebuch der Stadt Köln",
+    "Kazuki Nagasawa"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Kazuki Nagasawa"
+    ]
+   ],
+   "photoKey": "empfangfurden1fckolnimrathaus8952",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Kazuki Nagasawa\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3008 x 3008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T17:07:23.755Z"
+}
