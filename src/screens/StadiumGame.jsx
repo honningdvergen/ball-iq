@@ -16,6 +16,12 @@ import BackArrow from "../components/BackArrow.jsx";
 // A name too long for its column tries this size on one line before it takes two
 // lines of 11 (FitName): "Hill Dickinson Stadium" reads at 12, not 11.
 const ONE_LINE_STEP = [12];
+// The board's header keeps one line each with the phone's Larger Text (4 Dec
+// 2026): the title steps 20 to 18 to 16, the league and season line 12.5 to 11.
+// At 320 with Larger Text the title took two lines and the season split at its
+// hyphen, leaving "27" alone on a third.
+const TITLE_STEPS = [18, 16];
+const SEASON_STEPS = [11];
 
 // The words are t() since i18n step 7 (the sg.* keys); league, club and
 // stadium names stay as they are.
@@ -198,6 +204,9 @@ function StadiumBoard({ league, onExit, shareCard }) {
   // are needed, which is exactly why this is one hook and not three copies.
   const { inputRef, kbInset, keepInputVisible } = useKeyboardAwareInput();
   const solvedSet = useMemo(() => new Set(state.solved), [state.solved]);
+  // The season never splits at its hyphen. Kept as one element between renders,
+  // so the header's fit (FitName) is not measured again on every keystroke.
+  const seasonLine = useMemo(() => <>{league.name} · <span style={{ whiteSpace: "nowrap" }}>{league.season}</span></>, [league.name, league.season]);
   // After a give-up, the clubs the player named keep their green; the rest
   // were revealed and stay grey.
   const namedSet = useMemo(() => new Set(Array.isArray(state.named) ? state.named : []), [state.named]);
@@ -335,13 +344,14 @@ function StadiumBoard({ league, onExit, shareCard }) {
     try { inputRef.current?.focus(); } catch {}
   };
 
+  const boardTitle = t("sg.title");
   return (
     <div style={{ minHeight: "100dvh", padding: "16px 0 32px", paddingBottom: 32 + kbInset, maxWidth: 560, margin: "0 auto" }}>
       <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 4 }}>
         <button className="back-btn" onClick={onExit} aria-label={t("game.back")}><BackArrow /></button>
         <div style={{ flex: 1, minWidth: 0 }}>
-          <div style={{ fontSize: 20, fontWeight: 900, letterSpacing: "-0.4px", color: "var(--text)" }}>{t("sg.title")}</div>
-          <div style={{ fontSize: 12.5, color: "var(--t2)" }}>{league.name} · {league.season}</div>
+          <div style={{ fontSize: 20, fontWeight: 900, letterSpacing: "-0.4px", color: "var(--text)" }}><FitName steps={TITLE_STEPS} small={16}>{boardTitle}</FitName></div>
+          <div style={{ fontSize: 12.5, color: "var(--t2)" }}><FitName steps={SEASON_STEPS}>{seasonLine}</FitName></div>
         </div>
         <div className="numeric-mono" aria-live="polite" style={{ fontSize: 16, fontWeight: 700, color: !state.gaveUp && solvedSet.size === total ? "var(--accent)" : "var(--t2)" }}>
           {state.gaveUp ? namedCount(state) : solvedSet.size}/{total}
@@ -531,7 +541,7 @@ function StadiumBoard({ league, onExit, shareCard }) {
                    counter below the input reads "No hints yet" / "3 hints" and
                    is fed by this exact button. */
                 <button className="hit44" onClick={() => revealLetter(c.club)} aria-label={t("sg.hintAria", { club: c.club })}
-                  style={{ flexShrink: 0, height: 28, boxSizing: "border-box", padding: "0 10px", borderRadius: 9, background: "transparent", border: "1px solid var(--border)", color: "var(--t2)", fontFamily: "inherit", fontSize: 12, fontWeight: 700, cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 5 }}>
+                  style={{ flexShrink: 0, minHeight: 28, boxSizing: "border-box", padding: "0 10px", borderRadius: 9, background: "transparent", border: "1px solid var(--border)", color: "var(--t2)", fontFamily: "inherit", fontSize: 12, fontWeight: 700, cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 5 }}>
                   <Lightbulb size={11} strokeWidth={2.5} aria-hidden="true" />
                   {t("sg.hint")}
                 </button>
