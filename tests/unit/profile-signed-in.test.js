@@ -248,9 +248,9 @@ describe('the wide window is the phone\'s page, and the not-signed-in Profile ke
 
 describe('the kit\'s rules on this screen', () => {
   // 4 Dec 2026 (round 11, the design lead's ruling): 12 is the floor. The section titles and the
-  // card's labels are 12 now; the badge wall's names and its EARNED/LOCKED tag are still 11, not yet
-  // moved (round 11 did not measure the badge wall), so both sizes are here until they are.
-  it('type at 12 (and 11 on the badge wall, not yet moved), 13.5, 16 and 24, and nothing between (the rating is the card\'s own 92)', () => {
+  // card's labels and the badge tag are 12 now. The badge wall's names stay 11: at 12 a Spanish name
+  // at 320 takes a second line and its row grows (signedProfile.css says so), so both sizes are here.
+  it('type at 12 (and 11 for the badge names), 13.5, 16 and 24, and nothing between (the rating is the card\'s own 92)', () => {
     const sizes = new Set([...CSS.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/font-size:([\d.]+)px/g)].map((m) => m[1]));
     expect([...sizes].sort((a, b) => a - b)).toEqual(['11', '12', '13.5', '16']); // 24 is the name's, from the kit's own .gp-name
     expect(read('src/screens/guestProfile.css')).toMatch(/\.profile-screen \.gp-name\{[^}]*font-size:24px;/);
