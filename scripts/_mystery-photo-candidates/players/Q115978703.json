@@ -239,7 +239,47 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -9,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.091,
+     "sharp": 1997,
+     "quality": null,
+     "lum": 103,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 174
+    },
+    "face": {
+     "x": 0.26957112550735474,
+     "y": 0.15188166499137878,
+     "w": 0.348375141620636,
+     "h": 0.2322688102722168,
+     "conf": 0.9149841070175171
+    },
+    "crop": {
+     "x": 0.0559,
+     "y": 0,
+     "s": 0.8295,
+     "side": 2765,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -283,7 +323,34 @@
     "675 x 929: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.011,
+     "sharp": 28,
+     "quality": null,
+     "lum": 137,
+     "pitch": 31,
+     "faces": 1,
+     "facePx": 50
+    },
+    "face": {
+     "x": 0.42562979459762573,
+     "y": 0.15042665600776672,
+     "w": 0.10042774677276611,
+     "h": 0.07297620177268982,
+     "conf": 0.7106420397758484
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -328,9 +395,46 @@
     "1283 x 2114: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 73,
+     "quality": null,
+     "lum": 136,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.5648670792579651,
+     "y": 0.29222020506858826,
+     "w": 0.07783466577529907,
+     "h": 0.04722130298614502,
+     "conf": 0.6837072372436523
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T23:49:36.062Z"
+ "at": "2026-12-03T23:49:36.062Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:26:43.533Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Diego Gomez France v Paraguay 4 July 2026-024.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

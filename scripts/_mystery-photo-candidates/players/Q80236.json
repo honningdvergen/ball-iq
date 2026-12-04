@@ -71,7 +71,45 @@
     "2236 x 3354: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 444,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.47195976972579956,
+     "y": 0.0999588742852211,
+     "w": 0.12454259395599365,
+     "h": 0.08301462978124619,
+     "conf": 0.9186437129974365
+    },
+    "crop": {
+     "x": 0.383,
+     "y": 0.0322,
+     "s": 0.2965,
+     "side": 663,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 53,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -114,7 +152,47 @@
     "2159 x 3240: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": -11,
+     "eyes": 2,
+     "noseOffset": 0.187,
+     "sharp": 716,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.5018075108528137,
+     "y": 0.13484109938144684,
+     "w": 0.13574302196502686,
+     "h": 0.0904490053653717,
+     "conf": 0.8081681728363037
+    },
+    "crop": {
+     "x": 0.3754,
+     "y": 0.0611,
+     "s": 0.3232,
+     "side": 698,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 28,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -158,7 +236,34 @@
     "3354 x 2236: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.403,
+     "sharp": 35,
+     "quality": null,
+     "lum": 128,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 31
+    },
+    "face": {
+     "x": 0.4700011610984802,
+     "y": 0.06322628259658813,
+     "w": 0.0617755651473999,
+     "h": 0.0927533507347107,
+     "conf": 0.7594993710517883
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -202,9 +307,46 @@
     "3353 x 2235: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 2,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.032,
+     "sharp": 99,
+     "quality": null,
+     "lum": 117,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.43620237708091736,
+     "y": 0.07643565535545349,
+     "w": 0.06970247626304626,
+     "h": 0.10465428233146667,
+     "conf": 0.7396508455276489
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T23:49:47.999Z"
+ "at": "2026-12-03T23:49:47.999Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:27:00.238Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro-2.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

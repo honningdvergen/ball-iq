@@ -85,7 +85,47 @@
     "1037 x 1447: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -15,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.126,
+     "sharp": 1292,
+     "quality": null,
+     "lum": 56,
+     "faceShare": 0.537,
+     "pitch": -16,
+     "faces": 1,
+     "facePx": 269
+    },
+    "face": {
+     "x": 0.17863449454307556,
+     "y": 0.2067219465970993,
+     "w": 0.5370703935623169,
+     "h": 0.38481777906417847,
+     "conf": 0.8117548227310181
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1037,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 3
+   }
   },
   {
    "order": 2,
@@ -129,7 +169,45 @@
     "948 x 1199: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 19,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.159,
+     "sharp": 222,
+     "quality": null,
+     "lum": 86,
+     "faceShare": 0.42,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 189
+    },
+    "face": {
+     "x": 0.37666288018226624,
+     "y": 0.20131541788578033,
+     "w": 0.37813255190849304,
+     "h": 0.29915136098861694,
+     "conf": 0.833209216594696
+    },
+    "crop": {
+     "x": 0.0535,
+     "y": 0,
+     "s": 0.9003,
+     "side": 853,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -172,9 +250,57 @@
     "2605 x 3305: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 1641,
+     "quality": null,
+     "lum": 150,
+     "faceShare": 0.42,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 155
+    },
+    "face": {
+     "x": 0.2751464545726776,
+     "y": 0.24233117699623108,
+     "w": 0.3102410137653351,
+     "h": 0.24465709924697876,
+     "conf": 0.9581977128982544
+    },
+    "crop": {
+     "x": 0.0644,
+     "y": 0.043,
+     "s": 0.7387,
+     "side": 1924,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 92,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T23:50:18.030Z"
+ "at": "2026-12-03T23:50:18.030Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:28:05.471Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 3,
+  "clean": 2,
+  "best": "Hernandez Cucho Columbus Crew Meet the Team 2022.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

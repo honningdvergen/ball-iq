@@ -65,9 +65,57 @@
     "2256 x 3246: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.006,
+     "sharp": 1719,
+     "quality": null,
+     "lum": 92,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 174
+    },
+    "face": {
+     "x": 0.3233397305011749,
+     "y": 0.1672104299068451,
+     "w": 0.3487813174724579,
+     "h": 0.24251756072044373,
+     "conf": 0.8497719764709473
+    },
+    "crop": {
+     "x": 0.0784,
+     "y": 0,
+     "s": 0.8304,
+     "side": 1873,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 94,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-03T23:48:09.132Z"
+ "at": "2026-12-03T23:48:09.132Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:25:21.584Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Marin Pongracic Croatia v Portugal 2 July 2026-122 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

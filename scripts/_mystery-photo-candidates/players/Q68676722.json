@@ -101,7 +101,45 @@
     "641 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 13,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.112,
+     "sharp": 1058,
+     "quality": null,
+     "lum": 142,
+     "faceShare": 0.42,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 138
+    },
+    "face": {
+     "x": 0.4404647946357727,
+     "y": 0.1708136796951294,
+     "w": 0.27527010440826416,
+     "h": 0.2205531895160675,
+     "conf": 0.9360458254814148
+    },
+    "crop": {
+     "x": 0.2199,
+     "y": 0,
+     "s": 0.6554,
+     "side": 420,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -146,7 +184,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 11,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.104,
+     "sharp": 766,
+     "quality": null,
+     "lum": 157,
+     "faceShare": 0.431,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 216
+    },
+    "face": {
+     "x": 0.29207801818847656,
+     "y": 0.1793222725391388,
+     "w": 0.4310556650161743,
+     "h": 0.28738757967948914,
+     "conf": 0.915999174118042
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 3333,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 74,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -191,9 +267,59 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.115,
+     "sharp": 737,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 63
+    },
+    "face": {
+     "x": 0.5129320621490479,
+     "y": 0.2122015655040741,
+     "w": 0.12688922882080078,
+     "h": 0.08460170030593872,
+     "conf": 0.8914338946342468
+    },
+    "crop": {
+     "x": 0.4085,
+     "y": 0.1432,
+     "s": 0.3021,
+     "side": 1007,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 48,
+    "rank": 3
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T23:49:26.013Z"
+ "at": "2026-12-03T23:49:26.013Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:26:35.516Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 3,
+  "clean": 2,
+  "best": "Angelo Stiller Ecuador v Germany 25 June 2026-161.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

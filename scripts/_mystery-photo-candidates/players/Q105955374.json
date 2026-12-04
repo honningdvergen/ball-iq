@@ -160,7 +160,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.017,
+     "sharp": 952,
+     "quality": null,
+     "lum": 145,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 192
+    },
+    "face": {
+     "x": 0.35526323318481445,
+     "y": 0.16928479075431824,
+     "w": 0.38465702533721924,
+     "h": 0.2564072012901306,
+     "conf": 0.8848611116409302
+    },
+    "crop": {
+     "x": 0.0824,
+     "y": 0,
+     "s": 0.9159,
+     "side": 3053,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 83,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -205,7 +243,19 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -250,7 +300,47 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.003,
+     "sharp": 1417,
+     "quality": null,
+     "lum": 101,
+     "faceShare": 0.42,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 162
+    },
+    "face": {
+     "x": 0.36543458700180054,
+     "y": 0.14314189553260803,
+     "w": 0.32378077507019043,
+     "h": 0.215876042842865,
+     "conf": 0.8664358258247375
+    },
+    "crop": {
+     "x": 0.1451,
+     "y": 0,
+     "s": 0.7709,
+     "side": 2569,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 83,
+    "rank": 2
+   }
   },
   {
    "order": 4,
@@ -295,9 +385,46 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.272,
+     "sharp": 46,
+     "quality": null,
+     "lum": 143,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 30
+    },
+    "face": {
+     "x": 0.5065688490867615,
+     "y": 0.16171061992645264,
+     "w": 0.05984920263290405,
+     "h": 0.08984401822090149,
+     "conf": 0.8287078738212585
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T23:49:40.042Z"
+ "at": "2026-12-03T23:49:40.042Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:26:51.519Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Bilal El Khannouss France v Morocco 9 July 2026-006.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

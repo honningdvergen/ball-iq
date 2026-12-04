@@ -107,7 +107,47 @@
     "929 x 1154: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 3,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.041,
+     "sharp": 3566,
+     "quality": null,
+     "lum": 81,
+     "faceShare": 0.42,
+     "pitch": 34,
+     "faces": 1,
+     "facePx": 154
+    },
+    "face": {
+     "x": 0.34865736961364746,
+     "y": 0.22497813403606415,
+     "w": 0.3085145950317383,
+     "h": 0.24840961396694183,
+     "conf": 0.8557893633842468
+    },
+    "crop": {
+     "x": 0.1281,
+     "y": 0.0225,
+     "s": 0.7346,
+     "side": 682,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -153,9 +193,59 @@
     "3561 x 3495: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 4,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.035,
+     "sharp": 202,
+     "quality": null,
+     "lum": 139,
+     "faceShare": 0.42,
+     "pitch": 34,
+     "faces": 1,
+     "facePx": 39
+    },
+    "face": {
+     "x": 0.4218701422214508,
+     "y": 0.16724509000778198,
+     "w": 0.07784965634346008,
+     "h": 0.0792100578546524,
+     "conf": 0.9302751421928406
+    },
+    "crop": {
+     "x": 0.3657,
+     "y": 0.1025,
+     "s": 0.1854,
+     "side": 660,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 32,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T23:50:36.073Z"
+ "at": "2026-12-03T23:50:36.073Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:28:33.422Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 0,
+  "best": "Rayan Aït-Nouri playing for Algeria in 2024 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
