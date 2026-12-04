@@ -71,3 +71,10 @@ describe('the Transfer Trail give up', () => {
     expect(give).toBeGreaterThan(skip);
   });
 });
+
+describe('Mystery give up arms in place (crash session probe on iOS 214, 4 Dec 2026)', () => {
+  it('the Give up button refuses the focus change, so the guess box does not blur and the page does not jump', () => {
+    const src = readFileSync(new URL('../../src/screens/MysteryPlayer.jsx', import.meta.url), 'utf8');
+    expect(src).toMatch(/onClick=\{giveUp\} className=\{`mq-give[^\n]*\n\s*onPointerDown=\{\(e\) => e\.preventDefault\(\)\} onMouseDown=\{\(e\) => e\.preventDefault\(\)\}/);
+  });
+});

@@ -609,9 +609,17 @@ export default function MysteryPlayer({ onExit, date = new Date(), services, emb
       )}
 
       {/* Below the guess list, not beside the input: a give-up at eye level
-          competes with playing. */}
+          competes with playing.
+          ⚠️ THE TAP MUST NOT TAKE THE GUESS BOX'S FOCUS (4 Dec 2026, crash
+          session's probe on iOS 214). A player who typed a guess, scrolled down
+          and tapped Give up blurred the input; the blur re-rendered the search
+          card and WKWebView threw the page back to the top, so "Tap again to
+          give up" was off screen. Blurring first made the same tap arm in
+          place. preventDefault on press keeps the focus where it is, as
+          Transfer Trail's give up does; the click still fires. */}
       {canGiveUp && (
-        <button type="button" onClick={giveUp} className={`mq-give${giveUpArmed ? ' is-armed' : ''}`}>
+        <button type="button" onClick={giveUp} className={`mq-give${giveUpArmed ? ' is-armed' : ''}`}
+          onPointerDown={(e) => e.preventDefault()} onMouseDown={(e) => e.preventDefault()}>
           {t(giveUpArmed ? 'mp.giveUpArmed' : 'mp.giveUp')}
         </button>
       )}
