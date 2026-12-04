@@ -473,6 +473,9 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
       {!trailCard && (
       <div style={{ display: "flex", flexDirection: "column", gap: TRAIL_GAP, padding: "6px 2px" }}>
         {career.slice(0, shown).map((club, i) => {
+          // Two-digit numbers (a tenth club) need a wider slot, or "10"
+          // spills into the crest. The link under the crests moves with it.
+          const numW = career.length > 9 ? 16 : 12;
           const col = clubColour(club, packColours);
           const prevCol = i > 0 ? clubColour(career[i - 1], packColours) : null;
           return (
@@ -491,12 +494,12 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
                   this one's. It is a child of the row, so it arrives with it. */}
               {i > 0 && (
                 <span aria-hidden="true" style={{
-                  position: "absolute", left: 51, top: -(TRAIL_GAP + 1), width: 2, height: TRAIL_GAP,
+                  position: "absolute", left: 39 + numW, top: -(TRAIL_GAP + 1), width: 2, height: TRAIL_GAP,
                   borderRadius: 1,
                   background: `linear-gradient(${prevCol ? lift(prevCol) : "var(--border2)"}, ${col ? lift(col) : "var(--border2)"})`,
                 }} />
               )}
-              <span style={{ fontSize: 12, fontWeight: 700, color: "var(--t3)", width: 12, flexShrink: 0 }}>{i + 1}</span>
+              <span style={{ fontSize: 12, fontWeight: 700, color: "var(--t3)", width: numW, flexShrink: 0, fontVariantNumeric: "tabular-nums" }}>{i + 1}</span>
               <span aria-hidden="true" style={{
                 width: 30, height: 30, flexShrink: 0, borderRadius: 9,
                 display: "flex", alignItems: "center", justifyContent: "center",
