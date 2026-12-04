@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { clubInitials, clubReadableText, catLabel } from "../App.jsx";
 import { CLUB_PACK_TO_QB, CLUB_PACKS, CLUB_ABBR } from "../data/clubPacks.js";
-import { swatchEdge } from "../lib/colourMath.js";
+import { swatchEdge, crestPaint } from "../lib/colourMath.js";
+import { LEAGUE_FACES } from "../lib/ballIqCard.js";
 import "../i18n/en.js";
 import { t as tNow, useT } from "../i18n/index.js";
 import BackArrow from "./BackArrow.jsx";
@@ -18,6 +19,11 @@ import BackArrow from "./BackArrow.jsx";
 // carry their real colours (same treatment as the Club Quiz picker).
 export const MP_TOPICS = {
   mixed: { id: "mixed", label: "Mixed: all topics", icon: "🎲" },
+  // A league's short code on a disc in its colour (round 11), the way the
+  // clubs show: the colour and code from LEAGUE_FACES, the ink from
+  // crestPaint so 11px letters read at 4.5 to 1. The flags were emoji.
+  // topicMeta hands the disc to the lobby's topic card too; local setup draws
+  // its own flag image first, so it is unchanged.
   leagues: [
     { id: "cat:PL", label: "Premier League", icon: "🏴󠁧󠁢󠁥󠁮󠁧󠁿" },
     { id: "cat:LaLiga", label: "La Liga", icon: "🇪🇸" },
@@ -26,7 +32,11 @@ export const MP_TOPICS = {
     { id: "cat:Ligue1", label: "Ligue 1", icon: "🇫🇷" },
     { id: "cat:SuperLig", label: "Süper Lig", icon: "🇹🇷" },
     { id: "cat:Primeira", label: "Primeira Liga", icon: "🇵🇹" },
-  ],
+  ].map((it) => {
+    const face = LEAGUE_FACES.find((l) => `cat:${l.cat}` === it.id);
+    const paint = crestPaint(face.color);
+    return { ...it, abbr: face.code, color: paint.bg, fg: paint.ink };
+  }),
   tournaments: [
     { id: "cat:UCL", label: "Champions League", icon: "⭐" },
     { id: "cat:WorldCup", label: "International", icon: "🌍" },
@@ -59,7 +69,7 @@ export function topicMeta(packId, t = tNow) {
   const mixed = { label: topicLabel(MP_TOPICS.mixed, t), icon: MP_TOPICS.mixed.icon, sub: t("tp.mixedSub") };
   if (!packId || packId === "mixed") return mixed;
   const comp = [...MP_TOPICS.leagues, ...MP_TOPICS.tournaments].find(x => x.id === packId);
-  if (comp) return { label: topicLabel(comp, t), icon: comp.icon, sub: t("tp.compSub") };
+  if (comp) return { label: topicLabel(comp, t), icon: comp.icon, abbr: comp.abbr, color: comp.color, fg: comp.fg, sub: t("tp.compSub") };
   const club = MP_TOPICS.clubs.find(x => x.id === packId);
   if (club) return { label: club.label, abbr: club.abbr, color: club.color, fg: club.fg, sub: t("tp.clubSub") };
   return mixed;

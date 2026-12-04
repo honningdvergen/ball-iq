@@ -595,6 +595,13 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // gap:10px and draw lucide's flag and ban at 18 (stroke 2.2, aria-hidden, flex-shrink:0) before
 // the plain word. The old golden rewritten by them equals the new render byte for byte. Script:
 // r11c/golden.py in the round 11 scratchpad.
+// INTENDED CHANGE, 4 Dec 2026 (round 11: the league picker draws its marks). One entry moved,
+// "profile: league picker open", and only that one. The rule, exact: each row's emoji mark (a
+// 20px span holding a flag, or the sparkles emoji for Automatic) becomes a 32px disc with a 9px
+// radius: a league's short code (EPL, LIGA, SA, BL, L1, SL, PL) at 11px 800 on crestPaint() of its
+// LEAGUE_FACES colour, with swatchEdge's faint ring on the two dark ones (EPL, L1); Automatic gets
+// lucide's sparkles at 18 on var(--s2) in var(--t2). The old golden rewritten by it equals the new
+// render byte for byte.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
