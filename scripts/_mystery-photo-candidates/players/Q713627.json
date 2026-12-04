@@ -69,7 +69,34 @@
     "800 x 1200: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -26,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.208,
+     "sharp": 361,
+     "quality": null,
+     "lum": 86,
+     "pitch": 1,
+     "faces": 1,
+     "facePx": 259
+    },
+    "face": {
+     "x": 0.13103792071342468,
+     "y": 0.24011845886707306,
+     "w": 0.5183995962142944,
+     "h": 0.34558844566345215,
+     "conf": 0.7594363689422607
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -112,7 +139,11 @@
     "465 x 600: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -155,9 +186,59 @@
     "2976 x 3856: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -25,
+     "roll": -12,
+     "eyes": 2,
+     "noseOffset": 0.199,
+     "sharp": 594,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 178
+    },
+    "face": {
+     "x": 0.2612496614456177,
+     "y": 0.14131471514701843,
+     "w": 0.3560132384300232,
+     "h": 0.2746832072734833,
+     "conf": 0.8603049516677856
+    },
+    "crop": {
+     "x": 0.0895,
+     "y": 0,
+     "s": 0.8477,
+     "side": 2523,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T18:37:33.590Z"
+ "at": "2026-12-03T18:37:33.590Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:18:55.754Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Lukáš Hrádecký, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

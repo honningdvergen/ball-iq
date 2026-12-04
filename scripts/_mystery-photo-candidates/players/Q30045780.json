@@ -625,7 +625,45 @@
     "2048 x 3096: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -5,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.049,
+     "sharp": 336,
+     "quality": null,
+     "lum": 128,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 95
+    },
+    "face": {
+     "x": 0.4278614819049835,
+     "y": 0.1098802387714386,
+     "w": 0.18928536772727966,
+     "h": 0.12518338859081268,
+     "conf": 0.8836801648139954
+    },
+    "crop": {
+     "x": 0.3049,
+     "y": 0.0078,
+     "s": 0.4507,
+     "side": 923,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -668,9 +706,31 @@
     "3468 x 4624: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T18:42:00.477Z"
+ "at": "2026-12-03T18:42:00.477Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:20:30.774Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Amine Gouiri (2017).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
