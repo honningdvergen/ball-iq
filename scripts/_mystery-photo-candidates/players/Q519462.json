@@ -124,5 +124,21 @@
   "clean": 0,
   "best": "Andre Hahn 1.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andre hahn\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "file name: another player's last name": 13,
+   "file name: a joining word": 6,
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 5,
+   "outside his category: no football word in its categories or text": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:40:28.270Z"
  }
 }
