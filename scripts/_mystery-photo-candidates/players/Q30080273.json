@@ -282,7 +282,47 @@
     "1260 x 2472: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 323,
+     "quality": null,
+     "lum": 117,
+     "faceShare": 0.42,
+     "pitch": 24,
+     "faces": 1,
+     "facePx": 76
+    },
+    "face": {
+     "x": 0.3617163598537445,
+     "y": 0.12400930374860764,
+     "w": 0.15156152844429016,
+     "h": 0.07725275307893753,
+     "conf": 0.7624092698097229
+    },
+    "crop": {
+     "x": 0.2721,
+     "y": 0.061,
+     "s": 0.3609,
+     "side": 455,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 25,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -329,9 +369,31 @@
     "1122 x 2265: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-03T18:49:16.241Z"
+ "at": "2026-12-03T18:49:16.241Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:49:05.724Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "RomanoSchmid.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

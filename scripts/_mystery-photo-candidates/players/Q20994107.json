@@ -84,9 +84,59 @@
     "1027 x 1079: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.143,
+     "sharp": 670,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.428,
+     "pitch": 0,
+     "faces": 1,
+     "facePx": 214
+    },
+    "face": {
+     "x": 0.34168705344200134,
+     "y": 0.1768350452184677,
+     "w": 0.42804643511772156,
+     "h": 0.40753692388534546,
+     "conf": 0.8183218836784363
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1027,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 59,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-03T18:48:36.503Z"
+ "at": "2026-12-03T18:48:36.503Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:48:34.908Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Maxi Gomez 2020.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

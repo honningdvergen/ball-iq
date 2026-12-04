@@ -71,7 +71,47 @@
     "673 x 1655: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -11,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.096,
+     "sharp": 324,
+     "quality": null,
+     "lum": 131,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.3103756904602051,
+     "y": 0.0758017897605896,
+     "w": 0.1836400032043457,
+     "h": 0.07466930150985718,
+     "conf": 0.8728367686271667
+    },
+    "crop": {
+     "x": 0.2007,
+     "y": 0.0149,
+     "s": 0.4372,
+     "side": 294,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 38,
+    "rank": 3
+   }
   },
   {
    "order": 2,
@@ -114,7 +154,45 @@
     "816 x 2002: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 4,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.02,
+     "sharp": 373,
+     "quality": null,
+     "lum": 98,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.4827503561973572,
+     "y": 0.07191275805234909,
+     "w": 0.2361600399017334,
+     "h": 0.09625264257192612,
+     "conf": 0.8886739015579224
+    },
+    "crop": {
+     "x": 0.3107,
+     "y": 0,
+     "s": 0.5623,
+     "side": 459,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -157,9 +235,60 @@
     "661 x 462: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.03,
+     "sharp": 905,
+     "quality": null,
+     "lum": 174,
+     "faceShare": 0.421,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.3710600435733795,
+     "y": 0.29541289806365967,
+     "w": 0.23604938387870789,
+     "h": 0.33816105127334595,
+     "conf": 0.9253120422363281
+    },
+    "crop": {
+     "x": 0.2152,
+     "y": 0.0202,
+     "s": 0.562,
+     "side": 371,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 56,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T23:36:39.652Z"
+ "at": "2026-12-03T23:36:39.652Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:51:23.439Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 3,
+  "clean": 1,
+  "best": "EmilianoInsua.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
