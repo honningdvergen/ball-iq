@@ -2623,6 +2623,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q129700": {
+      "file": "Mario-Balotelli-Al-Ittifaq-2026 (cropped).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0326,
+        "s": 1
+      },
+      "face": {
+        "x": 0.3080025315284729,
+        "y": 0.18930265307426453,
+        "w": 0.5037632584571838,
+        "h": 0.33598485589027405
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-02-20 22:16:18",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q131234": {
       "file": "Toni Kroos Real Madrid 2021.jpg",
       "crop": {
