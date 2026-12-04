@@ -263,7 +263,7 @@ function DraftGame({ D, day, isPractice, onBack, services, onAnother }) {
         )} />
       {info && <DraftInfo onClose={() => setInfo(false)} />}
 
-      <Pitch picks={picks} chosen={chosen} done={done} />
+      <Pitch picks={picks} chosen={chosen} />
       {/* Not before the first pick (28 Nov 2026): "On course for 34 points" over
           eleven empty places is what a relegated side's stand-ins would score,
           and read as a verdict on a team nobody had picked yet. */}
@@ -365,32 +365,49 @@ function DraftInfo({ onClose }) {
   );
 }
 
+// A word under 9 letters with soft hyphens in it (lib/draftNames.js), in a span
+// of its own, so the drafting pitch can keep it whole (draft.css .dr-whole).
+const SOFT = "\u00AD";
+const keepShortWhole = (label) => label.split(/(\s+|-)/).map((p, i) =>
+  (p.includes(SOFT) && [...p].length - p.split(SOFT).length + 1 < 9 ? <span key={i} className="dr-whole">{p}</span> : p));
+
 // The eleven so far, attack at the top. A place lights up when it is filled;
 // the man being considered shows where he would go. Each man stands on his own
 // side of the pitch (lineUp, draftModel.js), not just the next place along.
-function Pitch({ picks, chosen, done }) {
+function Pitch({ picks, chosen }) {
   const t = useT();
   const ref = useRef(null);
-  // THE FINISHED PITCH NEVER CUTS A NAME (design session, 2 Dec 2026). Each name
-  // is hyphenated at its syllables (lib/draftNames.js) and may take two lines;
-  // one that still overflows its chip or needs a third line steps to 11, then to
-  // 10.5 with -0.01em: the one written exception to the 12 floor (ruling about
-  // 23:30), on this pitch only, for the few names that need it at that width.
+  // THE PITCH NEVER CUTS A NAME (design session, 2 Dec 2026, for the finished
+  // pitch; while drafting too since 4 Dec 2026, round 10 item 1, option B). Each
+  // name is hyphenated at its syllables (lib/draftNames.js) and may take two
+  // lines; one that still overflows its chip or needs a third line steps to 11,
+  // then to 10.5 with -0.01em: the one written exception to the 12 floor (ruling
+  // about 23:30), on this pitch only, for the few names that need it at that width.
+  // While drafting the names were one line at 11.5 with "...": 2 of 8 cut at 393,
+  // 4 at 320 and with Larger Text, where the pitch also ran 47 past the screen.
+  // While drafting a name under 9 letters breaks only where no size fits it whole
+  // (round 11): at 320 "van Aanholt" read "van Aan- holt" and Woodgate "Wood- gate".
+  // The finished pitch is unchanged (.is-brk changes nothing there).
   useLayoutEffect(() => {
-    if (!done || !ref.current) return undefined;
+    if (!ref.current) return undefined;
     const fit = () => {
       for (const b of ref.current.querySelectorAll(".dr-slot.is-on b")) {
-        for (const [size, track] of [["12px", ""], ["11px", ""], ["10.5px", "-0.01em"]]) {
-          b.style.fontSize = size; b.style.letterSpacing = track;
-          const lines = Math.round(b.getBoundingClientRect().height / (parseFloat(size) * 1.1));
-          if (b.scrollWidth <= b.clientWidth + 0.5 && lines <= 2) break;
+        let ok = false;
+        for (const brk of [false, true]) {
+          b.classList.toggle("is-brk", brk);
+          for (const [size, track] of [["12px", ""], ["11px", ""], ["10.5px", "-0.01em"]]) {
+            b.style.fontSize = size; b.style.letterSpacing = track;
+            const lines = Math.round(b.getBoundingClientRect().height / (parseFloat(size) * 1.1));
+            if (b.scrollWidth <= b.clientWidth + 0.5 && lines <= 2) { ok = true; break; }
+          }
+          if (ok) break;
         }
       }
     };
     fit();
     window.addEventListener("resize", fit);
     return () => window.removeEventListener("resize", fit);
-  }, [done, picks]);
+  }, [picks]);
   return (
     <div ref={ref} className="dr-pitch" role="list" aria-label={t("dr.xi")}>
       {LINES.map((pos) => {
@@ -404,7 +421,7 @@ function Pitch({ picks, chosen, done }) {
               const ghost = !!at[i]?.ghost;
               return (
                 <div key={i} role="listitem" className={`dr-slot${x ? " is-on" : ghost ? " is-ghost" : ""}`}>
-                  {x ? <><b>{done ? pitchName(x.p.id, shortName(x.p.id, x.p.n)) : shortName(x.p.id, x.p.n)}</b><i>{x.sq.season.slice(2)}</i></>
+                  {x ? <><b>{keepShortWhole(pitchName(x.p.id, shortName(x.p.id, x.p.n)))}</b><i>{x.sq.season.slice(2)}</i></>
                     : ghost ? <b>{shortName(chosen.id, chosen.n)}</b>
                       : <span>{t(`dr.ab.${pos}`)}</span>}
                 </div>
