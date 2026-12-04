@@ -108,9 +108,59 @@
     "812 x 663: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -22,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.175,
+     "sharp": 286,
+     "quality": null,
+     "lum": 123,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 154
+    },
+    "face": {
+     "x": 0.3031612038612366,
+     "y": 0.2390662431716919,
+     "w": 0.30813056230545044,
+     "h": 0.3777351975440979,
+     "conf": 0.9301112294197083
+    },
+    "crop": {
+     "x": 0.1489,
+     "y": 0,
+     "s": 0.7336,
+     "side": 596,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 18,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-03T23:54:42.747Z"
+ "at": "2026-12-03T23:54:42.747Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:35:37.897Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "Ricardo horta 06 2023.png",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

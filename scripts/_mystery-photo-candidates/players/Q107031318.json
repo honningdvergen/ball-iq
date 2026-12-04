@@ -98,7 +98,11 @@
     "490 x 653: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 2,
@@ -142,7 +146,34 @@
     "1923 x 2592: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 15,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.066,
+     "sharp": 132,
+     "quality": null,
+     "lum": 88,
+     "pitch": 38,
+     "faces": 1,
+     "facePx": 107
+    },
+    "face": {
+     "x": 0.5027241110801697,
+     "y": 0.09403286129236221,
+     "w": 0.2146626114845276,
+     "h": 0.1591888964176178,
+     "conf": 0.8504710793495178
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -186,7 +217,34 @@
     "1037 x 1817: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.236,
+     "sharp": 1610,
+     "quality": null,
+     "lum": 118,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 89
+    },
+    "face": {
+     "x": 0.3442653715610504,
+     "y": 0.07714992016553879,
+     "w": 0.17725655436515808,
+     "h": 0.1011509820818901,
+     "conf": 0.6560970544815063
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -231,9 +289,59 @@
     "637 x 941: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.162,
+     "sharp": 603,
+     "quality": null,
+     "lum": 147,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 158
+    },
+    "face": {
+     "x": 0.4948393702507019,
+     "y": 0.13902480900287628,
+     "w": 0.3152897357940674,
+     "h": 0.21332265436649323,
+     "conf": 0.8890596628189087
+    },
+    "crop": {
+     "x": 0.2139,
+     "y": 0,
+     "s": 0.7507,
+     "side": 478,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-03T23:54:28.780Z"
+ "at": "2026-12-03T23:54:28.780Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:35:30.046Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Northern Ireland national football team in 2021 (Conor Bradley).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
