@@ -14,6 +14,7 @@
 const URL_ = 'https://blcisypmngimqkwxrrdm.supabase.co';
 const KEY_ = (import.meta.env.VITE_SUPABASE_KEY || '').trim();
 import { noteCompletionHour } from './playHour.js';
+import { isTestDevice } from './testDevice.js';
 import { t } from '../i18n/index.js';
 export const MIN_N = 20;
 export const DAILY_GAMES = ['footle', 'daily7', 'trail', 'mystery', 'top10'];
@@ -33,6 +34,8 @@ function isNative() {
 }
 function synthetic() {
   try {
+    // A phone or simulator a test suite drives (testDevice.js).
+    if (isTestDevice()) return true;
     if (typeof navigator !== 'undefined' && navigator.webdriver === true) return true;
     if (isNative()) return false;
     const h = typeof location !== 'undefined' ? location.hostname : '';
