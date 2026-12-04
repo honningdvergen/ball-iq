@@ -116,7 +116,47 @@
     "516 x 860: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -1,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.002,
+     "sharp": 686,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 96
+    },
+    "face": {
+     "x": 0.3974055051803589,
+     "y": 0.08068232983350754,
+     "w": 0.19137990474700928,
+     "h": 0.11488596349954605,
+     "conf": 0.8709735870361328
+    },
+    "crop": {
+     "x": 0.2676,
+     "y": 0,
+     "s": 0.4557,
+     "side": 235,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 54,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -163,7 +203,11 @@
     "500 x 825: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -206,9 +250,60 @@
     "888 x 1214: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 22,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.08,
+     "sharp": 220,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.42,
+     "pitch": 39,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.4481925964355469,
+     "y": 0.20269714295864105,
+     "w": 0.1394677758216858,
+     "h": 0.1019398421049118,
+     "conf": 0.7396111488342285
+    },
+    "crop": {
+     "x": 0.3255,
+     "y": 0.1195,
+     "s": 0.3321,
+     "side": 295,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 11,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T15:54:59.197Z"
+ "at": "2026-12-04T15:54:59.197Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:11:01.414Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 2,
+  "clean": 0,
+  "best": "Medhi Benatia.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

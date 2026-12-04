@@ -97,7 +97,34 @@
     "1282 x 1923: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 44,
+     "roll": -9,
+     "eyes": 2,
+     "noseOffset": 0.312,
+     "sharp": 887,
+     "quality": null,
+     "lum": 132,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 192
+    },
+    "face": {
+     "x": 0.40719085931777954,
+     "y": 0.15544240176677704,
+     "w": 0.38416439294815063,
+     "h": 0.2561108469963074,
+     "conf": 0.7873537540435791
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -141,7 +168,45 @@
     "1372 x 1987: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 7,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.059,
+     "sharp": 239,
+     "quality": null,
+     "lum": 136,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.472036749124527,
+     "y": 0.08850956708192825,
+     "w": 0.13470062613487244,
+     "h": 0.09303612262010574,
+     "conf": 0.9263120889663696
+    },
+    "crop": {
+     "x": 0.3713,
+     "y": 0.0127,
+     "s": 0.3207,
+     "side": 440,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 46,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -185,9 +250,46 @@
     "3888 x 2592: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 8,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.088,
+     "sharp": 27,
+     "quality": null,
+     "lum": 147,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 24
+    },
+    "face": {
+     "x": 0.4743509292602539,
+     "y": 0.1995900273323059,
+     "w": 0.048277974128723145,
+     "h": 0.07247903943061829,
+     "conf": 0.611565887928009
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T15:53:19.126Z"
+ "at": "2026-12-04T15:53:19.126Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:09:01.657Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Aaron Lennon Brighton v Spurs Amex Opening 30711 2 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
