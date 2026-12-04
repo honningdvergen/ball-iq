@@ -68,7 +68,34 @@
     "1433 x 1925: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 13,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.105,
+     "sharp": 283,
+     "quality": null,
+     "lum": 91,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 368
+    },
+    "face": {
+     "x": 0.20882417261600494,
+     "y": 0.27777546644210815,
+     "w": 0.7369714379310608,
+     "h": 0.5482600331306458,
+     "conf": 0.7712258100509644
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -111,7 +138,11 @@
     "495 x 1065: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -154,9 +185,59 @@
     "3000 x 2000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.116,
+     "sharp": 434,
+     "quality": null,
+     "lum": 80,
+     "faceShare": 0.516,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 172
+    },
+    "face": {
+     "x": 0.3913254737854004,
+     "y": 0.31132444739341736,
+     "w": 0.3439154624938965,
+     "h": 0.5163658857345581,
+     "conf": 0.9146844148635864
+    },
+    "crop": {
+     "x": 0.1928,
+     "y": 0,
+     "s": 0.6667,
+     "side": 2000,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 55,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T23:46:22.605Z"
+ "at": "2026-12-03T23:46:22.605Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:23:29.489Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Jaroslav Drobný (Fußballspieler) - Hertha BSC Berlin (2).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
