@@ -1,0 +1,130 @@
+{
+ "id": "Q195878",
+ "name": "Emanuele Giaccherini",
+ "era": "stopped in 2015 or later",
+ "rank": 1910,
+ "category": "Emanuele Giaccherini",
+ "categoriesOnRecord": [
+  "Emanuele Giaccherini"
+ ],
+ "p18": [
+  "Emanuele Giaccherini BGR-ITA 2012.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Emanuele Giaccherini"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Cardiff v Sunderland Steven Fletcher.jpg",
+   "another player's whole name",
+   "steven fletcher"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Emanuele Giaccherini BGR-ITA 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emanuele_Giaccherini_BGR-ITA_2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Emanuele_Giaccherini_BGR-ITA_2012.jpg/500px-Emanuele_Giaccherini_BGR-ITA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 668,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 801,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Emanuele_Giaccherini_BGR-ITA_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biser Todorov (original picture), Mess (derivative work)",
+   "date": "2012-09-07 21:44:30",
+   "object": "Emanuele Giaccherini BGR-ITA 2012",
+   "desc": "Emanuele Giaccherini before the football game with Bulgaria, \"Vasil Levski\" stadium, Sofia, Bulgaria, September 7, 2012",
+   "cats": [
+    "Emanuele Giaccherini"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Emanuele Giaccherini"
+    ]
+   ],
+   "photoKey": "emanuelegiaccherinibgrita2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "600 x 801: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Cardiff v Sunderland - Emanuele Giaccherini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cardiff_v_Sunderland_-_Emanuele_Giaccherini.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cardiff_v_Sunderland_-_Emanuele_Giaccherini.jpg/500px-Cardiff_v_Sunderland_-_Emanuele_Giaccherini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 1840,
+    "h": 1349,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Cardiff_v_Sunderland_-_Emanuele_Giaccherini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Original: Jon Candy from Cardiff, Wales / Derivative work: Danyele",
+   "date": "Taken on 28 December 2013, 19:08:04",
+   "object": "Cardiff v Sunderland - Emanuele Giaccherini",
+   "desc": "Cardiff v Sunderland, 2013, Emanuele Giaccherini.",
+   "cats": [
+    "Emanuele Giaccherini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Emanuele Giaccherini"
+    ]
+   ],
+   "photoKey": "cardiffvsunderlandemanuelegiaccherini",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Emanuele Giaccherini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1840 x 1349: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:00:09.580Z"
+}

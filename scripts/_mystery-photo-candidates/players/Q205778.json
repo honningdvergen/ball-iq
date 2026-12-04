@@ -1,0 +1,434 @@
+{
+ "id": "Q205778",
+ "name": "Pavel Pogrebnyak",
+ "era": "stopped in 2015 or later",
+ "rank": 1914,
+ "category": "Pavel Pogrebnyak",
+ "categoriesOnRecord": [
+  "Pavel Pogrebnyak"
+ ],
+ "p18": [
+  "Pavel Pogrebnyak Euro 2012.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pavel Pogrebnyak"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "DINAMO MOSKVA VS. KRYLYA SOVETOV 0 - 1 11.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pogrebnyak 2012-05-06 09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pogrebnyak_2012-05-06_09.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pogrebnyak_2012-05-06_09.jpg/500px-Pogrebnyak_2012-05-06_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1930,
+    "h": 2895,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Pogrebnyak_2012-05-06_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Maksim Sidorov",
+   "date": "2012-05-06",
+   "object": "Pogrebnyak 2012-05-06 09",
+   "desc": "Pavel Pogrebnyak against Sunderland, 6th May 2012",
+   "cats": [
+    "Pavel Pogrebnyak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Pogrebnyak"
+    ]
+   ],
+   "photoKey": "pogrebnyak2012050609",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Pogrebnyak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1930 x 2895: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Pavel Pogrebnyak Reading FC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavel_Pogrebnyak_Reading_FC.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Pavel_Pogrebnyak_Reading_FC.jpg/500px-Pavel_Pogrebnyak_Reading_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 790,
+    "original": false
+   },
+   "original": {
+    "w": 1789,
+    "h": 2826,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Pavel_Pogrebnyak_Reading_FC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Nick from Bristol, UK",
+   "date": "2013-05-04 15:07",
+   "object": "Pavel Pogrebnyak Reading FC",
+   "desc": "Pavel Pogrebnyak playing for Reading against Fulham in May 2013.",
+   "cats": [
+    "Pavel Pogrebnyak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Pogrebnyak"
+    ]
+   ],
+   "photoKey": "pavelpogrebnyakreadingfc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Pogrebnyak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1789 x 2826: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "SM-Tosno (11).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-Tosno_(11).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/SM-Tosno_%2811%29.jpg/500px-SM-Tosno_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 522,
+    "original": false
+   },
+   "original": {
+    "w": 825,
+    "h": 861,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/SM-Tosno_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-04-01 00:58:23",
+   "object": "SM-Tosno (11)",
+   "desc": "Pavel Pogrebnyak",
+   "cats": [
+    "Pavel Pogrebnyak",
+    "Spartak Moscow VS. Tosno 31 March 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Pogrebnyak"
+    ]
+   ],
+   "photoKey": "smtosno11",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Pogrebnyak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "825 x 861: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "SM-Tosno (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-Tosno_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/SM-Tosno_%284%29.jpg/500px-SM-Tosno_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 714,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/SM-Tosno_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-04-01 00:59:53",
+   "object": "SM-Tosno (4)",
+   "desc": "Pavel Pogrebnyak",
+   "cats": [
+    "Pavel Pogrebnyak",
+    "Spartak Moscow VS. Tosno 31 March 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Pogrebnyak"
+    ]
+   ],
+   "photoKey": "smtosno4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Pogrebnyak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "700 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Rostov-Dinamo17 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rostov-Dinamo17_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rostov-Dinamo17_%284%29.jpg/500px-Rostov-Dinamo17_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 726,
+    "original": false
+   },
+   "original": {
+    "w": 612,
+    "h": 889,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Rostov-Dinamo17_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2017-08-12 14:07:22",
+   "object": "Rostov-Dinamo17 (4)",
+   "desc": "Pavel Pogrebnyak",
+   "cats": [
+    "Pavel Pogrebnyak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Pogrebnyak"
+    ]
+   ],
+   "photoKey": "rostovdinamo174",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Pogrebnyak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "612 x 889: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Pavel Pogrebnyak Tosno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pavel_Pogrebnyak_Tosno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Pavel_Pogrebnyak_Tosno.jpg/500px-Pavel_Pogrebnyak_Tosno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 815,
+    "original": false
+   },
+   "original": {
+    "w": 509,
+    "h": 830,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Pavel_Pogrebnyak_Tosno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-04-08 21:03:04",
+   "object": "Pavel Pogrebnyak Tosno",
+   "desc": "Дубль Погребняка не помог «Тосно» обыграть «Урал»",
+   "cats": [
+    "Pavel Pogrebnyak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Pogrebnyak"
+    ]
+   ],
+   "photoKey": "pavelpogrebnyaktosno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Pogrebnyak\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "509 x 830: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Dinamo-Loc2015 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dinamo-Loc2015_(3).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Dinamo-Loc2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 417,
+    "h": 593,
+    "original": true
+   },
+   "original": {
+    "w": 417,
+    "h": 593,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Dinamo-Loc2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-12-06 14:25:47",
+   "object": "Dinamo-Loc2015 (3)",
+   "desc": "Pavel Pogrebnyak",
+   "cats": [
+    "Pavel Pogrebnyak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Pogrebnyak"
+    ]
+   ],
+   "photoKey": "dinamoloc20153",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Pogrebnyak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "417 x 593: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Din-SM 2017 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Din-SM_2017_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Din-SM_2017_1.jpg/500px-Din-SM_2017_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 445,
+    "original": false
+   },
+   "original": {
+    "w": 898,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Din-SM_2017_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2017-07-22",
+   "object": "Din-SM 2017 1",
+   "desc": "Pavel Pogrebnyak",
+   "cats": [
+    "Pavel Pogrebnyak"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Pogrebnyak"
+    ]
+   ],
+   "photoKey": "dinsm20171",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Pogrebnyak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "898 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "SM-Tosno (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-Tosno_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/SM-Tosno_%285%29.jpg/500px-SM-Tosno_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 857,
+    "original": false
+   },
+   "original": {
+    "w": 583,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/SM-Tosno_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-04-01 01:00:23",
+   "object": "SM-Tosno (5)",
+   "desc": "Pavel Pogrebnyak",
+   "cats": [
+    "Pavel Pogrebnyak",
+    "Spartak Moscow VS. Tosno 31 March 2018"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pavel Pogrebnyak"
+    ]
+   ],
+   "photoKey": "smtosno5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pavel Pogrebnyak\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "583 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 9,
+ "at": "2026-12-04T17:00:15.719Z"
+}
