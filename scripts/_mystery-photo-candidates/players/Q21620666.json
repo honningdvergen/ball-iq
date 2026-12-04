@@ -242,5 +242,109 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:24.625Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 38,
+  "removed": {
+   "already in his lists": 21,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 4,
+   "the same photograph twice": 1,
+   "face: more than one face": 3,
+   "face: soft or blurred face": 2,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 7,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 58 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_(_8._Februar_2017)_58_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_58_%28cropped%29.jpg/500px-UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_58_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 805,
+     "original": false
+    },
+    "original": {
+     "w": 726,
+     "h": 1169,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/UEFA_Youth_League_FC_Salzburg_gegen_Manchester_City_FC_%28_8._Februar_2017%29_58_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2017-02-08 19:48:18",
+    "object": "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2017) 58 (cropped)",
+    "desc": "Uefa Youth league Play off match",
+    "cats": [
+     "FC Salzburg gegen Manchester City FC (UEFA Youth League U19)",
+     "Oliver Filip in 2017",
+     "Tosin Adarabioyo in 2017"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Tosin Adarabioyo",
+      "Tosin Adarabioyo by year",
+      "Tosin Adarabioyo in 2017"
+     ]
+    ],
+    "photoKey": "uefayouthleaguefcsalzburggegenmanchestercityfc8februar201758",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Tosin Adarabioyo in 2017\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2017, after he was 15",
+     "726 x 1169: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -10,
+      "roll": -4,
+      "eyes": 2,
+      "noseOffset": 0.07,
+      "sharp": 677,
+      "quality": null,
+      "lum": 91,
+      "faceShare": 0.42,
+      "pitch": 2,
+      "faces": 1,
+      "facePx": 148
+     },
+     "face": {
+      "x": 0.2882091999053955,
+      "y": 0.11876081675291061,
+      "w": 0.29501867294311523,
+      "h": 0.18318265676498413,
+      "conf": 0.8769025802612305
+     },
+     "crop": {
+      "x": 0.1112,
+      "y": 0,
+      "s": 0.7024,
+      "side": 510,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 57,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T09:53:52.472Z",
+  "sharpFloor": 600
  }
 }

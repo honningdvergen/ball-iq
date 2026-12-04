@@ -459,5 +459,21 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:25.221Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 25,
+  "removed": {
+   "already in his lists": 8,
+   "a scene, by its name": 2,
+   "also in another person's category": 13,
+   "under 400 px, or very wide": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T09:53:57.960Z",
+  "sharpFloor": 600
  }
 }

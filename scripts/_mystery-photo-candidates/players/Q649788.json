@@ -111,5 +111,107 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:39.852Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 35,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 18,
+   "the same photograph twice": 2,
+   "under 400 px, or very wide": 2,
+   "face: profile: not facing the camera": 4,
+   "face: soft or blurred face": 2,
+   "not sharp enough (under 600)": 1
+  },
+  "measured": 8,
+  "kept": 1,
+  "list": [
+   {
+    "order": 2,
+    "file": "Juanmi (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Juanmi_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Juanmi_%28cropped%29.jpg/500px-Juanmi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1058,
+     "original": false
+    },
+    "original": {
+     "w": 1088,
+     "h": 2303,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Juanmi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 2.0",
+    "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+    "date": "2012-07-06 21:40",
+    "object": "Juanmi (cropped)",
+    "desc": "U-19 Portugal vs Spain.",
+    "cats": [
+     "Juanmi",
+     "Men of Spain in 2012",
+     "Portugal U-19 - Spain U-19, 6 July 2012"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Juanmi"
+     ]
+    ],
+    "photoKey": "juanmi",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Juanmi\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2012, after he was 15",
+     "1088 x 2303: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -20,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.17,
+      "sharp": 688,
+      "quality": null,
+      "lum": 119,
+      "faceShare": 0.42,
+      "pitch": 0,
+      "faces": 1,
+      "facePx": 114
+     },
+     "face": {
+      "x": 0.3881632089614868,
+      "y": 0.09355716407299042,
+      "w": 0.22860270738601685,
+      "h": 0.10805130004882812,
+      "conf": 0.9013112187385559
+     },
+     "crop": {
+      "x": 0.2693,
+      "y": 0.0055,
+      "s": 0.5443,
+      "side": 592,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 46,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T09:56:10.405Z",
+  "sharpFloor": 600
  }
 }
