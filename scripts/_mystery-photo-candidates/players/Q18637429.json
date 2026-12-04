@@ -896,5 +896,19 @@
   "clean": 4,
   "best": "Serhou Guirassy 1. FC Köln (32881367617).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"serhou guirassy\" filetype:bitmap filew:>499"
+  ],
+  "found": 102,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 91
+  },
+  "added": 0,
+  "at": "2026-12-04T05:58:12.826Z"
  }
 }

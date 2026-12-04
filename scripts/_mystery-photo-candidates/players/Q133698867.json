@@ -97,18 +97,106 @@
     "score": 60,
     "rank": 1
    }
+  },
+  {
+   "order": 2,
+   "file": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-111.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-111.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-111.jpg/500px-Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 19:11:06",
+   "object": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-111",
+   "desc": "Yan Diomande during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)",
+    "Yan Diomande"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "yandiomandecotedivoirevecuador14june2026111",
+   "photoNumber": null,
+   "query": "yan diomande",
+   "passed": [
+    "found by a search of all of Commons for \"yan diomande\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-153.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-153.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-153.jpg/500px-Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Yan_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 19:37:45",
+   "object": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-153",
+   "desc": "Yan Diomande during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)",
+    "Yan Diomande"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "yandiomandecotedivoirevecuador14june2026153",
+   "photoNumber": null,
+   "query": "yan diomande",
+   "passed": [
+    "found by a search of all of Commons for \"yan diomande\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T18:37:43.562Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T03:36:10.058Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 1,
-  "clean": 0,
-  "best": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-17 (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"yan diomande\" filetype:bitmap filew:>499"
+  ],
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's whole name": 2,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 2,
+  "at": "2026-12-04T05:55:58.318Z"
  }
 }
