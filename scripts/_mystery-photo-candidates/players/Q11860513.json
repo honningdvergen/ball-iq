@@ -93,6 +93,16 @@
    "Glen Kamara (10456048444).jpg",
    "description: another player's last name",
    "yildiz"
+  ],
+  [
+   "Kamara@ (cropped).jpg",
+   "depicts: description: another player's last name",
+   "west"
+  ],
+  [
+   "Kamara@.jpg",
+   "depicts: description: another player's last name",
+   "west"
   ]
  ],
  "candidates": [
@@ -256,5 +266,16 @@
   "list": [],
   "at": "2026-12-04T12:18:58.351Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q11860513 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "description: another player's last name": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:16:46.223Z"
  }
 }

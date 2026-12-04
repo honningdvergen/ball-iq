@@ -184,6 +184,16 @@
    "Geoffrey Kondogbia 2019.jpg",
    "description: another player's last name",
    "valencia"
+  ],
+  [
+   "Real Madrid v Sevilla 10 February 2013 12.JPG",
+   "depicts: also in a category of another player (\"José Antonio Reyes\")",
+   ""
+  ],
+  [
+   "Real Madrid v Sevilla Kondogbia.JPG",
+   "depicts: also in a category of another player (\"José Antonio Reyes\")",
+   ""
   ]
  ],
  "candidates": [],
@@ -277,5 +287,16 @@
   "list": [],
   "at": "2026-12-04T11:53:53.846Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q724147 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:09:10.117Z"
  }
 }

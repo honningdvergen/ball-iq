@@ -152,5 +152,13 @@
   "list": [],
   "at": "2026-12-04T12:16:10.819Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q59915117 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T23:14:09.271Z"
  }
 }

@@ -278,20 +278,131 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "FC Red Bull Salzburg gegen FK Austria Wien (19. März 2017) 50.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_FK_Austria_Wien_(19._M%C3%A4rz_2017)_50.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/FC_Red_Bull_Salzburg_gegen_FK_Austria_Wien_%2819._M%C3%A4rz_2017%29_50.jpg/500px-FC_Red_Bull_Salzburg_gegen_FK_Austria_Wien_%2819._M%C3%A4rz_2017%29_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 622,
+    "original": false
+   },
+   "original": {
+    "w": 1522,
+    "h": 1892,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/FC_Red_Bull_Salzburg_gegen_FK_Austria_Wien_%2819._M%C3%A4rz_2017%29_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2017-03-19 17:10:43",
+   "object": "FC Red Bull Salzburg gegen FK Austria Wien (19. März 2017) 50",
+   "desc": "league match Austrian Bundesliga",
+   "cats": [
+    "FC Red Bull Salzburg gegen FK Austria Wien (19. März 2017)",
+    "Jens Stryger Larsen"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenfkaustriawien19marz201750",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1522 x 1892: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "ÖFB-Cup Halbfinale FC RB Salzburg gegen FK Austria Wien 22.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%96FB-Cup_Halbfinale_FC_RB_Salzburg_gegen_FK_Austria_Wien_22.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%C3%96FB-Cup_Halbfinale_FC_RB_Salzburg_gegen_FK_Austria_Wien_22.JPG/500px-%C3%96FB-Cup_Halbfinale_FC_RB_Salzburg_gegen_FK_Austria_Wien_22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 406,
+    "original": false
+   },
+   "original": {
+    "w": 3273,
+    "h": 2656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%C3%96FB-Cup_Halbfinale_FC_RB_Salzburg_gegen_FK_Austria_Wien_22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2016-04-20 18:56:08",
+   "object": "ÖFB-Cup Halbfinale FC RB Salzburg gegen FK Austria Wien 22",
+   "desc": "Cup semifinal match",
+   "cats": [
+    "Jens Stryger Larsen",
+    "Lucas Venuto in 2016",
+    "ÖFB-Cup Halbfinale FC RB Salzburg gegen FK Austria Wien (20. April 2016)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ofbcuphalbfinalefcrbsalzburggegenfkaustriawien22",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3273 x 2656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "ÖFB-Cup Halbfinale FC Salzburg gegen FK Austria Wien 44.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%96FB-Cup_Halbfinale_FC_Salzburg_gegen_FK_Austria_Wien_44.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%C3%96FB-Cup_Halbfinale_FC_Salzburg_gegen_FK_Austria_Wien_44.JPG/500px-%C3%96FB-Cup_Halbfinale_FC_Salzburg_gegen_FK_Austria_Wien_44.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 392,
+    "original": false
+   },
+   "original": {
+    "w": 3193,
+    "h": 2506,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%C3%96FB-Cup_Halbfinale_FC_Salzburg_gegen_FK_Austria_Wien_44.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2016-04-20 19:33:22",
+   "object": "ÖFB-Cup Halbfinale FC Salzburg gegen FK Austria Wien 44",
+   "desc": "cup match Austria",
+   "cats": [
+    "Jens Stryger Larsen",
+    "ÖFB-Cup Halbfinale FC RB Salzburg gegen FK Austria Wien (20. April 2016)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ofbcuphalbfinalefcsalzburggegenfkaustriawien44",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "3193 x 2506: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T02:28:14.543Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:24:43.419Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -351,5 +462,50 @@
   "list": [],
   "at": "2026-12-04T12:13:10.893Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "ÖFB-Cup Halbfinale FC Salzburg gegen FK Austria Wien 21.JPG",
+   "depicts: also in a category of another player (\"Andreas Ulmer in 2016\")",
+   ""
+  ],
+  [
+   "ÖFB-Cup Halbfinale FC Salzburg gegen FK Austria Wien 38.JPG",
+   "depicts: also in a category of another player (\"Naby Keita in 2016\")",
+   ""
+  ],
+  [
+   "Red Bull Salzburg gegen FK Austria Wien 08.JPG",
+   "depicts: also in a category of another player (\"Kevin Kampl in 2014\")",
+   ""
+  ],
+  [
+   "ÖFB-Cup Halbfinale FC Salzburg gegen FK Austria Wien 36.JPG",
+   "depicts: also in a category of another player (\"Naby Keita in 2016\")",
+   ""
+  ],
+  [
+   "ÖFB-Cup Halbfinale FC Salzburg gegen FK Austria Wien 35.JPG",
+   "depicts: also in a category of another player (\"Naby Keita in 2016\")",
+   ""
+  ],
+  [
+   "ÖFB-Cup Halbfinale FC Salzburg gegen FK Austria Wien 37.JPG",
+   "depicts: also in a category of another player (\"Naby Keita in 2016\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q137369 filetype:bitmap filew:>499",
+  "found": 30,
+  "removed": {
+   "it depicts another player too": 9,
+   "already in his list, or already set aside there": 11,
+   "also in another person's category": 6,
+   "under 400 px, or very wide": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T23:13:16.257Z"
  }
 }

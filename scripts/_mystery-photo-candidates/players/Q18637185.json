@@ -63,6 +63,21 @@
    "Sofiane Boufal v Augsburg 2017.jpg",
    "description: another player's last name",
    "lewis"
+  ],
+  [
+   "Southampton FC versus FC Augsburg (35556145883).jpg",
+   "depicts: description: another player's last name",
+   "lewis"
+  ],
+  [
+   "Southampton FC versus FC Augsburg (35556146193).jpg",
+   "depicts: description: another player's last name",
+   "lewis"
+  ],
+  [
+   "Southampton FC versus FC Augsburg (35556145223).jpg",
+   "depicts: description: another player's last name",
+   "lewis"
   ]
  ],
  "candidates": [
@@ -137,20 +152,250 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Southampton FC versus Sevilla (35555607634).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35555607634).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Southampton_FC_versus_Sevilla_%2835555607634%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835555607634%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3217,
+    "h": 2145,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Southampton_FC_versus_Sevilla_%2835555607634%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:41",
+   "object": "Southampton FC versus Sevilla (35555607634)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Sofiane Boufal",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35555607634",
+   "photoNumber": "35555607634",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3217 x 2145: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Southampton FC versus Sevilla (35583207523).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(35583207523).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Southampton_FC_versus_Sevilla_%2835583207523%29.jpg/500px-Southampton_FC_versus_Sevilla_%2835583207523%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3364,
+    "h": 2243,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Southampton_FC_versus_Sevilla_%2835583207523%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:41",
+   "object": "Southampton FC versus Sevilla (35583207523)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Sofiane Boufal",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla35583207523",
+   "photoNumber": "35583207523",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3364 x 2243: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Southampton FC versus FC Augsburg (35512315524).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_FC_Augsburg_(35512315524).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Southampton_FC_versus_FC_Augsburg_%2835512315524%29.jpg/500px-Southampton_FC_versus_FC_Augsburg_%2835512315524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2929,
+    "h": 1953,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Southampton_FC_versus_FC_Augsburg_%2835512315524%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-02 20:21",
+   "object": "Southampton FC versus FC Augsburg (35512315524)",
+   "desc": "Pre-season friendly Wednesday 2 August 2017 Image by Steve Hogg",
+   "cats": [
+    "Sofiane Boufal",
+    "Southampton vs FC Augsburg, 2 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversusfcaugsburg35512315524",
+   "photoNumber": "35512315524",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2929 x 1953: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Southampton FC versus FC Augsburg (36211433101).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_FC_Augsburg_(36211433101).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Southampton_FC_versus_FC_Augsburg_%2836211433101%29.jpg/500px-Southampton_FC_versus_FC_Augsburg_%2836211433101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5038,
+    "h": 3359,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Southampton_FC_versus_FC_Augsburg_%2836211433101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-02 20:20",
+   "object": "Southampton FC versus FC Augsburg (36211433101)",
+   "desc": "Pre-season friendly Wednesday 2 August 2017 Image by Steve Hogg",
+   "cats": [
+    "Sofiane Boufal",
+    "Southampton vs FC Augsburg, 2 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversusfcaugsburg36211433101",
+   "photoNumber": "36211433101",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "5038 x 3359: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Southampton FC versus Sevilla (36346324676).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36346324676).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Southampton_FC_versus_Sevilla_%2836346324676%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836346324676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4358,
+    "h": 2905,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Southampton_FC_versus_Sevilla_%2836346324676%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:41",
+   "object": "Southampton FC versus Sevilla (36346324676)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Sofiane Boufal",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36346324676",
+   "photoNumber": "36346324676",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4358 x 2905: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Southampton FC versus Sevilla (36346327746).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southampton_FC_versus_Sevilla_(36346327746).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Southampton_FC_versus_Sevilla_%2836346327746%29.jpg/500px-Southampton_FC_versus_Sevilla_%2836346327746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3555,
+    "h": 2370,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Southampton_FC_versus_Sevilla_%2836346327746%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Solent Creatives from Southampton, United KIngdom",
+   "date": "2017-08-05 15:41",
+   "object": "Southampton FC versus Sevilla (36346327746)",
+   "desc": "Image by Steve Hogg",
+   "cats": [
+    "Sofiane Boufal",
+    "Southampton vs Sevilla, 5 August 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "southamptonfcversussevilla36346327746",
+   "photoNumber": "36346327746",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3555 x 2370: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T18:39:37.842Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:19:39.792Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -231,5 +476,16 @@
   "list": [],
   "at": "2026-12-04T11:54:12.043Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18637185 filetype:bitmap filew:>499",
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "description: another player's last name": 3
+  },
+  "added": 6,
+  "at": "2026-12-04T23:09:18.120Z"
  }
 }

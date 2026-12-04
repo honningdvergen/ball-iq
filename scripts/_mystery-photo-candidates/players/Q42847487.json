@@ -59,6 +59,11 @@
    "Billy Gilmour 2021-08-07 1.jpg",
    "description: another player's last name",
    "james"
+  ],
+  [
+   "Espana-escocia-sub19-80 (32156103257).jpg",
+   "depicts: also in a category of another player (\"Sergio Gómez Martín\")",
+   ""
   ]
  ],
  "candidates": [
@@ -259,20 +264,179 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Chelsea 2 Sheffield Utd 2 (48655103818).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Sheffield_Utd_2_(48655103818).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Chelsea_2_Sheffield_Utd_2_%2848655103818%29.jpg/500px-Chelsea_2_Sheffield_Utd_2_%2848655103818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 2874,
+    "h": 3592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chelsea_2_Sheffield_Utd_2_%2848655103818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-08-31 15:44",
+   "object": "Chelsea 2 Sheffield Utd 2 (48655103818)",
+   "desc": "31.8.19",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Chelsea vs. Sheffield United - 31 August 2019",
+    "Men wearing blue association football jerseys",
+    "Number 28 on association football kits",
+    "Number 47 on association football kits"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2sheffieldutd248655103818",
+   "photoNumber": "48655103818",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2874 x 3592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Espana-escocia-sub19-16 (46374467514).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Espana-escocia-sub19-16_(46374467514).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Espana-escocia-sub19-16_%2846374467514%29.jpg/500px-Espana-escocia-sub19-16_%2846374467514%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2667,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Espana-escocia-sub19-16_%2846374467514%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pedro Semitiel from Cehegín, España",
+   "date": "2019-02-14 12:11",
+   "object": "Espana-escocia-sub19-16 (46374467514)",
+   "desc": "espana-escocia-sub19-16",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Men with association football balls",
+    "Number 10 on association football kits",
+    "Spain U19 v Scotland U19, 14 February 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "espanaescociasub191646374467514",
+   "photoNumber": "46374467514",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2667 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Espana-escocia-sub19-16 (46374467514) (gilmour).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Espana-escocia-sub19-16_(46374467514)_(gilmour).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Espana-escocia-sub19-16_%2846374467514%29_%28gilmour%29.jpg/500px-Espana-escocia-sub19-16_%2846374467514%29_%28gilmour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 583,
+    "original": false
+   },
+   "original": {
+    "w": 844,
+    "h": 984,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Espana-escocia-sub19-16_%2846374467514%29_%28gilmour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pedro Semitiel from Cehegín, España",
+   "date": "2019-02-14 12:11",
+   "object": "Espana-escocia-sub19-16 (46374467514) (gilmour)",
+   "desc": "espana-escocia-sub19-16",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Male people wearing blue association football jerseys",
+    "Number 10 on association football kits",
+    "Spain U19 v Scotland U19, 14 February 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "espanaescociasub191646374467514gilmour",
+   "photoNumber": "46374467514",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "844 x 984: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Espana-escocia-sub19-3 (32156296097) (gilmour).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Espana-escocia-sub19-3_(32156296097)_(gilmour).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Espana-escocia-sub19-3_%2832156296097%29_%28gilmour%29.jpg/500px-Espana-escocia-sub19-3_%2832156296097%29_%28gilmour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 573,
+    "original": false
+   },
+   "original": {
+    "w": 529,
+    "h": 606,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Espana-escocia-sub19-3_%2832156296097%29_%28gilmour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Pedro Semitiel from Cehegín, España",
+   "date": "2019-02-14 11:59",
+   "object": "Espana-escocia-sub19-3 (32156296097) (gilmour)",
+   "desc": "espana-escocia-sub19-3",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Men wearing blue association football jerseys",
+    "Number 10 on association football kits",
+    "Spain U19 v Scotland U19, 14 February 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "espanaescociasub19332156296097gilmour",
+   "photoNumber": "32156296097",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "529 x 606: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T02:29:30.459Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:26:33.511Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -355,5 +519,16 @@
   "list": [],
   "at": "2026-12-04T12:15:56.743Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q42847487 filetype:bitmap filew:>499",
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "also in another person's category": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T23:14:02.198Z"
  }
 }

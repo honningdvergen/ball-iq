@@ -153,5 +153,15 @@
   "list": [],
   "at": "2026-12-04T12:12:54.195Z",
   "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q106313163 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "it depicts another player too": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:13:07.272Z"
  }
 }

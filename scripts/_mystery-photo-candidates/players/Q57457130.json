@@ -195,5 +195,24 @@
   "list": [],
   "at": "2026-12-04T12:18:30.333Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "GAE - Ajax - 52788474930.jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q57457130 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:16:12.201Z"
  }
 }

@@ -173,5 +173,15 @@
   "list": [],
   "at": "2026-12-04T12:17:18.780Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q41932444 filetype:bitmap filew:>499",
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 15
+  },
+  "added": 0,
+  "at": "2026-12-04T23:15:21.418Z"
  }
 }

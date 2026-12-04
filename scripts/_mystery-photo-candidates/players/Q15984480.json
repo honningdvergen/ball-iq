@@ -69,6 +69,16 @@
    "Alfred Gomis.jpg",
    "description: another player's last name",
    "meazza"
+  ],
+  [
+   "Médaille CAN (7).jpg",
+   "depicts: also in a category of another player (\"Mohamed Salah\")",
+   ""
+  ],
+  [
+   "Finales CAN 2021 (60).jpg",
+   "depicts: also in a category of another player (\"Keita Baldé\")",
+   ""
   ]
  ],
  "candidates": [],
@@ -163,5 +173,17 @@
   "list": [],
   "at": "2026-12-04T12:17:34.363Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15984480 filetype:bitmap filew:>499",
+  "found": 38,
+  "removed": {
+   "it depicts another player too": 29,
+   "already in his list, or already set aside there": 7,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:15:44.169Z"
  }
 }

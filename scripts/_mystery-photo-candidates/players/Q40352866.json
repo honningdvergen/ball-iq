@@ -164,5 +164,37 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:42:40.212Z"
+ },
+ "doubts": [
+  [
+   "Francia-usa-58.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Mickaël Cuisance.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-59.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Mickaël Cuisance (cropped).jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q40352866 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "description: another player's last name": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T23:16:24.231Z"
  }
 }

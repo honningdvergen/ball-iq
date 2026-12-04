@@ -202,5 +202,15 @@
   "list": [],
   "at": "2026-12-04T12:17:48.328Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17410409 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:15:52.192Z"
  }
 }

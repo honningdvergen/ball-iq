@@ -121,20 +121,90 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09) 16 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_(Testspiel_2022-07-09)_16_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_%28Testspiel_2022-07-09%29_16_%28cropped%29.jpg/500px-FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_%28Testspiel_2022-07-09%29_16_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 720,
+    "original": false
+   },
+   "original": {
+    "w": 1102,
+    "h": 1587,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_%28Testspiel_2022-07-09%29_16_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-07-09 14:17:39",
+   "object": "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09) 16 (cropped)",
+   "desc": "Vorbereitungsspiel für die Saison 2022/23",
+   "cats": [
+    "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09)",
+    "Justin Bijlow"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfeyenoordrotterdamtestspiel2022070916",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1102 x 1587: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_(Testspiel_2022-07-09)_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_%28Testspiel_2022-07-09%29_01.jpg/500px-FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_%28Testspiel_2022-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 878,
+    "original": false
+   },
+   "original": {
+    "w": 1475,
+    "h": 2589,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/FC_RB_Salzburg_gegen_Feyenoord_Rotterdam_%28Testspiel_2022-07-09%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-07-09 14:17:39",
+   "object": "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09) 01",
+   "desc": "Vorbereitungsspiel für die Saison 2022/23",
+   "cats": [
+    "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09)",
+    "Justin Bijlow"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcrbsalzburggegenfeyenoordrotterdamtestspiel2022070901",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1475 x 2589: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T02:30:22.482Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:27:11.438Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -192,5 +262,29 @@
   "list": [],
   "at": "2026-12-04T12:16:52.573Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09) 23.jpg",
+   "depicts: also in a category of another player (\"Benjamin Šeško in 2022\")",
+   ""
+  ],
+  [
+   "FC RB Salzburg gegen Feyenoord Rotterdam (Testspiel 2022-07-09) 17.jpg",
+   "depicts: also in a category of another player (\"Benjamin Šeško in 2022\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q36318897 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "it depicts another player too": 1,
+   "the same photograph twice": 1,
+   "also in another person's category": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T23:14:50.205Z"
  }
 }
