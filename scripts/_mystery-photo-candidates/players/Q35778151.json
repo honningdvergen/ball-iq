@@ -2027,5 +2027,22 @@
   },
   "added": 0,
   "at": "2026-12-04T07:36:44.720Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 123,
+  "removed": {
+   "already in his lists": 84,
+   "also in another person's category": 34,
+   "a scene, by its text": 3,
+   "under 400 px, or very wide": 1,
+   "face: low face confidence": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T10:07:35.477Z",
+  "sharpFloor": 600
  }
 }

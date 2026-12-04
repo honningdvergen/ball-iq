@@ -883,5 +883,282 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:42.486Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 656,
+  "removed": {
+   "already in his lists": 116,
+   "under 400 px, or very wide": 118,
+   "also in another person's category": 196,
+   "a scene, by its text": 1,
+   "its text names another player": 4,
+   "face: profile: not facing the camera": 84,
+   "face: no face": 52,
+   "face: more than one face": 31,
+   "face: soft or blurred face": 20,
+   "not sharp enough (under 300)": 4,
+   "face: low face confidence": 12,
+   "face: offCentre": 4,
+   "face: crop: tight": 2,
+   "face: lookingDown": 7,
+   "face: a scene, not a portrait (\"Supporters\")": 2
+  },
+  "measured": 221,
+  "kept": 3,
+  "list": [
+   {
+    "order": 169,
+    "file": "FC Salzburg versusFC Viitorul Constanța (24. August 2017) 45.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_versusFC_Viitorul_Constan%C8%9Ba_(24._August_2017)_45.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/FC_Salzburg_versusFC_Viitorul_Constan%C8%9Ba_%2824._August_2017%29_45.jpg/500px-FC_Salzburg_versusFC_Viitorul_Constan%C8%9Ba_%2824._August_2017%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 631,
+     "original": false
+    },
+    "original": {
+     "w": 1793,
+     "h": 2264,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/FC_Salzburg_versusFC_Viitorul_Constan%C8%9Ba_%2824._August_2017%29_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2017-08-24 19:53:49",
+    "object": "FC Salzburg versusFC Viitorul Constanța (24. August 2017) 45",
+    "desc": "EL play off 2nd leg",
+    "cats": [
+     "Amadou Haidara in 2017",
+     "FC Salzburg gegen FC Viitorul Constanța (24. August 2017)"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Amadou Haidara",
+      "Amadou Haidara by year",
+      "Amadou Haidara in 2017"
+     ]
+    ],
+    "photoKey": "fcsalzburgversusfcviitorulconstanta24august201745",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Amadou Haidara in 2017\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2017, after he was 15",
+     "1793 x 2264: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -3,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.005,
+      "sharp": 2103,
+      "quality": null,
+      "lum": 115,
+      "faceShare": 0.42,
+      "pitch": 7,
+      "faces": 1,
+      "facePx": 140
+     },
+     "face": {
+      "x": 0.3499915897846222,
+      "y": 0.14336085319519043,
+      "w": 0.2792975604534149,
+      "h": 0.22128021717071533,
+      "conf": 0.711022138595581
+     },
+     "crop": {
+      "x": 0.1633,
+      "y": 0,
+      "s": 0.665,
+      "side": 1192,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 79,
+     "rank": 1
+    }
+   },
+   {
+    "order": 85,
+    "file": "FC Salzburg FK Roter Stern Belgrad 24.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_FK_Roter_Stern_Belgrad_24.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/FC_Salzburg_FK_Roter_Stern_Belgrad_24.jpg/500px-FC_Salzburg_FK_Roter_Stern_Belgrad_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 800,
+     "original": false
+    },
+    "original": {
+     "w": 1378,
+     "h": 2206,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/FC_Salzburg_FK_Roter_Stern_Belgrad_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2018-08-29 19:06:25",
+    "object": "FC Salzburg FK Roter Stern Belgrad 24",
+    "desc": "CL play off 2nd leg",
+    "cats": [
+     "Amadou Haidara in 2018",
+     "FC Salzburg gegen FK Roter Stern Belgrad (CL PLay off 29. August 2018)"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Amadou Haidara",
+      "Amadou Haidara by year",
+      "Amadou Haidara in 2018"
+     ]
+    ],
+    "photoKey": "fcsalzburgfkrotersternbelgrad24",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Amadou Haidara in 2018\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2018, after he was 15",
+     "1378 x 2206: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -25,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.189,
+      "sharp": 914,
+      "quality": null,
+      "lum": 125,
+      "faceShare": 0.42,
+      "pitch": 11,
+      "faces": 1,
+      "facePx": 119
+     },
+     "face": {
+      "x": 0.19028940796852112,
+      "y": 0.10818857699632645,
+      "w": 0.23757478594779968,
+      "h": 0.1485176980495453,
+      "conf": 0.8405888080596924
+     },
+     "crop": {
+      "x": 0.0759,
+      "y": 0,
+      "s": 0.5657,
+      "side": 779,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 40,
+     "rank": 2
+    }
+   },
+   {
+    "order": 114,
+    "file": "Wolfsberger AC gegen FC Red Bull Salzburg (15. Apr. 2017) 26.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wolfsberger_AC_gegen_FC_Red_Bull_Salzburg_(15._Apr._2017)_26.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Wolfsberger_AC_gegen_FC_Red_Bull_Salzburg_%2815._Apr._2017%29_26.jpg/500px-Wolfsberger_AC_gegen_FC_Red_Bull_Salzburg_%2815._Apr._2017%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 613,
+     "original": false
+    },
+    "original": {
+     "w": 1595,
+     "h": 1954,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Wolfsberger_AC_gegen_FC_Red_Bull_Salzburg_%2815._Apr._2017%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2017-04-15 15:59:01",
+    "object": "Wolfsberger AC gegen FC Red Bull Salzburg (15. Apr. 2017) 26",
+    "desc": "Austrian Bundesliga league match",
+    "cats": [
+     "Amadou Haidara in 2017",
+     "Wolfsberger AC gegen FC Red Bull Salzburg (15. April 2017)"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Amadou Haidara",
+      "Amadou Haidara by year",
+      "Amadou Haidara in 2017"
+     ]
+    ],
+    "photoKey": "wolfsbergeracgegenfcredbullsalzburg15apr201726",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Amadou Haidara in 2017\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2017, after he was 15",
+     "1595 x 1954: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 19,
+      "roll": -6,
+      "eyes": 2,
+      "noseOffset": 0.147,
+      "sharp": 335,
+      "quality": null,
+      "lum": 152,
+      "faceShare": 0.42,
+      "pitch": 14,
+      "faces": 1,
+      "facePx": 113
+     },
+     "face": {
+      "x": 0.4306149184703827,
+      "y": 0.15202313661575317,
+      "w": 0.2264794409275055,
+      "h": 0.18468308448791504,
+      "conf": 0.7592381834983826
+     },
+     "crop": {
+      "x": 0.2382,
+      "y": 0.0012,
+      "s": 0.5392,
+      "side": 860,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 29,
+     "rank": 3
+    }
+   }
+  ],
+  "at": "2026-12-04T10:07:03.144Z",
+  "sharpFloor": 300
  }
 }

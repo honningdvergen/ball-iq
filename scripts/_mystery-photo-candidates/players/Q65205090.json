@@ -163,5 +163,612 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:36:45.379Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 104,
+  "removed": {
+   "already in his lists": 8,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 29,
+   "the same photograph twice": 4,
+   "a scene, by its text": 1,
+   "description: another player's last name": 4,
+   "face: profile: not facing the camera": 14,
+   "face: no face": 12,
+   "face: lookingDown": 2,
+   "face: more than one face": 11,
+   "face: soft or blurred face": 6,
+   "not sharp enough (under 600)": 3,
+   "face: low face confidence": 2
+  },
+  "measured": 57,
+  "kept": 7,
+  "list": [
+   {
+    "order": 23,
+    "file": "B24AMSM0187.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0187.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/B24AMSM0187.jpg/500px-B24AMSM0187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 655,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2202,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/B24AMSM0187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "feguifoot",
+    "date": "2024-01-14",
+    "object": "B24AMSM0187",
+    "desc": "Сборная Гвинеи",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Ilaix Moriba in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ilaix Moriba",
+      "Ilaix Moriba by year",
+      "Ilaix Moriba in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm0187",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Ilaix Moriba in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2202: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 1,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.006,
+      "sharp": 1853,
+      "quality": null,
+      "lum": 173,
+      "faceShare": 0.42,
+      "pitch": 4,
+      "faces": 1,
+      "facePx": 105
+     },
+     "face": {
+      "x": 0.37936338782310486,
+      "y": 0.1520261913537979,
+      "w": 0.21078231930732727,
+      "h": 0.16089610755443573,
+      "conf": 0.926669716835022
+     },
+     "crop": {
+      "x": 0.2324,
+      "y": 0.0209,
+      "s": 0.5019,
+      "side": 843,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 82,
+     "rank": 1
+    }
+   },
+   {
+    "order": 25,
+    "file": "B24AMSM0188 (53464612925).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0188_(53464612925).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/B24AMSM0188_%2853464612925%29.jpg/500px-B24AMSM0188_%2853464612925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 616,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2069,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/B24AMSM0188_%2853464612925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2024-01-14 23:14",
+    "object": "B24AMSM0188 (53464612925)",
+    "desc": "B24AMSM0188",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Ilaix Moriba in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ilaix Moriba",
+      "Ilaix Moriba by year",
+      "Ilaix Moriba in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm018853464612925",
+    "photoNumber": "53464612925",
+    "passed": [
+     "in his own year folder \"Ilaix Moriba in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2069: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 0,
+      "roll": 0,
+      "eyes": 2,
+      "noseOffset": 0.003,
+      "sharp": 1727,
+      "quality": null,
+      "lum": 168,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 100
+     },
+     "face": {
+      "x": 0.36543384194374084,
+      "y": 0.15831153094768524,
+      "w": 0.19900360703468323,
+      "h": 0.16153256595134735,
+      "conf": 0.8730568885803223
+     },
+     "crop": {
+      "x": 0.2276,
+      "y": 0.0265,
+      "s": 0.4738,
+      "side": 796,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 81,
+     "rank": 2
+    }
+   },
+   {
+    "order": 4,
+    "file": "B24AMSM0135.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0135.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/B24AMSM0135.jpg/500px-B24AMSM0135.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 650,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2185,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/B24AMSM0135.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "feguifoot",
+    "date": "2024-01-14",
+    "object": "B24AMSM0135",
+    "desc": "Сборная Гвинеи",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Ilaix Moriba in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ilaix Moriba",
+      "Ilaix Moriba by year",
+      "Ilaix Moriba in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm0135",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Ilaix Moriba in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2185: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 2,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.02,
+      "sharp": 1685,
+      "quality": null,
+      "lum": 179,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 104
+     },
+     "face": {
+      "x": 0.38508960604667664,
+      "y": 0.17537875473499298,
+      "w": 0.2071022093296051,
+      "h": 0.15930752456188202,
+      "conf": 0.8409830927848816
+     },
+     "crop": {
+      "x": 0.2388,
+      "y": 0.0456,
+      "s": 0.4931,
+      "side": 828,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 80,
+     "rank": 3
+    }
+   },
+   {
+    "order": 5,
+    "file": "B24AMSM0136 (53464190671).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0136_(53464190671).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/B24AMSM0136_%2853464190671%29.jpg/500px-B24AMSM0136_%2853464190671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 627,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 2107,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/B24AMSM0136_%2853464190671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2024-01-14 23:14",
+    "object": "B24AMSM0136 (53464190671)",
+    "desc": "B24AMSM0136",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Ilaix Moriba in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ilaix Moriba",
+      "Ilaix Moriba by year",
+      "Ilaix Moriba in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm013653464190671",
+    "photoNumber": "53464190671",
+    "passed": [
+     "in his own year folder \"Ilaix Moriba in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 2107: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 2,
+      "roll": 1,
+      "eyes": 2,
+      "noseOffset": 0.014,
+      "sharp": 1553,
+      "quality": null,
+      "lum": 173,
+      "faceShare": 0.42,
+      "pitch": 6,
+      "faces": 1,
+      "facePx": 102
+     },
+     "face": {
+      "x": 0.36808067560195923,
+      "y": 0.16064581274986267,
+      "w": 0.20335334539413452,
+      "h": 0.16218549013137817,
+      "conf": 0.8380866646766663
+     },
+     "crop": {
+      "x": 0.2242,
+      "y": 0.0284,
+      "s": 0.4842,
+      "side": 813,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 79,
+     "rank": 4
+    }
+   },
+   {
+    "order": 18,
+    "file": "0K8A6193 (53434109757).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:0K8A6193_(53434109757).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/0K8A6193_%2853434109757%29.jpg/500px-0K8A6193_%2853434109757%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 530,
+     "original": false
+    },
+    "original": {
+     "w": 3466,
+     "h": 3675,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/0K8A6193_%2853434109757%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2023-12-28 20:42",
+    "object": "0K8A6193 (53434109757)",
+    "desc": "0K8A6193",
+    "cats": [
+     "Arrival in Conakry for the Africa Cup of Nations",
+     "Ilaix Moriba in 2023"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ilaix Moriba",
+      "Ilaix Moriba by year",
+      "Ilaix Moriba in 2023"
+     ]
+    ],
+    "photoKey": "0k8a619353434109757",
+    "photoNumber": "53434109757",
+    "passed": [
+     "in his own year folder \"Ilaix Moriba in 2023\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2023, after he was 15",
+     "3466 x 3675: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 5,
+      "roll": 12,
+      "eyes": 2,
+      "noseOffset": 0.044,
+      "sharp": 820,
+      "quality": null,
+      "lum": 73,
+      "faceShare": 0.42,
+      "pitch": 9,
+      "faces": 1,
+      "facePx": 87
+     },
+     "face": {
+      "x": 0.4593975245952606,
+      "y": 0.17044222354888916,
+      "w": 0.1743502914905548,
+      "h": 0.16444331407546997,
+      "conf": 0.8941565155982971
+     },
+     "crop": {
+      "x": 0.3314,
+      "y": 0.0364,
+      "s": 0.4151,
+      "side": 1439,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 76,
+     "rank": 5
+    }
+   },
+   {
+    "order": 21,
+    "file": "B24AMSM0163.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:B24AMSM0163.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/B24AMSM0163.jpg/500px-B24AMSM0163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 558,
+     "original": false
+    },
+    "original": {
+     "w": 1680,
+     "h": 1876,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/B24AMSM0163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "feguifoot",
+    "date": "2024-01-14",
+    "object": "B24AMSM0163",
+    "desc": "Сборная Гвинеи",
+    "cats": [
+     "Guinea Photoshoot Session for CAN 2023",
+     "Ilaix Moriba in 2024"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ilaix Moriba",
+      "Ilaix Moriba by year",
+      "Ilaix Moriba in 2024"
+     ]
+    ],
+    "photoKey": "b24amsm0163",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Ilaix Moriba in 2024\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1680 x 1876: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 3,
+      "roll": 2,
+      "eyes": 2,
+      "noseOffset": 0.033,
+      "sharp": 945,
+      "quality": null,
+      "lum": 175,
+      "faceShare": 0.42,
+      "pitch": -6,
+      "faces": 1,
+      "facePx": 92
+     },
+     "face": {
+      "x": 0.39479127526283264,
+      "y": 0.1971081793308258,
+      "w": 0.1834438145160675,
+      "h": 0.164351224899292,
+      "conf": 0.9666992425918579
+     },
+     "crop": {
+      "x": 0.2638,
+      "y": 0.0632,
+      "s": 0.4368,
+      "side": 734,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 75,
+     "rank": 6
+    }
+   },
+   {
+    "order": 16,
+    "file": "0K8A6192 (53435026916).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:0K8A6192_(53435026916).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/0K8A6192_%2853435026916%29.jpg/500px-0K8A6192_%2853435026916%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 664,
+     "original": false
+    },
+    "original": {
+     "w": 2368,
+     "h": 3145,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/0K8A6192_%2853435026916%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "Public domain",
+    "author": "Fédération Guinéenne Football",
+    "date": "2023-12-28 20:42",
+    "object": "0K8A6192 (53435026916)",
+    "desc": "0K8A6192",
+    "cats": [
+     "Arrival in Conakry for the Africa Cup of Nations",
+     "Ilaix Moriba in 2023"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ilaix Moriba",
+      "Ilaix Moriba by year",
+      "Ilaix Moriba in 2023"
+     ]
+    ],
+    "photoKey": "0k8a619253435026916",
+    "photoNumber": "53435026916",
+    "passed": [
+     "in his own year folder \"Ilaix Moriba in 2023\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2023, after he was 15",
+     "2368 x 3145: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 12,
+      "roll": 17,
+      "eyes": 2,
+      "noseOffset": 0.145,
+      "sharp": 792,
+      "quality": null,
+      "lum": 80,
+      "faceShare": 0.42,
+      "pitch": 4,
+      "faces": 1,
+      "facePx": 101
+     },
+     "face": {
+      "x": 0.45708951354026794,
+      "y": 0.2412845492362976,
+      "w": 0.202662855386734,
+      "h": 0.15264961123466492,
+      "conf": 0.9199273586273193
+     },
+     "crop": {
+      "x": 0.2955,
+      "y": 0.1169,
+      "s": 0.4825,
+      "side": 1143,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 64,
+     "rank": 7
+    }
+   }
+  ],
+  "at": "2026-12-04T10:10:16.178Z",
+  "sharpFloor": 600
  }
 }
