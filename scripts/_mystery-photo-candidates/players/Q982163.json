@@ -94,20 +94,90 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 2,
+   "file": "IRN-JPN by Amir Ostovari 13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-JPN_by_Amir_Ostovari_13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/IRN-JPN_by_Amir_Ostovari_13.jpg/500px-IRN-JPN_by_Amir_Ostovari_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 854,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/IRN-JPN_by_Amir_Ostovari_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-01-28",
+   "object": "IRN-JPN by Amir Ostovari 13",
+   "desc": "Iran-Japan, 2019 AFC Asian Cup Semi-final",
+   "cats": [
+    "Genki Haraguchi",
+    "Iran v Japan, 28 January 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnjpnbyamirostovari13",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1280 x 854: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Iran - Japan, AFC Asian Cup 2019 25.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran_-_Japan,_AFC_Asian_Cup_2019_25.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Iran_-_Japan%2C_AFC_Asian_Cup_2019_25.jpg/500px-Iran_-_Japan%2C_AFC_Asian_Cup_2019_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 667,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Iran_-_Japan%2C_AFC_Asian_Cup_2019_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Parto Joghataee",
+   "date": "2019-01-28",
+   "object": "Iran - Japan, AFC Asian Cup 2019 25",
+   "desc": "دیدار تیم‌های ملی فوتبال ایران و ژاپن دیدار تیم های ملی فوتبال ایران و ژاپن در مرحله نیمه نهایی هفدهمین دوره جام ملت های آسیا ۲۰۱۹ امارات ، با برتری ۳ بر صفر ژاپن در ورزشگاه بن زاید شهر العین برگزار شد.",
+   "cats": [
+    "Genki Haraguchi",
+    "Iran v Japan, 28 January 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranjapanafcasiancup201925",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1000 x 667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T17:38:40.714Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-03T18:53:25.101Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -182,5 +252,16 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:55.750Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q982163 filetype:bitmap filew:>499",
+  "found": 4,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:25:17.465Z"
  }
 }

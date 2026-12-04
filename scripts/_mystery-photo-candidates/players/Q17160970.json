@@ -128,20 +128,170 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "2018 Kawasaki Frontale J. League title victory parade PC096895.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Kawasaki_Frontale_J._League_title_victory_parade_PC096895.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2018_Kawasaki_Frontale_J._League_title_victory_parade_PC096895.jpg/500px-2018_Kawasaki_Frontale_J._League_title_victory_parade_PC096895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2560,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/2018_Kawasaki_Frontale_J._League_title_victory_parade_PC096895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kestrel",
+   "date": "2018-12-09 11:41:56",
+   "object": "2018 Kawasaki Frontale J. League title victory parade PC096895",
+   "desc": "2018 Kawasaki Frontale J. League title victory parade along the Kawasaki city hall street on December 9, 2018.",
+   "cats": [
+    "2018 Kawasaki Frontale J. League title victory parade",
+    "Shogo Taniguchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2018kawasakifrontalejleaguetitlevictoryparadepc096895",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2560 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0013.jpg/500px-Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2024-01-01 13:21:12",
+   "object": "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0013",
+   "desc": "2024年1月1日、東京都新宿区の国立競技場で行われた、サッカー男子日本代表対タイ代表の国際親善試合、試合前練習の 谷口彰悟",
+   "cats": [
+    "Japan vs. Thailand, International Friendly Match 2024.1.1",
+    "Shogo Taniguchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "japanvsthailandfootballinternationalfriendlymatch202401010013",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0014.jpg/500px-Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2024-01-01 13:21:16",
+   "object": "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0014",
+   "desc": "2024年1月1日、東京都新宿区の国立競技場で行われた、サッカー男子日本代表対タイ代表の国際親善試合、試合前練習の 谷口彰悟",
+   "cats": [
+    "Japan vs. Thailand, International Friendly Match 2024.1.1",
+    "Shogo Taniguchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "japanvsthailandfootballinternationalfriendlymatch202401010014",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0160.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0160.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0160.jpg/500px-Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2736,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01_0160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "date": "2024-01-01 13:43:12",
+   "object": "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0160",
+   "desc": "2024年1月1日、東京都新宿区の国立競技場で行われた、サッカー男子日本代表対タイ代表の国際親善試合、試合前の練習を終えて下がる日本代表の選手",
+   "cats": [
+    "Japan vs. Thailand, International Friendly Match 2024.1.1",
+    "Shogo Taniguchi"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "japanvsthailandfootballinternationalfriendlymatch202401010160",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3648 x 2736: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T17:38:44.681Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-03T18:53:27.023Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -219,5 +369,24 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:55.948Z"
+ },
+ "doubts": [
+  [
+   "Japan-vs-Thailand-Football-International-Friendly-Match--2024-01-01 0159.jpg",
+   "depicts: also in a category of another player (\"Taishi Brandon Nozawa\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q17160970 filetype:bitmap filew:>499",
+  "found": 15,
+  "removed": {
+   "it depicts another player too": 4,
+   "already in his list, or already set aside there": 6,
+   "also in another person's category": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T21:25:27.432Z"
  }
 }

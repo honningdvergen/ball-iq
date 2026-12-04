@@ -106,5 +106,15 @@
   "list": [],
   "at": "2026-12-03T10:54:06.043Z",
   "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q213879 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:23:45.406Z"
  }
 }

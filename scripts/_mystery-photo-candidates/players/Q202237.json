@@ -161,6 +161,36 @@
    "LandonDonovan1.jpg",
    "its text names another player",
    "\"carlos bocanegra\""
+  ],
+  [
+   "Galaxy at Earthquakes 2010-08-21 42.JPG",
+   "depicts: description: another player's last name",
+   "shaw"
+  ],
+  [
+   "Galaxy at Earthquakes 2010-08-21 44.JPG",
+   "depicts: description: another player's last name",
+   "shaw"
+  ],
+  [
+   "Galaxy at Earthquakes 2010-08-21 51.JPG",
+   "depicts: description: another player's last name",
+   "shaw"
+  ],
+  [
+   "Galaxy at Earthquakes 2010-08-21 57.JPG",
+   "depicts: description: another player's last name",
+   "shaw"
+  ],
+  [
+   "Galaxy at Earthquakes 2010-08-21 26.JPG",
+   "depicts: description: another player's last name",
+   "shaw"
+  ],
+  [
+   "Galaxy at Earthquakes 2010-08-21 54.JPG",
+   "depicts: description: another player's last name",
+   "shaw"
   ]
  ],
  "candidates": [
@@ -2396,5 +2426,20 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:35:02.101Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q202237 filetype:bitmap filew:>499",
+  "found": 59,
+  "removed": {
+   "already in his list, or already set aside there": 46,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "art, by its name": 1,
+   "it depicts another player too": 2,
+   "description: another player's last name": 6,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:25:53.456Z"
  }
 }

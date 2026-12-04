@@ -539,5 +539,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:20.859Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q187184 filetype:bitmap filew:>499",
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "a scene, by its name": 1,
+   "it depicts another player too": 3,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:20:35.380Z"
  }
 }

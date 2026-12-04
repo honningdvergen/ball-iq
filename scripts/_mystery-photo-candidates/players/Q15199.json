@@ -1427,20 +1427,249 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 19,
+   "file": "Wilshere training.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilshere_training.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Wilshere_training.jpg/500px-Wilshere_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 688,
+    "original": false
+   },
+   "original": {
+    "w": 1640,
+    "h": 2257,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Wilshere_training.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Gjt6 at English Wikipedia",
+   "date": "20 July 2009 (original upload date)",
+   "object": "Wilshere training",
+   "desc": "Glyn Trebble",
+   "cats": [
+    "Jack Wilshere"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "wilsheretraining",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "1640 x 2257: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Wilshere (10438205795).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilshere_(10438205795).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Wilshere_%2810438205795%29.jpg/500px-Wilshere_%2810438205795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4464,
+    "h": 2976,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Wilshere_%2810438205795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2013-10-22 19:24",
+   "object": "Wilshere (10438205795)",
+   "desc": "Wilshere",
+   "cats": [
+    "Arsenal FC v Borussia Dortmund, 22 Oct 2013",
+    "Jack Wilshere"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "wilshere10438205795",
+   "photoNumber": "10438205795",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4464 x 2976: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Wilshere Pass (10438180736).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wilshere_Pass_(10438180736).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Wilshere_Pass_%2810438180736%29.jpg/500px-Wilshere_Pass_%2810438180736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4254,
+    "h": 2836,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Wilshere_Pass_%2810438180736%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Kieran Clarke",
+   "date": "2013-10-22 19:24",
+   "object": "Wilshere Pass (10438180736)",
+   "desc": "Wilshere Pass",
+   "cats": [
+    "Arsenal FC v Borussia Dortmund, 22 Oct 2013",
+    "Jack Wilshere"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "wilsherepass10438180736",
+   "photoNumber": "10438180736",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4254 x 2836: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "ARS-OM 1314 Wilshere celebrates his brace.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ARS-OM_1314_Wilshere_celebrates_his_brace.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/ARS-OM_1314_Wilshere_celebrates_his_brace.jpg/500px-ARS-OM_1314_Wilshere_celebrates_his_brace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3946,
+    "h": 2629,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/ARS-OM_1314_Wilshere_celebrates_his_brace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-11-26 22:07",
+   "object": "ARS-OM 1314 Wilshere celebrates his brace",
+   "desc": "Wilshere celebrates his brace",
+   "cats": [
+    "Arsenal FC v Olympique de Marseille, 26 Nov 2013",
+    "Jack Wilshere"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "arsom1314wilsherecelebrateshisbrace",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3946 x 2629: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Arsenal FA Cup Winners Parade (18351309601).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsenal_FA_Cup_Winners_Parade_(18351309601).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Arsenal_FA_Cup_Winners_Parade_%2818351309601%29.jpg/500px-Arsenal_FA_Cup_Winners_Parade_%2818351309601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Arsenal_FA_Cup_Winners_Parade_%2818351309601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anish Morarji from St Albans, England",
+   "date": "2015-05-31 12:07",
+   "object": "Arsenal FA Cup Winners Parade (18351309601)",
+   "desc": "Arsenal během oslavy zisku FA Cupu 2015",
+   "cats": [
+    "2015 Arsenal F.C. FA Cup parade",
+    "Jack Wilshere"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "arsenalfacupwinnersparade18351309601",
+   "photoNumber": "18351309601",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "5184 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "ARS-OM 1314 Wilshere after his very early goal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ARS-OM_1314_Wilshere_after_his_very_early_goal.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/ARS-OM_1314_Wilshere_after_his_very_early_goal.jpg/500px-ARS-OM_1314_Wilshere_after_his_very_early_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4581,
+    "h": 3054,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/ARS-OM_1314_Wilshere_after_his_very_early_goal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+   "date": "2013-11-26 20:47",
+   "object": "ARS-OM 1314 Wilshere after his very early goal",
+   "desc": "Wilshere after his very early goal",
+   "cats": [
+    "Arsenal FC v Olympique de Marseille, 26 Nov 2013",
+    "Jack Wilshere"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "arsom1314wilshereafterhisveryearlygoal",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4581 x 3054: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 18,
  "at": "2026-12-02T20:33:50.878Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T22:08:17.747Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 16,
-  "pass": 3,
-  "clean": 1,
-  "best": "Jack WilshereOct 2014.JPG",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -1531,5 +1760,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:33.843Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15199 filetype:bitmap filew:>499",
+  "found": 65,
+  "removed": {
+   "already in his list, or already set aside there": 49,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "it depicts another player too": 8
+  },
+  "added": 6,
+  "at": "2026-12-04T21:21:53.451Z"
  }
 }

@@ -1571,5 +1571,34 @@
   "list": [],
   "at": "2026-12-03T12:11:07.155Z",
   "sharpFloor": 300
+ },
+ "doubts": [
+  [
+   "Spelers Pools nationaal elftal in centrum Amsterdam Boniek in poffertjeskraam o, Bestanddeelnr 933-8181.jpg",
+   "depicts: description: another player's last name",
+   "holland"
+  ],
+  [
+   "Nederland tegen Polen 0-0 in Olympisch Stadion in Amsterdam Lazarek, nr. 11, 12, Bestanddeelnr 933-8193 (cropped).jpg",
+   "depicts: description: another player's last name",
+   "holland"
+  ],
+  [
+   "Nederland tegen Polen 0-0 in Olympisch Stadion in Amsterdam Lazarek, nr. 11, 12, Bestanddeelnr 933-8193.jpg",
+   "depicts: description: another player's last name",
+   "holland"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q68039 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "description: another player's last name": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:25:59.432Z"
  }
 }

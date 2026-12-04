@@ -247,6 +247,11 @@
    "Santi Cazorla on the ball 2 (16419873011).jpg",
    "also in another person's category",
    "also in a category of another player (\"Jores Okore\")"
+  ],
+  [
+   "Spain - Chile - 10-09-2013 - Geneva - Santiago Cazorla.jpg",
+   "depicts: also in a category of another player (\"Francisco Silva\")",
+   ""
   ]
  ],
  "candidates": [
@@ -970,20 +975,90 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 12,
+   "file": "Spain - Chile - 10-09-2013 - Geneva - Santiago Cazorla 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spain_-_Chile_-_10-09-2013_-_Geneva_-_Santiago_Cazorla_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Spain_-_Chile_-_10-09-2013_-_Geneva_-_Santiago_Cazorla_2.jpg/500px-Spain_-_Chile_-_10-09-2013_-_Geneva_-_Santiago_Cazorla_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 2224,
+    "h": 3359,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Spain_-_Chile_-_10-09-2013_-_Geneva_-_Santiago_Cazorla_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2013-09-10 20:51:06",
+   "object": "Spain - Chile - 10-09-2013 - Geneva - Santiago Cazorla 2",
+   "desc": "Spain - Chile - 10-09-2013 - Geneva - Santiago Cazorla",
+   "cats": [
+    "Santi Cazorla",
+    "Spain - Chile, 10 Sep 2013 - Geneva"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "spainchile10092013genevasantiagocazorla2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2224 x 3359: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Community Shield 26 - Cazorla's corner (14884661442).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Community_Shield_26_-_Cazorla%27s_corner_(14884661442).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Community_Shield_26_-_Cazorla%27s_corner_%2814884661442%29.jpg/500px-Community_Shield_26_-_Cazorla%27s_corner_%2814884661442%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4462,
+    "h": 2973,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Community_Shield_26_-_Cazorla%27s_corner_%2814884661442%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+   "date": "2014-08-10 16:13",
+   "object": "Community Shield 26 - Cazorla's corner (14884661442)",
+   "desc": "Community Shield 26 - Cazorla's corner",
+   "cats": [
+    "2014 FA Community Shield",
+    "Santi Cazorla"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "communityshield26cazorlascorner14884661442",
+   "photoNumber": "14884661442",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4462 x 2973: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 11,
  "at": "2026-12-02T20:32:19.098Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T22:04:54.784Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 11,
-  "pass": 2,
-  "clean": 0,
-  "best": "Santi Cazorla.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -1069,5 +1144,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:13.890Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q185225 filetype:bitmap filew:>499",
+  "found": 71,
+  "removed": {
+   "already in his list, or already set aside there": 48,
+   "it depicts another player too": 18,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:19:37.392Z"
  }
 }

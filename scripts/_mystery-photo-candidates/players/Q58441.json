@@ -712,6 +712,86 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 9,
+   "file": "Brazil national football team training at Dobsonville Stadium 2010-06-03 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brazil_national_football_team_training_at_Dobsonville_Stadium_2010-06-03_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Brazil_national_football_team_training_at_Dobsonville_Stadium_2010-06-03_1.jpg/500px-Brazil_national_football_team_training_at_Dobsonville_Stadium_2010-06-03_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 321,
+    "original": false
+   },
+   "original": {
+    "w": 3500,
+    "h": 2248,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Brazil_national_football_team_training_at_Dobsonville_Stadium_2010-06-03_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Marcello Casal Jr/ABr",
+   "date": "2010-06-03",
+   "object": "Brazil national football team training at Dobsonville Stadium 2010-06-03 1",
+   "desc": "Soweto (África do Sul) - A seleção brasileira treina no Estádio Dobson Ville. A Fifa distribuiu 10 mil ingressos para o treino no estádio, escolhido pelos próprios membros do Comitê Executivo da entidade para premiar a população mais pobre da África do Sul.",
+   "cats": [
+    "Brazil at the 2010 FIFA World Cup",
+    "Robinho"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "brazilnationalfootballteamtrainingatdobsonvillestadium201006031",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3500 x 2248: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Brazil national football team training at Dobsonville Stadium 2010-06-03 9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Brazil_national_football_team_training_at_Dobsonville_Stadium_2010-06-03_9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Brazil_national_football_team_training_at_Dobsonville_Stadium_2010-06-03_9.jpg/500px-Brazil_national_football_team_training_at_Dobsonville_Stadium_2010-06-03_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 341,
+    "original": false
+   },
+   "original": {
+    "w": 3500,
+    "h": 2387,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Brazil_national_football_team_training_at_Dobsonville_Stadium_2010-06-03_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Marcello Casal Jr/ABr",
+   "date": "2010-06-03",
+   "object": "Brazil national football team training at Dobsonville Stadium 2010-06-03 9",
+   "desc": "Soweto (África do Sul) - A seleção brasileira treina no Estádio Dobson Ville. A Fifa distribuiu 10 mil ingressos para o treino no estádio, escolhido pelos próprios membros do Comitê Executivo da entidade para premiar a população mais pobre da África do Sul.",
+   "cats": [
+    "Brazil at the 2010 FIFA World Cup",
+    "Robinho"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "brazilnationalfootballteamtrainingatdobsonvillestadium201006039",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3500 x 2387: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 8,
@@ -736,16 +816,6 @@
   },
   "added": 1,
   "at": "2026-12-02T22:50:25.546Z"
- },
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T23:34:13.987Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 9,
-  "pass": 1,
-  "clean": 0,
-  "best": "Robinho Columbus Crew SC Meet the Team 2019.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  },
  "photographers": {
   "version": 1,
@@ -813,5 +883,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:33:00.858Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q58441 filetype:bitmap filew:>499",
+  "found": 31,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+   "already in his list, or already set aside there": 24,
+   "it depicts another player too": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T21:14:37.346Z"
  }
 }

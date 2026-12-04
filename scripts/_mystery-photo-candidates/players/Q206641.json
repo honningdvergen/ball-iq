@@ -360,5 +360,17 @@
   "list": [],
   "at": "2026-12-03T11:58:18.902Z",
   "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q206641 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "it depicts another player too": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:20:50.552Z"
  }
 }

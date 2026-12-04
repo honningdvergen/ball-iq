@@ -281,6 +281,26 @@
    "SP worldcup players event tavener.jpg",
    "its text names another player",
    "\"david luiz\""
+  ],
+  [
+   "Brazil-Japan, Confederations Cup 2013 (1).jpg",
+   "depicts: also in a category of another player (\"Shinji Okazaki\")",
+   ""
+  ],
+  [
+   "El Clásico match.jpg",
+   "depicts: also in a category of another player (\"Sergio Ramos in 2011\")",
+   ""
+  ],
+  [
+   "FC Barcelona - Bayer 04 Leverkusen, 7 mar 2012 (03).jpg",
+   "depicts: also in a category of another player (\"Andrés Iniesta in 2012\")",
+   ""
+  ],
+  [
+   "2019 Final da Copa América 2019 - 48226511626.jpg",
+   "depicts: its text names another player",
+   "alejandro dominguez"
   ]
  ],
  "candidates": [
@@ -719,20 +739,142 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 8,
+   "file": "ConfedCup2013Champions1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ConfedCup2013Champions1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/ConfedCup2013Champions1.jpg/500px-ConfedCup2013Champions1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 369,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 2214,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/ConfedCup2013Champions1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0 br",
+   "author": "Tânia Rêgo/ABr",
+   "date": "2013-07-02 19:49:19",
+   "object": "ConfedCup2013Champions1",
+   "desc": "No Estádio do Maracanã, Brasil e Espanha disputam a taça da Copa das Confederações de 2013.",
+   "cats": [
+    "Confederations Cup 2013 Final",
+    "Dani Alves in 2013",
+    "People with FIFA Confederations Cup trophy",
+    "Sportspeople kissing awards or trophies"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "confedcup2013champions1",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3000 x 2214: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "2015 UEFA Super Cup 107 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_UEFA_Super_Cup_107_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2015_UEFA_Super_Cup_107_%28cropped%29.jpg/500px-2015_UEFA_Super_Cup_107_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 406,
+    "original": false
+   },
+   "original": {
+    "w": 668,
+    "h": 543,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/2015_UEFA_Super_Cup_107_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Дубина",
+   "date": "2015-08-11",
+   "object": "2015 UEFA Super Cup 107 (cropped)",
+   "desc": "Нагородження переможців матчу за Суперкубок УЄФА 2015 року у Тбілісі. Грузія",
+   "cats": [
+    "2015 UEFA Super Cup celebrations",
+    "Association football jerseys of Nike",
+    "Dani Alves in 2015",
+    "Four-finger gestures",
+    "Male people with trophies",
+    "Male sportspeople with medals",
+    "Men with cup trophies",
+    "Qatar Airways advertisements",
+    "Sportspeople with tattoos",
+    "Trophy of UEFA Super Cup"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015uefasupercup107",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "668 x 543: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "FC Barcelona - Bayer 04 Leverkusen, 7 mar 2012 (42).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Barcelona_-_Bayer_04_Leverkusen,_7_mar_2012_(42).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/FC_Barcelona_-_Bayer_04_Leverkusen%2C_7_mar_2012_%2842%29.jpg/500px-FC_Barcelona_-_Bayer_04_Leverkusen%2C_7_mar_2012_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 322,
+    "original": false
+   },
+   "original": {
+    "w": 2048,
+    "h": 1318,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/FC_Barcelona_-_Bayer_04_Leverkusen%2C_7_mar_2012_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Shai Pal",
+   "date": "2012-03-23",
+   "object": "FC Barcelona - Bayer 04 Leverkusen, 7 mar 2012 (42)",
+   "desc": "FC Barcelona - Bayer 04 Leverkusen, 1/8 Final UEFA Champions League, Season 2011/2012",
+   "cats": [
+    "Dani Alves in 2012",
+    "FC Barcelona - Bayer 04 Leverkusen, 7 mar 2012",
+    "Number 2 on association football kits",
+    "Throw-in"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcbarcelonabayer04leverkusen7mar201242",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2048 x 1318: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-02T20:24:47.537Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:52:30.864Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -832,5 +974,20 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:32:55.353Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q172720 filetype:bitmap filew:>499",
+  "found": 68,
+  "removed": {
+   "it depicts another player too": 32,
+   "already in his list, or already set aside there": 27,
+   "the same photograph twice": 1,
+   "also in another person's category": 3,
+   "a scene, by its text": 1,
+   "its text names another player": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T21:14:01.356Z"
  }
 }

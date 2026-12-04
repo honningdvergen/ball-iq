@@ -752,20 +752,170 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 11,
+   "file": "New Zealand-Portugal (22) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Zealand-Portugal_(22)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/New_Zealand-Portugal_%2822%29_%28cropped%29.jpg/500px-New_Zealand-Portugal_%2822%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 606,
+    "h": 938,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/New_Zealand-Portugal_%2822%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-24",
+   "object": "New Zealand-Portugal (22) (cropped)",
+   "desc": "New Zealand VS. Portugal 0 - 4, 24 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 10, New Zealand v Portugal",
+    "Nani"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "newzealandportugal22",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "606 x 938: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "New Zealand-Portugal (26) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Zealand-Portugal_(26)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/New_Zealand-Portugal_%2826%29_%28cropped%29.jpg/500px-New_Zealand-Portugal_%2826%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 372,
+    "original": false
+   },
+   "original": {
+    "w": 1335,
+    "h": 994,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/New_Zealand-Portugal_%2826%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-24",
+   "object": "New Zealand-Portugal (26) (cropped)",
+   "desc": "New Zealand VS. Portugal 0 - 4, 24 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 10, New Zealand v Portugal",
+    "Nani"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "newzealandportugal26",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1335 x 994: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "New Zealand-Portugal (25).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Zealand-Portugal_(25).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/New_Zealand-Portugal_%2825%29.jpg/500px-New_Zealand-Portugal_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/New_Zealand-Portugal_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-24",
+   "object": "New Zealand-Portugal (25)",
+   "desc": "New Zealand VS. Portugal 0 - 4, 24 June 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 10, New Zealand v Portugal",
+    "Nani"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "newzealandportugal25",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Shaktar - Fenerbahçe 05 August 2015 CL Q3 37.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shaktar_-_Fenerbah%C3%A7e_05_August_2015_CL_Q3_37.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Shaktar_-_Fenerbah%C3%A7e_05_August_2015_CL_Q3_37.jpg/500px-Shaktar_-_Fenerbah%C3%A7e_05_August_2015_CL_Q3_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Shaktar_-_Fenerbah%C3%A7e_05_August_2015_CL_Q3_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "БОГДАН ЗАЯЦ",
+   "date": "2015-08-05",
+   "object": "Shaktar - Fenerbahçe 05 August 2015 CL Q3 37",
+   "desc": "Shakhtar Donetsk - Fenerbahçe 05 August 2015 Champions League Third qualifying round",
+   "cats": [
+    "2015-08-05 Shakhtar Donetsk vs Fenerbahçe",
+    "Nani"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "shaktarfenerbahce05august2015clq337",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 10,
  "at": "2026-12-02T20:07:09.019Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:28:37.824Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 7,
-  "pass": 1,
-  "clean": 0,
-  "best": "Nani Fenerbahce.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -865,5 +1015,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:33:23.875Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q482947 filetype:bitmap filew:>499",
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "it depicts another player too": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "the same photograph twice": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T21:15:25.358Z"
  }
 }

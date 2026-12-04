@@ -669,20 +669,88 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 8,
+   "file": "EriksenTottenham2016(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EriksenTottenham2016(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/EriksenTottenham2016%28cropped%29.jpg/500px-EriksenTottenham2016%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 460,
+    "original": false
+   },
+   "original": {
+    "w": 593,
+    "h": 545,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/EriksenTottenham2016%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-09-27",
+   "object": "EriksenTottenham2016(cropped)",
+   "desc": "Eriksen in action against CSKA Moscow during a 2016 Champions League match.",
+   "cats": [
+    "Christian Eriksen in 2016"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eriksentottenham2016",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "593 x 545: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Eriksen20162(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eriksen20162(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Eriksen20162%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 499,
+    "h": 528,
+    "original": true
+   },
+   "original": {
+    "w": 499,
+    "h": 528,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Eriksen20162%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-09-27",
+   "object": "Eriksen20162(cropped)",
+   "desc": "Eriksen in action during CSKA Moscow - Tottenham in 2016.",
+   "cats": [
+    "Christian Eriksen in 2016"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "eriksen20162",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "499 x 528: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-02T20:08:53.096Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:30:47.826Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 2,
-  "clean": 1,
-  "best": "Christian Eriksen v Arsenal 1314.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -769,5 +837,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:33:45.217Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q294951 filetype:bitmap filew:>499",
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "it depicts another player too": 9,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2
+  },
+  "added": 2,
+  "at": "2026-12-04T21:15:53.363Z"
  }
 }

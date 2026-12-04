@@ -54,6 +54,16 @@
    "2016-6 J A Riise.jpg",
    "a relative",
    "\"wife\""
+  ],
+  [
+   "ChelseaRoma6.jpg",
+   "depicts: also in a category of another player (\"Christian Panucci\")",
+   ""
+  ],
+  [
+   "Riise on the ball.jpg",
+   "depicts: also in a category of another player (\"James McFadden\")",
+   ""
   ]
  ],
  "candidates": [
@@ -491,5 +501,17 @@
   "list": [],
   "at": "2026-12-03T10:50:52.024Z",
   "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q189827 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:26:43.447Z"
  }
 }

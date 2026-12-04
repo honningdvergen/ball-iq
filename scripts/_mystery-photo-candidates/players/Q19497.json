@@ -414,6 +414,36 @@
    "Oscar Verhoeven Red Bulls v San Diego 10 October 2026-133.jpg",
    "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
    ""
+  ],
+  [
+   "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16390776735).jpg",
+   "depicts: also in a category of another player (\"Mario Balotelli\")",
+   ""
+  ],
+  [
+   "Calum ChambersOct2014.JPG",
+   "depicts: its text names another player",
+   "calum chambers"
+  ],
+  [
+   "Chelsea 6 Maribor 0 Champions League (15413958040).jpg",
+   "depicts: also in a category of another player (\"Petar Stojanović\")",
+   ""
+  ],
+  [
+   "20141118 AUTBRA 5423.jpg",
+   "depicts: its text names another player",
+   "christian fuchs"
+  ],
+  [
+   "Chelsea 2 Arsenal 0 (15272560680).jpg",
+   "depicts: also in a category of another player (\"Mesut Özil in 2014\")",
+   ""
+  ],
+  [
+   "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16364798366).jpg",
+   "depicts: also in a category of another player (\"Diego Costa in 2015\")",
+   ""
   ]
  ],
  "candidates": [
@@ -1205,6 +1235,253 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 14,
+   "file": "Chelsea 2 QPR 1 (15686279685).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_QPR_1_(15686279685).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Chelsea_2_QPR_1_%2815686279685%29.jpg/500px-Chelsea_2_QPR_1_%2815686279685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2304,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Chelsea_2_QPR_1_%2815686279685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-11-01 16:13",
+   "object": "Chelsea 2 QPR 1 (15686279685)",
+   "desc": "Premier League match between Chelsea and Queens Park Rangers at Stamford Bridge on 1 November 2014.",
+   "cats": [
+    "Chelsea v Queens Park Rangers, 1 November 2014",
+    "Oscar (footballer born 1991)",
+    "Photographs by Chelsea Debs in November 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2qpr115686279685",
+   "photoNumber": "15686279685",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2304 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Chelsea 6 Maribor 0 Champions League (15599559855).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_6_Maribor_0_Champions_League_(15599559855).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Chelsea_6_Maribor_0_Champions_League_%2815599559855%29.jpg/500px-Chelsea_6_Maribor_0_Champions_League_%2815599559855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1737,
+    "h": 2605,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Chelsea_6_Maribor_0_Champions_League_%2815599559855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-10-21 20:17",
+   "object": "Chelsea 6 Maribor 0 Champions League (15599559855)",
+   "desc": "Chelsea 6 Maribor 0 Champions League",
+   "cats": [
+    "Chelsea v Maribor, 21 October 2014",
+    "Oscar (footballer born 1991)",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea6maribor0championsleague15599559855",
+   "photoNumber": "15599559855",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1737 x 2605: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "2015 CHE PSG DSC02645 (16605161390).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_CHE_PSG_DSC02645_(16605161390).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2015_CHE_PSG_DSC02645_%2816605161390%29.jpg/500px-2015_CHE_PSG_DSC02645_%2816605161390%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/2015_CHE_PSG_DSC02645_%2816605161390%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2015-03-11 21:08",
+   "object": "2015 CHE PSG DSC02645 (16605161390)",
+   "desc": "DSC02645",
+   "cats": [
+    "Chelsea FC v Paris Saint-Germain, 11 March 2015",
+    "Oscar (footballer born 1991)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015chepsgdsc0264516605161390",
+   "photoNumber": "16605161390",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Chelsea 6 Maribor 0 Champions League (14979402613).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_6_Maribor_0_Champions_League_(14979402613).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Chelsea_6_Maribor_0_Champions_League_%2814979402613%29.jpg/500px-Chelsea_6_Maribor_0_Champions_League_%2814979402613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1842,
+    "h": 1228,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Chelsea_6_Maribor_0_Champions_League_%2814979402613%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-10-21 20:15",
+   "object": "Chelsea 6 Maribor 0 Champions League (14979402613)",
+   "desc": "Chelsea 6 Maribor 0 Champions League",
+   "cats": [
+    "Chelsea v Maribor, 21 October 2014",
+    "Dare Vršič",
+    "Oscar (footballer born 1991)",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea6maribor0championsleague14979402613",
+   "photoNumber": "14979402613",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1842 x 1228: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup (15165124319).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_(15165124319).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815165124319%29.jpg/500px-Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815165124319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 879,
+    "original": false
+   },
+   "original": {
+    "w": 1219,
+    "h": 2142,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815165124319%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-09-24 20:42",
+   "object": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup (15165124319)",
+   "desc": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup",
+   "cats": [
+    "Chelsea v Bolton Wanderers, 24 September 2014",
+    "Oscar (footballer born 1991)",
+    "Photographs by Chelsea Debs in September 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2boltonwanderers1chelseaprogresstothenextroundofthecapitalonecup15165124319",
+   "photoNumber": "15165124319",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1219 x 2142: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup (15351846065).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_(15351846065).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815351846065%29.jpg/500px-Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815351846065%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3062,
+    "h": 3062,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815351846065%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-09-24 20:07",
+   "object": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup (15351846065)",
+   "desc": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup",
+   "cats": [
+    "Chelsea v Bolton Wanderers, 24 September 2014",
+    "Liam Feeney",
+    "Oscar (footballer born 1991)",
+    "Photographs by Chelsea Debs in September 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2boltonwanderers1chelseaprogresstothenextroundofthecapitalonecup15351846065",
+   "photoNumber": "15351846065",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3062 x 3062: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 13,
@@ -1271,16 +1548,6 @@
   "added": 6,
   "at": "2026-12-03T10:28:56.492Z"
  },
- "faces": {
-  "version": 1,
-  "at": "2026-12-03T10:30:38.198Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 14,
-  "pass": 3,
-  "clean": 2,
-  "best": "Oscar Verhoeven Red Bulls v San Diego 10 October 2026-069.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "thirdLook": {
   "version": 2,
   "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
@@ -1324,5 +1591,19 @@
   "list": [],
   "at": "2026-12-04T11:44:12.246Z",
   "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q19497 filetype:bitmap filew:>499",
+  "found": 118,
+  "removed": {
+   "it depicts another player too": 30,
+   "already in his list, or already set aside there": 75,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 4,
+   "its text names another player": 2
+  },
+  "added": 6,
+  "at": "2026-12-04T21:22:07.438Z"
  }
 }

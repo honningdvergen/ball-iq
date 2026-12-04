@@ -1539,6 +1539,251 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 20,
+   "file": "Emirates Cup - Arsenal v Wolfsburg (19576570504) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emirates_Cup_-_Arsenal_v_Wolfsburg_(19576570504)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Emirates_Cup_-_Arsenal_v_Wolfsburg_%2819576570504%29_%28cropped%29.jpg/500px-Emirates_Cup_-_Arsenal_v_Wolfsburg_%2819576570504%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1479,
+    "h": 1972,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Emirates_Cup_-_Arsenal_v_Wolfsburg_%2819576570504%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anish Morarji from St Albans, England",
+   "date": "2015-07-26 17:24",
+   "object": "Emirates Cup - Arsenal v Wolfsburg (19576570504) (cropped)",
+   "desc": "Emirates Cup 2015, Emirates Stadium",
+   "cats": [
+    "2015 Emirates Cup",
+    "Petr Čech in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "emiratescuparsenalvwolfsburg19576570504",
+   "photoNumber": "19576570504",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1479 x 1972: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Chelsea 6 Maribor 0 Champions League (15600391922).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_6_Maribor_0_Champions_League_(15600391922).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Chelsea_6_Maribor_0_Champions_League_%2815600391922%29.jpg/500px-Chelsea_6_Maribor_0_Champions_League_%2815600391922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2184,
+    "h": 3275,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Chelsea_6_Maribor_0_Champions_League_%2815600391922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-10-21 19:28",
+   "object": "Chelsea 6 Maribor 0 Champions League (15600391922)",
+   "desc": "Chelsea 6 Maribor 0 Champions League",
+   "cats": [
+    "Chelsea v Maribor, 21 October 2014",
+    "Petr Čech in 2014",
+    "Photographs by Chelsea Debs in October 2014",
+    "Scrum caps in association football"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea6maribor0championsleague15600391922",
+   "photoNumber": "15600391922",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2184 x 3275: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Emirates Cup - Arsenal v Wolfsburg (19576570504) (headshot).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Emirates_Cup_-_Arsenal_v_Wolfsburg_(19576570504)_(headshot).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Emirates_Cup_-_Arsenal_v_Wolfsburg_%2819576570504%29_%28headshot%29.jpg/500px-Emirates_Cup_-_Arsenal_v_Wolfsburg_%2819576570504%29_%28headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 522,
+    "h": 696,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Emirates_Cup_-_Arsenal_v_Wolfsburg_%2819576570504%29_%28headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anish Morarji from St Albans, England",
+   "date": "2015-07-26 17:24",
+   "object": "Emirates Cup - Arsenal v Wolfsburg (19576570504) (headshot)",
+   "desc": "Emirates Cup 2015, Emirates Stadium",
+   "cats": [
+    "2015 Emirates Cup",
+    "Petr Čech in 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "emiratescuparsenalvwolfsburg19576570504headshot",
+   "photoNumber": "19576570504",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "522 x 696: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup (15328774606).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_(15328774606).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815328774606%29.jpg/500px-Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815328774606%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2828,
+    "h": 4241,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815328774606%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-09-24 18:24",
+   "object": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup (15328774606)",
+   "desc": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup",
+   "cats": [
+    "Chelsea v Bolton Wanderers, 24 September 2014",
+    "Petr Čech in 2014",
+    "Photographs by Chelsea Debs in September 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2boltonwanderers1chelseaprogresstothenextroundofthecapitalonecup15328774606",
+   "photoNumber": "15328774606",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2828 x 4241: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup (15328788146).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_(15328788146).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815328788146%29.jpg/500px-Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815328788146%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2128,
+    "h": 3197,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Chelsea_2_Bolton_Wanderers_1_Chelsea_progress_to_the_next_round_of_the_Capital_One_cup_%2815328788146%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-09-24 19:12",
+   "object": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup (15328788146)",
+   "desc": "Chelsea 2 Bolton Wanderers 1 Chelsea progress to the next round of the Capital One cup",
+   "cats": [
+    "Chelsea v Bolton Wanderers, 24 September 2014",
+    "Petr Čech in 2014",
+    "Photographs by Chelsea Debs in September 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2boltonwanderers1chelseaprogresstothenextroundofthecapitalonecup15328788146",
+   "photoNumber": "15328788146",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2128 x 3197: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16507848040).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_(16507848040).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_%2816507848040%29.jpg/500px-Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_%2816507848040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2977,
+    "h": 2977,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Chelsea_2_Spurs_0_Capital_One_Cup_winners_2015_%2816507848040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London",
+   "date": "2015-03-01 18:09",
+   "object": "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16507848040)",
+   "desc": "Chelsea 2 Spurs 0 Capital One Cup winners 2015",
+   "cats": [
+    "2015 Football League Cup Final",
+    "Petr Čech in 2015",
+    "Photographs by Chelsea Debs in March 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea2spurs0capitalonecupwinners201516507848040",
+   "photoNumber": "16507848040",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2977 x 2977: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 18,
@@ -1563,16 +1808,6 @@
   },
   "added": 1,
   "at": "2026-12-02T22:51:25.656Z"
- },
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T23:34:27.858Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 16,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  },
  "photographers": {
   "version": 1,
@@ -1649,5 +1884,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:33:10.290Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q483137 filetype:bitmap filew:>499",
+  "found": 68,
+  "removed": {
+   "already in his list, or already set aside there": 30,
+   "it depicts another player too": 29,
+   "under 400 px, or very wide": 2,
+   "the same photograph twice": 1
+  },
+  "added": 6,
+  "at": "2026-12-04T21:15:07.371Z"
  }
 }

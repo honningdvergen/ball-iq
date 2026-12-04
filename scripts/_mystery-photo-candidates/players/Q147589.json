@@ -94,6 +94,11 @@
    "Ivory Coast players 2013-01-10 001.jpg",
    "its text names another player",
    "\"yaya toure\""
+  ],
+  [
+   "Acon final 2015 (15893214373).jpg",
+   "depicts: also in a category of another player (\"Asamoah Gyan\")",
+   ""
   ]
  ],
  "candidates": [
@@ -447,5 +452,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:43.520Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q147589 filetype:bitmap filew:>499",
+  "found": 18,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "already in his list, or already set aside there": 14,
+   "a scene, by its name": 1,
+   "it depicts another player too": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:22:33.406Z"
  }
 }

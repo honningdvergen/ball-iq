@@ -770,5 +770,19 @@
   },
   "added": 0,
   "at": "2026-12-04T07:38:46.773Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q164676 filetype:bitmap filew:>499",
+  "found": 42,
+  "removed": {
+   "already in his list, or already set aside there": 35,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "it depicts another player too": 2,
+   "art, by its text or categories": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:16:17.373Z"
  }
 }

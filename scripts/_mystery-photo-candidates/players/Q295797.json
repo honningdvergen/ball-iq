@@ -773,5 +773,37 @@
   "list": [],
   "at": "2026-12-03T11:57:22.851Z",
   "sharpFloor": 300
+ },
+ "doubts": [
+  [
+   "Manchester United v Leicester City, 2 April 2022 (11).jpg",
+   "depicts: also in a category of another player (\"Anthony Elanga in 2022\")",
+   ""
+  ],
+  [
+   "Celtic-20240722-048.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "Celtic-20240722-049.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q295797 filetype:bitmap filew:>499",
+  "found": 25,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "it depicts another player too": 3,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 1,
+   "description: another player's last name": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:20:19.404Z"
  }
 }

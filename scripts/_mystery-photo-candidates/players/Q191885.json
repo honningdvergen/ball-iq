@@ -333,20 +333,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "2015 CHE PSG DSC02690 (16606385849).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_CHE_PSG_DSC02690_(16606385849).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2015_CHE_PSG_DSC02690_%2816606385849%29.jpg/500px-2015_CHE_PSG_DSC02690_%2816606385849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2015_CHE_PSG_DSC02690_%2816606385849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland from Crystal Palace, London, UK",
+   "date": "2015-03-11 21:57",
+   "object": "2015 CHE PSG DSC02690 (16606385849)",
+   "desc": "DSC02690",
+   "cats": [
+    "Chelsea FC v Paris Saint-Germain, 11 March 2015",
+    "Thiago Motta"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015chepsgdsc0269016606385849",
+   "photoNumber": "16606385849",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-02T20:34:00.927Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T22:08:37.037Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -434,5 +464,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:38.513Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q191885 filetype:bitmap filew:>499",
+  "found": 49,
+  "removed": {
+   "already in his list, or already set aside there": 35,
+   "it depicts another player too": 9,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "file name: another player's whole name": 2,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:22:19.400Z"
  }
 }

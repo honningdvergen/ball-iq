@@ -455,5 +455,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:58.813Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q185115 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:25:33.413Z"
  }
 }

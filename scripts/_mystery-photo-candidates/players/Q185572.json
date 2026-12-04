@@ -249,6 +249,11 @@
    "Mikel Arteta free kick.jpg",
    "also in another person's category",
    "also in a category of another player (\"Danny Graham\")"
+  ],
+  [
+   "Arsenal FA Cup Parade 2015 - 18592931420.jpg",
+   "depicts: its text names another player",
+   "olivier giroud"
   ]
  ],
  "candidates": [
@@ -1328,5 +1333,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:33:51.424Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q185572 filetype:bitmap filew:>499",
+  "found": 58,
+  "removed": {
+   "already in his list, or already set aside there": 47,
+   "it depicts another player too": 7,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 3,
+   "its text names another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:16:07.370Z"
  }
 }

@@ -60,6 +60,11 @@
    "Eiji Kawashima 2026.jpg",
    "description: another player's last name",
    "west"
+  ],
+  [
+   "UEFA Euroleague FC Salzburg gegen Standard Lüttich 26.JPG",
+   "depicts: also in a category of another player (\"Andreas Ulmer in 2013\")",
+   ""
   ]
  ],
  "candidates": [
@@ -132,20 +137,91 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "UEFA Euroleague FC Salzburg gegen Standard Lüttich 24.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:UEFA_Euroleague_FC_Salzburg_gegen_Standard_L%C3%BCttich_24.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/UEFA_Euroleague_FC_Salzburg_gegen_Standard_L%C3%BCttich_24.JPG/500px-UEFA_Euroleague_FC_Salzburg_gegen_Standard_L%C3%BCttich_24.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 545,
+    "original": false
+   },
+   "original": {
+    "w": 1199,
+    "h": 1308,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/UEFA_Euroleague_FC_Salzburg_gegen_Standard_L%C3%BCttich_24.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Werner100359",
+   "date": "2013-10-24 22:11:01",
+   "object": "UEFA Euroleague FC Salzburg gegen Standard Lüttich 24",
+   "desc": "Group C match",
+   "cats": [
+    "Eiji Kawashima",
+    "Tomaš Somolani",
+    "UEFA Euro League FC Salzburg vs Standard Lüttich (24.Oktober 2013)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uefaeuroleaguefcsalzburggegenstandardluttich24",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1199 x 1308: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "UEFA Euroleague FC Salzburg gegen Standard Lüttich 23.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:UEFA_Euroleague_FC_Salzburg_gegen_Standard_L%C3%BCttich_23.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/UEFA_Euroleague_FC_Salzburg_gegen_Standard_L%C3%BCttich_23.JPG/500px-UEFA_Euroleague_FC_Salzburg_gegen_Standard_L%C3%BCttich_23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 690,
+    "original": false
+   },
+   "original": {
+    "w": 934,
+    "h": 1289,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/UEFA_Euroleague_FC_Salzburg_gegen_Standard_L%C3%BCttich_23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Werner100359",
+   "date": "2013-10-24 22:10:49",
+   "object": "UEFA Euroleague FC Salzburg gegen Standard Lüttich 23",
+   "desc": "Group C match",
+   "cats": [
+    "Eiji Kawashima",
+    "UEFA Euro League FC Salzburg vs Standard Lüttich (24.Oktober 2013)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "uefaeuroleaguefcsalzburggegenstandardluttich23",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "934 x 1289: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-02T20:33:36.902Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T22:07:18.887Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -228,5 +304,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:26.103Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q310610 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:21:01.402Z"
  }
 }

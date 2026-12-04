@@ -334,5 +334,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:32:58.531Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q170328 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "a scene, by its name": 1,
+   "no date, or a date outside his playing years": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:14:11.330Z"
  }
 }

@@ -50,6 +50,26 @@
    "Матч «Динамо» - «Барселона» 0-1. 2 листопада 2021 року — 1289315 (Ansu Fati).jpg",
    "also in another person's category",
    "also in a category of another player (\"Illya Zabarnyi\")"
+  ],
+  [
+   "Barcelona Training Miami 2022 02.jpg",
+   "depicts: also in a category of another player (\"Pablo Torre Carral\")",
+   ""
+  ],
+  [
+   "Barcelona Training Miami 2022 04.jpg",
+   "depicts: also in a category of another player (\"Abde Ezzalzouli\")",
+   ""
+  ],
+  [
+   "Barcelona Training Miami 2022 01.jpg",
+   "depicts: also in a category of another player (\"Pablo Torre Carral\")",
+   ""
+  ],
+  [
+   "Barcelona Training Miami 2022 03.jpg",
+   "depicts: also in a category of another player (\"Pablo Torre Carral\")",
+   ""
   ]
  ],
  "candidates": [
@@ -100,20 +120,49 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 2,
+   "file": "Barcelona Training Miami 2022 01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Training_Miami_2022_01_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Barcelona_Training_Miami_2022_01_%28cropped%29.jpg/500px-Barcelona_Training_Miami_2022_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 829,
+    "original": false
+   },
+   "original": {
+    "w": 610,
+    "h": 1011,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Barcelona_Training_Miami_2022_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2023-03-14 19:29:25",
+   "object": "Barcelona Training Miami 2022 01 (cropped)",
+   "desc": "FC Barcelona training in the DRV PNK Stadium ahead of their friendly against Inter Miami CF. 18 July 2022. Screenshot of my own video",
+   "cats": [
+    "Ansu Fati"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "barcelonatrainingmiami202201",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "610 x 1011: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-02T20:12:00.615Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:33:23.690Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -194,5 +243,15 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:17.111Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q66743376 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "also in another person's category": 4
+  },
+  "added": 1,
+  "at": "2026-12-04T21:20:29.478Z"
  }
 }

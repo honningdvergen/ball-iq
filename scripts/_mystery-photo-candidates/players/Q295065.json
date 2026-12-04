@@ -270,5 +270,18 @@
   "list": [],
   "at": "2026-12-03T10:54:14.054Z",
   "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q295065 filetype:bitmap filew:>499",
+  "found": 33,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "licence or author": 3,
+   "no date, or a date outside his playing years": 17
+  },
+  "added": 0,
+  "at": "2026-12-04T21:24:27.462Z"
  }
 }

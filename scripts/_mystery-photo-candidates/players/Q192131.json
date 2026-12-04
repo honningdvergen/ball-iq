@@ -257,5 +257,21 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:33:55.845Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q192131 filetype:bitmap filew:>499",
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 7,
+   "art, by its name": 2,
+   "not a picture": 1,
+   "licence or author": 8,
+   "art, by its text or categories": 1,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:16:47.375Z"
  }
 }

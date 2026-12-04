@@ -677,20 +677,171 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 8,
+   "file": "Portugal - Chile, 28 Jun 2017 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portugal_-_Chile,_28_Jun_2017_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Portugal_-_Chile%2C_28_Jun_2017_%284%29.jpg/500px-Portugal_-_Chile%2C_28_Jun_2017_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Portugal_-_Chile%2C_28_Jun_2017_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-07-15",
+   "object": "Portugal - Chile, 28 Jun 2017 (4)",
+   "desc": "Portugal - Chile, 28 Jun 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 13, Portugal v Chile",
+    "Claudio Bravo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "portugalchile28jun20174",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "La Roja en La Moneda (4752756054).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Roja_en_La_Moneda_(4752756054).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/La_Roja_en_La_Moneda_%284752756054%29.jpg/500px-La_Roja_en_La_Moneda_%284752756054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 529,
+    "original": false
+   },
+   "original": {
+    "w": 1346,
+    "h": 1424,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/La_Roja_en_La_Moneda_%284752756054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gobierno de Chile",
+   "date": "2010-07-01 11:17",
+   "object": "La Roja en La Moneda (4752756054)",
+   "desc": "El Presidente de la República recibió a los jugadores, cuerpo técnico y dirigentes de la Selección Chilena de Fútbol que participó en el Mundial de Sudáfrica 2010.",
+   "cats": [
+    "Chile national association football team",
+    "Claudio Bravo",
+    "Sebastián Piñera in 2010"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "larojaenlamoneda4752756054",
+   "photoNumber": "4752756054",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1346 x 1424: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "2015 UEFA Super Cup 45.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_UEFA_Super_Cup_45.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2015_UEFA_Super_Cup_45.jpg/500px-2015_UEFA_Super_Cup_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/2015_UEFA_Super_Cup_45.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Дубина",
+   "date": "2015-08-11",
+   "object": "2015 UEFA Super Cup 45",
+   "desc": "Перед матчем за Суперкубок УЄФА 2015 року у Тбілісі. Грузія",
+   "cats": [
+    "2015 UEFA Super Cup",
+    "Claudio Bravo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015uefasupercup45",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "02-06-2012 Presidente recibe a Deportistas por un Sueño (7496051104).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:02-06-2012_Presidente_recibe_a_Deportistas_por_un_Sue%C3%B1o_(7496051104).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/02-06-2012_Presidente_recibe_a_Deportistas_por_un_Sue%C3%B1o_%287496051104%29.jpg/500px-02-06-2012_Presidente_recibe_a_Deportistas_por_un_Sue%C3%B1o_%287496051104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 1890,
+    "h": 1265,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/02-06-2012_Presidente_recibe_a_Deportistas_por_un_Sue%C3%B1o_%287496051104%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gobierno de Chile",
+   "date": "2012-07-02 12:42",
+   "object": "02-06-2012 Presidente recibe a Deportistas por un Sueño (7496051104)",
+   "desc": "02-06-2012 Presidente recibe a Deportistas por un Sueño",
+   "cats": [
+    "Claudio Bravo",
+    "Sebastián Piñera in 2012"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "02062012presidenterecibeadeportistasporunsueno7496051104",
+   "photoNumber": "7496051104",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1890 x 1265: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-02T20:33:45.543Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T22:07:45.135Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 7,
-  "pass": 1,
-  "clean": 0,
-  "best": "ClaudioBravoSeleccionChilena.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -776,5 +927,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:31.256Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q313161 filetype:bitmap filew:>499",
+  "found": 54,
+  "removed": {
+   "already in his list, or already set aside there": 35,
+   "it depicts another player too": 14,
+   "under 400 px, or very wide": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T21:21:27.403Z"
  }
 }

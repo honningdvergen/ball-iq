@@ -173,5 +173,18 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T10:29:38.002Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q102331 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its name": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:20:54.579Z"
  }
 }

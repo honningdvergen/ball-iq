@@ -124,5 +124,13 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:32:58.534Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q483577 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:14:18.433Z"
  }
 }

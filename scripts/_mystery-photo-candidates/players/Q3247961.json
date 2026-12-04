@@ -28,19 +28,49 @@
  ],
  "capped": false,
  "listed": 5,
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Shiotaniplayingforalain.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shiotaniplayingforalain.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Shiotaniplayingforalain.jpg/500px-Shiotaniplayingforalain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 489,
+    "original": false
+   },
+   "original": {
+    "w": 732,
+    "h": 716,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Shiotaniplayingforalain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happyiest",
+   "date": "2019-11-28",
+   "object": "Shiotaniplayingforalain",
+   "desc": "Shiotani playing for Al Ain FC",
+   "cats": [
+    "Tsukasa Shiotani"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "shiotaniplayingforalain",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "732 x 716: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-03T17:39:12.687Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-03T18:53:35.026Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -111,5 +141,13 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:57.378Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q3247961 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {},
+  "added": 1,
+  "at": "2026-12-04T21:26:31.408Z"
  }
 }

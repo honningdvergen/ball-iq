@@ -135,6 +135,71 @@
    "Netherlands national football team (51100879753).jpg",
    "its text names another player",
    "\"matthijs de ligt\""
+  ],
+  [
+   "Manchester United v Leicester City, 26 August 2017 (06).JPG",
+   "depicts: also in a category of another player (\"Anthony Martial in 2017\")",
+   ""
+  ],
+  [
+   "Man Utd v Everton, August 2016 (20).JPG",
+   "depicts: its text names another player",
+   "wayne rooney"
+  ],
+  [
+   "Manchester United v Leicester City, 26 August 2017 (02).JPG",
+   "depicts: also in a category of another player (\"Phil Jones in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Burton Albion, 20 September 2017 (09).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Feyenoord, November 2016 (01).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v FC Basel, 12 September 2017 (13).jpg",
+   "depicts: also in a category of another player (\"Anthony Martial in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v AS Saint-Étienne, February 2017 (19).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v Leicester City, September 2016 (11).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v FC Basel, 12 September 2017 (03).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Manchester United v RC Celta de Vigo, 11 May 2017 (06).jpg",
+   "depicts: also in a category of another player (\"Antonio Valencia in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Watford, February 2017 (10).JPG",
+   "depicts: also in a category of another player (\"Antonio Valencia in 2017\")",
+   ""
+  ],
+  [
+   "Manchester United v Manchester City, October 2016 (10).JPG",
+   "depicts: description: another player's last name",
+   "trafford"
+  ],
+  [
+   "Man Utd v Everton, August 2016 (15).JPG",
+   "depicts: its text names another player",
+   "wayne rooney"
   ]
  ],
  "candidates": [
@@ -543,5 +608,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:54.950Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q128912 filetype:bitmap filew:>499",
+  "found": 49,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "it depicts another player too": 21,
+   "also in another person's category": 5,
+   "its text names another player": 2,
+   "description: another player's last name": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T21:24:11.440Z"
  }
 }

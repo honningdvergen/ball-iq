@@ -172,5 +172,15 @@
   },
   "added": 0,
   "at": "2026-12-04T07:38:54.162Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q5530861 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:23:58.544Z"
  }
 }

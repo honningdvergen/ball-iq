@@ -52,6 +52,11 @@
    "WK 74, training Brazilie nr 24 Rivelino (links), kop, Bestanddeelnr 927-2954.jpg",
    "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")",
    ""
+  ],
+  [
+   "WK 74 Nederland tegen Brazilie 2-0, gele kaart voor Marinho (3), Bestanddeelnr 927-3034.jpg",
+   "depicts: description: another player's last name",
+   "mario"
   ]
  ],
  "wider": {
@@ -148,5 +153,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:31.257Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q220283 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "file name: another player's last name": 8,
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 1,
+   "description: another player's last name": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:21:33.402Z"
  }
 }

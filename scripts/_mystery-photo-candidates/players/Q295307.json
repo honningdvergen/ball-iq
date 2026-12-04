@@ -97,5 +97,13 @@
   "list": [],
   "at": "2026-12-03T10:53:40.042Z",
   "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q295307 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:16:48.502Z"
  }
 }

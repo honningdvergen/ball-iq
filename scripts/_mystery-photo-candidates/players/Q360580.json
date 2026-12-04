@@ -167,5 +167,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:34:58.810Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q360580 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:25:11.411Z"
  }
 }
