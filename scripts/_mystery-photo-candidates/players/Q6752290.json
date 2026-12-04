@@ -91,5 +91,21 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:28:48.304Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 16,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 10,
+   "description: another player's last name": 1,
+   "under 400 px, or very wide": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T07:45:38.853Z",
+  "sharpFloor": 600
  }
 }
