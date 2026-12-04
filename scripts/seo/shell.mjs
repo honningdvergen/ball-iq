@@ -100,7 +100,14 @@ b.addEventListener('click',function(){setM(!n.classList.contains('is-open'));});
 n.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setM(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')setM(false);});
 window.addEventListener('hashchange',function(){setM(false);});
-document.addEventListener('click',function(e){if(n.classList.contains('is-open')&&!n.contains(e.target)&&!b.contains(e.target)){e.preventDefault();e.stopPropagation();setM(false);}},true);}
+/* A tap outside the open menu closes it and does nothing else. iOS sends no
+   click for a tap on plain text or empty space, so in WebKit a tap on a
+   paragraph left the menu open (4 Dec 2026). pointerup arrives for every tap
+   (a scroll ends in pointercancel instead), so it closes the menu there; the
+   click that may follow within the next moment is swallowed, as before. */
+var mSw=0;function outM(t){return !n.contains(t)&&!b.contains(t);}
+document.addEventListener('pointerup',function(e){if(n.classList.contains('is-open')&&outM(e.target)){mSw=Date.now()+700;setM(false);}},true);
+document.addEventListener('click',function(e){if((n.classList.contains('is-open')||Date.now()<mSw)&&outM(e.target)){e.preventDefault();e.stopPropagation();mSw=0;setM(false);}},true);}
 })();</script>`;
 };
 
