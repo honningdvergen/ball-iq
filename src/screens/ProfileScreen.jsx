@@ -2006,7 +2006,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
             );
             return r.isMe
               ? <div key="me" className="sp-mate is-me">{inner}</div>
-              : <button key={r.id} type="button" className="sp-mate" onClick={() => onOpenFriend && onOpenFriend(r)} aria-label={t("pf.view", { name: r.username })}>{inner}</button>;
+              : <button key={r.id} type="button" className="sp-mate" onClick={() => onOpenFriend && onOpenFriend(r)}>{inner}</button>;
           })}
           <div className="sp-mate sp-seat">
             <button type="button" className="sp-seat-open" onClick={() => openSub("mates")}>
@@ -2344,9 +2344,9 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                       <button type="button" className="gp-name-no hit44" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
                     </span>
                   ) : (
-                    <button type="button" className="gp-name" onClick={startNameEdit} aria-label={t(showNameCTA ? "pf.setName" : "pf.editName")}>
+                    <button type="button" className="gp-name" onClick={startNameEdit}>
                       <span>{showNameCTA ? t("pf.setName") : (currentName || t("pf.player"))}</span>
-                      <Pencil size={15} strokeWidth={2.2} aria-hidden="true" />
+                      <Pencil size={15} strokeWidth={2.2} {...(showNameCTA ? { "aria-hidden": "true" } : { role: "img", "aria-label": t("pf.editName") })} />
                     </button>
                   )}
                   <div className="gp-sub">{levelName(level.name)} · {xp.toLocaleString(fmtLocale())} XP</div>
@@ -2400,9 +2400,9 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
             <button type="button" className="gp-name-no hit44" onMouseDown={e => e.preventDefault()} onClick={() => setEditingName(false)} aria-label={t("pf.cancelName")}><X size={17} strokeWidth={2.6} aria-hidden="true" /></button>
           </span>
         ) : (
-          <button type="button" className="gp-name" onClick={startNameEdit} aria-label={t(showNameCTA ? "pf.setName" : "pf.editName")}>
+          <button type="button" className="gp-name" onClick={startNameEdit}>
             <span>{showNameCTA ? t("pf.setName") : (currentName || authProfile?.username || profile?.name || t("pf.player"))}</span>
-            <Pencil size={15} strokeWidth={2.2} aria-hidden="true" />
+            <Pencil size={15} strokeWidth={2.2} {...(showNameCTA ? { "aria-hidden": "true" } : { role: "img", "aria-label": t("pf.editName") })} />
           </button>
         );
         const kitSub = (
