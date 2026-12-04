@@ -493,5 +493,21 @@
   "clean": 1,
   "best": "José María Giménez.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose maria gimenez\" filetype:bitmap filew:>499"
+  ],
+  "found": 63,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 35,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T05:37:13.887Z"
  }
 }
