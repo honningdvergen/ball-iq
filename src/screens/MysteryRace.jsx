@@ -41,7 +41,8 @@ import {
 import ANSWER_IDS from "../data/mysteryAnswers.json";
 import DAILY_SCHEDULE from "../data/mysterySchedule.json";
 import { PlayerDisc, playerVars } from "./passPlayParts.jsx";
-import { fitChipNames, useWidthFit } from "../lib/fitNames.js";
+import { fitChipNames, fitPlaceholder, useWidthFit } from "../lib/fitNames.js";
+import { FitName } from "../components/FitName.jsx";
 import { GuessRow, Face, FlagImg, CreditsSheet } from "./mysteryParts.jsx";
 import "./passPlay.css";
 import "./mystery.css";
@@ -59,14 +60,23 @@ const wait = { cross: 140, lit: 900, nudge: 320, note: 1400 };
 // (measured in WebKit); 400 is Mystery Player's own line (HEAT_ROOM).
 const CAPTION_ROOM = 400;
 
+// The header keeps one line each (4 Dec 2026, the Larger Text rule): the name
+// steps from its size to 18, 16, then 13.5, and only then takes two lines; the
+// line under it steps from 13.5 to 11. At 320 with Larger Text the two took
+// four lines between them, and at 320 the line left "wins" alone on a second.
+const NAME_STEPS = [18, 16, 13.5];
+const SUB_STEPS = [11];
+// The field's own size first (mystery.css .mq-search input), then the steps.
+const PROMPT_STEPS = [16, 13.5, 11];
+
 function Head({ onExit, onHelp, helpOpen }) {
   const t = useT();
   return (
     <div className="mq-top mpr-top">
       <button type="button" className="mq-tile" onClick={onExit} aria-label={t("game.goBack")}><ArrowLeft size={22} strokeWidth={2.2} aria-hidden="true" /></button>
       <div className="mq-title">
-        <h1 className="mq-name mpr-h1">{t("race.name")}</h1>
-        <p className="mq-sub mpr-p">{t("race.sub")}</p>
+        <h1 className="mq-name mpr-h1"><FitName steps={NAME_STEPS} small={13.5}>{t("race.name")}</FitName></h1>
+        <p className="mq-sub mpr-p"><FitName steps={SUB_STEPS}>{t("race.sub")}</FitName></p>
       </div>
       {onHelp && (
         <button type="button" className="mq-tile" onClick={onHelp} aria-label={t("game.howTo")} aria-expanded={helpOpen} title={t("game.howTo")}>
@@ -206,6 +216,11 @@ function RaceBoard({ secretId, players, pool, careers, rules, year, onExit, onAn
   // A player's name in a chip is never cut: it steps down, then wraps (lib/fitNames.js, 3 Dec 2026, round 7).
   // The race's chips keep their own layout: no narrow form here.
   useWidthFit(chipsRef, (el) => fitChipNames(el), [players, game.over]);
+  // The field's prompt ("Player 1, your guess") is never cut: its words step
+  // from the field's 16 to 13.5, then 11 (lib/fitNames.js fitPlaceholder). What
+  // is typed stays 16: iOS zooms into a field under 16.
+  const upName = pById(shown)?.name || "";
+  useWidthFit(inputRef, (el) => fitPlaceholder(el, PROMPT_STEPS), [upName, game.over]);
 
   // ── The board ─────────────────────────────────────────────────────────────
   const guessed = useMemo(() => new Set(game.guesses.map((x) => x.id)), [game.guesses]);

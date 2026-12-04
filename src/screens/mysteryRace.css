@@ -44,6 +44,8 @@
 .mpr-search.is-fade > svg, .mpr-search.is-fade input,
 .mpr-search.is-note > svg, .mpr-search.is-note input { opacity: 0; }
 .mpr-search input::placeholder { text-overflow: ellipsis; }
+/* The prompt's size where the field's 16 would cut it (lib/fitNames.js fitPlaceholder, 4 Dec 2026). */
+.mpr-search input[style*="--ph-fs"]::placeholder { font-size: var(--ph-fs); }
 /* The field's own ring (.mq-search.is-on) is its focus mark, as on the daily. */
 .pp .mpr-search input:focus-visible { outline: none; }
 /* "Already guessed": the name and why, in the field, then the prompt again.
