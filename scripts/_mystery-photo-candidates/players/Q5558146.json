@@ -1,0 +1,37 @@
+{
+ "id": "Q5558146",
+ "name": "Gianluca Lapadula",
+ "era": "playing now",
+ "rank": 6757,
+ "category": "Gianluca Lapadula",
+ "categoriesOnRecord": [
+  "Gianluca Lapadula"
+ ],
+ "p18": [
+  "Lapadula2024.png"
+ ],
+ "removed": {
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 6,
+  "art, by its text or categories": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gianluca Lapadula"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:40:22.130Z"
+}
