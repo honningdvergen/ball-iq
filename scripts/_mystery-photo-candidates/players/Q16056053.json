@@ -1120,6 +1120,31 @@
    "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC IMG 6159.jpg",
    "its text names another player",
    "\"phil foden\""
+  ],
+  [
+   "ManCity20240722-026.jpg",
+   "depicts: also in a category of another player (\"Kalvin Phillips\")",
+   ""
+  ],
+  [
+   "ManCity20240722-040.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "2018 EFL Championship play-off Final DSC00287 (27684567167).jpg",
+   "depicts: also in a category of another player (\"Mile Jedinak\")",
+   ""
+  ],
+  [
+   "ManCity20240722-015.jpg",
+   "depicts: description: another player's last name",
+   "north"
+  ],
+  [
+   "ManCity20240722-016.jpg",
+   "depicts: description: another player's last name",
+   "north"
   ]
  ],
  "candidates": [
@@ -1487,20 +1512,91 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 6,
+   "file": "Yokohama F. Marinos - Manchester City (3-5) - 53075077411 (Grealish).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yokohama_F._Marinos_-_Manchester_City_(3-5)_-_53075077411_(Grealish).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Yokohama_F._Marinos_-_Manchester_City_%283-5%29_-_53075077411_%28Grealish%29.jpg/500px-Yokohama_F._Marinos_-_Manchester_City_%283-5%29_-_53075077411_%28Grealish%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 694,
+    "original": false
+   },
+   "original": {
+    "w": 1156,
+    "h": 1605,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Yokohama_F._Marinos_-_Manchester_City_%283-5%29_-_53075077411_%28Grealish%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "pantkiewicz",
+   "date": "2023-07-23 19:01:00",
+   "object": "Yokohama F. Marinos - Manchester City (3-5) - 53075077411 (Grealish)",
+   "desc": "Tokyo National Stadium",
+   "cats": [
+    "Jack Grealish in 2023",
+    "Yokohama F. Marinos vs Manchester City, 23 July 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "yokohamafmarinosmanchestercity3553075077411grealish",
+   "photoNumber": "53075077411",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1156 x 1605: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Yokohama F. Marinos - Manchester City (3-5) - 53074501892.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yokohama_F._Marinos_-_Manchester_City_(3-5)_-_53074501892.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Yokohama_F._Marinos_-_Manchester_City_%283-5%29_-_53074501892.jpg/500px-Yokohama_F._Marinos_-_Manchester_City_%283-5%29_-_53074501892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Yokohama_F._Marinos_-_Manchester_City_%283-5%29_-_53074501892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "pantkiewicz",
+   "date": "2023-07-23 18:58:29",
+   "object": "Yokohama F. Marinos - Manchester City (3-5) - 53074501892",
+   "desc": "Tokyo National Stadium",
+   "cats": [
+    "Jack Grealish in 2023",
+    "Jun Ichimori",
+    "Yokohama F. Marinos vs Manchester City, 23 July 2023"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "yokohamafmarinosmanchestercity3553074501892",
+   "photoNumber": "53074501892",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "6000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-02T20:14:22.826Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:35:41.934Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 5,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -1636,5 +1732,20 @@
    "Yokohama F. Marinos vs Manchester City, 23 July 2023",
    "2022 FIFA World Cup Match 2, England v Iran"
   ]
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q16056053 filetype:bitmap filew:>499",
+  "found": 247,
+  "removed": {
+   "already in his list, or already set aside there": 204,
+   "it depicts another player too": 32,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "also in another person's category": 2,
+   "description: another player's last name": 3,
+   "a scene, by its text": 3
+  },
+  "added": 2,
+  "at": "2026-12-04T20:10:37.365Z"
  }
 }
