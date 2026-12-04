@@ -67,6 +67,11 @@ export function politeWiki({ userAgent, log, stop, gapMs = 2000, maxGapMs = 1200
         stats[r.status === 429 ? 's429' : 's503']++;
         const says = (await r.text().catch(() => '')).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
         if (r.status === 429 && /user.?agent/i.test(says)) { stop(4, `a 429 about the User-Agent at ${label}: ${says.slice(0, 300)}. Report it; do not change it.`); return null; }
+        // "Too many thumbnail requests for failing image": that one file will
+        // not render, and asking again only adds load (4 Dec 2026, a broken PNG
+        // held the face step for half an hour). Leave it, without slowing the
+        // pace for every other file: this 429 is about the file, not about us.
+        if (r.status === 429 && /failing image/i.test(says)) { stats.gaveUp++; say(`  ! left ${label}: the server cannot render it`); return null; }
         const asked = retryAfterMs(ra);
         stats.maxRetryAfterS = Math.max(stats.maxRetryAfterS, Math.round(asked / 1000));
         slower();

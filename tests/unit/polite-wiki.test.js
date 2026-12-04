@@ -48,6 +48,14 @@ describe('politeWiki', () => {
     expect(sent[1].Cookie).toBe('WMF-Uniq=abc');
     expect(sent[0]['User-Agent']).toMatch(/^test\/1.0 \(\+https/);
   });
+  it('leaves a thumbnail the server cannot render at once, without slowing down', async () => {
+    const { net, stop } = setup([answer(429, '<p>Too many thumbnail requests for failing image</p>'), answer(200, '{}')]);
+    const before = net.gapNow();
+    expect(await net.get('https://upload.wikimedia.org/x.png', 'img x', true)).toBeNull();
+    expect(net.gapNow()).toBe(before);
+    expect(stop).not.toHaveBeenCalled();
+    expect(await net.get('https://commons.wikimedia.org/y', 'y')).toEqual({});
+  });
   it('gives up on a 404 at once, returning null', async () => {
     const { net } = setup([answer(404, 'no')]);
     expect(await net.get('https://commons.wikimedia.org/x', 'x')).toBeNull();

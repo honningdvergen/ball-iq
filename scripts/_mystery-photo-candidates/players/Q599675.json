@@ -86,7 +86,45 @@
     "2145 x 2600: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.158,
+     "sharp": 594,
+     "quality": null,
+     "lum": 146,
+     "faceShare": 0.42,
+     "pitch": -8,
+     "faces": 1,
+     "facePx": 92
+    },
+    "face": {
+     "x": 0.22133785486221313,
+     "y": 0.11609916388988495,
+     "w": 0.18417596817016602,
+     "h": 0.1519683450460434,
+     "conf": 0.7840818762779236
+    },
+    "crop": {
+     "x": 0.1204,
+     "y": 0,
+     "s": 0.4385,
+     "side": 941,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -129,7 +167,45 @@
     "2900 x 4400: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -17,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.171,
+     "sharp": 266,
+     "quality": null,
+     "lum": 131,
+     "faceShare": 0.42,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 62
+    },
+    "face": {
+     "x": 0.2883949279785156,
+     "y": 0.07197505235671997,
+     "w": 0.12334108352661133,
+     "h": 0.08123402297496796,
+     "conf": 0.8759016990661621
+    },
+    "crop": {
+     "x": 0.2217,
+     "y": 0.0057,
+     "s": 0.2937,
+     "side": 852,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 2
+   }
   },
   {
    "order": 3,
@@ -172,9 +248,31 @@
     "8256 x 5504: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:03:09.815Z"
+ "at": "2026-12-04T16:03:09.815Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:43:08.694Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "1 nwankwo kanu 2017 (edited).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
