@@ -1532,7 +1532,6 @@ export default registerEnglish({
   'mp.full': 'This room is full',
   'mp.noRoom': 'No room with that code — check with your mate',
   'mp.notAccepting': 'This room isn\'t accepting joins right now',
-  'mp.joinFail': 'Couldn\'t join the room — check your connection and try again.',
   'mp.joiningAria': 'Joining room',
   'mp.creatingAria': 'Creating room',
   'mp.joiningRoom': 'Joining room…',
@@ -1587,7 +1586,6 @@ export default registerEnglish({
   'mp.closed': 'That room has closed',
   'mp.loadRoomFail': 'Couldn\'t load room',
   'mp.closedSub': 'Whoever set it up ended it before you arrived. Ask them for a fresh link — or play today’s puzzle while you’re here.',
-  'mp.notFound': 'Room not found or no longer active',
   'mp.playD7': 'Play today’s Daily 7',
   'mp.requestFail': 'Couldn\'t send request — try again',
   'mp.saveAddOne': 'Save your stats and add {name} as a mate',
@@ -1965,7 +1963,6 @@ export default registerEnglish({
   'ap.snagScreen': 'This screen hit a snag',
   'ap.snagTab': 'This tab hit a snag',
   'ap.pwMismatch': 'Passwords don\'t match',
-  'ap.pwFail': 'Couldn\'t update the password — try again',
   'ap.pwUpdated': 'Password updated',
   'ap.pwSet': 'Set a new password',
   'ap.pwWelcome': 'You\'re signed in — welcome back!',
@@ -1977,7 +1974,6 @@ export default registerEnglish({
   'ap.backOnline': 'Back online',
   'ap.offline': 'You’re offline. Progress will sync later.',
   'ap.gameFinished': 'That game has finished',
-  'ap.joinFail': 'Couldn\'t join room',
   'ap.loadingApp': 'Loading {app}',
   // The notifications panel (App.jsx) and hooks/useNotificationCenter.js.
   'nc.title': 'Notifications',
@@ -2592,4 +2588,13 @@ export default registerEnglish({
   // The score-only Daily 7 review's green pill (round 11, 4 Dec 2026): the next daily not yet played today, or the week.
   'rw.playToday': 'Play today’s {g}',
   'rw.week': 'See your week',
+  // One mapper for a server's error (lib/serverErrors.js; round 11, 4 Dec 2026): a plain line for each place, with a next step. Printed by App.jsx, OnlineMultiplayer.jsx and useAuth.jsx.
+  'se.join': 'Couldn’t join the room. Try again in a moment.',
+  'se.lobby': 'Something went wrong at our end. Try again in a moment.',
+  'se.password': 'Couldn’t update the password. Try again in a moment.',
+  'se.samePw': 'That’s already your password. Pick a new one.',
+  'se.signin': 'Couldn’t open the sign-in page. Try again in a moment.',
+  'se.callback': 'Couldn’t finish signing in. Try again in a moment.',
+  'se.photo': 'Couldn’t use that photo. Try another one.',
+  'se.offline': 'Couldn’t reach Ball IQ. Check your connection and try again.',
 });
