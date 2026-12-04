@@ -436,6 +436,26 @@
    "Iran training before 2018 FIFA World Cup qualification match against Qatar, Sanat Naft Training Complex 10.jpg",
    "its text names another player",
    "\"alireza jahanbakhsh\""
+  ],
+  [
+   "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 183.jpg",
+   "depicts: also in a category of another player (\"Dejan Lovren in 2021\")",
+   ""
+  ],
+  [
+   "Iran, S. Korea Closer to Securing Spot in World Cup Tournament after Draw 2021-18.jpg",
+   "depicts: also in a category of another player (\"Kim Young-gwon\")",
+   ""
+  ],
+  [
+   "Iran, S. Korea Closer to Securing Spot in World Cup Tournament after Draw 2021-15.jpg",
+   "depicts: also in a category of another player (\"Kim Young-gwon\")",
+   ""
+  ],
+  [
+   "Iran v Wales in the 2022 FIFA World Cup Match 17 - 06.jpg",
+   "depicts: also in a category of another player (\"Wayne Hennessey\")",
+   ""
   ]
  ],
  "candidates": [
@@ -2464,18 +2484,782 @@
     "score": 62,
     "rank": 8
    }
+  },
+  {
+   "order": 29,
+   "file": "Azmoun, 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Azmoun,_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Azmoun%2C_2021.jpg/500px-Azmoun%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1575,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Azmoun%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "V.E.",
+   "date": "2021-07-17 20:19:27",
+   "object": "Azmoun, 2021",
+   "desc": "17.07.2021. Россия, Калининград, стадион «Калининград». ОЛИМП — Суперкубок России 2021, «Зенит» — «Локомотив».",
+   "cats": [
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "azmoun2021",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1575 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Azmoun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Azmoun.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Azmoun.jpg/500px-Azmoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1575,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Azmoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vyacheslav Yevdokimov",
+   "date": "2021-09-14 23:37:39",
+   "object": "Azmoun",
+   "desc": "14.09.2021.Великобритания, Лондон, «Стэмфорд Бридж». Лига чемпионов УЕФА 2021/22, группа H, «Челси» — «Зенит».",
+   "cats": [
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "azmoun",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1575 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Sardar Azmoon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sardar_Azmoon.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Sardar_Azmoon.jpg/500px-Sardar_Azmoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 320,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Sardar_Azmoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-07-24",
+   "object": "Sardar Azmoon",
+   "desc": "سردار آزمون",
+   "cats": [
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sardarazmoon",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Azmoun in Zenit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Azmoun_in_Zenit.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Azmoun_in_Zenit.jpg/500px-Azmoun_in_Zenit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 338,
+    "original": false
+   },
+   "original": {
+    "w": 1551,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Azmoun_in_Zenit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vyacheslav Yevdokimov",
+   "date": "2020-08-26 22:32:05",
+   "object": "Azmoun in Zenit",
+   "desc": "26.08.2020. Россия, Москва, «ВТБ Арена». Тинькофф Российская Премьер-Лига 2020/21, 5-й тур, «Динамо» — «Зенит».",
+   "cats": [
+    "FC Dynamo Moscow vs. FC Zenit St. Petersburg, 26 August 2020",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "azmouninzenit",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1551 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 048 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_048_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_048_%28cropped%29.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_048_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 902,
+    "original": false
+   },
+   "original": {
+    "w": 1334,
+    "h": 2407,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_048_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Oleg Bkhambri (Voltmetro)",
+   "date": "2021-12-08 21:20:18",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 048 (cropped)",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto048",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1334 x 2407: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "IRN-VIETNAM 20190112 Asian Cup 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-VIETNAM_20190112_Asian_Cup_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/IRN-VIETNAM_20190112_Asian_Cup_14.jpg/500px-IRN-VIETNAM_20190112_Asian_Cup_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 854,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/IRN-VIETNAM_20190112_Asian_Cup_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-01-12",
+   "object": "IRN-VIETNAM 20190112 Asian Cup 14",
+   "desc": "Iran Vietnam Group D match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Vietnam, 12 January 2019",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnvietnam20190112asiancup14",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "854 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "IRN-JPN 20190128 Bolourian 6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-JPN_20190128_Bolourian_6.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/IRN-JPN_20190128_Bolourian_6.jpg/500px-IRN-JPN_20190128_Bolourian_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 424,
+    "original": false
+   },
+   "original": {
+    "w": 825,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/IRN-JPN_20190128_Bolourian_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Bolourian",
+   "date": "2019-01-28 18:48:49",
+   "object": "IRN-JPN 20190128 Bolourian 6",
+   "desc": "Iran-Japan, 2019 AFC Asian Cup Semi-final",
+   "cats": [
+    "Iran v Japan, 28 January 2019",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnjpn20190128bolourian6",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "825 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "IRN-VIETNAM 20190112 Asian Cup 10.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-VIETNAM_20190112_Asian_Cup_10.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/IRN-VIETNAM_20190112_Asian_Cup_10.jpg/500px-IRN-VIETNAM_20190112_Asian_Cup_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 854,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/IRN-VIETNAM_20190112_Asian_Cup_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-01-12",
+   "object": "IRN-VIETNAM 20190112 Asian Cup 10",
+   "desc": "Iran Vietnam Group D match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Vietnam, 12 January 2019",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnvietnam20190112asiancup10",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1280 x 854: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "IRN-YMN 20190107 Asian Cup 14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-YMN_20190107_Asian_Cup_14.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/IRN-YMN_20190107_Asian_Cup_14.jpg/500px-IRN-YMN_20190107_Asian_Cup_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/IRN-YMN_20190107_Asian_Cup_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-01-07",
+   "object": "IRN-YMN 20190107 Asian Cup 14",
+   "desc": "Iran Yemen Group D match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Yemen, 7 January 2019",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnymn20190107asiancup14",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 38,
+   "file": "IRN-YMN 20190107 Asian Cup 15.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-YMN_20190107_Asian_Cup_15.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/IRN-YMN_20190107_Asian_Cup_15.jpg/500px-IRN-YMN_20190107_Asian_Cup_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/IRN-YMN_20190107_Asian_Cup_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Amir Ostovari",
+   "date": "2019-01-07",
+   "object": "IRN-YMN 20190107 Asian Cup 15",
+   "desc": "Iran Yemen Group D match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Yemen, 7 January 2019",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnymn20190107asiancup15",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 39,
+   "file": "Iran-Morocco by soccer.ru 7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Iran-Morocco_by_soccer.ru_7.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Iran-Morocco_by_soccer.ru_7.jpg/500px-Iran-Morocco_by_soccer.ru_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Iran-Morocco_by_soccer.ru_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "Taken on 15 June 2018",
+   "object": "Iran-Morocco by soccer.ru 7",
+   "desc": "Iran-Morocco match, 2018 FIFA World Cup",
+   "cats": [
+    "2018 FIFA World Cup Match 3, Morocco v IR Iran",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "iranmoroccobysoccerru7",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 40,
+   "file": "CHN&IRN 2019 AFC Asian Cup 18.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CHN%26IRN_2019_AFC_Asian_Cup_18.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/CHN%26IRN_2019_AFC_Asian_Cup_18.jpg/500px-CHN%26IRN_2019_AFC_Asian_Cup_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/CHN%26IRN_2019_AFC_Asian_Cup_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Bolourian",
+   "date": "2019-01-24 20:48:05",
+   "object": "CHN&IRN 2019 AFC Asian Cup 18",
+   "desc": "China PR-Iran Quarter-finals, 2019 AFC Asian Cup",
+   "cats": [
+    "China PR v Iran, 24 January 2019",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chnirn2019afcasiancup18",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 41,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 077.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_077.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_077.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 21:29:55",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 077",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "Claudinho",
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Malcom (footballer)",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto077",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 42,
+   "file": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 180.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_180.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_180.jpg/500px-2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/2021-12-08_-_FC_Zenit_Saint_Petersburg_v_Chelsea_F.C._-_Photo_180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2021-12-08 22:23:25",
+   "object": "2021-12-08 - FC Zenit Saint Petersburg v Chelsea F.C. - Photo 180",
+   "desc": "Матч шестого тура группового этапа Лиги чемпионов УЕФА сезона 2021/22 годов между «Зенитом» (Санкт-Петербург, Россия) и «Челси» (Лондон, Англия), состоявшийся на «Газпром Арене» 8 декабря 2021 года.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20211208fczenitsaintpetersburgvchelseafcphoto180",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 43,
+   "file": "2022 FIFA World Cup Match 17, Iran v Wales - 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_FIFA_World_Cup_Match_17,_Iran_v_Wales_-_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2022_FIFA_World_Cup_Match_17%2C_Iran_v_Wales_-_04.jpg/500px-2022_FIFA_World_Cup_Match_17%2C_Iran_v_Wales_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 531,
+    "h": 796,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/2022_FIFA_World_Cup_Match_17%2C_Iran_v_Wales_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hossein Zohrevand",
+   "date": "2022-11-25",
+   "object": "2022 FIFA World Cup Match 17, Iran v Wales - 04",
+   "desc": "Gara 17 dei mondiali in Qatar 2022 tra Iran e Galles (finita 2-0)",
+   "cats": [
+    "2022 FIFA World Cup Match 17, Iran v Wales",
+    "Fists in sport",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2022fifaworldcupmatch17iranvwales04",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "531 x 796: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 44,
+   "file": "China-Iran 2019 AFC Asian Cup by Mehdi Zare 7.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_7.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_7.jpg/500px-China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1280,
+    "h": 853,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/China-Iran_2019_AFC_Asian_Cup_by_Mehdi_Zare_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Zare",
+   "date": "2019-01-24",
+   "object": "China-Iran 2019 AFC Asian Cup by Mehdi Zare 7",
+   "desc": "China-Iran, 2019 AFC Asian Cup Quarter-finals",
+   "cats": [
+    "China PR v Iran, 24 January 2019",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chinairan2019afcasiancupbymehdizare7",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1280 x 853: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 45,
+   "file": "Training of Iran national football team Iran (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Training_of_Iran_national_football_team_Iran_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Training_of_Iran_national_football_team_Iran_%282%29.jpg/500px-Training_of_Iran_national_football_team_Iran_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 348,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 557,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Training_of_Iran_national_football_team_Iran_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Hamed Malekpour",
+   "date": "2018-10-12",
+   "object": "Training of Iran national football team Iran (2)",
+   "desc": "تمرین تیم ملی فوتبال ایران در مهر ۱۳۹۷",
+   "cats": [
+    "Iran national football team in training",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "trainingofirannationalfootballteamiran2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "800 x 557: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 46,
+   "file": "IRN-VIETNAM 20190112 Asian Cup 23.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-VIETNAM_20190112_Asian_Cup_23.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/IRN-VIETNAM_20190112_Asian_Cup_23.jpg/500px-IRN-VIETNAM_20190112_Asian_Cup_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/IRN-VIETNAM_20190112_Asian_Cup_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Bolourian",
+   "date": "2019-01-12",
+   "object": "IRN-VIETNAM 20190112 Asian Cup 23",
+   "desc": "Iran Vietnam Group D match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Vietnam, 12 January 2019",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnvietnam20190112asiancup23",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 47,
+   "file": "IRN-VIETNAM 20190112 Asian Cup 24.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:IRN-VIETNAM_20190112_Asian_Cup_24.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/IRN-VIETNAM_20190112_Asian_Cup_24.jpg/500px-IRN-VIETNAM_20190112_Asian_Cup_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 700,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/IRN-VIETNAM_20190112_Asian_Cup_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "Mehdi Bolourian",
+   "date": "2019-01-12",
+   "object": "IRN-VIETNAM 20190112 Asian Cup 24",
+   "desc": "Iran Vietnam Group D match, 2019 AFC Asian Cup",
+   "cats": [
+    "Iran v Vietnam, 12 January 2019",
+    "Sardar Azmoun"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "irnvietnam20190112asiancup24",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1050 x 700: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 28,
  "at": "2026-12-04T16:15:48.635Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:09:37.970Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 26,
-  "pass": 13,
-  "clean": 3,
-  "best": "20 SARDAR AZMOUN IRN 03 (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q5298679 filetype:bitmap filew:>499",
+  "found": 163,
+  "removed": {
+   "already in his list, or already set aside there": 88,
+   "it depicts another player too": 50,
+   "licence or author": 1,
+   "also in another person's category": 4,
+   "under 400 px, or very wide": 1
+  },
+  "added": 19,
+  "at": "2026-12-04T22:04:29.852Z"
  }
 }

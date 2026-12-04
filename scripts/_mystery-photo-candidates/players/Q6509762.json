@@ -349,18 +349,425 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 100.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_100.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/BHA_5_v_Espanyol_1_pre_season_30_07_2022_100.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 342,
+    "original": false
+   },
+   "original": {
+    "w": 4028,
+    "h": 2752,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/BHA_5_v_Espanyol_1_pre_season_30_07_2022_100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 15:43:28",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 100",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Leandro Trossard",
+    "Óscar Gil Regaño"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason30072022100",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4028 x 2752: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 109.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_109.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/BHA_5_v_Espanyol_1_pre_season_30_07_2022_109.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 321,
+    "original": false
+   },
+   "original": {
+    "w": 4743,
+    "h": 3042,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/BHA_5_v_Espanyol_1_pre_season_30_07_2022_109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 15:46:20",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 109",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Leandro Trossard",
+    "Vinícius Souza"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason30072022109",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4743 x 3042: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 134.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_134.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BHA_5_v_Espanyol_1_pre_season_30_07_2022_134.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_134.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 367,
+    "original": false
+   },
+   "original": {
+    "w": 3606,
+    "h": 2649,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/BHA_5_v_Espanyol_1_pre_season_30_07_2022_134.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 16:22:26",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 134",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Leandro Trossard",
+    "Wassim Keddari",
+    "Óscar Gil Regaño"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason30072022134",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3606 x 2649: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 59.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_59.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/BHA_5_v_Espanyol_1_pre_season_30_07_2022_59.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 358,
+    "original": false
+   },
+   "original": {
+    "w": 4091,
+    "h": 2933,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/BHA_5_v_Espanyol_1_pre_season_30_07_2022_59.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 15:13:46",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 59",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Leandro Trossard",
+    "Rubén Sánchez Sáez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason3007202259",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4091 x 2933: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 60.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_60.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/BHA_5_v_Espanyol_1_pre_season_30_07_2022_60.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 351,
+    "original": false
+   },
+   "original": {
+    "w": 4148,
+    "h": 2909,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/BHA_5_v_Espanyol_1_pre_season_30_07_2022_60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 15:13:46",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 60",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Leandro Trossard",
+    "Rubén Sánchez Sáez"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason3007202260",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4148 x 2909: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 85.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_85.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BHA_5_v_Espanyol_1_pre_season_30_07_2022_85.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 4348,
+    "h": 2884,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/BHA_5_v_Espanyol_1_pre_season_30_07_2022_85.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 15:27:29",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 85",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Leandro Trossard",
+    "Óscar Gil Regaño"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason3007202285",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4348 x 2884: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 89.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_89.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/BHA_5_v_Espanyol_1_pre_season_30_07_2022_89.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 340,
+    "original": false
+   },
+   "original": {
+    "w": 3881,
+    "h": 2642,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/BHA_5_v_Espanyol_1_pre_season_30_07_2022_89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 15:31:50",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 89",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Leandro Cabrera",
+    "Leandro Trossard",
+    "Rubén Sánchez Sáez",
+    "Vinícius Souza"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason3007202289",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3881 x 2642: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 98.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_98.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/BHA_5_v_Espanyol_1_pre_season_30_07_2022_98.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/BHA_5_v_Espanyol_1_pre_season_30_07_2022_98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 15:43:27",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 98",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Leandro Trossard",
+    "Óscar Gil Regaño"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason3007202298",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "BHA 5 v Espanyol 1 pre season 30 07 2022 99.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BHA_5_v_Espanyol_1_pre_season_30_07_2022_99.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/BHA_5_v_Espanyol_1_pre_season_30_07_2022_99.jpg/500px-BHA_5_v_Espanyol_1_pre_season_30_07_2022_99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/BHA_5_v_Espanyol_1_pre_season_30_07_2022_99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "jamesboyes",
+   "date": "2022-07-30 15:43:27",
+   "object": "BHA 5 v Espanyol 1 pre season 30 07 2022 99",
+   "desc": "Brighton and Hove Albion vs RCD Espanyol preseason game on 30 July 2022",
+   "cats": [
+    "Brighton & Hove Albion vs RCD Espanyol, 30 July 2022",
+    "Leandro Trossard",
+    "Óscar Gil Regaño"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bha5vespanyol1preseason3007202299",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-04T16:15:54.332Z",
- "faces": {
+ "doubts": [
+  [
+   "BHA 5 v Espanyol 1 pre season 30 07 2022 121.jpg",
+   "depicts: also in a category of another player (\"Enock Mwepu in 2022\")",
+   ""
+  ],
+  [
+   "BHA 5 v Espanyol 1 pre season 30 07 2022 148.jpg",
+   "depicts: also in a category of another player (\"Danny Welbeck\")",
+   ""
+  ],
+  [
+   "BHA 5 v Espanyol 1 pre season 30 07 2022 146.jpg",
+   "depicts: also in a category of another player (\"Benjamin Lecomte\")",
+   ""
+  ],
+  [
+   "BHA 5 v Espanyol 1 pre season 30 07 2022 149.jpg",
+   "depicts: also in a category of another player (\"Danny Welbeck\")",
+   ""
+  ],
+  [
+   "BHA 5 v Espanyol 1 pre season 30 07 2022 123.jpg",
+   "depicts: also in a category of another player (\"Benjamin Lecomte\")",
+   ""
+  ],
+  [
+   "BHA 5 v Espanyol 1 pre season 30 07 2022 88.jpg",
+   "depicts: also in a category of another player (\"Moisés Caicedo\")",
+   ""
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:09:45.923Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q6509762 filetype:bitmap filew:>499",
+  "found": 60,
+  "removed": {
+   "it depicts another player too": 26,
+   "already in his list, or already set aside there": 9,
+   "under 400 px, or very wide": 10,
+   "also in another person's category": 6
+  },
+  "added": 9,
+  "at": "2026-12-04T22:04:43.831Z"
  }
 }

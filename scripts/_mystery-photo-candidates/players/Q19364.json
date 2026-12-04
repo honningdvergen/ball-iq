@@ -488,18 +488,60 @@
     "score": 40,
     "rank": 2
    }
+  },
+  {
+   "order": 7,
+   "file": "Mexico 1 x 2 Italy, Confederations Cup 2013 (25) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mexico_1_x_2_Italy,_Confederations_Cup_2013_(25)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mexico_1_x_2_Italy%2C_Confederations_Cup_2013_%2825%29_%28cropped%29.JPG/500px-Mexico_1_x_2_Italy%2C_Confederations_Cup_2013_%2825%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 799,
+    "original": false
+   },
+   "original": {
+    "w": 645,
+    "h": 1031,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Mexico_1_x_2_Italy%2C_Confederations_Cup_2013_%2825%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Minerva97",
+   "date": "2013-06-15 17:26:34",
+   "object": "Mexico 1 x 2 Italy, Confederations Cup 2013 (25) (cropped)",
+   "desc": "Confederations Cup 2013, Maracanã Stadium, Mexico 1 x 2 Italy.",
+   "cats": [
+    "Andrés Guardado",
+    "Mexico - Italy, 16 Jun 2013"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "mexico1x2italyconfederationscup201325",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "645 x 1031: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 6,
  "at": "2026-12-04T16:16:38.228Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:10:58.023Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 5,
-  "pass": 2,
-  "clean": 0,
-  "best": "Andrés Guardado1 (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q19364 filetype:bitmap filew:>499",
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "it depicts another player too": 5,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:05:51.803Z"
  }
 }

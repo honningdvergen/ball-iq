@@ -1167,18 +1167,96 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 16,
+   "file": "Preseleccionado Uruguay Sub 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Preseleccionado_Uruguay_Sub_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Preseleccionado_Uruguay_Sub_17.jpg/500px-Preseleccionado_Uruguay_Sub_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 360,
+    "original": false
+   },
+   "original": {
+    "w": 960,
+    "h": 692,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Preseleccionado_Uruguay_Sub_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Enzo Retamosa",
+   "date": "2014-07-28 14:49:37",
+   "object": "Preseleccionado Uruguay Sub 17",
+   "desc": "Preseleccionado Uruguay Sub 17",
+   "cats": [
+    "Lucas Torreira"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "preseleccionadouruguaysub17",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "960 x 692: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Lucas Sebastian Torreira militante del Pescara.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lucas_Sebastian_Torreira_militante_del_Pescara.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lucas_Sebastian_Torreira_militante_del_Pescara.jpg/500px-Lucas_Sebastian_Torreira_militante_del_Pescara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 556,
+    "h": 417,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Lucas_Sebastian_Torreira_militante_del_Pescara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Enzo Retamosa",
+   "date": "2014-07-27 18:21:26",
+   "object": "Lucas Sebastian Torreira militante del Pescara",
+   "desc": "Italia",
+   "cats": [
+    "Lucas Torreira in 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lucassebastiantorreiramilitantedelpescara",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "556 x 417: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 15,
  "at": "2026-12-04T16:16:08.355Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:10:13.979Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 14,
-  "pass": 4,
-  "clean": 0,
-  "best": "Lucas Torreira Galatasaray 20261123 (1) (cropped).JPG",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q16302330 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 15
+  },
+  "added": 2,
+  "at": "2026-12-04T22:04:59.796Z"
  }
 }

@@ -279,18 +279,152 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 4,
+   "file": "Feyenoord tegen Real Madrid 2-1, spelmomenten. Gento (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Feyenoord_tegen_Real_Madrid_2-1,_spelmomenten._Gento_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Feyenoord_tegen_Real_Madrid_2-1%2C_spelmomenten._Gento_%28cropped%29.jpg/500px-Feyenoord_tegen_Real_Madrid_2-1%2C_spelmomenten._Gento_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 1029,
+    "h": 682,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Feyenoord_tegen_Real_Madrid_2-1%2C_spelmomenten._Gento_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Rob Bogaerts for Anefo , [onbekend] / neg. stroken, 1945-1989, 2.24.01.05, item number 918-1565",
+   "date": "1965-09-08",
+   "object": "Feyenoord tegen Real Madrid 2-1, spelmomenten. Gento (cropped)",
+   "desc": "Feyenoord tegen Real Madrid 2-1, spelmomenten. Gento (cropped).",
+   "cats": [
+    "1965 in the Netherlands",
+    "Association football players in 1965",
+    "Black and white photographs in the 1960s",
+    "Black and white photographs of the Netherlands",
+    "Feyenoord v Real Madrid, 8 September 1965",
+    "Football photography by Rob Bogaerts",
+    "Francisco Gento",
+    "Piet Romeijn",
+    "Real Madrid C.F. matches in UEFA Champions League"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "feyenoordtegenrealmadrid21spelmomentengento",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15",
+    "1029 x 682: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "FC Zürich - Real Madrid - 22 April 1964.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Z%C3%BCrich_-_Real_Madrid_-_22_April_1964.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FC_Z%C3%BCrich_-_Real_Madrid_-_22_April_1964.jpg/500px-FC_Z%C3%BCrich_-_Real_Madrid_-_22_April_1964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2056,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FC_Z%C3%BCrich_-_Real_Madrid_-_22_April_1964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "ETH-Bibliothek Zürich, Bildarchiv / Fotograf: Comet Photo AG (Zürich) / Com_L13-0137-0420 / CC BY-SA 4.0",
+   "date": "1964-04-22",
+   "object": "FC Zürich - Real Madrid - 22 April 1964",
+   "desc": "FC Zürich - Real Madrid - 22 April 1964",
+   "cats": [
+    "Francisco Gento"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fczurichrealmadrid22april1964",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1964, after he was 15",
+    "3072 x 2056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Feyenoord tegen Real Madrid 2-1, spelmomenten, Bestanddeelnr 918-1565.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Feyenoord_tegen_Real_Madrid_2-1,_spelmomenten,_Bestanddeelnr_918-1565.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Feyenoord_tegen_Real_Madrid_2-1%2C_spelmomenten%2C_Bestanddeelnr_918-1565.jpg/500px-Feyenoord_tegen_Real_Madrid_2-1%2C_spelmomenten%2C_Bestanddeelnr_918-1565.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 330,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 2406,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Feyenoord_tegen_Real_Madrid_2-1%2C_spelmomenten%2C_Bestanddeelnr_918-1565.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Jack de Nijs for Anefo",
+   "date": "1965-09-08",
+   "object": "Feyenoord tegen Real Madrid 2-1, spelmomenten, Bestanddeelnr 918-1565",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Feyenoord tegen Real Madrid 2-1, spelmomenten Datum : 8 september 1965 Trefwoorden : sport, voetbal Instellingsnaam : Feyenoord, Real Madrid Fotograaf : Nijs, Jac. de / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 918-1565",
+   "cats": [
+    "1965 in the Netherlands",
+    "Black and white photographs in the 1960s",
+    "Black and white photographs of the Netherlands",
+    "Feyenoord v Real Madrid, 8 September 1965",
+    "Football photography by Jack de Nijs",
+    "Francisco Gento",
+    "Photographs by Jack de Nijs in Rotterdam (1965)",
+    "Piet Romeijn",
+    "Real Madrid C.F. matches in UEFA Champions League"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "feyenoordtegenrealmadrid21spelmomentenbestanddeelnr9181565",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1965, after he was 15",
+    "3648 x 2406: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T16:15:16.220Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:08:11.772Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q493081 filetype:bitmap filew:>499",
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "art, by its text or categories": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:03:11.852Z"
  }
 }

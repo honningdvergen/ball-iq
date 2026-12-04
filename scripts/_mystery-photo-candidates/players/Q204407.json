@@ -135,6 +135,16 @@
    "Chelsea FC 2012 Club World Cup Final starting XI.jpg",
    "its text names another player",
    "\"juan mata\""
+  ],
+  [
+   "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16486126137).jpg",
+   "depicts: also in a category of another player (\"Eden Hazard in 2015\")",
+   ""
+  ],
+  [
+   "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16507631498).jpg",
+   "depicts: also in a category of another player (\"Nemanja Matić in 2015\")",
+   ""
   ]
  ],
  "candidates": [
@@ -192,18 +202,103 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Chelsea 1 Man City 1 (16413207122).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Man_City_1_(16413207122).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Chelsea_1_Man_City_1_%2816413207122%29.jpg/500px-Chelsea_1_Man_City_1_%2816413207122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1786,
+    "h": 2679,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Chelsea_1_Man_City_1_%2816413207122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-31 18:03",
+   "object": "Chelsea 1 Man City 1 (16413207122)",
+   "desc": "Chelsea 1 Man City 1",
+   "cats": [
+    "Chelsea v Manchester City, 31 January 2015",
+    "Photographs by Chelsea Debs in January 2015",
+    "Ramires"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1mancity116413207122",
+   "photoNumber": "16413207122",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1786 x 2679: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16389853192).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_lLiverpool_0_(2-1_agg)_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley!_(16389853192).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816389853192%29.jpg/500px-Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816389853192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2061,
+    "h": 3092,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816389853192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-27 21:29",
+   "object": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16389853192)",
+   "desc": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley!",
+   "cats": [
+    "Chelsea v Liverpool, 27 January 2015",
+    "Photographs by Chelsea Debs in January 2015",
+    "Ramires"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1lliverpool021aggcapitalonecupsemifinal2ndlegonourwaytowembley16389853192",
+   "photoNumber": "16389853192",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "2061 x 3092: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T16:17:22.288Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:11:57.710Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q204407 filetype:bitmap filew:>499",
+  "found": 33,
+  "removed": {
+   "it depicts another player too": 11,
+   "already in his list, or already set aside there": 17,
+   "also in another person's category": 2,
+   "the same photograph twice": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:06:45.849Z"
  }
 }
