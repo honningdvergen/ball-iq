@@ -301,7 +301,7 @@ describe('Top 10: the ten are on the card, in one column', () => {
     t10Day({ picks: [...FIRST(2), ...picks(['z1', 'n1', 'z2', 'z3'])], score: 2 });
     const html = top10();
     expect(html).toContain('<div class="rc-v">Out of lives</div>');
-    expect(html).toMatch(/<\/ol><div class="rc-tried" aria-label="Not in the ten"><span><s>z1<\/s><\/span><span><s>z2<\/s><\/span><span><s>z3<\/s><\/span><span class="is-close">n1<em> 11th<\/em><\/span><\/div><\/div>/);
+    expect(html).toMatch(/<\/ol><div class="rc-tried" role="group" aria-label="Not in the ten"><span><s>z1<\/s><\/span><span><s>z2<\/s><\/span><span><s>z3<\/s><\/span><span class="is-close">n1<em> 11th<\/em><\/span><\/div><\/div>/);
   });
   it('the header: the game named once, "The list, in full", the streak chip where the lives were', () => {
     t10Day({ picks: FIRST(7), gaveUp: true, score: 7 });
