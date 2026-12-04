@@ -23,3 +23,14 @@ describe('a Daily 7 start that was given up on sets no date', () => {
     expect(after).toMatch(/if \(m === "daily"\) setActiveDailyDate\(new Date\(\)\);/);
   });
 });
+
+describe('the app\'s go-home event clears a past day, as goHome does', () => {
+  const m = APP.match(/useEffect\(\(\) => \{\s*(?:\/\/[^\n]*\n\s*)*const goHome = \(\) => \{([^\n]*)\};[\s\S]*?addEventListener\("biq:go-home", goHome\)/);
+  it('the listener exists', () => { expect(m).not.toBeNull(); });
+  it('it clears archiveDate, so Home\'s Footle opens today, not that day', () => {
+    expect(m[1]).toMatch(/setArchiveDate\(null\)/);
+  });
+  it('it drops the way back to the tab the past day came from', () => {
+    expect(m[1]).toMatch(/archiveFromTabRef\.current = false/);
+  });
+});
