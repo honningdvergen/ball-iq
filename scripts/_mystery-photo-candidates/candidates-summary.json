@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:36:42.309Z",
+ "generated": "2026-12-04T05:47:33.921Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -12,7 +12,7 @@
  "done": 1305,
  "notDone": [],
  "candidates": {
-  "total": 6357,
+  "total": 6361,
   "min": 0,
   "median": 2,
   "max": 126
@@ -1931,8 +1931,8 @@
   }
  ],
  "requests": {
-  "lines": 18468,
-  "ok": 18201,
+  "lines": 18775,
+  "ok": 18508,
   "s429": 2,
   "s503": 35,
   "noAnswer": 0
@@ -1964,9 +1964,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 1305,
-  "withCleanFrame": 423,
-  "withPassingFrame": 624,
+  "measuredPlayers": 1303,
+  "withCleanFrame": 421,
+  "withPassingFrame": 622,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -5408,9 +5408,9 @@
   ]
  },
  "wider": {
-  "searched": 314,
-  "withNew": 20,
-  "added": 62
+  "searched": 370,
+  "withNew": 22,
+  "added": 66
  },
  "players": [
   {
@@ -6176,10 +6176,8 @@
    "rank": 1153,
    "category": "Patrik Schick",
    "listed": 23,
-   "candidates": 13,
-   "measuredOnMac": 13,
-   "cloudPass": 4,
-   "cloudClean": 4
+   "candidates": 14,
+   "measuredOnMac": 13
   },
   {
    "id": "Q16972254",
@@ -6776,10 +6774,8 @@
    "rank": 1752,
    "category": "Moisés Caicedo",
    "listed": 78,
-   "candidates": 14,
-   "measuredOnMac": 14,
-   "cloudPass": 2,
-   "cloudClean": 1
+   "candidates": 17,
+   "measuredOnMac": 14
   },
   {
    "id": "Q99670930",
