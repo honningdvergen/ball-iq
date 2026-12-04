@@ -877,5 +877,119 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:39.687Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 813,
+  "removed": {
+   "already in his lists": 89,
+   "description: another player's last name": 1,
+   "under 400 px, or very wide": 170,
+   "also in another person's category": 306,
+   "a scene, by its text": 7,
+   "its text names another player": 3,
+   "face: no face": 31,
+   "face: profile: not facing the camera": 84,
+   "not sharp enough (under 600)": 16,
+   "face: offCentre": 6,
+   "face: more than one face": 53,
+   "face: soft or blurred face": 25,
+   "face: lookingDown": 8,
+   "face: crop: no room above the hair": 1,
+   "face: low face confidence": 10,
+   "face: dark, wide": 1,
+   "face: crop: tight": 1
+  },
+  "measured": 237,
+  "kept": 1,
+  "list": [
+   {
+    "order": 55,
+    "file": "FC Red Bull Salzburg gegen Wolfsberger AC (1. Oktober 2017) 20.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Wolfsberger_AC_(1._Oktober_2017)_20.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/FC_Red_Bull_Salzburg_gegen_Wolfsberger_AC_%281._Oktober_2017%29_20.jpg/500px-FC_Red_Bull_Salzburg_gegen_Wolfsberger_AC_%281._Oktober_2017%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 578,
+     "original": false
+    },
+    "original": {
+     "w": 2297,
+     "h": 2656,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/FC_Red_Bull_Salzburg_gegen_Wolfsberger_AC_%281._Oktober_2017%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Werner100359",
+    "date": "2017-10-01 19:15:31",
+    "object": "FC Red Bull Salzburg gegen Wolfsberger AC (1. Oktober 2017) 20",
+    "desc": "Austrian Bundesliga league match",
+    "cats": [
+     "FC Red Bull Salzburg gegen Wolfsberger AC (1. Oktober 2017)",
+     "Michael Sollbauer",
+     "Moanes Dabour in 2017"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Moanes Dabour",
+      "Moanes Dabour by year",
+      "Moanes Dabour in 2017"
+     ]
+    ],
+    "photoKey": "fcredbullsalzburggegenwolfsbergerac1oktober201720",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Moanes Dabour in 2017\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2017, after he was 15",
+     "2297 x 2656: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 7,
+      "roll": -7,
+      "eyes": 2,
+      "noseOffset": 0.07,
+      "sharp": 1248,
+      "quality": null,
+      "lum": 105,
+      "faceShare": 0.42,
+      "pitch": 8,
+      "faces": 1,
+      "facePx": 190
+     },
+     "face": {
+      "x": 0.23509982228279114,
+      "y": 0.3475886583328247,
+      "w": 0.38094988465309143,
+      "h": 0.3295382857322693,
+      "conf": 0.6518687605857849
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.079,
+      "s": 0.907,
+      "side": 2083,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 84,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T11:22:02.849Z",
+  "sharpFloor": 600
  }
 }
