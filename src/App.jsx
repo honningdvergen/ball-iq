@@ -110,6 +110,29 @@ const lazyNamed = (loader, name) => React.lazy(() => loader().then(m => ({ defau
 // the screen, and would otherwise stay up over the Home it sent the player to.
 const SUSPENSE_TABS = new Set(["Loading online", "Loading history"]);
 const SUSPENSE_CLOSE = { "Loading sign-in": "onClose" };
+// ⚠️ A SCREEN'S FILE THAT HANGS (round 14 bad-connection hunt, 4 Dec 2026).
+// The loader said "taking longer than usual" and offered only Back to Home, and
+// coming back joined the same hung load: React.lazy keeps its promise for the
+// life of the page, and a file the screen imports statically (QuizScreen pulls
+// the club tables in that way) stays pending in the page's module map. So the
+// Quiz screen stayed on "Loading quiz" for the rest of the session. Only a
+// fresh page clears that. Try again reloads, but only once the site answers:
+// on a line that still hangs, a reload would swap this card for a blank page,
+// so the card stays and the slow note starts over. Web only: native has every
+// file on the device. The heal note says why the player is back on Home.
+async function reloadIfSiteAnswers() {
+  try { if (window.Capacitor?.isNativePlatform?.()) return; } catch { return; }
+  const ac = typeof AbortController === "function" ? new AbortController() : null;
+  const t = setTimeout(() => { try { ac?.abort(); } catch { /* nothing to stop */ } }, 4000);
+  try {
+    const res = await fetch(`/version.json?_=${Date.now()}`, { method: "HEAD", cache: "no-store", signal: ac?.signal });
+    if (!res.ok) return;
+  } catch { return; } finally { clearTimeout(t); }
+  try { sessionStorage.setItem("biq_heal_note", String(Date.now())); } catch { /* no note */ }
+  window.__biqReloading = true;
+  window.location.reload();
+}
+const canReloadScreen = () => { try { return !window.Capacitor?.isNativePlatform?.(); } catch { return false; } };
 const withSuspense = (Comp, label = "Loading") => function LazyScreen(props) {
   // Boundary + Suspense together: a chunk that fails to load, or a screen
   // that throws, offers the way out (the app's own go-home event) instead of
@@ -120,7 +143,7 @@ const withSuspense = (Comp, label = "Loading") => function LazyScreen(props) {
     if (close) { try { props[close]?.(); } catch { /* the owner's close must not throw here */ } }
     try { window.dispatchEvent(new Event("biq:go-home")); } catch { /* no window */ }
   };
-  return <TabErrorBoundary name={label} onExit={inTab ? undefined : exit}><React.Suspense fallback={<ScreenLoading label={label} inTab={inTab} onExit={exit} />}><Comp {...props} /></React.Suspense></TabErrorBoundary>;
+  return <TabErrorBoundary name={label} onExit={inTab ? undefined : exit}><React.Suspense fallback={<ScreenLoading label={label} inTab={inTab} onExit={exit} onRetry={canReloadScreen() ? reloadIfSiteAnswers : undefined} />}><Comp {...props} /></React.Suspense></TabErrorBoundary>;
 };
 // Login is an ON-DEMAND OVERLAY, never on the boot path — guest-first means
 // AppInner always has a user||guest context and the sign-in screen appears
