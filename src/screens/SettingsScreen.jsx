@@ -4,6 +4,7 @@
 import Login from "../Login.jsx";
 import { InstallCard } from "../components/InstallCard.jsx";
 import { APP_VERSION, REVIEWER_EMAIL, ABOUT_ACTION_STYLE } from "../lib/appMeta.js";
+import { isTestDevice } from "../lib/testDevice.js";
 import { useInstallPrompt } from "../installPrompt.js";
 import { openStoreRating, ratingStore } from "../lib/review.js";
 import { APP_NAME } from "../lib/scoring.js";
@@ -462,7 +463,8 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
               <div className="about-card-name" style={{fontSize:24,fontWeight:900,color:"var(--t1)",letterSpacing:"-0.4px"}}>Ball <em style={{color:"var(--accent)",fontStyle:"normal"}}>IQ</em></div>
               <div style={{fontSize:13,color:"var(--t2)",marginTop:4}}>{t("st.tagline")}</div>
               {/* 1.1: real installed build version (no more stale "1.0.0 BETA"). */}
-              <div style={{fontSize:12,color:"var(--t3)",marginTop:3}}>v{appVer}</div>
+              {/* "test device": the Maestro suite reads this to prove its mark took (lib/testDevice.js). Players never see it. */}
+              <div style={{fontSize:12,color:"var(--t3)",marginTop:3}}>v{appVer}{isTestDevice() ? " · test device" : ""}</div>
             </div>
           </div>
           {/* 1.1: three high-value actions — Rate (reviews drive ranking),

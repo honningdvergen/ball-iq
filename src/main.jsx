@@ -25,6 +25,12 @@ import { initAds } from './lib/ads.js'
 import { ErrorBoundary, SplashSlow } from './components/ErrorBoundary.jsx'
 import { normalizeSupabaseError } from './lib/sentryNormalize.js'
 import { scrubBreadcrumb, scrubEvent } from './lib/sentryScrub.js'
+import { isTestDevice, watchTestDeviceLink } from './lib/testDevice.js'
+
+// A phone or simulator a test suite drives marks itself with the link
+// app.balliq://test-device (lib/testDevice.js says why). Listened for before
+// anything else, so the mark is in place before the first game can record.
+watchTestDeviceLink()
 
 // What a navigation away leaves behind: the chunk and stylesheet requests it
 // cancelled, each reported as a load failure. Not faults (see __biqLeaving).
@@ -74,6 +80,8 @@ if (import.meta.env.VITE_SENTRY_DSN && !_isLocalPreview) {
       if (window.__biqLeaving && LEAVING_NOISE.test(String(hint?.originalException?.message || event?.exception?.values?.[0]?.value || event?.message || ''))) return null
       event = normalizeSupabaseError(event, hint)
       if (!event) return null
+      // Kept, but apart from players' reports: a suite run is not a player.
+      if (isTestDevice()) event.environment = 'test-device'
       if (event.user) {
         delete event.user.email
         delete event.user.username

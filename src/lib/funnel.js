@@ -6,6 +6,7 @@ import { Capacitor } from '@capacitor/core';
 import { supabase } from '../supabase.js';
 import { cleanAppDayMeta } from './cohort.js';
 import { IS_NATIVE } from './platform.js';
+import { isTestDevice } from './testDevice.js';
 
 // A stable per-device id so a funnel can be followed across a visit without
 // anything resembling a fingerprint. Random, client-issued, and it never
@@ -50,9 +51,11 @@ function visitorId() {
 //                        Selenium, Puppeteer) and by nothing else.
 //   localhost/127.0.0.1  is Alex's own dev browsing, which is not a user
 //                        journey either and never should have counted.
-// Native builds have neither, so real app traffic is untouched.
+// Native builds have neither, so real app traffic is untouched. A phone or
+// simulator a test suite drives carries a mark of its own (testDevice.js).
 export function isSyntheticTraffic() {
   try {
+    if (isTestDevice()) return true;
     if (IS_NATIVE) return false;
     if (typeof navigator !== "undefined" && navigator.webdriver === true) return true;
     const h = typeof location !== "undefined" ? location.hostname : "";
