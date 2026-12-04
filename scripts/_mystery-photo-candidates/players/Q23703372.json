@@ -1220,5 +1220,16 @@
   "clean": 2,
   "best": "Theo Hernandez France v Senegal 16 June 2026-249.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q23703372 filetype:bitmap filew:>499",
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "it depicts another player too": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T21:48:21.038Z"
  }
 }

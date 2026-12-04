@@ -338,18 +338,60 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "Carlos alberto 1981.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_alberto_1981.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Carlos_alberto_1981.jpg/500px-Carlos_alberto_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 767,
+    "original": false
+   },
+   "original": {
+    "w": 587,
+    "h": 900,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Carlos_alberto_1981.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Eduardo Bottaro",
+   "date": "1981",
+   "object": "Carlos alberto 1981",
+   "desc": "C. Alberto Torres, Brazilian footballer",
+   "cats": [
+    "Association football in El Gráfico in 1981",
+    "Carlos Alberto Torres in 1981"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "carlosalberto1981",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1981, after he was 15",
+    "587 x 900: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-04T16:02:33.896Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:17:54.342Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q295262 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "licence or author": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:44:43.730Z"
  }
 }

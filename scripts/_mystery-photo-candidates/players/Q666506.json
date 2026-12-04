@@ -315,6 +315,16 @@
    "Ricardo-rodriguez-wikipedia.jpg",
    "also in another person's category",
    "also in a namesake's category (\"Ricardo Rodríguez (association football coach)\")"
+  ],
+  [
+   "SWE-SWI (16).jpg",
+   "depicts: also in a category of another player (\"Viktor Claesson\")",
+   ""
+  ],
+  [
+   "Emirates Cup - Arsenal v Wolfsburg (20011186178).jpg",
+   "depicts: also in a category of another player (\"André Schürrle in 2015\")",
+   ""
   ]
  ],
  "wider": {
@@ -401,5 +411,17 @@
   },
   "added": 0,
   "at": "2026-12-04T07:41:14.311Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q666506 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "it depicts another player too": 1,
+   "also in another person's category": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:45:47.682Z"
  }
 }

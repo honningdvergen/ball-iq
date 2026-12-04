@@ -116,6 +116,21 @@
    "Bundesarchiv Bild 183-N0716-0315, Fußball-WM, BRD - Niederlande 2-1.jpg",
    "also in another person's category",
    "also in a category of another player (\"Johan Neeskens\")"
+  ],
+  [
+   "Ajax tegen Bayern Munchen 2-1, spelmoment, Bestanddeelnr 925-7947.jpg",
+   "depicts: also in a category of another player (\"Georg Schwarzenbeck\")",
+   ""
+  ],
+  [
+   "Kwartfinale Europacup, Ajax tegen Bayern Munchen , Muhrer scoort, Bestanddeelnr 926-2673.jpg",
+   "depicts: description: another player's last name",
+   "muhren"
+  ],
+  [
+   "Bayer-Munchen traint in Olympisch Stadion, spelers tijdens training, Bestanddeelnr 926-2638.jpg",
+   "depicts: also in a category of another player (\"Gerd Müller (footballer)\")",
+   ""
   ]
  ],
  "candidates": [
@@ -893,18 +908,187 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 12,
+   "file": "Bundesarchiv B 145 Bild-F025341-0002, Bonn, Landesvertretung Bayern, Fußballmannschaft.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F025341-0002,_Bonn,_Landesvertretung_Bayern,_Fu%C3%9Fballmannschaft.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Bundesarchiv_B_145_Bild-F025341-0002%2C_Bonn%2C_Landesvertretung_Bayern%2C_Fu%C3%9Fballmannschaft.jpg/500px-Bundesarchiv_B_145_Bild-F025341-0002%2C_Bonn%2C_Landesvertretung_Bayern%2C_Fu%C3%9Fballmannschaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 517,
+    "original": false
+   },
+   "original": {
+    "w": 773,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Bundesarchiv_B_145_Bild-F025341-0002%2C_Bonn%2C_Landesvertretung_Bayern%2C_Fu%C3%9Fballmannschaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Gräfingholt, Detlef",
+   "date": "9 August 1967 date QS:P571,+1967-08-09T0",
+   "object": "Bonn, Landesvertretung Bayern, Fußballmannschaft",
+   "desc": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . Staatsmin. Heubl, Bayer. Landesvertretung, empfängt die Fußballmannschaft Bayern-München (Europa-Cup-Sieger)",
+   "cats": [
+    "Franz Heubl",
+    "Players of FC Bayern München 1967/1968",
+    "Sepp Maier"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bundesarchivb145bildf0253410002bonnlandesvertretungbayernfussballmannschaft",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1967, after he was 15",
+    "773 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Kwartfinale Europacup, Ajax tegen Bayern Munchen , juichende Ajaxieden, Maier op, Bestanddeelnr 926-2674.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kwartfinale_Europacup,_Ajax_tegen_Bayern_Munchen_,_juichende_Ajaxieden,_Maier_op,_Bestanddeelnr_926-2674.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Kwartfinale_Europacup%2C_Ajax_tegen_Bayern_Munchen_%2C_juichende_Ajaxieden%2C_Maier_op%2C_Bestanddeelnr_926-2674.jpg/500px-Kwartfinale_Europacup%2C_Ajax_tegen_Bayern_Munchen_%2C_juichende_Ajaxieden%2C_Maier_op%2C_Bestanddeelnr_926-2674.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3665,
+    "h": 2426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kwartfinale_Europacup%2C_Ajax_tegen_Bayern_Munchen_%2C_juichende_Ajaxieden%2C_Maier_op%2C_Bestanddeelnr_926-2674.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Bert Verhoeff for Anefo",
+   "date": "1973-03-07",
+   "object": "Kwartfinale Europacup, Ajax tegen Bayern Munchen , juichende Ajaxieden, Maier op, Bestanddeelnr 926-2674",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Kwartfinale Europacup, Ajax tegen Bayern Munchen , juichende Ajaxieden, Maier op de grond Datum : 7 maart 1973 Trefwoorden : sport, voetbal Persoonsnaam : Bayern Munchen Instellingsnaam : Europacup Fotograaf : Verhoeff, Bert / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 926-2674",
+   "cats": [
+    "Ajax v FC Bayern München, 7 March 1973",
+    "Football photography by Bert Verhoeff",
+    "Sepp Maier"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "kwartfinaleeuropacupajaxtegenbayernmunchenjuichendeajaxiedenmaieropbestanddeelnr9262674",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1973, after he was 15",
+    "3665 x 2426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Kwartfinale Europacup, Ajax tegen Bayern Munchen , spelmomenten, Bestanddeelnr 926-2675.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kwartfinale_Europacup,_Ajax_tegen_Bayern_Munchen_,_spelmomenten,_Bestanddeelnr_926-2675.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Kwartfinale_Europacup%2C_Ajax_tegen_Bayern_Munchen_%2C_spelmomenten%2C_Bestanddeelnr_926-2675.jpg/500px-Kwartfinale_Europacup%2C_Ajax_tegen_Bayern_Munchen_%2C_spelmomenten%2C_Bestanddeelnr_926-2675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3665,
+    "h": 2426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Kwartfinale_Europacup%2C_Ajax_tegen_Bayern_Munchen_%2C_spelmomenten%2C_Bestanddeelnr_926-2675.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Bert Verhoeff for Anefo",
+   "date": "1973-03-07",
+   "object": "Kwartfinale Europacup, Ajax tegen Bayern Munchen , spelmomenten, Bestanddeelnr 926-2675",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Kwartfinale Europacup, Ajax tegen Bayern Munchen , spelmomenten Datum : 7 maart 1973 Trefwoorden : sport, voetbal Persoonsnaam : Bayern Munchen Instellingsnaam : Europacup Fotograaf : Verhoeff, Bert / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 926-2675",
+   "cats": [
+    "Ajax v FC Bayern München, 7 March 1973",
+    "Football photography by Bert Verhoeff",
+    "Sepp Maier"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "kwartfinaleeuropacupajaxtegenbayernmunchenspelmomentenbestanddeelnr9262675",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1973, after he was 15",
+    "3665 x 2426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Kwartfinale Europacup, Ajax tegen Bayern Munchen , spelmomenten, Bestanddeelnr 926-2677.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kwartfinale_Europacup,_Ajax_tegen_Bayern_Munchen_,_spelmomenten,_Bestanddeelnr_926-2677.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kwartfinale_Europacup%2C_Ajax_tegen_Bayern_Munchen_%2C_spelmomenten%2C_Bestanddeelnr_926-2677.jpg/500px-Kwartfinale_Europacup%2C_Ajax_tegen_Bayern_Munchen_%2C_spelmomenten%2C_Bestanddeelnr_926-2677.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3665,
+    "h": 2426,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kwartfinale_Europacup%2C_Ajax_tegen_Bayern_Munchen_%2C_spelmomenten%2C_Bestanddeelnr_926-2677.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Bert Verhoeff for Anefo",
+   "date": "1973-03-07",
+   "object": "Kwartfinale Europacup, Ajax tegen Bayern Munchen , spelmomenten, Bestanddeelnr 926-2677",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Kwartfinale Europacup, Ajax tegen Bayern Munchen , spelmomenten Datum : 7 maart 1973 Trefwoorden : sport, voetbal Persoonsnaam : Bayern Munchen Instellingsnaam : Europacup Fotograaf : Verhoeff, Bert / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 926-2677",
+   "cats": [
+    "Ajax v FC Bayern München, 7 March 1973",
+    "Football photography by Bert Verhoeff",
+    "Sepp Maier"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "kwartfinaleeuropacupajaxtegenbayernmunchenspelmomentenbestanddeelnr9262677",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1973, after he was 15",
+    "3665 x 2426: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 11,
  "at": "2026-12-04T16:04:58.256Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:46:47.970Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 11,
-  "pass": 2,
-  "clean": 0,
-  "best": "6137Sepp Maier Torwart-Legende.JPG",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q44194 filetype:bitmap filew:>499",
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "it depicts another player too": 1,
+   "art, by its name": 1,
+   "also in another person's category": 2,
+   "art, by its text or categories": 2,
+   "description: another player's last name": 1
+  },
+  "added": 4,
+  "at": "2026-12-04T21:48:55.710Z"
  }
 }

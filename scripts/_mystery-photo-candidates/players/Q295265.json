@@ -72,6 +72,11 @@
    "Golden Team 1953.jpg",
    "its text names another player",
    "\"mihaly lantos\""
+  ],
+  [
+   "Stadio Olimpico, May 17, 1953, Italy - Hungary 0-3.jpg",
+   "depicts: also in a category of another player (\"Gyula Grosics\")",
+   ""
   ]
  ],
  "candidates": [
@@ -229,18 +234,61 @@
     "score": 58,
     "rank": 1
    }
+  },
+  {
+   "order": 3,
+   "file": "Kocsis Sándor Fortepan 261526.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kocsis_S%C3%A1ndor_Fortepan_261526.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Kocsis_S%C3%A1ndor_Fortepan_261526.jpg/500px-Kocsis_S%C3%A1ndor_Fortepan_261526.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 5792,
+    "h": 8631,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Kocsis_S%C3%A1ndor_Fortepan_261526.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fortepan/Faragó György",
+   "date": "1954",
+   "object": "Kocsis Sándor Fortepan 261526",
+   "desc": "Kocsis Sándor, a Budapesti Honvéd SE csapatának labdarúgója",
+   "cats": [
+    "Hungary national football team 1954",
+    "Photographs by György Faragó",
+    "Sándor Kocsis"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "kocsissandorfortepan261526",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1954, after he was 15",
+    "5792 x 8631: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-04T16:02:37.948Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:17:57.850Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 1,
-  "clean": 0,
-  "best": "Aankomst elftal van Barcelona op Schiphol, De ex-Hongaar Sándor Kocsis, Bestanddeelnr 911-5238.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q295265 filetype:bitmap filew:>499",
+  "found": 19,
+  "removed": {
+   "it depicts another player too": 12,
+   "already in his list, or already set aside there": 5,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:44:49.677Z"
  }
 }

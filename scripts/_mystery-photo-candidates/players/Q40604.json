@@ -734,18 +734,61 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 10,
+   "file": "Gibbs 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gibbs_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Gibbs_2014.jpg/500px-Gibbs_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 882,
+    "original": false
+   },
+   "original": {
+    "w": 741,
+    "h": 1307,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Gibbs_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFC Unofficial (Debs)",
+   "date": "2014-10-05 13:58",
+   "object": "Gibbs 2014",
+   "desc": "Premier League match between Chelsea and Arsenal at Stamford Bridge on 5 October 2014.",
+   "cats": [
+    "Chelsea v Arsenal, 5 October 2014",
+    "Kieran Gibbs",
+    "Photographs by Chelsea Debs in October 2014"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "gibbs2014",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "741 x 1307: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 9,
  "at": "2026-12-04T16:04:54.063Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T17:46:26.094Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 9,
-  "pass": 1,
-  "clean": 1,
-  "best": "Kieran Gibbs 05-10-2014 1.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q40604 filetype:bitmap filew:>499",
+  "found": 50,
+  "removed": {
+   "already in his list, or already set aside there": 35,
+   "it depicts another player too": 13,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:48:47.734Z"
  }
 }
