@@ -9,27 +9,15 @@ tags: [modes]
 - scrollUntilVisible: { element: "Draft.*", direction: DOWN, centerElement: true }
 - tapOn: "Draft.*"
 - tapOn: "Spin"
-# Android's WebView never passes the player rows to the accessibility tree:
-# they start as .dr-wait (visibility: hidden) and turn visible when the spin
-# lands, and the bridge misses that change (4 Dec 2026, build 77; the page's
-# own tree has every row). On Android the rows are tapped where they stand.
-- extendedWaitUntil: { visible: "(.*[0-9]+ of 38.*|Pick a player)", timeout: 15000 }
+- extendedWaitUntil: { visible: ".*[0-9]+ of 38.*", timeout: 15000 }
 - takeScreenshot: "draft-1-first-spin"
 - repeat:
     while:
       notVisible: "(Skip to the end.*|Share the season)"
     times: 12
     commands:
-      - runFlow:
-          when: { visible: ".*[0-9]+ of 38.*" }
-          commands:
-            - tapOn: { text: ".*[0-9]+ of 38.*", enabled: true, index: 0 }
-            - tapOn: "Take .*"
-      - runFlow:
-          when: { platform: Android, notVisible: "(.*[0-9]+ of 38.*|Skip to the end.*|Share the season)" }
-          commands:
-            - tapOn: { point: "50%,48%" }
-            - tapOn: { point: "50%,89%" }
+      - tapOn: { text: ".*[0-9]+ of 38.*", enabled: true, index: 0 }
+      - tapOn: "Take .*"
 - runFlow:
     when: { visible: "Skip to the end.*" }
     commands:
