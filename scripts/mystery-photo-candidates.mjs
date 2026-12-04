@@ -766,7 +766,7 @@ if (PHASE === 'photographers') {
 const SECOND_VERSION = 1;
 const SECOND_SHARP = 300, SECOND_SHARP_NOW = 600; // pass 3's own floor is SHARP_MIN (150)
 const WHOLE = 'his whole name is not in its name or description';
-const needsSecond = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return !d.secondLook && d.faces && !hasGood(d) && (d.removed?.[WHOLE] || 0) > 0; };
+const needsSecond = (id) => { if (!isDone(id)) return false; const d = read(manifestPath(id)); return !d.secondLook && d.category && d.faces && !hasGood(d) && (d.removed?.[WHOLE] || 0) > 0; }; // no Commons category: nothing of his own to look in
 async function secondOf(id) {
   const man = read(manifestPath(id)); const player = byId.get(id); const category = man.category;
   const names = wholeNames(player, category);
