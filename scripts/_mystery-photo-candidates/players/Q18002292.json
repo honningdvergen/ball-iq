@@ -652,5 +652,105 @@
   },
   "added": 0,
   "at": "2026-12-04T07:41:51.062Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 103,
+  "removed": {
+   "already in his lists": 51,
+   "also in another person's category": 44,
+   "description: another player's last name": 1,
+   "the same photograph twice": 2,
+   "face: no face": 3,
+   "face: low face confidence": 1
+  },
+  "measured": 5,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Karl Brillant Toko Ekambi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Karl_Brillant_Toko_Ekambi.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Karl_Brillant_Toko_Ekambi.jpg/500px-Karl_Brillant_Toko_Ekambi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 750,
+     "original": false
+    },
+    "original": {
+     "w": 2279,
+     "h": 3419,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Karl_Brillant_Toko_Ekambi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Franco237",
+    "date": "2022-01-24 18:50:58",
+    "object": "Karl Brillant Toko Ekambi",
+    "desc": "14-09-1992 Olympique Lyonnais (Fra)",
+    "cats": [
+     "Cameroon vs. Comoros, 24 January 2022",
+     "Karl Toko Ekambi"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Karl Toko Ekambi"
+     ]
+    ],
+    "photoKey": "karlbrillanttokoekambi",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Karl Toko Ekambi\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2022, after he was 15",
+     "2279 x 3419: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -8,
+      "roll": -2,
+      "eyes": 2,
+      "noseOffset": 0.078,
+      "sharp": 1157,
+      "quality": null,
+      "lum": 127,
+      "faceShare": 0.42,
+      "pitch": 3,
+      "faces": 1,
+      "facePx": 204
+     },
+     "face": {
+      "x": 0.24137580394744873,
+      "y": 0.15750353038311005,
+      "w": 0.40775471925735474,
+      "h": 0.2717438340187073,
+      "conf": 0.8855120539665222
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 0.9708,
+      "side": 2213,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 85,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T11:50:33.936Z",
+  "sharpFloor": 600
  }
 }
