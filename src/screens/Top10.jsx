@@ -570,8 +570,14 @@ function Top10Board({ list, data, date, number, byName, onBack, onReport, onMore
             </li>
           ))}
         </ol>
+        {/* role="group" is what makes the label count: an aria-label on a
+            plain div is not announced (ARIA gives a generic element no
+            name), so VoiceOver read these names with nothing to say they
+            were the misses, and the strike-through is not spoken either.
+            During play the same names sit under the visible words "Not in
+            the ten:"; this is the card saying the same thing (4 Dec 2026). */}
         {(g.wrong.length > 0 || g.close.length > 0) && (
-          <div className="rc-tried" aria-label={t("top10.notIn")}>
+          <div className="rc-tried" role="group" aria-label={t("top10.notIn")}>
             {g.wrong.map((w) => <span key={w.key}><s>{w.name}</s></span>)}
             {g.close.map((w) => <span key={w.key} className="is-close">{w.name}<em>{` ${w.near.note.split(",")[0]}`}</em></span>)}
           </div>
