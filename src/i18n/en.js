@@ -332,9 +332,6 @@ export default registerEnglish({
   'trail.itWas': 'It was',
   'trail.gotIt_one': 'Got it on {count} club',
   'trail.gotIt_other': 'Got it on {count} clubs',
-  'trail.streak': '🔥 {n}-day Trail streak',
-  'trail.outPast': 'Out of guesses. That one\'s in the books',
-  'trail.out': 'Out of guesses. Come back tomorrow',
   // {w} is a count word, from 'trail.nums' (one … six).
   'trail.nums': 'one two three four five six',
   'trail.wrongBoth': '{name} played for both, wrong path',
