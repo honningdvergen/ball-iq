@@ -1,0 +1,113 @@
+{
+ "id": "Q311377",
+ "name": "Marc Albrighton",
+ "era": "stopped in 2015 or later",
+ "rank": 1940,
+ "category": "Marc Albrighton",
+ "categoriesOnRecord": [
+  "Marc Albrighton"
+ ],
+ "p18": [
+  "Marc Albrighton Spartak Moscow vs. Leicester City, 2021-10-20 134 4 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 2,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marc Albrighton"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Albrighton, Vardy, Drinkwater & Chilwell.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Claudio Ranieri watches on (24731897220).jpg",
+   "another player's whole name",
+   "claudio ranieri"
+  ],
+  [
+   "Marc Albrighton Spartak Moscow vs. Leicester City, 2021-10-20 134 4 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Robin Van Persie 1 (6867623172).jpg",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Robin Van Persie vs Aston Villa.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spartak Moscow vs. Leicester City, 2021-10-20 134 4.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marc Albrighton cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marc_Albrighton_cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Marc_Albrighton_cropped.jpg/500px-Marc_Albrighton_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1072,
+    "original": false
+   },
+   "original": {
+    "w": 881,
+    "h": 1888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Marc_Albrighton_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "25 March 2012 03:37:15",
+   "object": "Marc Albrighton cropped",
+   "desc": "Marc Albrighton of Aston Villa",
+   "cats": [
+    "Arsenal v Aston Villa, 24 March 2012",
+    "Marc Albrighton"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marc Albrighton"
+    ]
+   ],
+   "photoKey": "marcalbrighton",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marc Albrighton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "881 x 1888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:02:03.675Z"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "Q965448",
+ "name": "Fred",
+ "era": "playing now",
+ "rank": 1990,
+ "category": "Frederico Rodrigues Santos",
+ "categoriesOnRecord": [
+  "Frederico Rodrigues Santos"
+ ],
+ "p18": [
+  "Fred (footballer, born 1993) 7 Fenerbahçe 20260805 (3) (cropped).JPG"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Frederico Rodrigues Santos"
+   ],
+   "files": 0,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fred (footballer, born 1993) 7 Fenerbahçe 20260805 (3) (cropped).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Fred_(footballer,_born_1993)_7_Fenerbah%C3%A7e_20260805_(3)_(cropped).JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Fred_%28footballer%2C_born_1993%29_7_Fenerbah%C3%A7e_20260805_%283%29_%28cropped%29.JPG/500px-Fred_%28footballer%2C_born_1993%29_7_Fenerbah%C3%A7e_20260805_%283%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 879,
+    "original": false
+   },
+   "original": {
+    "w": 3252,
+    "h": 5719,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Fred_%28footballer%2C_born_1993%29_7_Fenerbah%C3%A7e_20260805_%283%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "User:Zafer",
+   "date": "2026-08-05 20:36:01",
+   "object": "Fred (footballer, born 1993) 7 Fenerbahçe 20260805 (3) (cropped)",
+   "desc": "Fred (footballer, born 1993) 7 Fenerbahçe 20260805",
+   "cats": [
+    "Fenerbahçe SK vs SK Sturm Graz 20260805",
+    "Fred (footballer, born 1993)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "fredfootballerborn19937fenerbahce202608053",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3252 x 5719: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:04:55.699Z"
+}

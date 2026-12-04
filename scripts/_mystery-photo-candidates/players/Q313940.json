@@ -1,0 +1,93 @@
+{
+ "id": "Q313940",
+ "name": "Hong Myung-bo",
+ "era": "everyone else",
+ "rank": 1949,
+ "category": "Hong Myung-bo",
+ "categoriesOnRecord": [
+  "Hong Myung-bo"
+ ],
+ "p18": [
+  "Hong Myung-Bo.jpg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "file name: a joining word": 1,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hong Myung-bo"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "2013.09.06 Korea Rep. vs Haiti (52).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Hong Myung-bo post-match press conference Jan 29 2014.JPG",
+   "another player's last name",
+   "press"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hong Myung-Bo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Myung-Bo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hong_Myung-Bo.jpg/500px-Hong_Myung-Bo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 787,
+    "original": false
+   },
+   "original": {
+    "w": 1304,
+    "h": 2052,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hong_Myung-Bo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Republic of Korea",
+   "date": "2013-01-04 10:07:32",
+   "object": "Hong Myung-Bo",
+   "desc": "Hong Myung-bo .",
+   "cats": [
+    "Hong Myung-bo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Hong Myung-bo"
+    ]
+   ],
+   "photoKey": "hongmyungbo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1304 x 2052: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:02:35.694Z"
+}

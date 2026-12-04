@@ -1,0 +1,80 @@
+{
+ "id": "Q295456",
+ "name": "Fernando Redondo",
+ "era": "everyone else",
+ "rank": 1973,
+ "category": "Fernando Redondo",
+ "categoriesOnRecord": [
+  "Fernando Redondo"
+ ],
+ "p18": [
+  "Фернандо Редондо 2019.png"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fernando Redondo"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Retrat de Fernando Redondo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Retrat_de_Fernando_Redondo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Retrat_de_Fernando_Redondo.jpg/500px-Retrat_de_Fernando_Redondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1440,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Retrat_de_Fernando_Redondo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Alzinous",
+   "date": "2022-06-06",
+   "object": "Retrat de Fernando Redondo",
+   "desc": "Dibuix fet amb bolígraf i retolador",
+   "cats": [
+    "Esperanto",
+    "Fernando Redondo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fernando Redondo"
+    ]
+   ],
+   "photoKey": "retratdefernandoredondo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fernando Redondo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1080 x 1440: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:04:13.676Z"
+}

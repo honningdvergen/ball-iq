@@ -1,0 +1,48 @@
+{
+ "id": "Q295438",
+ "name": "Marcelo Salas",
+ "era": "everyone else",
+ "rank": 1972,
+ "category": "Marcelo Salas",
+ "categoriesOnRecord": [
+  "Marcelo Salas"
+ ],
+ "p18": [
+  "Marcelo Salas.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "description: another player's last name": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marcelo Salas"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "doubts": [
+  [
+   "Marcelo-salas-001.jpg",
+   "description: another player's last name",
+   "campana"
+  ],
+  [
+   "Presidente de Deportes Temuco, Marcelo Salas.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:04:09.708Z"
+}

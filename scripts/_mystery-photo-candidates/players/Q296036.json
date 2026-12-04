@@ -1,0 +1,478 @@
+{
+ "id": "Q296036",
+ "name": "Manuel Pellegrini",
+ "era": "everyone else",
+ "rank": 1938,
+ "category": "Manuel Pellegrini",
+ "categoriesOnRecord": [
+  "Manuel Pellegrini"
+ ],
+ "p18": [
+  "Hertha BSC vs. West Ham United 20190731 (117).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's whole name": 1,
+  "a scene, by its name": 1,
+  "file name: its name is about a club or a place, not him": 1,
+  "description: another player's last name": 7,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 8,
+  "also in another person's category": 6,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Manuel Pellegrini"
+   ],
+   "files": 47,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 47,
+ "someoneElse": [
+  [
+   "Antony y Pellegrini 2025001.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Antony y Pellegrini 2025002.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Community Shield 20 - Gael Clichy throw in (14881951701).jpg",
+   "another player's whole name",
+   "gael clichy"
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (115).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (116).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (117).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (118).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (119).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (205).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Hertha BSC vs. West Ham United 20190731 (206).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "West Ham United v Manchester City October 2014 Kick-off.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "West Ham United Vs Manchester City (24107037853).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Manuel Pellegrini (24107037853) (cropped).jpg",
+   "description: another player's last name",
+   "west"
+  ],
+  [
+   "Manuel Pellegrini(2).jpg",
+   "description: another player's last name",
+   "luis"
+  ],
+  [
+   "Manuel Pellegrini-EC 1976 11 02.jpg",
+   "description: another player's last name",
+   "julio"
+  ],
+  [
+   "Manuel Pellegrini.png",
+   "description: another player's last name",
+   "luis"
+  ],
+  [
+   "2022 04 28 Recepción oficial Del Real Betis Balompié por la consecución de la Copa del Rey. (52036279157).jpg",
+   "description: another player's last name",
+   "moreno"
+  ],
+  [
+   "2022 04 28 Recepción oficial Del Real Betis Balompié por la consecución de la Copa del Rey. (52036280772).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Andrés Guardado\")"
+  ],
+  [
+   "2022 04 28 Recepción oficial Del Real Betis Balompié por la consecución de la Copa del Rey. (52037368378).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Andrés Guardado\")"
+  ],
+  [
+   "2022 04 28 Recepción oficial Del Real Betis Balompié por la consecución de la Copa del Rey. (52037368778) (cropped).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Borja Iglesias\")"
+  ],
+  [
+   "2022 04 28 Recepción oficial Del Real Betis Balompié por la consecución de la Copa del Rey. (52037368778).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Borja Iglesias\")"
+  ],
+  [
+   "2022 04 28 Recepción oficial Del Real Betis Balompié por la consecución de la Copa del Rey. (52037570209).jpg",
+   "description: another player's last name",
+   "moreno"
+  ],
+  [
+   "2022 04 28 Recepción oficial Del Real Betis Balompié por la consecución de la Copa del Rey. (52037570484).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Rafael Gordillo\")"
+  ],
+  [
+   "2022 04 28 Recepción oficial Del Real Betis Balompié por la consecución de la Copa del Rey. (52037838145).jpg",
+   "description: another player's last name",
+   "moreno"
+  ],
+  [
+   "2022 04 28 Recepción oficial Del Real Betis Balompié por la consecución de la Copa del Rey. (52037839235).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Rafael Gordillo\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Manuel Pellegrini (2) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Pellegrini_(2)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Manuel_Pellegrini_%282%29_%28cropped%29.jpg/500px-Manuel_Pellegrini_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 792,
+    "h": 1034,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Manuel_Pellegrini_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Pontificia Universidad Católica de Chile from Santiago, Chile",
+   "date": "2009-06-27 19:35:41",
+   "object": "Manuel Pellegrini (2) (cropped)",
+   "desc": "Manuel Pellegrini",
+   "cats": [
+    "Manuel Pellegrini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Pellegrini"
+    ]
+   ],
+   "photoKey": "manuelpellegrini2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Pellegrini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "792 x 1034: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Manuel Pellegrini 2022 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Pellegrini_2022_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Manuel_Pellegrini_2022_%28cropped%29.jpg/500px-Manuel_Pellegrini_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 640,
+    "original": false
+   },
+   "original": {
+    "w": 782,
+    "h": 1001,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Manuel_Pellegrini_2022_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vyacheslav Evdokimov",
+   "date": "2022-02-17 20:40:40",
+   "object": "Manuel Pellegrini 2022 (cropped)",
+   "desc": "17.02.2022.Россия, Санкт-Петербург, «Газпром Арена». Лига Европы УЕФА 2021/22, «Зенит» — «Бетис».",
+   "cats": [
+    "February 2022",
+    "Manuel Pellegrini",
+    "People of Chile in 2022"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Pellegrini"
+    ]
+   ],
+   "photoKey": "manuelpellegrini2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Pellegrini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "782 x 1001: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Manuel Pellegrini 2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Pellegrini_2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Manuel_Pellegrini_2022.jpg/500px-Manuel_Pellegrini_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1575,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Manuel_Pellegrini_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vyacheslav Evdokimov",
+   "date": "2022-02-17 20:40:40",
+   "object": "Manuel Pellegrini 2022",
+   "desc": "17.02.2022.Россия, Санкт-Петербург, «Газпром Арена». Лига Европы УЕФА 2021/22, «Зенит» — «Бетис».",
+   "cats": [
+    "FC Zenit Saint Petersburg vs. Real Betis, 17 February 2022",
+    "Manuel Pellegrini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Pellegrini"
+    ]
+   ],
+   "photoKey": "manuelpellegrini2022",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Pellegrini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1575 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Manuel Pellegrini 2012.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Pellegrini_2012.JPG",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Manuel_Pellegrini_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 500,
+    "h": 1000,
+    "original": true
+   },
+   "original": {
+    "w": 500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Manuel_Pellegrini_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Mess",
+   "date": "2012-08-04",
+   "object": "Manuel Pellegrini 2012",
+   "desc": "Manuel Pellegrini during the friendly match Juventus-Málaga played in Salerno",
+   "cats": [
+    "Juventus FC vs Málaga CF, 4 August 2012, Exhibition Game",
+    "Manuel Pellegrini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Pellegrini"
+    ]
+   ],
+   "photoKey": "manuelpellegrini2012",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Pellegrini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Manuel pellegrini 2022m recepción.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_pellegrini_2022m_recepci%C3%B3n.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Manuel_pellegrini_2022m_recepci%C3%B3n.jpg/500px-Manuel_pellegrini_2022m_recepci%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 853,
+    "h": 1279,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Manuel_pellegrini_2022m_recepci%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Junta de Andalucía",
+   "date": "2022-04-28 12:36",
+   "object": "Manuel pellegrini 2022m recepción",
+   "desc": "Manuel Pellegrini en la recepción de la Junta de Andalucía en el palacio de San Telmo por la consecución del Real Betis Balompié de la Copa del Rey de 2022.",
+   "cats": [
+    "2022 Real Betis reception",
+    "Manuel Pellegrini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Pellegrini"
+    ]
+   ],
+   "photoKey": "manuelpellegrini2022mrecepcion",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Pellegrini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "853 x 1279: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "CSKA-MC (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSKA-MC_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/CSKA-MC_%2813%29.jpg/500px-CSKA-MC_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 459,
+    "original": false
+   },
+   "original": {
+    "w": 581,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/CSKA-MC_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2014-10-22 10:03:11",
+   "object": "CSKA-MC (13)",
+   "desc": "Manuel Pellegrini",
+   "cats": [
+    "Manuel Pellegrini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Pellegrini"
+    ]
+   ],
+   "photoKey": "cskamc13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Pellegrini\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "581 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Manuel Pellegrini 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Pellegrini_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Manuel_Pellegrini_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 432,
+    "h": 531,
+    "original": true
+   },
+   "original": {
+    "w": 432,
+    "h": 531,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Manuel_Pellegrini_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2013-10-24 22:57:50",
+   "object": "Manuel Pellegrini 2013",
+   "desc": "Manuel Pellegrini 2013",
+   "cats": [
+    "Manuel Pellegrini"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Manuel Pellegrini"
+    ]
+   ],
+   "photoKey": "manuelpellegrini2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Manuel Pellegrini\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "432 x 531: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T17:01:55.814Z"
+}

@@ -1,0 +1,306 @@
+{
+ "id": "Q524870",
+ "name": "Roman Bürki",
+ "era": "playing now",
+ "rank": 1980,
+ "category": "Roman Bürki",
+ "categoriesOnRecord": [
+  "Roman Bürki"
+ ],
+ "p18": [
+  "Buerki170727-2.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Roman Bürki"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "someoneElse": [
+  [
+   "AUT vs. SUI 2015-11-17 (248).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (249).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (250).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. SUI 2015-11-17 (251).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs Borussia Dortmund (EL Achtelfinale Rückspiel 15. März 2018) 04.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 01.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 11.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 13 (Donyell Malen).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "St. Louis City vs Aston Villa (Jul 2025) 13.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Buerki170727-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Buerki170727-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Buerki170727-2.jpg/500px-Buerki170727-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2432,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Buerki170727-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Reto Stauffer",
+   "date": "2017-07-27",
+   "object": "Buerki170727-2",
+   "desc": "Roman Bürki im BVB Trainingslager in Bad Ragaz 2017",
+   "cats": [
+    "2017 in association football in Europe",
+    "Roman Bürki"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Roman Bürki"
+    ]
+   ],
+   "photoKey": "buerki1707272",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2432 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Roman Bürki.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_B%C3%BCrki.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Roman_B%C3%BCrki.JPG/500px-Roman_B%C3%BCrki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 831,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 1064,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Roman_B%C3%BCrki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Christophe95",
+   "date": "2014-05-25 16:45:16",
+   "object": "Roman Bürki",
+   "desc": "Le footballeur suisse Roman Bürki",
+   "cats": [
+    "Roman Bürki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Bürki"
+    ]
+   ],
+   "photoKey": "romanburki",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Bürki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "640 x 1064: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Roman Bürki (August 2014).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_B%C3%BCrki_(August_2014).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Roman_B%C3%BCrki_%28August_2014%29.jpg/500px-Roman_B%C3%BCrki_%28August_2014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 632,
+    "original": false
+   },
+   "original": {
+    "w": 2050,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Roman_B%C3%BCrki_%28August_2014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "James Steakley",
+   "date": "2014-08-09",
+   "object": "Roman Bürki (August 2014)",
+   "desc": "Roman Bürki after the season opening match between SC Freiburg and Stoke City on 9 August 2014",
+   "cats": [
+    "Roman Bürki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Bürki"
+    ]
+   ],
+   "photoKey": "romanburkiaugust2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Bürki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2050 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Torwart Roman Bürki (August 2014).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Torwart_Roman_B%C3%BCrki_(August_2014).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Torwart_Roman_B%C3%BCrki_%28August_2014%29.jpg/500px-Torwart_Roman_B%C3%BCrki_%28August_2014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 747,
+    "original": false
+   },
+   "original": {
+    "w": 1124,
+    "h": 1679,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Torwart_Roman_B%C3%BCrki_%28August_2014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "James Steakley",
+   "date": "2014-08-09",
+   "object": "Torwart Roman Bürki (August 2014)",
+   "desc": "Goalkeeper Roman Bürki in the second half of the season opening match between SC Freiburg and Stoke City on 9 August 2014",
+   "cats": [
+    "Roman Bürki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Bürki"
+    ]
+   ],
+   "photoKey": "torwartromanburkiaugust2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Bürki\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "1124 x 1679: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Buerki170727.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Buerki170727.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Buerki170727.jpg/500px-Buerki170727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4317,
+    "h": 2878,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Buerki170727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Reto Stauffer",
+   "date": "2017-07-27",
+   "object": "Buerki170727",
+   "desc": "Roman Bürki im BVB Trainingslager in Bad Ragaz 2017",
+   "cats": [
+    "2017 in association football in Europe",
+    "Players of Borussia Dortmund in training",
+    "Roman Bürki"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Roman Bürki"
+    ]
+   ],
+   "photoKey": "buerki170727",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Roman Bürki\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4317 x 2878: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T17:04:31.730Z"
+}

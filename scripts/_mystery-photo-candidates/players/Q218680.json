@@ -1,0 +1,274 @@
+{
+ "id": "Q218680",
+ "name": "Graziano Pellè",
+ "era": "stopped in 2015 or later",
+ "rank": 1927,
+ "category": "Graziano Pellè",
+ "categoriesOnRecord": [
+  "Graziano Pellè"
+ ],
+ "p18": [
+  "Graziano Pellè portret.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Graziano Pellè"
+   ],
+   "files": 22,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 22,
+ "someoneElse": [
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (12).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (14).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Newcastle United vs Southampton, 9 August 2015 (17).JPG",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Graziano Pellè portret.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Graziano_Pell%C3%A8_portret.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Graziano_Pell%C3%A8_portret.jpg/500px-Graziano_Pell%C3%A8_portret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1918,
+    "h": 2876,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Graziano_Pell%C3%A8_portret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Jan Roelfsema",
+   "date": "2013-05-03 11:19:24",
+   "object": "Graziano Pellè portret",
+   "desc": "nl:Graziano Pellè",
+   "cats": [
+    "Graziano Pellè"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Graziano Pellè"
+    ]
+   ],
+   "photoKey": "grazianopelleportret",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1918 x 2876: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Chelsea 1 Southampton 3 - Graziano Pellè.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Southampton_3_-_Graziano_Pell%C3%A8.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Chelsea_1_Southampton_3_-_Graziano_Pell%C3%A8.jpg/500px-Chelsea_1_Southampton_3_-_Graziano_Pell%C3%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 702,
+    "original": false
+   },
+   "original": {
+    "w": 1951,
+    "h": 2739,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chelsea_1_Southampton_3_-_Graziano_Pell%C3%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Original: @cfcunofficial (Chelsea Debs) London Derivative work: Danyele",
+   "date": "2015-10-03 17:16:45",
+   "object": "Chelsea 1 Southampton 3 - Graziano Pellè",
+   "desc": "Chelsea 1 Southampton 3, 2015, Graziano Pellè.",
+   "cats": [
+    "Chelsea v Southampton, 3 October 2015",
+    "Graziano Pellè",
+    "Photographs by Chelsea Debs in October 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Graziano Pellè"
+    ]
+   ],
+   "photoKey": "chelsea1southampton3grazianopelle",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Graziano Pellè\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1951 x 2739: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Graziano-pell-1313351579.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Graziano-pell-1313351579.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Graziano-pell-1313351579.jpg/500px-Graziano-pell-1313351579.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 850,
+    "original": false
+   },
+   "original": {
+    "w": 525,
+    "h": 893,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Graziano-pell-1313351579.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Miss Messi",
+   "date": "2011-04-30",
+   "object": "Graziano-pell-1313351579",
+   "desc": "Graziano Pellè (San Cesario di Lecce, 15 juli 1985) is een Italiaans voetballer die vorig seizoen onder contract stond bij AZ.",
+   "cats": [
+    "2011-04-30 AZ open training",
+    "Graziano Pellè"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Graziano Pellè"
+    ]
+   ],
+   "photoKey": "grazianopell1313351579",
+   "photoNumber": "1313351579",
+   "passed": [
+    "in his own category \"Graziano Pellè\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "525 x 893: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Graziano Pellè-Feyenoord-periode-DSC 0019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Graziano_Pell%C3%A8-Feyenoord-periode-DSC_0019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Graziano_Pell%C3%A8-Feyenoord-periode-DSC_0019.jpg/500px-Graziano_Pell%C3%A8-Feyenoord-periode-DSC_0019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 405,
+    "original": false
+   },
+   "original": {
+    "w": 2467,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Graziano_Pell%C3%A8-Feyenoord-periode-DSC_0019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Wouter Engler",
+   "date": "2012-11-29 10:02:38",
+   "object": "Graziano Pellè-Feyenoord-periode-DSC 0019",
+   "desc": "De Italiaanse aanvaller Graziano Pellè speelde twee seizoenen voor Feyenoord. Hij scoorde in totaal vijftig doelpunten voor de Rotterdamse club. Tegenwoordig speelt hij bij Southampton.",
+   "cats": [
+    "2012-11-29 Feyenoord open training",
+    "Graziano Pellè"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Graziano Pellè"
+    ]
+   ],
+   "photoKey": "grazianopellefeyenoordperiodedsc0019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Graziano Pellè\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "2467 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Huldiging AZ kampioen 2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Huldiging_AZ_kampioen_2009.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Huldiging_AZ_kampioen_2009.jpg/500px-Huldiging_AZ_kampioen_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 361,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 505,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Huldiging_AZ_kampioen_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "OleOle at Flickr.com",
+   "date": "2009-04-19",
+   "object": "Huldiging AZ kampioen 2009",
+   "desc": "Huldiging van AZ als landskampioen van het seizoen 2008-2009, met rechts Graziano Pellè.",
+   "cats": [
+    "Graziano Pellè",
+    "Players of AZ Alkmaar"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Graziano Pellè"
+    ]
+   ],
+   "photoKey": "huldigingazkampioen2009",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Graziano Pellè\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "700 x 505: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T17:01:09.733Z"
+}

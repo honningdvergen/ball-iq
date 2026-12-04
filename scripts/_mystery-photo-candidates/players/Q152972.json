@@ -1,0 +1,320 @@
+{
+ "id": "Q152972",
+ "name": "Oliver Neuville",
+ "era": "everyone else",
+ "rank": 1957,
+ "category": "Oliver Neuville",
+ "categoriesOnRecord": [
+  "Oliver Neuville"
+ ],
+ "p18": [
+  "Genève Indoors 2014 - 20140114 - Oliver Neuville 3 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "also in another person's category": 2,
+  "licence or author": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oliver Neuville"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Jünter and Oliver Neuville.JPG",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Genève Indoors 2014 - 20140114 - Oliver Neuville 1.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Thomas Bickel\")"
+  ],
+  [
+   "Genève Indoors 2014 - 20140114 - Oliver Neuville 2.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Roy Hodgson\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Genève Indoors 2014 - 20140114 - Oliver Neuville 3 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville_3_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville_3_%28cropped%29.jpg/500px-Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 602,
+    "original": false
+   },
+   "original": {
+    "w": 2707,
+    "h": 3261,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-01-14 22:16:03",
+   "object": "Genève Indoors 2014 - 20140114 - Oliver Neuville 3 (cropped)",
+   "desc": "Genève Indoors 2014 - 20140114 - Oliver Neuville",
+   "cats": [
+    "Genève indoors, 14th January 2014",
+    "Oliver Neuville"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oliver Neuville"
+    ]
+   ],
+   "photoKey": "geneveindoors201420140114oliverneuville3",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2707 x 3261: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2013 Oliver Neuville.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:2013_Oliver_Neuville.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2013_Oliver_Neuville.JPG/500px-2013_Oliver_Neuville.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 809,
+    "original": false
+   },
+   "original": {
+    "w": 1184,
+    "h": 1916,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/2013_Oliver_Neuville.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5 ch",
+   "author": "Fundriver",
+   "date": "2013-03-23",
+   "object": "2013 Oliver Neuville",
+   "desc": "Oliver Neuville beim Legendenspiel Schweiz-Deutschland am 23. März 2013 auf der Schützenwiese in Winterthur .",
+   "cats": [
+    "Oliver Neuville"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Neuville"
+    ]
+   ],
+   "photoKey": "2013oliverneuville",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Neuville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1184 x 1916: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Oliver Neuville - 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Neuville_-_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Oliver_Neuville_-_2014.jpg/500px-Oliver_Neuville_-_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2427,
+    "h": 3640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Oliver_Neuville_-_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Ludovic Péron",
+   "date": "2014-01-14 22:51:23",
+   "object": "Oliver Neuville - 2014",
+   "desc": "Oliver Neuville en 2014",
+   "cats": [
+    "Genève indoors, 14th January 2014",
+    "Oliver Neuville",
+    "People with Adidas Brazuca"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Neuville"
+    ]
+   ],
+   "photoKey": "oliverneuville2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Neuville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2427 x 3640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Oliver Neuville Frühjahr 1999.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Neuville_Fr%C3%BChjahr_1999.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Oliver_Neuville_Fr%C3%BChjahr_1999.JPG/500px-Oliver_Neuville_Fr%C3%BChjahr_1999.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 411,
+    "original": false
+   },
+   "original": {
+    "w": 1090,
+    "h": 895,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Oliver_Neuville_Fr%C3%BChjahr_1999.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Nephantz!",
+   "date": "Spring 1999 date QS:P,+1999-00-00T00:00:",
+   "object": "Oliver Neuville Frühjahr 1999",
+   "desc": "Oliver Neuville Frühjahr 1999 bei Hansa Rostock, Training",
+   "cats": [
+    "Oliver Neuville"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Neuville"
+    ]
+   ],
+   "photoKey": "oliverneuvillefruhjahr1999",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Neuville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1999, after he was 15",
+    "1090 x 895: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Genève Indoors 2014 - 20140114 - Oliver Neuville 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville_3.jpg/500px-Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3264,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-01-14 22:16:03",
+   "object": "Genève Indoors 2014 - 20140114 - Oliver Neuville 3",
+   "desc": "Genève Indoors 2014 - 20140114 - Oliver Neuville",
+   "cats": [
+    "Genève indoors, 14th January 2014",
+    "Oliver Neuville"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Neuville"
+    ]
+   ],
+   "photoKey": "geneveindoors201420140114oliverneuville3",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Neuville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3264 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Genève Indoors 2014 - 20140114 - Oliver Neuville.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville.jpg/500px-Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 755,
+    "original": false
+   },
+   "original": {
+    "w": 2483,
+    "h": 3748,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Gen%C3%A8ve_Indoors_2014_-_20140114_-_Oliver_Neuville.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-01-14 21:21:21",
+   "object": "Genève Indoors 2014 - 20140114 - Oliver Neuville",
+   "desc": "Genève Indoors 2014 - 20140114 - Oliver Neuville",
+   "cats": [
+    "Genève indoors, 14th January 2014",
+    "Oliver Neuville"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Neuville"
+    ]
+   ],
+   "photoKey": "geneveindoors201420140114oliverneuville",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Neuville\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2483 x 3748: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T17:02:51.738Z"
+}

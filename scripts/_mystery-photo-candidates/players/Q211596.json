@@ -1,0 +1,337 @@
+{
+ "id": "Q211596",
+ "name": "Zoran Tošić",
+ "era": "stopped in 2015 or later",
+ "rank": 1919,
+ "category": "Zoran Tošić",
+ "categoriesOnRecord": [
+  "Zoran Tošić"
+ ],
+ "p18": [
+  "Zoran Tošić 7333.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zoran Tošić"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zoran Tošić 6587.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zoran_To%C5%A1i%C4%87_6587.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Zoran_To%C5%A1i%C4%87_6587.jpg/500px-Zoran_To%C5%A1i%C4%87_6587.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 478,
+    "original": false
+   },
+   "original": {
+    "w": 628,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Zoran_To%C5%A1i%C4%87_6587.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Attribution",
+   "author": "Amarhgil",
+   "date": "2011-05-11",
+   "object": "Zoran Tošić 6587",
+   "desc": "Zoran Tošić",
+   "cats": [
+    "Zoran Tošić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zoran Tošić"
+    ]
+   ],
+   "photoKey": "zorantosic6587",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zoran Tošić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "628 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gol 0268.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gol_0268.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gol_0268.jpg/500px-Gol_0268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 516,
+    "original": false
+   },
+   "original": {
+    "w": 945,
+    "h": 975,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Gol_0268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2016-11-04 14:40:18",
+   "object": "Gol 0268",
+   "desc": "Zoran Tošić",
+   "cats": [
+    "Zoran Tošić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zoran Tošić"
+    ]
+   ],
+   "photoKey": "gol0268",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zoran Tošić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "945 x 975: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "ЦСКА-Уфа (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_%286%29.jpg/500px-%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 635,
+    "original": false
+   },
+   "original": {
+    "w": 531,
+    "h": 674,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-11-30 11:40:29",
+   "object": "ЦСКА-Уфа (6)",
+   "desc": "Zoran Tošić",
+   "cats": [
+    "Zoran Tošić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zoran Tošić"
+    ]
+   ],
+   "photoKey": "6",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zoran Tošić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "531 x 674: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "ЦСКА-Уфа (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 468,
+    "h": 484,
+    "original": true
+   },
+   "original": {
+    "w": 468,
+    "h": 484,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%A6%D0%A1%D0%9A%D0%90-%D0%A3%D1%84%D0%B0_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2014-11-30 11:40:58",
+   "object": "ЦСКА-Уфа (8)",
+   "desc": "Zoran Tošić",
+   "cats": [
+    "Zoran Tošić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zoran Tošić"
+    ]
+   ],
+   "photoKey": "8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zoran Tošić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "468 x 484: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Gol 8463.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gol_8463.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Gol_8463.jpg/500px-Gol_8463.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Gol_8463.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Голубович",
+   "date": "2017-03-12",
+   "object": "Gol 8463",
+   "desc": "Zoran Tošić",
+   "cats": [
+    "Zoran Tošić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zoran Tošić"
+    ]
+   ],
+   "photoKey": "gol8463",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zoran Tošić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Zoran Tosic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zoran_Tosic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Zoran_Tosic.jpg/500px-Zoran_Tosic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 640,
+    "h": 480,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Zoran_Tosic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Branislav032 at Serbian Wikipedia",
+   "date": "20 December 2008 (original upload date)",
+   "object": "Zoran Tosic",
+   "desc": "Zoran Tošić , serbian footballer",
+   "cats": [
+    "Zoran Tošić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zoran Tošić"
+    ]
+   ],
+   "photoKey": "zorantosic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zoran Tošić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "640 x 480: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Din-CSka2015 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Din-CSka2015_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Din-CSka2015_%284%29.jpg/500px-Din-CSka2015_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 533,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Din-CSka2015_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2015-10-08 22:13:52",
+   "object": "Din-CSka2015 (4)",
+   "desc": "Zoran Tošić",
+   "cats": [
+    "Zoran Tošić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zoran Tošić"
+    ]
+   ],
+   "photoKey": "dincska20154",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zoran Tošić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "533 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T17:00:35.687Z"
+}

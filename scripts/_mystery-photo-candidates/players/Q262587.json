@@ -1,0 +1,359 @@
+{
+ "id": "Q262587",
+ "name": "Nahomi Kawasumi",
+ "era": "playing now",
+ "rank": 1964,
+ "category": "Nahomi Kawasumi",
+ "categoriesOnRecord": [
+  "Nahomi Kawasumi"
+ ],
+ "p18": [
+  "Nahomi Kawasumi in 2011.JPG"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2,
+  "file name: a joining word": 4,
+  "file name: another player's last name": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 17,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nahomi Kawasumi"
+   ],
+   "files": 34,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 34,
+ "someoneElse": [
+  [
+   "Amandine Henry Portland Thorns.jpg",
+   "another player's whole name",
+   "amandine henry"
+  ],
+  [
+   "Amandine Henry Seattle Reign v Portland Thorns 082617.jpg",
+   "another player's whole name",
+   "amandine henry"
+  ],
+  [
+   "Carli Lloyd Nahomi Kawasumi Japan vs USA.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Henry Kawasumi Seattle Reign v Portland Thorns 082617-5.jpg",
+   "another player's last name",
+   "henry"
+  ],
+  [
+   "LePeilbet, Rampone and Kawasumi.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Little Free Kick.jpg",
+   "another player's last name",
+   "little"
+  ],
+  [
+   "Tobin Heath vs Nahomi Kawasumi and Aya Sameshima, 2012 Olympic gold medal match.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Utsugi-kawasumi-042217.png",
+   "another player's last name",
+   "utsugi"
+  ],
+  [
+   "Women's Soccer - USA vs Japan (3).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Naho-rumi-042217.png",
+   "its text names another player",
+   "\"rumi utsugi\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nahomi Kawasumi in 2011.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Nahomi_Kawasumi_in_2011.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Nahomi_Kawasumi_in_2011.JPG/500px-Nahomi_Kawasumi_in_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 501,
+    "original": false
+   },
+   "original": {
+    "w": 799,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Nahomi_Kawasumi_in_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "The original uploader was Thewomensgame at English Wikipedia .",
+   "date": "16 July 2011 (original upload date)",
+   "object": "Nahomi Kawasumi in 2011",
+   "desc": "Nahomi Kawasumi playing for Japan against Sweden in the 2011 FIFA Women's World Cup semi finals",
+   "cats": [
+    "Females sweating",
+    "Japan and Sweden Semi-finals match at the FIFA Women's World Cup 2011-07-13",
+    "Nahomi Kawasumi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Nahomi Kawasumi"
+    ]
+   ],
+   "photoKey": "nahomikawasumiin2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "799 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Nahomi-kawasumi-042217.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Nahomi-kawasumi-042217.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Nahomi-kawasumi-042217.png/500px-Nahomi-kawasumi-042217.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 835,
+    "original": false
+   },
+   "original": {
+    "w": 998,
+    "h": 1667,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Nahomi-kawasumi-042217.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hmlarson",
+   "date": "2017-04-22",
+   "object": "Nahomi-kawasumi-042217",
+   "desc": "Nahomi Kawasumi, Seattle Reign FC vs Houston Dash, April 22, 2017, Memorial Stadium, Seattle, WA",
+   "cats": [
+    "Nahomi Kawasumi",
+    "Seattle Reign FC vs Houston Dash, 22 April 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nahomi Kawasumi"
+    ]
+   ],
+   "photoKey": "nahomikawasumi042217",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nahomi Kawasumi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "998 x 1667: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Cami Levin, Nahomi Kawasumi 2014 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cami_Levin,_Nahomi_Kawasumi_2014_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Cami_Levin%2C_Nahomi_Kawasumi_2014_%28cropped%29.jpg/500px-Cami_Levin%2C_Nahomi_Kawasumi_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 692,
+    "original": false
+   },
+   "original": {
+    "w": 937,
+    "h": 1296,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Cami_Levin%2C_Nahomi_Kawasumi_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Hmlarson",
+   "date": "2014-06-28 17:34:05",
+   "object": "Cami Levin, Nahomi Kawasumi 2014 (cropped)",
+   "desc": "Seattle Reign FC vs Sky Blue FC Memorial Stadium, Seattle Center Seattle, WA June 28, 2014",
+   "cats": [
+    "2014 Seattle Reign FC season",
+    "2014 Sky Blue FC season",
+    "Camille Levin",
+    "Nahomi Kawasumi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nahomi Kawasumi"
+    ]
+   ],
+   "photoKey": "camilevinnahomikawasumi2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nahomi Kawasumi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "937 x 1296: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Nahomi Kawasumi 052217.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nahomi_Kawasumi_052217.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nahomi_Kawasumi_052217.jpg/500px-Nahomi_Kawasumi_052217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Nahomi_Kawasumi_052217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hmlarson",
+   "date": "2017-05-21 18:13:03",
+   "object": "Nahomi Kawasumi 052217",
+   "desc": "Seattle Reign vs Orlando Pride, May 21, 2017",
+   "cats": [
+    "Nahomi Kawasumi",
+    "Seattle Reign FC vs Orlando Pride, 21 May 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nahomi Kawasumi"
+    ]
+   ],
+   "photoKey": "nahomikawasumi052217",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nahomi Kawasumi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "3872 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Nahomi Kawasumi june 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nahomi_Kawasumi_june_2014.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Nahomi_Kawasumi_june_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 437,
+    "h": 825,
+    "original": true
+   },
+   "original": {
+    "w": 437,
+    "h": 825,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Nahomi_Kawasumi_june_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Hmlarson",
+   "date": "2014-06-28",
+   "object": "Nahomi Kawasumi june 2014",
+   "desc": "Nahomi Kawasumi avec Seattle en juin 2014.",
+   "cats": [
+    "Nahomi Kawasumi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nahomi Kawasumi"
+    ]
+   ],
+   "photoKey": "nahomikawasumijune2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nahomi Kawasumi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "437 x 825: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Nahomi Kawasumi 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nahomi_Kawasumi_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Nahomi_Kawasumi_2014.jpg/500px-Nahomi_Kawasumi_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Nahomi_Kawasumi_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Heather L",
+   "date": "2014-06-07 19:07",
+   "object": "Nahomi Kawasumi 2014",
+   "desc": "Nahomi Kawasumi (2014)",
+   "cats": [
+    "Nahomi Kawasumi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nahomi Kawasumi"
+    ]
+   ],
+   "photoKey": "nahomikawasumi2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nahomi Kawasumi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3872 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T17:03:19.815Z"
+}

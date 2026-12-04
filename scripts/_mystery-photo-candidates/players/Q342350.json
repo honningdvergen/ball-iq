@@ -1,0 +1,48 @@
+{
+ "id": "Q342350",
+ "name": "Federico Fazio",
+ "era": "stopped in 2015 or later",
+ "rank": 1928,
+ "category": "Federico Fazio",
+ "categoriesOnRecord": [
+  "Federico Fazio"
+ ],
+ "p18": [
+  "Federico Fazio (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Federico Fazio"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Argentina vs France 2018 World Cup 29.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs France 2018 World Cup 44.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:01:13.665Z"
+}

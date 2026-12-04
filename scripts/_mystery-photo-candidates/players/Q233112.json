@@ -1,0 +1,802 @@
+{
+ "id": "Q233112",
+ "name": "Abby Wambach",
+ "era": "stopped in 2015 or later",
+ "rank": 1961,
+ "category": "Abby Wambach",
+ "categoriesOnRecord": [
+  "Abby Wambach"
+ ],
+ "p18": [
+  "Abby Wambach at White House 01.jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 2,
+  "file name: a joining word": 19,
+  "file name: another player's last name": 8,
+  "file name: another player's whole name": 3,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 1,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 11,
+  "a scene, by its text": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Abby Wambach"
+   ],
+   "files": 62,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 62,
+ "someoneElse": [
+  [
+   "2013-04-20 Washington Spirit - Western New York Flash-25 (8955063078).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Abby Wambach and Glennon Doyle Come See Me In The Good Light-04.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Abby Wambach and Glennon Doyle Come See Me In The Good Light-05.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Abby Wambach and Glennon Doyle Come See Me In The Good Light-06 (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Abby Wambach and Glennon Doyle Come See Me In The Good Light-06.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Abby Wambach at White House 01.jpg",
+   "another player's last name",
+   "white"
+  ],
+  [
+   "Abby Wambach at White House 02.jpg",
+   "another player's last name",
+   "white"
+  ],
+  [
+   "Abby Wambach in San Jose (cropped).jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Abby Wambach in San Jose.jpg",
+   "another player's last name",
+   "jose"
+  ],
+  [
+   "Abby Wambach Sara Bareilles Glennon Doyle Come See Me In The Good Light-30.jpg",
+   "another player's last name",
+   "sara"
+  ],
+  [
+   "Abby Wambach USA vs Can Sep17.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Abby Wambach with soccer clinic participants.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Abby Wambach's now legendary kiss (19619594160).jpg",
+   "another player's last name",
+   "kiss"
+  ],
+  [
+   "Alex Morgan (47310266441).jpg",
+   "another player's whole name",
+   "alex morgan"
+  ],
+  [
+   "Cast and Crew Come See Me In The Good Light-28.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Cast and Crew of Come See Me In The Good Light-02.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Cast and Crew of Come See Me In The Good Light-27.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Consul General Anne Callaghan welcomes the U.S. Women's National Team.jpg",
+   "another player's last name",
+   "callaghan"
+  ],
+  [
+   "England Women's Vs USA (16365778038).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "England Women's Vs USA (16365797348) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "England Women's Vs USA (16365797348).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "England Women's Vs USA (16553469965).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "England Women's Vs USA (17878501653).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "England Women's Vs USA (18494827172).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "England Women's Vs USA (18500761141).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Group selfie of the United States Women's National Soccer Team with Barack Obama.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Hope Solo save 1.jpg",
+   "another player's whole name",
+   "hope solo"
+  ],
+  [
+   "Hope Solo save 2.jpg",
+   "another player's whole name",
+   "hope solo"
+  ],
+  [
+   "Lionel Messi (2012) and Abby Wambach (2011).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Wambach and Solo.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Wambach boxx rampone lilly.jpg",
+   "another player's last name",
+   "boxx"
+  ],
+  [
+   "Washington Freedom (3456178161).jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ]
+ ],
+ "doubts": [
+  [
+   "Abby Wambach.jpg",
+   "description: another player's last name",
+   "gunn"
+  ],
+  [
+   "2013-07-04 Redstars v Flash TarynHemmings AbbyWambach.jpg",
+   "description: another player's last name",
+   "hemmings"
+  ],
+  [
+   "Abby clapping.jpg",
+   "description: another player's last name",
+   "jose"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Wambach-cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wambach-cropped.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wambach-cropped.jpg/500px-Wambach-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 712,
+    "original": false
+   },
+   "original": {
+    "w": 573,
+    "h": 816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Wambach-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Abby_Wambach_USA_vs_Can_Sep17.jpg : Ampatent derivative work: Hmlarson",
+   "date": "2014-01-03 17:26:13",
+   "object": "Wambach-cropped",
+   "desc": "Abby Wambach of the United States Women's National Soccer team warming up prior to a friendly match against Canada on September 17th, 2011.",
+   "cats": [
+    "2011 United States women's national association football team",
+    "Abby Wambach",
+    "United States women's national association football team in training"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "wambach",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "573 x 816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Wambach 2003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wambach_2003.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Wambach_2003.jpg/500px-Wambach_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 2272,
+    "h": 1704,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Wambach_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "(Curt Gibbs) ExperienceLA",
+   "date": "2003-10-11",
+   "object": "Wambach 2003",
+   "desc": "Abby Wambach plays off a corner kick at the 2003 FIFA Women's World Cup bronze medal game against Canada.",
+   "cats": [
+    "Abby Wambach",
+    "FIFA Women's World Cup 2003 Third Place Match"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "wambach2003",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2003, after he was 15",
+    "2272 x 1704: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Cat Whitehill.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cat_Whitehill.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Cat_Whitehill.jpg/500px-Cat_Whitehill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 606,
+    "original": false
+   },
+   "original": {
+    "w": 1916,
+    "h": 2324,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Cat_Whitehill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Hmlarson",
+   "date": "2013-08-21 12:55:38",
+   "object": "Cat Whitehill",
+   "desc": "Cat Whitehill defends against Abby Wambach of the Western New York Flash on June 5, 2013 in Somerville, Massachusetts.",
+   "cats": [
+    "2013 Boston Breakers season",
+    "2013 Western New York Flash season",
+    "Abby Wambach",
+    "Cat Whitehill"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "catwhitehill",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1916 x 2324: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Abby Wambach magicJack.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abby_Wambach_magicJack.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Abby_Wambach_magicJack.jpg/500px-Abby_Wambach_magicJack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3586,
+    "h": 2391,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Abby_Wambach_magicJack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jay",
+   "date": "2011-08-06 20:56:31",
+   "object": "Abby Wambach magicJack",
+   "desc": "Abby Wambach during magicJack's 2-0 win over the Boston Breakers, Saturday, August 6 at Harvard Stadium in Boston, Mass.",
+   "cats": [
+    "Abby Wambach"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "abbywambachmagicjack",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3586 x 2391: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Abby Wambach (16726044292).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abby_Wambach_(16726044292).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Abby_Wambach_%2816726044292%29.jpg/500px-Abby_Wambach_%2816726044292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 339,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 543,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Abby_Wambach_%2816726044292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Anders Henrikson",
+   "date": "2015-03-04 21:57",
+   "object": "Abby Wambach (16726044292)",
+   "desc": "a_69_5625",
+   "cats": [
+    "Abby Wambach",
+    "United States at the Women's Algarve Cup 2015"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "abbywambach16726044292",
+   "photoNumber": "16726044292",
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "800 x 543: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Wambach first half.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wambach_first_half.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Wambach_first_half.jpg/500px-Wambach_first_half.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2508,
+    "h": 1672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Wambach_first_half.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jay",
+   "date": "2011-08-06 19:56:28",
+   "object": "Wambach first half",
+   "desc": "Abby Wambach in the first half of magicJack's 2-0 win over the Boston Breakers, Saturday, August 6 at Harvard Stadium in Boston, Mass.",
+   "cats": [
+    "Abby Wambach"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "wambachfirsthalf",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2508 x 1672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Wambach looks for pass.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wambach_looks_for_pass.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Wambach_looks_for_pass.jpg/500px-Wambach_looks_for_pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3347,
+    "h": 2231,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Wambach_looks_for_pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jay",
+   "date": "2011-08-06 21:11:31",
+   "object": "Wambach looks for pass",
+   "desc": "Abby Wambach looks for pass during magicJack's 2-0 win over the Boston Breakers, Saturday, August 6 at Harvard Stadium in Boston, Mass.",
+   "cats": [
+    "Abby Wambach"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "wambachlooksforpass",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3347 x 2231: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "2013-07-04 Redstars v Flash AbbyWambach.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2013-07-04_Redstars_v_Flash_AbbyWambach.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2013-07-04_Redstars_v_Flash_AbbyWambach.jpg/500px-2013-07-04_Redstars_v_Flash_AbbyWambach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 658,
+    "original": false
+   },
+   "original": {
+    "w": 681,
+    "h": 896,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/2013-07-04_Redstars_v_Flash_AbbyWambach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Harvardton",
+   "date": "2013-07-04 12:05:22",
+   "object": "2013-07-04 Redstars v Flash AbbyWambach",
+   "desc": "2013-07-04; Abby Wambach in starting lineup of Chicago Red Stars vs Western New York Flash",
+   "cats": [
+    "2013 Western New York Flash season",
+    "Abby Wambach"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "20130704redstarsvflashabbywambach",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "681 x 896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Abby Wambach 2013-04-20 Washington Spirit - Western New York Flash (8955108538).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abby_Wambach_2013-04-20_Washington_Spirit_-_Western_New_York_Flash_(8955108538).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Abby_Wambach_2013-04-20_Washington_Spirit_-_Western_New_York_Flash_%288955108538%29.jpg/500px-Abby_Wambach_2013-04-20_Washington_Spirit_-_Western_New_York_Flash_%288955108538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 2018,
+    "h": 3030,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Abby_Wambach_2013-04-20_Washington_Spirit_-_Western_New_York_Flash_%288955108538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Erica McCaulley",
+   "date": "2013-06-04 21:40",
+   "object": "Abby Wambach 2013-04-20 Washington Spirit - Western New York Flash (8955108538)",
+   "desc": "2013-04-20 Spirit - Flash",
+   "cats": [
+    "2013 Western New York Flash season",
+    "2013 in Germantown, Maryland",
+    "Abby Wambach",
+    "April 2013 in Maryland",
+    "Maryland SoccerPlex"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "abbywambach20130420washingtonspiritwesternnewyorkflash8955108538",
+   "photoNumber": "8955108538",
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2018 x 3030: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Tori Huster Abby Wambach 2013-04-20 Washington Spirit - Western New York Flash-24 (8953868825).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tori_Huster_Abby_Wambach_2013-04-20_Washington_Spirit_-_Western_New_York_Flash-24_(8953868825).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tori_Huster_Abby_Wambach_2013-04-20_Washington_Spirit_-_Western_New_York_Flash-24_%288953868825%29.jpg/500px-Tori_Huster_Abby_Wambach_2013-04-20_Washington_Spirit_-_Western_New_York_Flash-24_%288953868825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2304,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Tori_Huster_Abby_Wambach_2013-04-20_Washington_Spirit_-_Western_New_York_Flash-24_%288953868825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Erica McCaulley",
+   "date": "2013-06-04 21:41",
+   "object": "Tori Huster Abby Wambach 2013-04-20 Washington Spirit - Western New York Flash-24 (8953868825)",
+   "desc": "2013-04-20 Spirit - Flash-24",
+   "cats": [
+    "2013 Washington Spirit season",
+    "2013 Western New York Flash season",
+    "2013 in Germantown, Maryland",
+    "Abby Wambach",
+    "April 2013 in Maryland",
+    "Maryland SoccerPlex",
+    "Tori Huster"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "torihusterabbywambach20130420washingtonspiritwesternnewyorkflash248953868825",
+   "photoNumber": "8953868825",
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "2304 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Abby Wambach Come See Me In The Good Light-08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abby_Wambach_Come_See_Me_In_The_Good_Light-08.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Abby_Wambach_Come_See_Me_In_The_Good_Light-08.jpg/500px-Abby_Wambach_Come_See_Me_In_The_Good_Light-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Abby_Wambach_Come_See_Me_In_The_Good_Light-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-06-07 14:17:26",
+   "object": "Abby Wambach Come See Me In The Good Light-08",
+   "desc": "Abby Wambach at Come See Me In The Good Light at the 2025 Tribeca Festival",
+   "cats": [
+    "2025 Tribeca Film Festival premiere of Come See Me In The Good Light",
+    "Abby Wambach"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "abbywambachcomeseemeinthegoodlight08",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Abby Wambach Come See Me In The Good Light-31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abby_Wambach_Come_See_Me_In_The_Good_Light-31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Abby_Wambach_Come_See_Me_In_The_Good_Light-31.jpg/500px-Abby_Wambach_Come_See_Me_In_The_Good_Light-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Abby_Wambach_Come_See_Me_In_The_Good_Light-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-06-07 14:25:54",
+   "object": "Abby Wambach Come See Me In The Good Light-31",
+   "desc": "Abby Wambach at Come See Me In The Good Light at the 2025 Tribeca Festival",
+   "cats": [
+    "2025 Tribeca Film Festival premiere of Come See Me In The Good Light",
+    "Abby Wambach"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "abbywambachcomeseemeinthegoodlight31",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Abby Wambach Come See Me In The Good Light-32.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Abby_Wambach_Come_See_Me_In_The_Good_Light-32.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Abby_Wambach_Come_See_Me_In_The_Good_Light-32.jpg/500px-Abby_Wambach_Come_See_Me_In_The_Good_Light-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Abby_Wambach_Come_See_Me_In_The_Good_Light-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2025-06-07 14:27:21",
+   "object": "Abby Wambach Come See Me In The Good Light-32",
+   "desc": "Abby Wambach at Come See Me In The Good Light at the 2025 Tribeca Festival",
+   "cats": [
+    "2025 Tribeca Film Festival premiere of Come See Me In The Good Light",
+    "Abby Wambach"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Abby Wambach"
+    ]
+   ],
+   "photoKey": "abbywambachcomeseemeinthegoodlight32",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Abby Wambach\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 13,
+ "at": "2026-12-04T17:03:07.906Z"
+}

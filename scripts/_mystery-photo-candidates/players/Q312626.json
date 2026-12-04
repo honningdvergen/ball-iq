@@ -1,0 +1,166 @@
+{
+ "id": "Q312626",
+ "name": "Marco Tardelli",
+ "era": "everyone else",
+ "rank": 1942,
+ "category": "Marco Tardelli",
+ "categoriesOnRecord": [
+  "Marco Tardelli"
+ ],
+ "p18": [
+  "Marco Tardelli 1976 Torino.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "art, by its name": 1,
+  "licence or author": 8,
+  "its text names another player": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Marco Tardelli"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Italia, 1976, Bearzot, Tardelli e Bettega.jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs Ireland 2013-09-10 - Giovanni Trapattoni 04 (cropped).JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FIFA WC-qualification 2014 - Austria vs Ireland 2013-09-10 - Giovanni Trapattoni 04.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Myrta Merlino and Marco Tardelli-0284.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "1976-01-14 Italy U23 v Netherlands U23.jpg",
+   "its text names another player",
+   "\"aldo maldera\""
+  ],
+  [
+   "Tardellieire.JPG",
+   "description: another player's last name",
+   "ireland"
+  ],
+  [
+   "TrapTardelli.JPG",
+   "its text names another player",
+   "\"giovanni trapattoni\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Marco Tardelli-0282.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marco_Tardelli-0282.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Marco_Tardelli-0282.jpg/500px-Marco_Tardelli-0282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 2381,
+    "h": 3569,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Marco_Tardelli-0282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Harald Krichel",
+   "date": "2026-09-10",
+   "object": "Marco Tardelli-0282",
+   "desc": "Marco Tardelli at the 83rd Venice International Film Festival",
+   "cats": [
+    "2026 Venice Film Festival",
+    "Marco Tardelli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Tardelli"
+    ]
+   ],
+   "photoKey": "marcotardelli0282",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Tardelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2381 x 3569: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Maglia di marco tardelli indossata il 25-06-1979.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Maglia_di_marco_tardelli_indossata_il_25-06-1979.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Maglia_di_marco_tardelli_indossata_il_25-06-1979.JPG/500px-Maglia_di_marco_tardelli_indossata_il_25-06-1979.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 708,
+    "original": false
+   },
+   "original": {
+    "w": 2160,
+    "h": 3060,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Maglia_di_marco_tardelli_indossata_il_25-06-1979.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Sailko",
+   "date": "2014-05-06 17:14:03",
+   "object": "Maglia di marco tardelli indossata il 25-06-1979",
+   "desc": "Collections of the Museo del Calcio (Florence)",
+   "cats": [
+    "Collections of the Museo del Calcio (Florence)",
+    "Marco Tardelli"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Marco Tardelli"
+    ]
+   ],
+   "photoKey": "magliadimarcotardelliindossatail25061979",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Marco Tardelli\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "2160 x 3060: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:02:11.732Z"
+}

@@ -1,0 +1,211 @@
+{
+ "id": "Q528983",
+ "name": "Ashley Williams",
+ "era": "stopped in 2015 or later",
+ "rank": 1981,
+ "category": "Ashley Williams",
+ "categoriesOnRecord": [
+  "Ashley Williams"
+ ],
+ "p18": [
+  "AUT vs. WAL 2016-10-06 (128).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 20,
+  "file name: another player's whole name": 2,
+  "under 400 px, or very wide": 3,
+  "its text names another player": 3,
+  "his whole name is not in its name or description": 25
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ashley Williams"
+   ],
+   "files": 54,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 54,
+ "someoneElse": [
+  [
+   "Andrey Arshavin vs Swansea.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ashley Williams, Gareth Bale.jpg",
+   "another player's whole name",
+   "gareth bale"
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (006).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (067).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (068).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (100).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (110).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (127).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (128).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (129).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (130).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (131).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (132).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (133).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (134).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (139).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "AUT vs. WAL 2016-10-06 (180).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Joe Allen, Mikel Arteta & Ashley Wlliams.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Marcel Sabitzer of Austria ahead of Welsh defenders Ashley Williams and Neil Taylor.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Marcel Sabitzer of Austria vs Ashley Williams of Wales.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Scott Sinclair Swansea City warm up vs Arsenal 2011.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Wayne Rooney (3) - Everton Football Club.png",
+   "another player's whole name",
+   "wayne rooney"
+  ]
+ ],
+ "doubts": [
+  [
+   "Ashley Williams 2011.jpg",
+   "its text names another player",
+   "\"neil taylor\""
+  ],
+  [
+   "Ashley Williams 2016.jpg",
+   "its text names another player",
+   "\"gareth bale\""
+  ],
+  [
+   "Welsh starting team for match against Austria 2016-10-06.jpg",
+   "its text names another player",
+   "\"ernst happel\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ashley Williams - 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ashley_Williams_-_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ashley_Williams_-_2.jpg/500px-Ashley_Williams_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 549,
+    "original": false
+   },
+   "original": {
+    "w": 534,
+    "h": 586,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ashley_Williams_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jon Candy from Cardiff, Wales",
+   "date": "2010-04-03 16:22",
+   "object": "Ashley Williams - 2",
+   "desc": "03/04/10 Cardiff V Swansea, Chamionship, Cardiff City Stadium, Cardiff, Wales",
+   "cats": [
+    "Ashley Williams"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ashley Williams"
+    ]
+   ],
+   "photoKey": "ashleywilliams2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ashley Williams\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "534 x 586: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:04:35.830Z"
+}

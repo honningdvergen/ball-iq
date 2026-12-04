@@ -1,0 +1,320 @@
+{
+ "id": "Q313674",
+ "name": "Jack Charlton",
+ "era": "everyone else",
+ "rank": 1948,
+ "category": "Jack Charlton",
+ "categoriesOnRecord": [
+  "Jack Charlton"
+ ],
+ "p18": [
+  "Jack Charlton.jpg"
+ ],
+ "removed": {
+  "art, by its name": 1,
+  "art, by its text or categories": 3,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jack Charlton"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "doubts": [
+  [
+   "CharltonKrol1969.jpg",
+   "its text names another player",
+   "\"ruud krol\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jack Charlton.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack_Charlton.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Jack_Charlton.jpg/500px-Jack_Charlton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 732,
+    "original": false
+   },
+   "original": {
+    "w": 1258,
+    "h": 1842,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Jack_Charlton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Bert Verhoeff for Anefo , Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer to",
+   "date": "1969-11-03",
+   "object": "Jack Charlton",
+   "desc": "Jack Charlton bij aankomst op Schiphol voor de interland tussen Nederland en Engeland",
+   "cats": [
+    "1969 at Amsterdam Airport Schiphol",
+    "Jack Charlton",
+    "Netherlands v England, 5 November 1969",
+    "November 1969 photographs",
+    "Photographs by Bert Verhoeff at Schiphol Airport (1969)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Jack Charlton"
+    ]
+   ],
+   "photoKey": "jackcharlton",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15",
+    "1258 x 1842: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "JackCharltonCruyff1969 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JackCharltonCruyff1969_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/JackCharltonCruyff1969_%28cropped%29.jpg/500px-JackCharltonCruyff1969_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 531,
+    "original": false
+   },
+   "original": {
+    "w": 1683,
+    "h": 1787,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/JackCharltonCruyff1969_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Eric Koch for Anefo",
+   "date": "1969-11-05",
+   "object": "JackCharltonCruyff1969 (cropped)",
+   "desc": "Nederland tegen Engeland 0-1. Cruyf probeert Jack Charlton te passeren.",
+   "cats": [
+    "Football photography by Eric Koch",
+    "Jack Charlton",
+    "Johan Cruijff in 1969",
+    "Netherlands v England, 5 November 1969"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jack Charlton"
+    ]
+   ],
+   "photoKey": "jackcharltoncruyff1969",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jack Charlton\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15",
+    "1683 x 1787: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jack Charlton (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack_Charlton_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Jack_Charlton_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 413,
+    "h": 537,
+    "original": true
+   },
+   "original": {
+    "w": 413,
+    "h": 537,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Jack_Charlton_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Algemeen Nederlands Fotopersbureau (ANEFO), 1945-1989 - negatiefstroken zwart/wit, nummer toegang 2",
+   "date": "Taken on 3 November 1969",
+   "object": "Jack Charlton (cropped)",
+   "desc": "Jack Charlton bij aankomst op Schiphol voor de interland tussen Nederland en Engeland",
+   "cats": [
+    "1969 black and white photographs",
+    "Jack Charlton",
+    "Men of England in 1969",
+    "Netherlands v England, 5 November 1969",
+    "Photographs by Bert Verhoeff at Schiphol Airport (1969)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jack Charlton"
+    ]
+   ],
+   "photoKey": "jackcharlton",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jack Charlton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15",
+    "413 x 537: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "CruyffJackCharlton1969.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CruyffJackCharlton1969.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/CruyffJackCharlton1969.jpg/500px-CruyffJackCharlton1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3606,
+    "h": 2419,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/CruyffJackCharlton1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Eric Koch for Anefo",
+   "date": "1969-11-05",
+   "object": "CruyffJackCharlton1969",
+   "desc": "Nederland tegen Engeland 0-1. Johan Cruijff geblokkeerd (links Jack Charlton)",
+   "cats": [
+    "Football photography by Eric Koch",
+    "Jack Charlton",
+    "Johan Cruijff in 1969",
+    "Netherlands v England, 5 November 1969"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jack Charlton"
+    ]
+   ],
+   "photoKey": "cruyffjackcharlton1969",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jack Charlton\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15",
+    "3606 x 2419: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "JackCharltonCruyff1969.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:JackCharltonCruyff1969.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/JackCharltonCruyff1969.jpg/500px-JackCharltonCruyff1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3669,
+    "h": 2437,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/JackCharltonCruyff1969.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Eric Koch for Anefo",
+   "date": "1969-11-05",
+   "object": "JackCharltonCruyff1969",
+   "desc": "Nederland tegen Engeland 0-1. Cruyf probeert Jack Charlton te passeren.",
+   "cats": [
+    "Football photography by Eric Koch",
+    "Jack Charlton",
+    "Johan Cruijff in 1969",
+    "Netherlands v England, 5 November 1969"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jack Charlton"
+    ]
+   ],
+   "photoKey": "jackcharltoncruyff1969",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jack Charlton\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1969, after he was 15",
+    "3669 x 2437: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Jack-Charlton-halftime-presentation.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jack-Charlton-halftime-presentation.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Jack-Charlton-halftime-presentation.jpg/500px-Jack-Charlton-halftime-presentation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 4288,
+    "h": 2848,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Jack-Charlton-halftime-presentation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ben Sutherland",
+   "date": "2010-05-02",
+   "object": "Jack-Charlton-halftime-presentation",
+   "desc": "Jack Charlton doing a half-time presentation at Hillsborough.",
+   "cats": [
+    "Jack Charlton"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jack Charlton"
+    ]
+   ],
+   "photoKey": "jackcharltonhalftimepresentation",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jack Charlton\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "4288 x 2848: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 6,
+ "at": "2026-12-04T17:02:31.699Z"
+}

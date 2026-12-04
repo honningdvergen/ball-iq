@@ -1,0 +1,212 @@
+{
+ "id": "Q166263",
+ "name": "Stiliyan Petrov",
+ "era": "everyone else",
+ "rank": 1934,
+ "category": "Stiliyan Petrov",
+ "categoriesOnRecord": [
+  "Stiliyan Petrov"
+ ],
+ "p18": [
+  "Stiliyan Petrov - 2011 (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 3,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Stiliyan Petrov"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Alan Hutton, Gervinho and Stiliyan Petrov (6867571990).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gervinho dribbling (7013686289).jpg",
+   "another player's last name",
+   "gervinho"
+  ],
+  [
+   "Nicky Shorey Aston Villa-FH 061.jpg",
+   "another player's whole name",
+   "nicky shorey"
+  ],
+  [
+   "Petrov, Nevland and Friedel.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Robin Van Persie 1 (6867623172).jpg",
+   "another player's whole name",
+   "robin van persie"
+  ],
+  [
+   "Robin Van Persie vs Aston Villa.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stephen Ireland sees yellow (6867673742).jpg",
+   "another player's whole name",
+   "stephen ireland"
+  ]
+ ],
+ "doubts": [
+  [
+   "Stiliyan Petrov 2011.jpg",
+   "its text names another player",
+   "\"martin o neill\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Stiliyan Petrov - 2011 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stiliyan_Petrov_-_2011_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Stiliyan_Petrov_-_2011_%282%29.jpg/500px-Stiliyan_Petrov_-_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 633,
+    "original": false
+   },
+   "original": {
+    "w": 686,
+    "h": 869,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Stiliyan_Petrov_-_2011_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biso",
+   "date": "2011-03-26 18:45:59",
+   "object": "Stiliyan Petrov - 2011 (2)",
+   "desc": "Stiliyan Petrov",
+   "cats": [
+    "Stiliyan Petrov"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Stiliyan Petrov"
+    ]
+   ],
+   "photoKey": "stiliyanpetrov20112",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "686 x 869: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Stiliyan Petrov - 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stiliyan_Petrov_-_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Stiliyan_Petrov_-_2011.jpg/500px-Stiliyan_Petrov_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1018,
+    "original": false
+   },
+   "original": {
+    "w": 902,
+    "h": 1836,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Stiliyan_Petrov_-_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biso",
+   "date": "2011-03-26 18:45:59",
+   "object": "Stiliyan Petrov - 2011",
+   "desc": "Stiliyan Petrov",
+   "cats": [
+    "Stiliyan Petrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stiliyan Petrov"
+    ]
+   ],
+   "photoKey": "stiliyanpetrov2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stiliyan Petrov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "902 x 1836: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Stiliyan Petrov.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Stiliyan_Petrov.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Stiliyan_Petrov.JPG/500px-Stiliyan_Petrov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 795,
+    "original": false
+   },
+   "original": {
+    "w": 503,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Stiliyan_Petrov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Litexfan",
+   "date": "2008-09-18 16:56:37",
+   "object": "Stiliyan Petrov",
+   "desc": "Stiliyan Petrov",
+   "cats": [
+    "Stiliyan Petrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Stiliyan Petrov"
+    ]
+   ],
+   "photoKey": "stiliyanpetrov",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Stiliyan Petrov\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "503 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T17:01:37.654Z"
+}

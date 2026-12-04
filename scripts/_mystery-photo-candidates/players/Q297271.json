@@ -1,0 +1,297 @@
+{
+ "id": "Q297271",
+ "name": "Jimmy Greaves",
+ "era": "everyone else",
+ "rank": 1929,
+ "category": "Jimmy Greaves",
+ "categoriesOnRecord": [
+  "Jimmy Greaves"
+ ],
+ "p18": [
+  "Jimmy Greaves (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "file name: a joining word": 1,
+  "its text names another player": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jimmy Greaves"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Bobby Charlton Aankomst Engelse voetbalelftal op Schiphol, Bestanddeelnr 917-2187 (cropped).jpg",
+   "another player's whole name",
+   "bobby charlton"
+  ],
+  [
+   "Bobby Charlton en rechts Jimmy Greaves voor het Hiltonhotel te Amsterdam, Bestanddeelnr 917-2183.jpg",
+   "another player's whole name",
+   "bobby charlton"
+  ],
+  [
+   "Bobby Charlton en rechts Jimmy Greaves voor het Hiltonhotel te Amsterdam, Bestanddeelnr 917-2184.jpg",
+   "another player's whole name",
+   "bobby charlton"
+  ],
+  [
+   "Jimmy Greaves and Bobby Charlton.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Jimmy Greaves (cropped).jpg",
+   "its text names another player",
+   "\"bobby charlton\""
+  ],
+  [
+   "England national football team, 28 October 1959.jpg",
+   "its text names another player",
+   "\"bobby charlton\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jimmy Greaves 1959.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jimmy_Greaves_1959.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jimmy_Greaves_1959.jpg/500px-Jimmy_Greaves_1959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 745,
+    "original": false
+   },
+   "original": {
+    "w": 568,
+    "h": 846,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Jimmy_Greaves_1959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Hesekiel",
+   "date": "2020-09-26 15:33:21",
+   "object": "Jimmy Greaves 1959",
+   "desc": "en:Jimmy Greaves with England national football team at Empire Stadium, London 28th October 1959.",
+   "cats": [
+    "Group photographs of men",
+    "Jimmy Greaves",
+    "Sportspeople in 1959"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jimmy Greaves"
+    ]
+   ],
+   "photoKey": "jimmygreaves1959",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jimmy Greaves\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "568 x 846: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Jimmy Greaves - 1961 - AC Milan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jimmy_Greaves_-_1961_-_AC_Milan.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Jimmy_Greaves_-_1961_-_AC_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 470,
+    "h": 626,
+    "original": true
+   },
+   "original": {
+    "w": 470,
+    "h": 626,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Jimmy_Greaves_-_1961_-_AC_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Popperfoto/Getty Images",
+   "date": "1961-08-01",
+   "object": "Jimmy Greaves - 1961 - AC Milan",
+   "desc": "Sport, Football, Italy August 1961, Jimmy Greaves of AC Milan.",
+   "cats": [
+    "Jimmy Greaves",
+    "Popperfoto"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jimmy Greaves"
+    ]
+   ],
+   "photoKey": "jimmygreaves1961acmilan",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jimmy Greaves\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1961, after he was 15",
+    "470 x 626: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jimmy Greaves at Cheslea FC December 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jimmy_Greaves_at_Cheslea_FC_December_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Jimmy_Greaves_at_Cheslea_FC_December_2011.jpg/500px-Jimmy_Greaves_at_Cheslea_FC_December_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 361,
+    "original": false
+   },
+   "original": {
+    "w": 2440,
+    "h": 1761,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jimmy_Greaves_at_Cheslea_FC_December_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Brian Minkoff-London Pixels",
+   "date": "2011-12-26",
+   "object": "Jimmy Greaves at Cheslea FC December 2011",
+   "desc": "Jimmy Greaves visits Chelsea FC December 2011",
+   "cats": [
+    "FA Premier League season 2011-2012",
+    "Jimmy Greaves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jimmy Greaves"
+    ]
+   ],
+   "photoKey": "jimmygreavesatchesleafcdecember2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jimmy Greaves\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2440 x 1761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Training Nederlandse en Engelse spelers in Olympisch Stadion , Coen Moulijn in g, Bestanddeelnr 917-2192.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Training_Nederlandse_en_Engelse_spelers_in_Olympisch_Stadion_,_Coen_Moulijn_in_g,_Bestanddeelnr_917-2192.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Training_Nederlandse_en_Engelse_spelers_in_Olympisch_Stadion_%2C_Coen_Moulijn_in_g%2C_Bestanddeelnr_917-2192.jpg/500px-Training_Nederlandse_en_Engelse_spelers_in_Olympisch_Stadion_%2C_Coen_Moulijn_in_g%2C_Bestanddeelnr_917-2192.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 398,
+    "original": false
+   },
+   "original": {
+    "w": 4151,
+    "h": 3304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Training_Nederlandse_en_Engelse_spelers_in_Olympisch_Stadion_%2C_Coen_Moulijn_in_g%2C_Bestanddeelnr_917-2192.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Joop van Bilsen for Anefo",
+   "date": "1964-12-08",
+   "object": "Training Nederlandse en Engelse spelers in Olympisch Stadion , Coen Moulijn in g, Bestanddeelnr 917-2192",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Training Nederlandse en Engelse spelers in Olympisch Stadion , Coen Moulijn in gesprek met Jimmy Greaves (links) Datum : 8 december 1964 Locatie : Amsterdam Trefwoorden : sport, voetbal, voetballers Persoonsnaam : Greaves, Jimmy, Moulijn, Coen Instellingsnaam : Olympisch Stadion Fotograaf : Bilsen, Joop van / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.04 Bestanddeelnummer : 917-2192",
+   "cats": [
+    "1964-12-08 England national football team open training",
+    "1964-12-08 Netherlands national football team open training",
+    "Coen Moulijn",
+    "Jimmy Greaves",
+    "Photographs by Joop van Bilsen in Amsterdam (1964)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jimmy Greaves"
+    ]
+   ],
+   "photoKey": "trainingnederlandseenengelsespelersinolympischstadioncoenmoulijningbestanddeelnr9172192",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jimmy Greaves\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1964, after he was 15",
+    "4151 x 3304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Jimmy Greaves at Cheslea FC December 2011 (crop).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jimmy_Greaves_at_Cheslea_FC_December_2011_(crop).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jimmy_Greaves_at_Cheslea_FC_December_2011_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 468,
+    "h": 940,
+    "original": true
+   },
+   "original": {
+    "w": 468,
+    "h": 940,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jimmy_Greaves_at_Cheslea_FC_December_2011_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "File:Jimmy Greaves at Cheslea FC December 2011.jpg : Brian Minkoff-London Pixels derivative work: Michael Barera ( talk )",
+   "date": "2011-12-26",
+   "object": "Jimmy Greaves at Cheslea FC December 2011 (crop)",
+   "desc": "Jimmy Greaves visits Chelsea FC in December 2011.",
+   "cats": [
+    "FA Premier League season 2011-2012",
+    "Jimmy Greaves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jimmy Greaves"
+    ]
+   ],
+   "photoKey": "jimmygreavesatchesleafcdecember2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jimmy Greaves\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "468 x 940: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T17:01:17.744Z"
+}

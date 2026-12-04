@@ -1,0 +1,167 @@
+{
+ "id": "Q165697",
+ "name": "Sven Bender",
+ "era": "stopped in 2015 or later",
+ "rank": 1933,
+ "category": "Sven Bender",
+ "categoriesOnRecord": [
+  "Sven Bender"
+ ],
+ "p18": [
+  "Свен Бендер.jpg"
+ ],
+ "removed": {
+  "shown for another player": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sven Bender"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sven Bender IMG 1650.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sven_Bender_IMG_1650.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Sven_Bender_IMG_1650.jpg/500px-Sven_Bender_IMG_1650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 659,
+    "original": false
+   },
+   "original": {
+    "w": 3289,
+    "h": 4337,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Sven_Bender_IMG_1650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Thomas Rodenbücher",
+   "date": "2014-01-21 19:52",
+   "object": "Sven Bender IMG 1650",
+   "desc": "Sven Bender (Borussia Dortmund) beim Testspiel MSV Duisburg gegen Borussia Dortmund",
+   "cats": [
+    "Photographs by Thomas Rodenbücher",
+    "Sven Bender"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sven Bender"
+    ]
+   ],
+   "photoKey": "svenbenderimg1650",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sven Bender\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3289 x 4337: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Sven Bender.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sven_Bender.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sven_Bender.jpg/500px-Sven_Bender.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 882,
+    "h": 1323,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sven_Bender.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.5",
+   "author": "No machine-readable author provided. Mt7 assumed (based on copyright claims).",
+   "date": "20 January 2007 (original upload date)",
+   "object": "Sven Bender",
+   "desc": "Sven Bender, player of TSV 1860 München , training, 20.01.2007, Grünwalder Str., Munich",
+   "cats": [
+    "Sven Bender"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sven Bender"
+    ]
+   ],
+   "photoKey": "svenbender",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sven Bender\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "882 x 1323: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Sven-Bender-2018-08-19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sven-Bender-2018-08-19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Sven-Bender-2018-08-19.jpg/500px-Sven-Bender-2018-08-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sven-Bender-2018-08-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Fuguito",
+   "date": "2018-08-19 14:17:30",
+   "object": "Sven-Bender-2018-08-19",
+   "desc": "Sven Bender, deutscher Fußballspieler.",
+   "cats": [
+    "Sven Bender"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Sven Bender"
+    ]
+   ],
+   "photoKey": "svenbender20180819",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Sven Bender\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "800 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T17:01:33.759Z"
+}

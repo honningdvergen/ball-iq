@@ -1,0 +1,68 @@
+{
+ "id": "Q154390",
+ "name": "Ricardo Costa",
+ "era": "stopped in 2015 or later",
+ "rank": 1958,
+ "category": "Ricardo Costa",
+ "categoriesOnRecord": [
+  "Ricardo Costa"
+ ],
+ "p18": [
+  "Ricardo Costa - Croatia vs. Portugal, 10th June 2013 (crop).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ricardo Costa"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Ivo Ilicevic (L), Ricardo Costa (R) - Croatia vs. Portugal, 10th June 2013.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ozil - Flickr - Jan S0L0 (1).jpg",
+   "another player's last name",
+   "ozil"
+  ],
+  [
+   "Red card shown to Ricardo Costa at Spain and Portugal match at the FIFA World Cup 2010.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Ricardo Costa - Croatia vs. Portugal, 10th June 2013 (crop).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Costa - Croatia vs. Portugal, 10th June 2013 (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ricardo Costa - Croatia vs. Portugal, 10th June 2013.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:02:55.708Z"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "Q572989",
+ "name": "Henny Meijer",
+ "era": "everyone else",
+ "rank": 1985,
+ "category": "Henny Meijer",
+ "categoriesOnRecord": [
+  "Henny Meijer"
+ ],
+ "p18": [
+  "Persdag Ajax v.l.n.r. de nieuwe spelers Henny Meijer, Frank Stapleton en Jan Sorenson, Bestanddeelnr 934-0324.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Henny Meijer"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Persdag Ajax v.l.n.r. de nieuwe spelers Henny Meijer, Frank Stapleton en Jan Sorenson, Bestanddeelnr 934-0324.jpg",
+   "another player's whole name",
+   "frank stapleton"
+  ],
+  [
+   "Persdag Ajax v.l.n.r. Jan Sorensen, Henny Meijer, Johan Cruijff en Frank Stapleton, Bestanddeelnr 934-0325.jpg",
+   "another player's whole name",
+   "frank stapleton"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Eerste training Ajax 9 juli 1987, Bestanddeelnr 934-0314.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eerste_training_Ajax_9_juli_1987,_Bestanddeelnr_934-0314.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Eerste_training_Ajax_9_juli_1987%2C_Bestanddeelnr_934-0314.jpg/500px-Eerste_training_Ajax_9_juli_1987%2C_Bestanddeelnr_934-0314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3739,
+    "h": 2481,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Eerste_training_Ajax_9_juli_1987%2C_Bestanddeelnr_934-0314.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1987-07-09",
+   "object": "Eerste training Ajax 9 juli 1987, Bestanddeelnr 934-0314",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Eerste training Ajax Datum : 9 juli 1987 Trefwoorden : HANDTEKENINGEN, sport, trainingen, voetballers Persoonsnaam : Henny Meijer Fotograaf : Bogaerts, Rob / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 934-0314",
+   "cats": [
+    "1987 photographs by Rob Bogaerts",
+    "Henny Meijer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Henny Meijer"
+    ]
+   ],
+   "photoKey": "eerstetrainingajax9juli1987bestanddeelnr9340314",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Henny Meijer\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1987, after he was 15",
+    "3739 x 2481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Eerste training Ajax Henny Meijer deelt handtekeninge uit, Bestanddeelnr 934-0313.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eerste_training_Ajax_Henny_Meijer_deelt_handtekeninge_uit,_Bestanddeelnr_934-0313.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Eerste_training_Ajax_Henny_Meijer_deelt_handtekeninge_uit%2C_Bestanddeelnr_934-0313.jpg/500px-Eerste_training_Ajax_Henny_Meijer_deelt_handtekeninge_uit%2C_Bestanddeelnr_934-0313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 3739,
+    "h": 2481,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Eerste_training_Ajax_Henny_Meijer_deelt_handtekeninge_uit%2C_Bestanddeelnr_934-0313.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Rob Bogaerts for Anefo",
+   "date": "1987-07-09",
+   "object": "Eerste training Ajax Henny Meijer deelt handtekeninge uit, Bestanddeelnr 934-0313",
+   "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : Eerste training Ajax; Henny Meijer deelt handtekeninge uit Datum : 9 juli 1987 Trefwoorden : HANDTEKENINGEN, sport, trainingen, voetballers Persoonsnaam : Henny Meijer Fotograaf : Bogaerts, Rob / Anefo Auteursrechthebbende : Nationaal Archief Materiaalsoort : Negatief (zwart/wit) Nummer archiefinventaris : bekijk toegang 2.24.01.05 Bestanddeelnummer : 934-0313",
+   "cats": [
+    "1987 photographs by Rob Bogaerts",
+    "Henny Meijer"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Henny Meijer"
+    ]
+   ],
+   "photoKey": "eerstetrainingajaxhennymeijerdeelthandtekeningeuitbestanddeelnr9340313",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Henny Meijer\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1987, after he was 15",
+    "3739 x 2481: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:04:39.672Z"
+}

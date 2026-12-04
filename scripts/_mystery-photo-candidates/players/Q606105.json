@@ -1,0 +1,53 @@
+{
+ "id": "Q606105",
+ "name": "Antonio de la Cruz",
+ "era": "everyone else",
+ "rank": 1986,
+ "category": "Antonio de la Cruz",
+ "categoriesOnRecord": [
+  "Antonio de la Cruz"
+ ],
+ "p18": [],
+ "removed": {
+  "file name: another player's last name": 1,
+  "his whole name is not in its name or description": 1,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Antonio de la Cruz"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "AZ67 tegen Barcelona (UEFA-cup) 1-1, elftal Barcelona en Cruijff en Van Hanegem , Bestanddeelnr 929-3987.jpg",
+   "another player's last name",
+   "hanegem"
+  ]
+ ],
+ "doubts": [
+  [
+   "Halve finale Uefa-cup PSV tegen Barcelona 3-0, elftal Barcelona, Bestanddeelnr 929-6484.jpg",
+   "its text names another player",
+   "\"juan manuel asensi\""
+  ],
+  [
+   "Het elftal van Barcelona, Bestanddeelnr 928-0927.jpg",
+   "its text names another player",
+   "\"juan manuel asensi\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:04:43.687Z"
+}

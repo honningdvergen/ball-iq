@@ -1,0 +1,260 @@
+{
+ "id": "Q442492",
+ "name": "Steven Nzonzi",
+ "era": "stopped in 2015 or later",
+ "rank": 1977,
+ "category": "Steven N'Zonzi",
+ "categoriesOnRecord": [
+  "Steven N'Zonzi"
+ ],
+ "p18": [
+  "Steven Nzonzi 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "file name: another player's whole name": 1,
+  "file name: a joining word": 5,
+  "his whole name is not in its name or description": 4,
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Steven N'Zonzi"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Coutinho has a strike.jpg",
+   "another player's last name",
+   "coutinho"
+  ],
+  [
+   "France champion of the Football World Cup Russia 2018 (Mabppé, Griezmann, Nabil Fekir, Olivier Giroud)).jpg",
+   "another player's whole name",
+   "nabil fekir"
+  ],
+  [
+   "Mesut Özil and Steven NZonzi (cropped).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Mesut Özil and Steven NZonzi.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Steven N'Zondi & Per Mertesaker 1.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "Steven N'Zonzi, Mikel Arteta and Rubén Rochina.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Steven N'Zonzi, Per Mertesacker & Glenn Whelan.jpg",
+   "a joining word",
+   "&"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sevilla-SM (5).jpg",
+   "its text names another player",
+   "\"mario pasalic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Steven Nzonzi 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_Nzonzi_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Steven_Nzonzi_2018.jpg/500px-Steven_Nzonzi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 704,
+    "original": false
+   },
+   "original": {
+    "w": 710,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Steven_Nzonzi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2018-07-09",
+   "object": "Steven Nzonzi 2018",
+   "desc": "French footballer Steven Nzonzi on 9 July 2018.",
+   "cats": [
+    "2018 FIFA World Cup Match 61, France v Belgium",
+    "France at the 2018 FIFA World Cup",
+    "Steven N'Zonzi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Steven N'Zonzi"
+    ]
+   ],
+   "photoKey": "stevennzonzi2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "710 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Steven N'Zonzi (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_N%27Zonzi_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Steven_N%27Zonzi_%28cropped%29.jpg/500px-Steven_N%27Zonzi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 791,
+    "original": false
+   },
+   "original": {
+    "w": 1740,
+    "h": 2753,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Steven_N%27Zonzi_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2013-02-02 15:40:49",
+   "object": "Steven N'Zonzi (cropped)",
+   "desc": "Arsenal vs Stoke, February 2013.",
+   "cats": [
+    "FA Premier League season 2012-2013",
+    "Steven N'Zonzi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steven N'Zonzi"
+    ]
+   ],
+   "photoKey": "stevennzonzi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steven N'Zonzi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1740 x 2753: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Steven N'Zonzi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_N%27Zonzi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Steven_N%27Zonzi.jpg/500px-Steven_N%27Zonzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 780,
+    "original": false
+   },
+   "original": {
+    "w": 1437,
+    "h": 2242,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Steven_N%27Zonzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Ronnie Macdonald",
+   "date": "2011-09-18 00:01:10",
+   "object": "Steven N'Zonzi",
+   "desc": "",
+   "cats": [
+    "Steven N'Zonzi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steven N'Zonzi"
+    ]
+   ],
+   "photoKey": "stevennzonzi",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steven N'Zonzi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1437 x 2242: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Steven N'Zonzi 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Steven_N%27Zonzi_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Steven_N%27Zonzi_2018.jpg/500px-Steven_N%27Zonzi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 780,
+    "h": 888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Steven_N%27Zonzi_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-11-07 16:53:46",
+   "object": "Steven N'Zonzi 2018",
+   "desc": "ЦСКА проиграл «Роме» в «Лужниках»",
+   "cats": [
+    "CSKA Moscow v AS Roma, 7 November 2018",
+    "Steven N'Zonzi"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Steven N'Zonzi"
+    ]
+   ],
+   "photoKey": "stevennzonzi2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Steven N'Zonzi\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "780 x 888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T17:04:21.749Z"
+}

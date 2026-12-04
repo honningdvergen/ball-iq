@@ -1,0 +1,124 @@
+{
+ "id": "Q294996",
+ "name": "Ognjen Vukojević",
+ "era": "stopped in 2015 or later",
+ "rank": 1970,
+ "category": "Ognjen Vukojević",
+ "categoriesOnRecord": [
+  "Ognjen Vukojević"
+ ],
+ "p18": [
+  "Ognjen Vukojević 2013.jpg"
+ ],
+ "removed": {
+  "shown for another player": 3,
+  "under 400 px, or very wide": 17,
+  "his whole name is not in its name or description": 165
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ognjen Vukojević"
+   ],
+   "files": 187,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 187,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ognjen Vukojević 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ognjen_Vukojevi%C4%87_2013.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ognjen_Vukojevi%C4%87_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 424,
+    "h": 487,
+    "original": true
+   },
+   "original": {
+    "w": 424,
+    "h": 487,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Ognjen_Vukojevi%C4%87_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Шуклин Евгений",
+   "date": "2013-04-14",
+   "object": "Ognjen Vukojević 2013",
+   "desc": "Ognjen Vukojević with FC Spartak Moscow in 2013.",
+   "cats": [
+    "Ognjen Vukojević"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ognjen Vukojević"
+    ]
+   ],
+   "photoKey": "ognjenvukojevic2013",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "424 x 487: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ognjen Vukojević.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ognjen_Vukojevi%C4%87.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ognjen_Vukojevi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 472,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 472,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ognjen_Vukojevi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Александр Мысякин",
+   "date": "2008-08-13",
+   "object": "Ognjen Vukojević",
+   "desc": "Ognjen Vukojević",
+   "cats": [
+    "2008-08-13 Spartak Moscow vs Dynamo Kyiv",
+    "Ognjen Vukojević"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ognjen Vukojević"
+    ]
+   ],
+   "photoKey": "ognjenvukojevic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ognjen Vukojević\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "472 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:04:02.153Z"
+}

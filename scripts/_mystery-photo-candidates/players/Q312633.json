@@ -1,0 +1,243 @@
+{
+ "id": "Q312633",
+ "name": "Nils Liedholm",
+ "era": "everyone else",
+ "rank": 1943,
+ "category": "Nils Liedholm",
+ "categoriesOnRecord": [
+  "Nils Liedholm"
+ ],
+ "p18": [
+  "Nils Liedholm-1959.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 7,
+  "file name: another player's last name": 3,
+  "not a picture": 1,
+  "licence or author": 11,
+  "under 400 px, or very wide": 7,
+  "his whole name is not in its name or description": 3,
+  "art, by its text or categories": 1,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nils Liedholm"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "1950s AC Milan's Swedish trio of Gre-No-Li (Gren, Nordahl and Liedholm).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Juventus v AC Milan (ca. 1950s) - Nils Liedholm and Carlo Parola.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1951–52 AC Milan - Gunnar Nordahl, Nils Liedholm and Gunnar Gren.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1952–53 Serie A - Juventus v AC Milan - Giovanni Viola and Nils Liedholm.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "1958–59 Serie A - AC Milan v Juventus - Nils Liedholm and John Charles.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nils Liedholm - AS Roma - ca. 1975.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "1975–76 AS Roma preseason - Petrini, Liedholm, Boni.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "GustafVIAdolf Liedholm Gren Simonsson.jpg",
+   "another player's last name",
+   "gren"
+  ],
+  [
+   "Liedholm goal Sweden vs Mexico WC 1958.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Sweden and Yugoslavia in Football final at the Olympic Games, London, 1948.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Swedish players at radio.jpg",
+   "its text names another player",
+   "\"gunnar gren\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Nils Liedholm 1949.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nils_Liedholm_1949.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Nils_Liedholm_1949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 446,
+    "h": 597,
+    "original": true
+   },
+   "original": {
+    "w": 446,
+    "h": 597,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Nils_Liedholm_1949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Agenzia Farabola",
+   "date": "1949",
+   "object": "Nils Liedholm 1949",
+   "desc": "Nils Liedholm",
+   "cats": [
+    "Nils Liedholm"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nils Liedholm"
+    ]
+   ],
+   "photoKey": "nilsliedholm1949",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nils Liedholm\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1949, after he was 15",
+    "446 x 597: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "AIKMilan1950.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AIKMilan1950.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/AIKMilan1950.jpg/500px-AIKMilan1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/AIKMilan1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "SVT Bild",
+   "date": "1950-06-13",
+   "object": "AIKMilan1950",
+   "desc": "AIK against AC Milan at Råsunda. Nils Liedholm stopped by Lennart Karlsson and Ivan Bodin.",
+   "cats": [
+    "1950 events in Solna",
+    "1950 in association football",
+    "1950 sports events in Sweden",
+    "Association football friendly matches in Sweden",
+    "History of AC Milan",
+    "June 1950 in Sweden",
+    "Matches of A.C. Milan in 1950",
+    "Men's association football players from Sweden",
+    "Nils Liedholm",
+    "People of Sweden in 1950",
+    "Players of AIK Fotboll",
+    "Råsunda Stadium",
+    "Sportspeople in 1950"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nils Liedholm"
+    ]
+   ],
+   "photoKey": "aikmilan1950",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nils Liedholm\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1950, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Liedholm-Occhetta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Liedholm-Occhetta.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Liedholm-Occhetta.jpg/500px-Liedholm-Occhetta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 687,
+    "original": false
+   },
+   "original": {
+    "w": 550,
+    "h": 756,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Liedholm-Occhetta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "sconosciuto",
+   "date": "anni quaranta",
+   "object": "Liedholm-Occhetta",
+   "desc": "Vincenzo Occhetta con Nils Liedholm",
+   "cats": [
+    "Nils Liedholm",
+    "Vincenzo Occhetta"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Nils Liedholm"
+    ]
+   ],
+   "photoKey": "liedholmocchetta",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Nils Liedholm\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "550 x 756: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T17:02:15.889Z"
+}

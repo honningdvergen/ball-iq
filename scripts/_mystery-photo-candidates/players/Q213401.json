@@ -1,0 +1,96 @@
+{
+ "id": "Q213401",
+ "name": "Fabio",
+ "era": "playing now",
+ "rank": 1920,
+ "category": "Fabio Pereira da Silva",
+ "categoriesOnRecord": [
+  "Fabio Pereira da Silva"
+ ],
+ "p18": [
+  "Fabio Pereira da Silva 2014.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "file name: another player's last name": 6,
+  "a namesake": 4,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fabio Pereira da Silva"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "2010-11 Manchester United vs Arsenal.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Fabio da Silva v Everton 2014.jpg",
+   "another player's last name",
+   "silva"
+  ],
+  [
+   "Fabio Pereira da Silva 2.jpg",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Fabio Pereira da Silva 2014.jpg",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Fabio Pereira da Silva.jpg",
+   "another player's last name",
+   "pereira"
+  ],
+  [
+   "Lallana gets in a cross (34788669606).jpg",
+   "another player's last name",
+   "lallana"
+  ],
+  [
+   "RC Lens - FC Nantes (25-11-2020) 19.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "doubts": [
+  [
+   "Fabio Cardiff 2014.jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ],
+  [
+   "Fabio CCFC 2015.jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ],
+  [
+   "180415 Cardiff City v Millwall (2).jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ],
+  [
+   "MUFCReservesVictoriaStadium.JPG",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:00:39.612Z"
+}

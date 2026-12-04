@@ -1,0 +1,31 @@
+{
+ "id": "Q214233",
+ "name": "Benni McCarthy",
+ "era": "everyone else",
+ "rank": 1921,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "BenniMcCarthy.jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "doubts": [
+  [
+   "BenniMcCarthy.jpg",
+   "description: another player's last name",
+   "west"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:00:43.612Z"
+}

@@ -1,0 +1,238 @@
+{
+ "id": "Q126461",
+ "name": "Joris Mathijsen",
+ "era": "stopped in 2015 or later",
+ "rank": 1954,
+ "category": "Joris Mathijsen",
+ "categoriesOnRecord": [
+  "Joris Mathijsen"
+ ],
+ "p18": [
+  "Joris Mathijsen Feyenoord 2012 (2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 5,
+  "its text names another player": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Joris Mathijsen"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Huntelaar Mathijsen (cropped).jpg",
+   "another player's last name",
+   "huntelaar"
+  ],
+  [
+   "Huntelaar Mathijsen.jpg",
+   "another player's last name",
+   "huntelaar"
+  ],
+  [
+   "Mesut Özil and Joris Mathijsen Netherlands-Germany Euro 2012.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "FIFA World Cup 2010 Final Netherlands team.JPG",
+   "its text names another player",
+   "\"gregory van der wiel\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Joris Mathijsen Feyenoord 2012 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joris_Mathijsen_Feyenoord_2012_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Joris_Mathijsen_Feyenoord_2012_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 404,
+    "h": 572,
+    "original": true
+   },
+   "original": {
+    "w": 404,
+    "h": 572,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Joris_Mathijsen_Feyenoord_2012_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Robert Hertel",
+   "date": "2012-11-22 11:09:00",
+   "object": "Joris Mathijsen Feyenoord 2012 (2)",
+   "desc": "Joris Mathijsen training with Feyenoord on 22 November 2012.",
+   "cats": [
+    "2012-11-22 Feyenoord open training",
+    "Joris Mathijsen"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Joris Mathijsen"
+    ]
+   ],
+   "photoKey": "jorismathijsenfeyenoord20122",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "404 x 572: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Joris Mathijsen.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Joris_Mathijsen.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Joris_Mathijsen.JPG/500px-Joris_Mathijsen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 518,
+    "original": false
+   },
+   "original": {
+    "w": 1679,
+    "h": 1741,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Joris_Mathijsen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Florian K",
+   "date": "2006-06-13",
+   "object": "Joris Mathijsen",
+   "desc": "Joris Mathijsen, Spieler der niederländischen Fußballnationalmannschaft",
+   "cats": [
+    "2006-06-13 Netherlands national football team open training",
+    "Joris Mathijsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joris Mathijsen"
+    ]
+   ],
+   "photoKey": "jorismathijsen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joris Mathijsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2006, after he was 15",
+    "1679 x 1741: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Joris Mathijsen 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joris_Mathijsen_2014.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Joris_Mathijsen_2014.jpg/500px-Joris_Mathijsen_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 795,
+    "original": false
+   },
+   "original": {
+    "w": 704,
+    "h": 1120,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Joris_Mathijsen_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Robert Hertel from Rotterdam, Netherlands",
+   "date": "2014-07-05 11:00",
+   "object": "Joris Mathijsen 2014",
+   "desc": "Joris Mathijsen at Feyenoord training in 2014.",
+   "cats": [
+    "2014-07-05 Feyenoord open training",
+    "Joris Mathijsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joris Mathijsen"
+    ]
+   ],
+   "photoKey": "jorismathijsen2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joris Mathijsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "704 x 1120: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Joris Mathijsen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joris_Mathijsen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Joris_Mathijsen.jpg/500px-Joris_Mathijsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 525,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Joris_Mathijsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.5",
+   "author": "Paul Blank",
+   "date": "Unknown date",
+   "object": "Joris Mathijsen",
+   "desc": "Joris Mathijsen",
+   "cats": [
+    "Joris Mathijsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Joris Mathijsen"
+    ]
+   ],
+   "photoKey": "jorismathijsen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Joris Mathijsen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "700 x 525: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T17:02:43.730Z"
+}

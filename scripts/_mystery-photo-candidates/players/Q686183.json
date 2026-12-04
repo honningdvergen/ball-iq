@@ -1,0 +1,170 @@
+{
+ "id": "Q686183",
+ "name": "Michael Rummenigge",
+ "era": "everyone else",
+ "rank": 1987,
+ "category": "Michael Rummenigge",
+ "categoriesOnRecord": [
+  "Michael Rummenigge"
+ ],
+ "p18": [
+  "2011-12-30 Bonn Telekom-Dome Michael Rummenigge (cropped2).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michael Rummenigge"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2011-12-30 Bonn Telekom-Dome Michael Rummenigge (cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2011-12-30_Bonn_Telekom-Dome_Michael_Rummenigge_(cropped2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2011-12-30_Bonn_Telekom-Dome_Michael_Rummenigge_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 445,
+    "h": 613,
+    "original": true
+   },
+   "original": {
+    "w": 445,
+    "h": 613,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2011-12-30_Bonn_Telekom-Dome_Michael_Rummenigge_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sir James",
+   "date": "2011-12-30",
+   "object": "2011-12-30 Bonn Telekom-Dome Michael Rummenigge (cropped2)",
+   "desc": "Germany, Bonn, Telekom-Dome: Michael Rummenigge (former german Bundesliga professional soccer player) during a tournament as player of the BVB -traditional team.",
+   "cats": [
+    "2011 in Bonn",
+    "Michael Rummenigge",
+    "Telekom Dome"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Michael Rummenigge"
+    ]
+   ],
+   "photoKey": "20111230bonntelekomdomemichaelrummeniggecropped2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "445 x 613: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2011-12-30 Bonn Telekom-Dome Michael Rummenigge (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2011-12-30_Bonn_Telekom-Dome_Michael_Rummenigge_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/2011-12-30_Bonn_Telekom-Dome_Michael_Rummenigge_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 445,
+    "h": 580,
+    "original": true
+   },
+   "original": {
+    "w": 445,
+    "h": 580,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/2011-12-30_Bonn_Telekom-Dome_Michael_Rummenigge_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Original: Sir James Derivative work: Danyele",
+   "date": "2011-12-30 19:25:30",
+   "object": "2011-12-30 Bonn Telekom-Dome Michael Rummenigge (cropped)",
+   "desc": "Germany, Bonn, Telekom-Dome: Michael Rummenigge (former german Bundesliga professional soccer player) during a tournament as player of the BVB -traditional team.",
+   "cats": [
+    "2011 in Bonn",
+    "Michael Rummenigge",
+    "Telekom Dome"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Rummenigge"
+    ]
+   ],
+   "photoKey": "20111230bonntelekomdomemichaelrummenigge",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Rummenigge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "445 x 580: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2011-12-30 Bonn Telekom-Dome Michael Rummenigge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2011-12-30_Bonn_Telekom-Dome_Michael_Rummenigge.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2011-12-30_Bonn_Telekom-Dome_Michael_Rummenigge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 445,
+    "h": 1171,
+    "original": true
+   },
+   "original": {
+    "w": 445,
+    "h": 1171,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2011-12-30_Bonn_Telekom-Dome_Michael_Rummenigge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Sir James",
+   "date": "2011-12-30",
+   "object": "2011-12-30 Bonn Telekom-Dome Michael Rummenigge",
+   "desc": "Germany, Bonn, Telekom-Dome: Michael Rummenigge (former german Bundesliga professional soccer player) during a tournament as player of the BVB -traditional team.",
+   "cats": [
+    "2011 in Bonn",
+    "Michael Rummenigge",
+    "Telekom Dome"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Michael Rummenigge"
+    ]
+   ],
+   "photoKey": "20111230bonntelekomdomemichaelrummenigge",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Michael Rummenigge\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "445 x 1171: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T17:04:47.697Z"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "Q516417",
+ "name": "Pedro Rocha",
+ "era": "everyone else",
+ "rank": 1979,
+ "category": "Pedro Rocha",
+ "categoriesOnRecord": [
+  "Pedro Rocha"
+ ],
+ "p18": [
+  "Pedro Rocha c1966b.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "art, by its text or categories": 6,
+  "licence or author": 1,
+  "his whole name is not in its name or description": 7
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pedro Rocha"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Time do São Paulo, 1971.tif",
+   "another player's last name",
+   "paulo"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:04:27.991Z"
+}

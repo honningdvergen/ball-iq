@@ -1,0 +1,48 @@
+{
+ "id": "Q313309",
+ "name": "Valentin Ivanov",
+ "era": "everyone else",
+ "rank": 1947,
+ "category": "Valentin Kozmich Ivanov",
+ "categoriesOnRecord": [
+  "Valentin Kozmich Ivanov"
+ ],
+ "p18": [
+  "Valentin Kozmich Ivanov.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Valentin Kozmich Ivanov"
+   ],
+   "files": 3,
+   "skipped": [
+    [
+     "Valentin Kozmich Ivanov on stamps",
+     "art or objects (\"stamps\")"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "someoneElse": [
+  [
+   "Ivanov-Maslachenko.jpg",
+   "another player's last name",
+   "maslachenko"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:02:27.652Z"
+}

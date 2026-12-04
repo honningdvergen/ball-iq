@@ -1,0 +1,345 @@
+{
+ "id": "Q158243",
+ "name": "Zvjezdan Misimović",
+ "era": "stopped in 2015 or later",
+ "rank": 1936,
+ "category": "Zvjezdan Misimović",
+ "categoriesOnRecord": [
+  "Zvjezdan Misimović"
+ ],
+ "p18": [
+  "Zvjezdan Misimovic October 2011.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zvjezdan Misimović"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "Zvjezdan Misimović penalty kick vs Greece.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zvjezdan Misimovic October 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zvjezdan_Misimovic_October_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Zvjezdan_Misimovic_October_2011.jpg/500px-Zvjezdan_Misimovic_October_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 569,
+    "original": false
+   },
+   "original": {
+    "w": 566,
+    "h": 644,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Zvjezdan_Misimovic_October_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Степиньш Ольга",
+   "date": null,
+   "object": "Zvjezdan Misimovic October 2011",
+   "desc": "Zvjezdan Misimović with FC Dynamo Moscow.",
+   "cats": [
+    "Zvjezdan Misimović"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Zvjezdan Misimović"
+    ]
+   ],
+   "photoKey": "zvjezdanmisimovicoctober2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "566 x 644: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Zvjezdan Misimovic 2007.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zvjezdan_Misimovic_2007.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Zvjezdan_Misimovic_2007.jpg/500px-Zvjezdan_Misimovic_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 591,
+    "original": false
+   },
+   "original": {
+    "w": 552,
+    "h": 653,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Zvjezdan_Misimovic_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jarlhelm",
+   "date": "2007",
+   "object": "Zvjezdan Misimovic 2007",
+   "desc": "Zvjezdan Misimović a soccer player from Bosnia and Herzegovina.",
+   "cats": [
+    "Men's association football players of 1. FC Nürnberg",
+    "Zvjezdan Misimović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zvjezdan Misimović"
+    ]
+   ],
+   "photoKey": "zvjezdanmisimovic2007",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zvjezdan Misimović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "552 x 653: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Zvjezdan Misimović 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zvjezdan_Misimovi%C4%87_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Zvjezdan_Misimovi%C4%87_01.jpg/500px-Zvjezdan_Misimovi%C4%87_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3712,
+    "h": 5568,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Zvjezdan_Misimovi%C4%87_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hatorcat",
+   "date": "2021-11-05 14:26:22",
+   "object": "Zvjezdan Misimović 01",
+   "desc": "Zvjezdan Misimović sa snimanja reklame",
+   "cats": [
+    "Zvjezdan Misimović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zvjezdan Misimović"
+    ]
+   ],
+   "photoKey": "zvjezdanmisimovic01",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zvjezdan Misimović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3712 x 5568: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Zvjezdan Misimović 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zvjezdan_Misimovi%C4%87_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Zvjezdan_Misimovi%C4%87_02.jpg/500px-Zvjezdan_Misimovi%C4%87_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3712,
+    "h": 5568,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Zvjezdan_Misimovi%C4%87_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hatorcat",
+   "date": "2021-11-05 14:26:22",
+   "object": "Zvjezdan Misimović 02",
+   "desc": "Zvjezdan Misimović sa snimanja reklame",
+   "cats": [
+    "Zvjezdan Misimović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zvjezdan Misimović"
+    ]
+   ],
+   "photoKey": "zvjezdanmisimovic02",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zvjezdan Misimović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3712 x 5568: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Zvjezdan Misimović 03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zvjezdan_Misimovi%C4%87_03.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Zvjezdan_Misimovi%C4%87_03.jpg/500px-Zvjezdan_Misimovi%C4%87_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1334,
+    "h": 2000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Zvjezdan_Misimovi%C4%87_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hatorcat",
+   "date": "2021-11-05 14:26:22",
+   "object": "Zvjezdan Misimović 03",
+   "desc": "Zvjezdan Misimović sa snimanja reklame",
+   "cats": [
+    "Zvjezdan Misimović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zvjezdan Misimović"
+    ]
+   ],
+   "photoKey": "zvjezdanmisimovic03",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zvjezdan Misimović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1334 x 2000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Zvjezdan Misimović 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zvjezdan_Misimovi%C4%87_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Zvjezdan_Misimovi%C4%87_04.jpg/500px-Zvjezdan_Misimovi%C4%87_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3712,
+    "h": 5568,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Zvjezdan_Misimovi%C4%87_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hatorcat",
+   "date": "2021-11-05 14:26:22",
+   "object": "Zvjezdan Misimović 04",
+   "desc": "Zvjezdan Misimović sa snimanja reklame",
+   "cats": [
+    "Zvjezdan Misimović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zvjezdan Misimović"
+    ]
+   ],
+   "photoKey": "zvjezdanmisimovic04",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zvjezdan Misimović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3712 x 5568: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Zvjezdan Misimović 05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zvjezdan_Misimovi%C4%87_05.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Zvjezdan_Misimovi%C4%87_05.jpg/500px-Zvjezdan_Misimovi%C4%87_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3712,
+    "h": 5568,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Zvjezdan_Misimovi%C4%87_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Hatorcat",
+   "date": "2021-11-05 14:26:22",
+   "object": "Zvjezdan Misimović 05",
+   "desc": "Zvjezdan Misimović sa snimanja reklame",
+   "cats": [
+    "Zvjezdan Misimović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zvjezdan Misimović"
+    ]
+   ],
+   "photoKey": "zvjezdanmisimovic05",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zvjezdan Misimović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3712 x 5568: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T17:01:45.685Z"
+}

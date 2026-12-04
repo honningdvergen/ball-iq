@@ -1,0 +1,755 @@
+{
+ "id": "Q295311",
+ "name": "Jefferson Farfán",
+ "era": "stopped in 2015 or later",
+ "rank": 1971,
+ "category": "Jefferson Farfán",
+ "categoriesOnRecord": [
+  "Jefferson Farfán"
+ ],
+ "p18": [
+  "Jefferson Farfán Loko.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 8,
+  "his whole name is not in its name or description": 3,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jefferson Farfán"
+   ],
+   "files": 30,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 30,
+ "someoneElse": [
+  [
+   "Retrato de Lolo Fernández y Jefferson Farfán en Monsefú.jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "doubts": [
+  [
+   "Loko-AM2018 (2).jpg",
+   "its text names another player",
+   "\"jose maria gimenez\""
+  ],
+  [
+   "Peru tren (7).jpg",
+   "its text names another player",
+   "\"paolo guerrero\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Jefferson Farfán Lokomotiv.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jefferson_Farf%C3%A1n_Lokomotiv.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Jefferson_Farf%C3%A1n_Lokomotiv.jpg/500px-Jefferson_Farf%C3%A1n_Lokomotiv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 666,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Jefferson_Farf%C3%A1n_Lokomotiv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-12-11 15:58:29",
+   "object": "Jefferson Farfán Lokomotiv",
+   "desc": "«Локомотив» укрепил лидерство в чемпионате России",
+   "cats": [
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "jeffersonfarfanlokomotiv",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "666 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Farfan Schalke 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Farfan_Schalke_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Farfan_Schalke_2010.jpg/500px-Farfan_Schalke_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 614,
+    "h": 868,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Farfan_Schalke_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dsteffek",
+   "date": "2010-04-20 18:09:24",
+   "object": "Farfan Schalke 2010",
+   "desc": "Jefferson Farfán at a Schalke 04 training on 20 April 2010.",
+   "cats": [
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "farfanschalke2010",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "614 x 868: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Jefferson Farfán 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jefferson_Farf%C3%A1n_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jefferson_Farf%C3%A1n_2018.jpg/500px-Jefferson_Farf%C3%A1n_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 860,
+    "original": false
+   },
+   "original": {
+    "w": 521,
+    "h": 896,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Jefferson_Farf%C3%A1n_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-08-26 19:12:06",
+   "object": "Jefferson Farfán 2018",
+   "desc": "Дебютный гол Смолова принес победу «Локомотиву» над «Анжи»",
+   "cats": [
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "jeffersonfarfan2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "521 x 896: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Jefferson Farfán 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jefferson_Farf%C3%A1n_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jefferson_Farf%C3%A1n_2017.jpg/500px-Jefferson_Farf%C3%A1n_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 683,
+    "original": false
+   },
+   "original": {
+    "w": 519,
+    "h": 709,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Jefferson_Farf%C3%A1n_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-04-09",
+   "object": "Jefferson Farfán 2017",
+   "desc": "Jefferson Farfán with FC Lokomotiv Moscow in a game against FC Rostov.",
+   "cats": [
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "jeffersonfarfan2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "519 x 709: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Amkar-Loco (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amkar-Loco_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Amkar-Loco_%287%29.jpg/500px-Amkar-Loco_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 490,
+    "original": false
+   },
+   "original": {
+    "w": 1020,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Amkar-Loco_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-03-31 20:36:00",
+   "object": "Amkar-Loco (7)",
+   "desc": "Jefferson Farfán",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Amkar Perm, 31 March 2018",
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "amkarloco7",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1020 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Peru tren (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peru_tren_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Peru_tren_%281%29.jpg/500px-Peru_tren_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 601,
+    "original": false
+   },
+   "original": {
+    "w": 832,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Peru_tren_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-06-12 19:01:40",
+   "object": "Peru tren (1)",
+   "desc": "Jefferson Farfán",
+   "cats": [
+    "Jefferson Farfán",
+    "Peru at the 2018 FIFA World Cup"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "perutren1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "832 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Loc-Nicca (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loc-Nicca_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Loc-Nicca_%2810%29.jpg/500px-Loc-Nicca_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 608,
+    "original": false
+   },
+   "original": {
+    "w": 821,
+    "h": 999,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Loc-Nicca_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-02-22 23:33:24",
+   "object": "Loc-Nicca (10)",
+   "desc": "Jefferson Farfán",
+   "cats": [
+    "FC Lokomotiv Moscow vs. Nice, 22 February 2018",
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "locnicca10",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "821 x 999: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Amkar-Loco (13).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amkar-Loco_(13).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Amkar-Loco_%2813%29.jpg/500px-Amkar-Loco_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 629,
+    "original": false
+   },
+   "original": {
+    "w": 795,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Amkar-Loco_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-03-31 20:35:01",
+   "object": "Amkar-Loco (13)",
+   "desc": "Jefferson Farfán",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Amkar Perm, 31 March 2018",
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "amkarloco13",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "795 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Loco-Ural17 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Ural17_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Loco-Ural17_%283%29.jpg/500px-Loco-Ural17_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 768,
+    "h": 994,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Loco-Ural17_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-08-27 10:25:51",
+   "object": "Loco-Ural17 (3)",
+   "desc": "Jefferson Farfán",
+   "cats": [
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "locoural173",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "768 x 994: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Loko-AM2018 (9).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_(9).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Loko-AM2018_%289%29.jpg/500px-Loko-AM2018_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 818,
+    "original": false
+   },
+   "original": {
+    "w": 611,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Loko-AM2018_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 12:26:12",
+   "object": "Loko-AM2018 (9)",
+   "desc": "Jefferson Farfán",
+   "cats": [
+    "Association football players in 2018",
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "lokoam20189",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "611 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Schalke Jefferson Farfan 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schalke_Jefferson_Farfan_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Schalke_Jefferson_Farfan_1.jpg/500px-Schalke_Jefferson_Farfan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 521,
+    "original": false
+   },
+   "original": {
+    "w": 576,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Schalke_Jefferson_Farfan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Abaddon4tk",
+   "date": "2008-07-12",
+   "object": "Schalke Jefferson Farfan 1",
+   "desc": "Jefferson Farfan während einer Trainingseinheit am 12.07.2008 auf dem Trainingsgelände des FC Schalke 04",
+   "cats": [
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "schalkejeffersonfarfan1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2008, after he was 15",
+    "576 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Loco-ArsTula (3) 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-ArsTula_(3)_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Loco-ArsTula_%283%29_2017.jpg/500px-Loco-ArsTula_%283%29_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1500,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Loco-ArsTula_%283%29_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-07-22",
+   "object": "Loco-ArsTula (3) 2017",
+   "desc": "Jefferson Farfán ,Mihail Aleksandrov",
+   "cats": [
+    "Jefferson Farfán",
+    "Mihail Aleksandrov"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "locoarstula32017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1500 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Loko-AM2018 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loko-AM2018_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Loko-AM2018_%288%29.jpg/500px-Loko-AM2018_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 382,
+    "original": false
+   },
+   "original": {
+    "w": 1308,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Loko-AM2018_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-03-17 12:25:08",
+   "object": "Loko-AM2018 (8)",
+   "desc": "Jefferson Farfán",
+   "cats": [
+    "FC Lokomotiv Moscow vs. Atlético de Madrid, 15 March 2018",
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "lokoam20188",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1308 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Loco-ArsTula (5) 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-ArsTula_(5)_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Loco-ArsTula_%285%29_2017.jpg/500px-Loco-ArsTula_%285%29_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 713,
+    "original": false
+   },
+   "original": {
+    "w": 561,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Loco-ArsTula_%285%29_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-07-22",
+   "object": "Loco-ArsTula (5) 2017",
+   "desc": "Jefferson Farfán",
+   "cats": [
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "locoarstula52017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "561 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Loco-Ural17 (12).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Ural17_(12).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Loco-Ural17_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 403,
+    "h": 1000,
+    "original": true
+   },
+   "original": {
+    "w": 403,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Loco-Ural17_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2017-08-27 10:21:46",
+   "object": "Loco-Ural17 (12)",
+   "desc": "Jefferson Farfán",
+   "cats": [
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "locoural1712",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "403 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Amkar-Loco (17).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Amkar-Loco_(17).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Amkar-Loco_%2817%29.jpg/500px-Amkar-Loco_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 378,
+    "original": false
+   },
+   "original": {
+    "w": 1323,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Amkar-Loco_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Елена Рыбакова",
+   "date": "2018-03-31 20:32:07",
+   "object": "Amkar-Loco (17)",
+   "desc": "Jefferson Farfán, Ari",
+   "cats": [
+    "Ariclenes da Silva Ferreira",
+    "FC Lokomotiv Moscow vs. FC Amkar Perm, 31 March 2018",
+    "Jefferson Farfán"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jefferson Farfán"
+    ]
+   ],
+   "photoKey": "amkarloco17",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jefferson Farfán\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1323 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 16,
+ "at": "2026-12-04T17:04:06.105Z"
+}

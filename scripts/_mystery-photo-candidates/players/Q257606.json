@@ -1,0 +1,136 @@
+{
+ "id": "Q257606",
+ "name": "Gilmar",
+ "era": "everyone else",
+ "rank": 1963,
+ "category": "Gilmar dos Santos Neves",
+ "categoriesOnRecord": [
+  "Gilmar dos Santos Neves"
+ ],
+ "p18": [
+  "GILMAR - Gylmar dos Santos Neve - 1958.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "file name: another player's last name": 2,
+  "a scene, by its name": 1,
+  "licence or author": 1,
+  "description: another player's last name": 5,
+  "under 400 px, or very wide": 2,
+  "art, by its text or categories": 1,
+  "his whole name is not in its name or description": 3,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gilmar dos Santos Neves"
+   ],
+   "files": 26,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 26,
+ "someoneElse": [
+  [
+   "Brazilian players Vavá, Gilmar, Garrincha and Moseir.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Djalma Santos, Gilmar Dos Santos Neves y Nilton Santos (Brasil) - El Gráfico 2062 (cropped) - 2.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Djalma Santos, Gilmar Dos Santos Neves y Nilton Santos (Brasil) - El Gráfico 2062.jpg",
+   "a joining word",
+   "y"
+  ],
+  [
+   "Djalma Santos, Pelé and Gilmar 1958.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "GILMAR - Gylmar dos Santos Neve - 1958.jpg",
+   "another player's last name",
+   "santos"
+  ],
+  [
+   "Gilmar and Agne Simonsson.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gilmar and Hamrin 1958 WC final.jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gilmar e Juscelino Kubitschek após a conquista da Copa do Mundo 1958.tif",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Gilmar, Vicente Feola e Belini com a taça da Copa do Mundo (1958).tif",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Werner Haberkorn - Retrato da Seleção Brasileira de Futebol de 1962 2.jpg",
+   "another player's last name",
+   "werner"
+  ],
+  [
+   "Werner Haberkorn - Retrato de Gilmar dos Santos Neves - Goleiro da Seleção Brasileira de Futebol nas copas do mundo de 1954. 1958. 1962 e 1966 (cropped).jpg",
+   "a joining word",
+   "e"
+  ],
+  [
+   "Werner Haberkorn - Retrato de Gilmar dos Santos Neves - Goleiro da Seleção Brasileira de Futebol nas copas do mundo de 1954. 1958. 1962 e 1966.jpg",
+   "a joining word",
+   "e"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gilmar (cropped).jpg",
+   "description: another player's last name",
+   "santos"
+  ],
+  [
+   "Gilmar.jpg",
+   "description: another player's last name",
+   "santos"
+  ],
+  [
+   "Nederland tegen Brazilie 1-0 Gerard 'Pummie' Bergholtz belaagt keeper Gilmar, Bestanddeelnr 915-1108.jpg",
+   "description: another player's last name",
+   "koch"
+  ],
+  [
+   "Nederland tegen Brazilie 1-0 Keeper Gilmar plukt bal uit de lucht Groot en Dia, Bestanddeelnr 915-1122.jpg",
+   "description: another player's last name",
+   "dias"
+  ],
+  [
+   "Brasil v suecia equipo 1958.jpg",
+   "its text names another player",
+   "\"djalma santos\""
+  ],
+  [
+   "Winning brazilian National team 1958.jpg",
+   "description: another player's last name",
+   "zagallo"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T17:03:15.753Z"
+}

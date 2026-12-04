@@ -1,0 +1,121 @@
+{
+ "id": "Q294302",
+ "name": "Walter Zenga",
+ "era": "everyone else",
+ "rank": 1969,
+ "category": "Walter Zenga",
+ "categoriesOnRecord": [
+  "Walter Zenga"
+ ],
+ "p18": [
+  "Walter Zenga (crop).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Walter Zenga"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Walter Zenga (crop).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walter_Zenga_(crop).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Walter_Zenga_%28crop%29.jpg/500px-Walter_Zenga_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 718,
+    "original": false
+   },
+   "original": {
+    "w": 712,
+    "h": 1022,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Walter_Zenga_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Neogeolegend ( talk )",
+   "date": "2011-11-10 05:52",
+   "object": "Walter Zenga (crop)",
+   "desc": "Walter Zenga",
+   "cats": [
+    "Walter Zenga"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Walter Zenga"
+    ]
+   ],
+   "photoKey": "walterzenga",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "712 x 1022: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Walter zenga.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Walter_zenga.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Walter_zenga.jpg/500px-Walter_zenga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 335,
+    "original": false
+   },
+   "original": {
+    "w": 3872,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Walter_zenga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Neogeolegend ( talk )",
+   "date": "2011-11-10 05:52",
+   "object": "Walter zenga",
+   "desc": "Walter Zenga",
+   "cats": [
+    "Walter Zenga"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Walter Zenga"
+    ]
+   ],
+   "photoKey": "walterzenga",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Walter Zenga\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "3872 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T17:03:39.659Z"
+}

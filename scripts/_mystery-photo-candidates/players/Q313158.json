@@ -1,0 +1,210 @@
+{
+ "id": "Q313158",
+ "name": "Héctor Moreno",
+ "era": "stopped in 2015 or later",
+ "rank": 1946,
+ "category": "Héctor Moreno (association football player)",
+ "categoriesOnRecord": [
+  "Héctor Moreno (association football player)"
+ ],
+ "p18": [
+  "Mex-Kor (2).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 6,
+  "not a picture": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 28,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Héctor Moreno (association football player)"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "2023 Leagues Cup - Seattle vs. Monterrey - combined starting lineups.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Arg vs mex julianalvarez moreno ochoa y messi(cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Arg vs mex julianalvarez moreno ochoa y messi.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs mexico enzofernandez vs hectormoreno.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs mexico messi vs hectormoreno (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Argentina vs mexico messi vs hectormoreno.jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Hector-moreno-1305487014.jpg",
+   "description: another player's last name",
+   "herrera"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mex-Kor (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mex-Kor_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mex-Kor_%282%29.jpg/500px-Mex-Kor_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 587,
+    "original": false
+   },
+   "original": {
+    "w": 735,
+    "h": 863,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mex-Kor_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-24 10:47:55",
+   "object": "Mex-Kor (2)",
+   "desc": "Héctor Moreno",
+   "cats": [
+    "2018 FIFA World Cup Match 28, Korea Republic v Mexico",
+    "Héctor Moreno (association football player)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Héctor Moreno (association football player)"
+    ]
+   ],
+   "photoKey": "mexkor2",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "735 x 863: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Hector Moreno.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hector_Moreno.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Hector_Moreno.jpg/500px-Hector_Moreno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 878,
+    "original": false
+   },
+   "original": {
+    "w": 984,
+    "h": 1728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hector_Moreno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Presidencia MX",
+   "date": "2014-05-27 12:56:19",
+   "object": "Hector Moreno",
+   "desc": "Mexican footballer Hector Moreno",
+   "cats": [
+    "Héctor Moreno (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Moreno (association football player)"
+    ]
+   ],
+   "photoKey": "hectormoreno",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Héctor Moreno (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "984 x 1728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Héctor Moreno 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%A9ctor_Moreno_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/H%C3%A9ctor_Moreno_2018.jpg/500px-H%C3%A9ctor_Moreno_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 2250,
+    "h": 1500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/H%C3%A9ctor_Moreno_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-12-31 12:15",
+   "object": "Héctor Moreno 2018",
+   "desc": "Héctor Moreno in training with Real Sociedad",
+   "cats": [
+    "David Casamichana",
+    "Entrenamiento Real Sociedad 31/12/18",
+    "Héctor Moreno (association football player)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Héctor Moreno (association football player)"
+    ]
+   ],
+   "photoKey": "hectormoreno2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Héctor Moreno (association football player)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2250 x 1500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T17:02:23.827Z"
+}

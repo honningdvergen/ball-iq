@@ -1,0 +1,94 @@
+{
+ "id": "Q152354",
+ "name": "Hans-Jörg Butt",
+ "era": "everyone else",
+ "rank": 1956,
+ "category": "Hans Jörg Butt",
+ "categoriesOnRecord": [
+  "Hans Jörg Butt"
+ ],
+ "p18": [
+  "Jörg Butt – Tag der Legenden 2016 04.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 1,
+  "under 400 px, or very wide": 4,
+  "a scene, by its text": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hans Jörg Butt"
+   ],
+   "files": 7,
+   "skipped": [
+    [
+     "Jörg Butt - Tag der Legenden 2016",
+     "its title does not name him"
+    ]
+   ]
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "someoneElse": [
+  [
+   "Messi Podolski Boateng bench 2010.jpg",
+   "another player's last name",
+   "messi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hans-Jörg Butt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hans-J%C3%B6rg_Butt.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Hans-J%C3%B6rg_Butt.jpg/500px-Hans-J%C3%B6rg_Butt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 772,
+    "original": false
+   },
+   "original": {
+    "w": 709,
+    "h": 1094,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Hans-J%C3%B6rg_Butt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Alexander Hüsing",
+   "date": "2010-04-11 19:23:15",
+   "object": "Hans-Jörg Butt",
+   "desc": "Hans-Jörg Butt",
+   "cats": [
+    "Hans Jörg Butt",
+    "Players of FC Bayern München 2009/2010"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hans Jörg Butt"
+    ]
+   ],
+   "photoKey": "hansjorgbutt",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hans Jörg Butt\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "709 x 1094: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T17:02:47.735Z"
+}
