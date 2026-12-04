@@ -1588,5 +1588,20 @@
   "clean": 2,
   "best": "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 7940.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marcel halstenberg\" filetype:bitmap filew:>499"
+  ],
+  "found": 58,
+  "removed": {
+   "already in his list, or already set aside there": 36,
+   "a scene, by its name": 3,
+   "outside his category: his whole name not in its file name or title": 17,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:06:30.902Z"
  }
 }
