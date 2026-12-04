@@ -48,11 +48,16 @@
 .mpr-search input::placeholder { text-overflow: ellipsis; }
 /* The field's own ring (.mq-search.is-on) is its focus mark, as on the daily. */
 .pp .mpr-search input:focus-visible { outline: none; }
-/* "Already guessed": one quiet line in the field, then the prompt again. */
-.mpr-say { position: absolute; inset: 0; display: flex; align-items: center; gap: 12px; padding: 0 22px; opacity: 0; pointer-events: none; }
+/* "Already guessed": the name and why, in the field, then the prompt again.
+   Two lines in the same 56px field (round 11, 4 Dec 2026): on one line the
+   name got what the reason left, and a long one was cut even at 393. The
+   name is 16, or 13.5 when it does not fit at 16 (.is-small, set by
+   MysteryRace.jsx); the reason is 12 under it. */
+.mpr-say { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 3px; padding: 0 22px; opacity: 0; pointer-events: none; }
 .mpr-search.is-note .mpr-say { opacity: 1; }
-.mpr-say b { flex: 0 1 auto; min-width: 0; font: 700 16px/1 var(--font); color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.mpr-say i { flex: none; font: 500 13.5px/1 var(--font); font-style: normal; color: rgba(255,255,255,.72); }
+.mpr-say b { max-width: 100%; font: 700 16px/1.15 var(--font); color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mpr-say b.is-small { font-size: 13.5px; }
+.mpr-say i { max-width: 100%; font: 500 12px/1.2 var(--font); font-style: normal; color: rgba(255,255,255,.72); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .mpr-drop { z-index: 30; }
 
 .mpr-first { margin-top: 16px; }
