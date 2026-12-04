@@ -83,18 +83,149 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Ilias Akhomach at the Olympic Games 2024 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilias_Akhomach_at_the_Olympic_Games_2024_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ilias_Akhomach_at_the_Olympic_Games_2024_2.jpg/500px-Ilias_Akhomach_at_the_Olympic_Games_2024_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4640,
+    "h": 6960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ilias_Akhomach_at_the_Olympic_Games_2024_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Abdelali Bentarki",
+   "date": "05/08/2024",
+   "object": "Ilias Akhomach at the Olympic Games 2024 2",
+   "desc": "Photo provenant des Jeux Olympiques de football 2024 au Stade Vélodrome de Marseille, opposant le Maroc à l'Espagne.",
+   "cats": [
+    "2024 Summer Olympics association football players from Morocco",
+    "Association football at the 2024 Summer Olympics – men's tournament",
+    "Ilias Akhomach"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "iliasakhomachattheolympicgames20242",
+   "photoNumber": null,
+   "query": "ilias akhomach",
+   "passed": [
+    "found by a search of all of Commons for \"ilias akhomach\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4640 x 6960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Ilias Akhomach at the Olympic Games 2024 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilias_Akhomach_at_the_Olympic_Games_2024_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ilias_Akhomach_at_the_Olympic_Games_2024_3.jpg/500px-Ilias_Akhomach_at_the_Olympic_Games_2024_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4640,
+    "h": 6960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Ilias_Akhomach_at_the_Olympic_Games_2024_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Abdelali Bentarki",
+   "date": "05/08/2025",
+   "object": "Ilias Akhomach at the Olympic Games 2024 3",
+   "desc": "Photo provenant des Jeux Olympiques de football 2024 au Stade Vélodrome de Marseille, opposant le Maroc à l'Espagne.",
+   "cats": [
+    "2024 Summer Olympics association football players from Morocco",
+    "Association football at the 2024 Summer Olympics – men's tournament",
+    "Ilias Akhomach"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "iliasakhomachattheolympicgames20243",
+   "photoNumber": null,
+   "query": "ilias akhomach",
+   "passed": [
+    "found by a search of all of Commons for \"ilias akhomach\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4640 x 6960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Ilias Akhomach at the Olympic Games 2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilias_Akhomach_at_the_Olympic_Games_2024.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Ilias_Akhomach_at_the_Olympic_Games_2024.jpg/500px-Ilias_Akhomach_at_the_Olympic_Games_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4640,
+    "h": 6960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ilias_Akhomach_at_the_Olympic_Games_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Abdelali Bentarki",
+   "date": "05/08/2024",
+   "object": "Ilias Akhomach at the Olympic Games 2024",
+   "desc": "Photo provenant des Jeux Olympiques de football 2024 au Stade Vélodrome de Marseille, opposant le Maroc à l'Espagne.",
+   "cats": [
+    "2024 Summer Olympics association football players from Morocco",
+    "Association football at the 2024 Summer Olympics – men's tournament",
+    "Ilias Akhomach"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "iliasakhomachattheolympicgames2024",
+   "photoNumber": null,
+   "query": "ilias akhomach",
+   "passed": [
+    "found by a search of all of Commons for \"ilias akhomach\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "4640 x 6960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T00:06:40.851Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T04:59:54.782Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"ilias akhomach\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 3,
+   "the same photograph twice": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T06:39:48.221Z"
  }
 }

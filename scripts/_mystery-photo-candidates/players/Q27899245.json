@@ -26,5 +26,22 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alvaro fernandez\" filetype:bitmap filew:>499"
+  ],
+  "found": 198,
+  "removed": {
+   "file name: another player's last name": 2,
+   "file name: a joining word": 2,
+   "art, by its name": 71,
+   "outside his category: his whole name not in its file name or title": 88,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "outside his category: no football word in its categories or text": 34
+  },
+  "added": 0,
+  "at": "2026-12-04T06:39:28.376Z"
  }
 }
