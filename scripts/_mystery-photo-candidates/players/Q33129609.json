@@ -929,5 +929,28 @@
   },
   "added": 0,
   "at": "2026-12-04T07:35:10.984Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 6,
+  "removed": {
+   "playing now, and not dated 2020 or later": 1,
+   "face: more than one face": 1,
+   "face: profile: not facing the camera": 1,
+   "below the top level (turn, tilt, sharpness or face size)": 2,
+   "face: no face": 1
+  },
+  "measured": 5,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:26:09.544Z"
  }
 }

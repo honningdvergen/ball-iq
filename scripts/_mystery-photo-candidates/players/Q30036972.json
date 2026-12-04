@@ -376,5 +376,107 @@
   "list": [],
   "at": "2026-12-04T08:36:19.926Z",
   "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "the same photograph twice": 1
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Pedro Neto USMNT v Portugal Mar 31 2026-48 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pedro_Neto_USMNT_v_Portugal_Mar_31_2026-48_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Pedro_Neto_USMNT_v_Portugal_Mar_31_2026-48_%28cropped%29.jpg/500px-Pedro_Neto_USMNT_v_Portugal_Mar_31_2026-48_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 716,
+     "original": false
+    },
+    "original": {
+     "w": 2746,
+     "h": 3935,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Pedro_Neto_USMNT_v_Portugal_Mar_31_2026-48_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "date": "2026-03-31 19:02:05",
+    "object": "Pedro Neto USMNT v Portugal Mar 31 2026-48 (cropped)",
+    "desc": "Pedro Neto during USMNT v Portugal on March 31, 2026",
+    "cats": [
+     "Pedro Neto",
+     "United States v Portugal, 31 March 2026"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "pedronetousmntvportugalmar31202648",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (march); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "2746 x 3935: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 0,
+      "roll": -4,
+      "eyes": 2,
+      "noseOffset": 0.015,
+      "sharp": 1345,
+      "quality": null,
+      "lum": 101,
+      "faceShare": 0.528,
+      "pitch": 2,
+      "faces": 1,
+      "facePx": 264
+     },
+     "face": {
+      "x": 0.2323438972234726,
+      "y": 0.21280378103256226,
+      "w": 0.5277511477470398,
+      "h": 0.3687189817428589,
+      "conf": 0.86366206407547
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0022,
+      "s": 1,
+      "side": 2746,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 94,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (march)"
+   }
+  ],
+  "at": "2026-12-04T11:25:45.485Z"
  }
 }

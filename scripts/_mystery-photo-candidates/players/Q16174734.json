@@ -1832,5 +1832,106 @@
   "list": [],
   "at": "2026-12-04T08:35:06.123Z",
   "sharpFloor": 600
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 2,
+  "removed": {
+   "below the top level (turn, tilt, sharpness or face size)": 1
+  },
+  "measured": 2,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Lee Kang-in - 2022 (52551771501) (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lee_Kang-in_-_2022_(52551771501)_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lee_Kang-in_-_2022_%2852551771501%29_%28cropped%29.jpg/500px-Lee_Kang-in_-_2022_%2852551771501%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 750,
+     "original": false
+    },
+    "original": {
+     "w": 1088,
+     "h": 1632,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Lee_Kang-in_-_2022_%2852551771501%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 2.0",
+    "author": "Republic of Korea from Seoul, Republic of Korea",
+    "date": "2022-12-08 19:01",
+    "object": "Lee Kang-in - 2022 (52551771501) (cropped)",
+    "desc": "President Yoon Suk Yeol and first lady Kim Keon Hee host a dinner for the national football team. December 8, 2022 Yeongbingwan, Cheong Wa Dae, Jongno-gu, Seoul Presidential Security Service Official Photographer : Kang Min Seok All photographs in the official Flikr account of the Republic of Korea are available only for publication by news organizations and/or for public purposes with proper attribution to the correct source (photographer and organizations mentioned above). Any distortion to the original meaning of a photograph for provision to a third party through posting and resale, partial reproduction, falsification or use of the photograph with other images is strictly prohibited without the express written permission of the government of the Republic of Korea. Thank you. 윤석열 대통령과 김건희 여사가 8일 청와대 영빈관에서 축구 국가대표팀 환영 만찬을 가졌습니다. 2022-12-8 청와대 영빈관 대통령경호처 강민석 플리커 채널 'Republic of Korea'에 게재되는 대한민국정부 사진은 올바른 저작권 이름 (촬영자 / 상기 명기된 기관)으로 표기한 이후 보도 혹은 공익목적으로 사용하실 수 있습니다. 의미를 왜곡하는 맥락에서 사진을 게시하고 재판매, 부분 복제, 변조 또는 다른 이미지에 통합하는 것과 같은 사진의 모든 수정, 자료를 제3자에게 제공하는 것은 대한민국정부(운영자/저작권자)의 명시적인 허가 없이 금지됩니다.",
+    "cats": [
+     "Lee Kang-in"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "leekangin202252551771501",
+    "photoNumber": "52551771501",
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (seok); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2022, after he was 15",
+     "1088 x 1632: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -16,
+      "roll": 6,
+      "eyes": 2,
+      "noseOffset": 0.104,
+      "sharp": 1097,
+      "quality": null,
+      "lum": 153,
+      "faceShare": 0.545,
+      "pitch": 4,
+      "faces": 1,
+      "facePx": 273
+     },
+     "face": {
+      "x": 0.16337895393371582,
+      "y": 0.2794780731201172,
+      "w": 0.5452021360397339,
+      "h": 0.363311231136322,
+      "conf": 0.8565951585769653
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0824,
+      "s": 1,
+      "side": 1088,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 74,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (seok)"
+   }
+  ],
+  "at": "2026-12-04T11:25:25.389Z"
  }
 }
