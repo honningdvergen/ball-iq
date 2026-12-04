@@ -375,7 +375,6 @@ export const STEP7_EN = {
   'mp.allOut': 'Everyone knocked out on Q{q}',
   'mp.finished': 'You finished {r}',
   'mp.finishedPlace': 'You finished {r} place',
-  'mp.xp': '+{n} XP earned ⚡',
   'mp.draws_one': ', {n} draw',
   'mp.draws_other': ', {n} draws',
   'mp.lastStanding': 'Last standing',
