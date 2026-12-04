@@ -185,9 +185,59 @@
     "699 x 747: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.027,
+     "sharp": 2940,
+     "quality": null,
+     "lum": 140,
+     "faceShare": 0.42,
+     "pitch": -4,
+     "faces": 1,
+     "facePx": 137
+    },
+    "face": {
+     "x": 0.29080766439437866,
+     "y": 0.14755834639072418,
+     "w": 0.2743169069290161,
+     "h": 0.2569037079811096,
+     "conf": 0.8671551942825317
+    },
+    "crop": {
+     "x": 0.1085,
+     "y": 0,
+     "s": 0.6531,
+     "side": 457,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T16:45:24.933Z"
+ "at": "2026-12-04T16:45:24.933Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:43:14.127Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "José Altafini.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

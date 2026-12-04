@@ -193,7 +193,45 @@
     "678 x 878: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 14,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.137,
+     "sharp": 2071,
+     "quality": null,
+     "lum": 157,
+     "faceShare": 0.42,
+     "pitch": -7,
+     "faces": 1,
+     "facePx": 176
+    },
+    "face": {
+     "x": 0.3526017665863037,
+     "y": 0.21945680677890778,
+     "w": 0.35157310962677,
+     "h": 0.271673321723938,
+     "conf": 0.806191086769104
+    },
+    "crop": {
+     "x": 0.0673,
+     "y": 0,
+     "s": 0.8371,
+     "side": 568,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -238,9 +276,46 @@
     "569 x 681: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -28,
+     "roll": -1,
+     "eyes": 2,
+     "noseOffset": 0.226,
+     "sharp": 551,
+     "quality": null,
+     "lum": 94,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 311
+    },
+    "face": {
+     "x": 0.016292676329612732,
+     "y": 0.2501222491264343,
+     "w": 0.6216641068458557,
+     "h": 0.5197676420211792,
+     "conf": 0.8326464891433716
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T16:49:11.108Z"
+ "at": "2026-12-04T16:49:11.108Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T19:47:40.172Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Cristian Rodriguez wears PUMA evoSPEED Tricks 4.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
