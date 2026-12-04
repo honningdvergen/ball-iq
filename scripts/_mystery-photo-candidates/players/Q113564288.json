@@ -148,7 +148,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 6,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.058,
+     "sharp": 1612,
+     "quality": null,
+     "lum": 124,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 200
+    },
+    "face": {
+     "x": 0.30471986532211304,
+     "y": 0.19304315745830536,
+     "w": 0.3998631238937378,
+     "h": 0.2665470838546753,
+     "conf": 0.8828166127204895
+    },
+    "crop": {
+     "x": 0.0093,
+     "y": 0,
+     "s": 0.9521,
+     "side": 3173,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 88,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -193,7 +231,19 @@
     "2031 x 2500: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -239,7 +289,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -2,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.014,
+     "sharp": 2595,
+     "quality": null,
+     "lum": 143,
+     "faceShare": 0.42,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.3780161738395691,
+     "y": 0.1550978124141693,
+     "w": 0.22885721921920776,
+     "h": 0.15260282158851624,
+     "conf": 0.7633007168769836
+    },
+    "crop": {
+     "x": 0.2235,
+     "y": 0.0307,
+     "s": 0.5449,
+     "side": 1816,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 93,
+    "rank": 1
+   }
   },
   {
    "order": 4,
@@ -286,9 +374,31 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T00:05:00.910Z"
+ "at": "2026-12-04T00:05:00.910Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:54:40.586Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "Tani Oluwaseyi Canada v Qatar 18 June 2026-207.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

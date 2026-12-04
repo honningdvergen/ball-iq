@@ -211,7 +211,45 @@
     "2738 x 2738: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -1,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.005,
+     "sharp": 1946,
+     "quality": null,
+     "lum": 87,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 90
+    },
+    "face": {
+     "x": 0.4938430190086365,
+     "y": 0.19541847705841064,
+     "w": 0.1805526614189148,
+     "h": 0.18053340911865234,
+     "conf": 0.8298304080963135
+    },
+    "crop": {
+     "x": 0.3709,
+     "y": 0.0482,
+     "s": 0.4299,
+     "side": 1177,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 80,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -254,7 +292,34 @@
     "709 x 1200: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 32,
+     "roll": 3,
+     "eyes": 2,
+     "noseOffset": 0.279,
+     "sharp": 196,
+     "quality": null,
+     "lum": 105,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 152
+    },
+    "face": {
+     "x": 0.4948761463165283,
+     "y": 0.0872005969285965,
+     "w": 0.3035101294517517,
+     "h": 0.17935873568058014,
+     "conf": 0.8741706609725952
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -297,9 +362,46 @@
     "1753 x 3100: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -56,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.574,
+     "sharp": 93,
+     "quality": null,
+     "lum": 102,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 70
+    },
+    "face": {
+     "x": 0.36768102645874023,
+     "y": 0.08993905037641525,
+     "w": 0.13967472314834595,
+     "h": 0.07896528393030167,
+     "conf": 0.9014419913291931
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T00:03:43.024Z"
+ "at": "2026-12-04T00:03:43.024Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:52:06.607Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0291.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

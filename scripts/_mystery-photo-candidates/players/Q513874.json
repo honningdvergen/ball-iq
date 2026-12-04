@@ -71,9 +71,59 @@
     "1423 x 1443: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -21,
+     "roll": 7,
+     "eyes": 2,
+     "noseOffset": 0.162,
+     "sharp": 859,
+     "quality": null,
+     "lum": 63,
+     "faceShare": 0.528,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 264
+    },
+    "face": {
+     "x": 0.19776828587055206,
+     "y": 0.2864738404750824,
+     "w": 0.5276429057121277,
+     "h": 0.5201542377471924,
+     "conf": 0.8213406205177307
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1423,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 43,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 1,
- "at": "2026-12-04T00:06:00.879Z"
+ "at": "2026-12-04T00:06:00.879Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:56:08.723Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 0,
+  "best": "José Ángel Crespo.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

@@ -69,7 +69,34 @@
     "964 x 1200: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -57,
+     "roll": -8,
+     "eyes": 2,
+     "noseOffset": 0.546,
+     "sharp": 743,
+     "quality": null,
+     "lum": 98,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 59
+    },
+    "face": {
+     "x": 0.31712499260902405,
+     "y": 0.16173599660396576,
+     "w": 0.118091881275177,
+     "h": 0.09495486319065094,
+     "conf": 0.8066009283065796
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -113,7 +140,34 @@
     "1716 x 2628: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -8,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.061,
+     "sharp": 58,
+     "quality": null,
+     "lum": 111,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.29695895314216614,
+     "y": 0.07240032404661179,
+     "w": 0.12710142135620117,
+     "h": 0.0829462930560112,
+     "conf": 0.9040601849555969
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -156,9 +210,23 @@
     "441 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T00:05:52.893Z"
+ "at": "2026-12-04T00:05:52.893Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T04:56:02.652Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
