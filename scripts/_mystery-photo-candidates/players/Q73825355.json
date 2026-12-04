@@ -89,5 +89,105 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:25.986Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 22,
+  "removed": {
+   "already in his lists": 1,
+   "also in another person's category": 16,
+   "the same photograph twice": 2,
+   "face: profile: not facing the camera": 1,
+   "face: no face": 1
+  },
+  "measured": 3,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Norway Italy - June 2025 A 29 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_29_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Norway_Italy_-_June_2025_A_29_%28cropped%29.jpg/500px-Norway_Italy_-_June_2025_A_29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 625,
+     "original": false
+    },
+    "original": {
+     "w": 2041,
+     "h": 2553,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Norway_Italy_-_June_2025_A_29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "MichaelEmilio",
+    "date": "2025-06-06 18:24:43",
+    "object": "Norway Italy - June 2025 A 29 (cropped)",
+    "desc": "Norway 3 - Italy 0. World Cup 2026 Qualifications",
+    "cats": [
+     "Destiny Udogie",
+     "Male people with headphones",
+     "Norway vs Italy, 6 June 2025"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Destiny Udogie"
+     ]
+    ],
+    "photoKey": "norwayitalyjune2025a29",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Destiny Udogie\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2025, after he was 15",
+     "2041 x 2553: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 23,
+      "roll": 5,
+      "eyes": 2,
+      "noseOffset": 0.193,
+      "sharp": 875,
+      "quality": null,
+      "lum": 133,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 138
+     },
+     "face": {
+      "x": 0.47569185495376587,
+      "y": 0.17464444041252136,
+      "w": 0.2754552960395813,
+      "h": 0.22039371728897095,
+      "conf": 0.877345860004425
+     },
+     "crop": {
+      "x": 0.2325,
+      "y": 0,
+      "s": 0.6558,
+      "side": 1339,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 53,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T11:08:06.294Z",
+  "sharpFloor": 600
  }
 }

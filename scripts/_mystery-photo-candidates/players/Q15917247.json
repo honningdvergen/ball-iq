@@ -80,5 +80,20 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:29.820Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 7,
+  "removed": {
+   "also in another person's category": 5,
+   "face: soft or blurred face": 1,
+   "face: lookingDown": 1
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:08:19.984Z",
+  "sharpFloor": 600
  }
 }

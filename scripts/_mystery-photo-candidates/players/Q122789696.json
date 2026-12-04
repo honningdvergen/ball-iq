@@ -998,5 +998,20 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:06.511Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 27,
+  "removed": {
+   "already in his lists": 22,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:05:46.780Z",
+  "sharpFloor": 600
  }
 }
