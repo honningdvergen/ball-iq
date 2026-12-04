@@ -478,7 +478,7 @@
      }
     },
     "score": 43,
-    "rank": 2
+    "rank": 3
    }
   },
   {
@@ -707,7 +707,47 @@
     "593 x 545: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -2,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.019,
+     "sharp": 1279,
+     "quality": null,
+     "lum": 99,
+     "faceShare": 0.42,
+     "pitch": 7,
+     "faces": 1,
+     "facePx": 80
+    },
+    "face": {
+     "x": 0.5044465661048889,
+     "y": 0.20177900791168213,
+     "w": 0.16074293851852417,
+     "h": 0.1747334599494934,
+     "conf": 0.8511857390403748
+    },
+    "crop": {
+     "x": 0.3961,
+     "y": 0.0591,
+     "s": 0.3827,
+     "side": 227,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 2
+   }
   },
   {
    "order": 9,
@@ -746,7 +786,11 @@
     "499 x 528: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 7,
@@ -849,5 +893,15 @@
   },
   "added": 2,
   "at": "2026-12-04T21:15:53.363Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:47:43.225Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 7,
+  "pass": 3,
+  "clean": 1,
+  "best": "Christian Eriksen v Arsenal 1314.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

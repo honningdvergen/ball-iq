@@ -144,7 +144,7 @@
      "noseOffset": 0.322,
      "sharp": 928,
      "quality": null,
-     "lum": 119,
+     "lum": 135,
      "pitch": -1,
      "faces": 1,
      "facePx": 219
@@ -1053,7 +1053,19 @@
     "3162 x 3162: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 16,
@@ -1093,7 +1105,19 @@
     "1775 x 2039: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 14,
@@ -1196,5 +1220,15 @@
   },
   "added": 2,
   "at": "2026-12-04T21:14:49.344Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:47:04.607Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 14,
+  "pass": 2,
+  "clean": 0,
+  "best": "Marco Reus 2014.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

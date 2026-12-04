@@ -203,7 +203,7 @@
      "noseOffset": 0.502,
      "sharp": 131,
      "quality": null,
-     "lum": 125,
+     "lum": 114,
      "pitch": 11,
      "faces": 1,
      "facePx": 46
@@ -1042,7 +1042,34 @@
     "4608 x 3456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 6,
+     "quality": null,
+     "lum": 137,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 27
+    },
+    "face": {
+     "x": 0.3816904127597809,
+     "y": 0.24919851124286652,
+     "w": 0.05372673273086548,
+     "h": 0.07162158191204071,
+     "conf": 0.6956451535224915
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 12,
@@ -1145,5 +1172,15 @@
   },
   "added": 1,
   "at": "2026-12-04T21:15:35.378Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:47:39.453Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 13,
+  "pass": 1,
+  "clean": 0,
+  "best": "Javier Zanetti - Inter Mailand (4) - cropped.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
