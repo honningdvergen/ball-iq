@@ -401,5 +401,101 @@
   },
   "added": 0,
   "at": "2026-12-04T07:29:02.774Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 17,
+  "removed": {
+   "already in his lists": 10,
+   "also in another person's category": 3,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "MENDY DIOS.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MENDY_DIOS.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/MENDY_DIOS.jpg/500px-MENDY_DIOS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 664,
+     "original": false
+    },
+    "original": {
+     "w": 959,
+     "h": 1273,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/MENDY_DIOS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC0",
+    "author": "Yovnghebe",
+    "date": "2026-04-15",
+    "object": "MENDY DIOS",
+    "desc": "Mendy Dios",
+    "cats": [
+     "Ferland Mendy"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ferland Mendy"
+     ]
+    ],
+    "photoKey": "mendydios",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Ferland Mendy\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "959 x 1273: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 1,
+      "roll": 0,
+      "eyes": 2,
+      "noseOffset": 0.008,
+      "sharp": 1493,
+      "quality": null,
+      "lum": 74,
+      "faceShare": 0.42,
+      "pitch": 2,
+      "faces": 1,
+      "facePx": 127
+     },
+     "face": {
+      "x": 0.3737717568874359,
+      "y": 0.14815500378608704,
+      "w": 0.2535422146320343,
+      "h": 0.19088947772979736,
+      "conf": 0.8409844636917114
+     },
+     "crop": {
+      "x": 0.1972,
+      "y": 0,
+      "s": 0.6037,
+      "side": 579,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 78,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T07:47:09.130Z",
+  "sharpFloor": 600
  }
 }
