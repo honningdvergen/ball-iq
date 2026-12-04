@@ -162,6 +162,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q1911": {
+      "file": "Olivier Giroud (51100321546) (cropped).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0058,
+        "s": 1
+      },
+      "face": {
+        "x": 0.31022101640701294,
+        "y": 0.20548179745674133,
+        "w": 0.5132997632026672,
+        "h": 0.3848990499973297
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2017-10-07 21:48",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q1912": {
       "file": "Karim Benzema during an interview in 2021 (2) (cropped).jpg",
       "crop": {
@@ -599,6 +622,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
     },
+    "Q11931": {
+      "file": "Tim Matavs.jpg",
+      "crop": {
+        "x": 0.1834,
+        "y": 0.0021,
+        "s": 0.6049
+      },
+      "face": {
+        "x": 0.36777621507644653,
+        "y": 0.07482636719942093,
+        "w": 0.22695660591125488,
+        "h": 0.08394897729158401
+      },
+      "provenance": {
+        "how": "second look",
+        "names": false,
+        "date": null,
+        "dateFits": false,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q11948": {
       "file": "Michael Ballack 2022 BHO-0832.jpg",
       "crop": {
@@ -691,6 +737,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q13308": {
+      "file": "Samuel Umtiti.jpg",
+      "crop": {
+        "x": 0.2142,
+        "y": 0,
+        "s": 0.5961
+      },
+      "face": {
+        "x": 0.3737312853336334,
+        "y": 0.0898822769522667,
+        "w": 0.24804696440696716,
+        "h": 0.15734586119651794
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-03-26 16:02:10",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q13494": {
       "file": "PapinJP1997 (cropped).jpg",
       "crop": {
@@ -713,6 +782,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q15802": {
+      "file": "Passarella joven river.jpg",
+      "crop": {
+        "x": 0.2134,
+        "y": 0,
+        "s": 0.6645
+      },
+      "face": {
+        "x": 0.33237218856811523,
+        "y": 0.11178984493017197,
+        "w": 0.28149735927581787,
+        "h": 0.2002207338809967
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "1974",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q17158": {
       "file": "Carles Puyol 18abr2007.jpg",
@@ -898,6 +990,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
     },
+    "Q19392": {
+      "file": "Spartak-Sevilla (6).jpg",
+      "crop": {
+        "x": 0.4316,
+        "y": 0.1073,
+        "s": 0.2692
+      },
+      "face": {
+        "x": 0.5294510126113892,
+        "y": 0.22294959425926208,
+        "w": 0.11398446559906006,
+        "h": 0.17689833045005798
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2017-10-18 20:46:51",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q20469": {
       "file": "CSKA-RM18 (14).jpg",
       "crop": {
@@ -1030,6 +1145,29 @@
         "how": "category",
         "names": true,
         "date": "2018-07-07",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q29162": {
+      "file": "Tomas Rosicky 2007.jpg",
+      "crop": {
+        "x": 0.1496,
+        "y": 0.0493,
+        "s": 0.5661
+      },
+      "face": {
+        "x": 0.4059183597564697,
+        "y": 0.2070588767528534,
+        "w": 0.2381870150566101,
+        "h": 0.23769953846931458
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2007-08-12 13:35:48",
         "dateFits": true,
         "faces": 1
       },
@@ -1450,6 +1588,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q45901": {
+      "file": "Thierry Henry (498018484).jpg",
+      "crop": {
+        "x": 0.1348,
+        "y": 0.1659,
+        "s": 0.611
+      },
+      "face": {
+        "x": 0.38422131538391113,
+        "y": 0.26600149273872375,
+        "w": 0.27757543325424194,
+        "h": 0.18506917357444763
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2007-05-06 18:03",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q46347": {
       "file": "Patrick Vieira NYCFC (cropped).JPG",
       "crop": {
@@ -1726,6 +1887,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
     },
+    "Q50600": {
+      "file": "InddelVal-Boca (4).jpg",
+      "crop": {
+        "x": 0.0851,
+        "y": 0,
+        "s": 0.9139
+      },
+      "face": {
+        "x": 0.400814414024353,
+        "y": 0.13869650661945343,
+        "w": 0.36836397647857666,
+        "h": 0.2342802733182907
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "7 July 2016, 21:49:36",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q50603": {
       "file": "Park Ji-sung G20 Seoul Summit Ambassador (cropped).jpg",
       "crop": {
@@ -1748,6 +1932,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
+    },
+    "Q54060": {
+      "file": "蹴球選手1 - Isaac Cuenca.jpg",
+      "crop": {
+        "x": 0.0703,
+        "y": 0,
+        "s": 0.7531
+      },
+      "face": {
+        "x": 0.17727679014205933,
+        "y": 0.14777874946594238,
+        "w": 0.3145486116409302,
+        "h": 0.25370821356773376
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2021-04-27",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q54094": {
       "file": "Sami Khedira Germany Austria June 2018.jpg",
@@ -1863,6 +2070,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
+    },
+    "Q60340": {
+      "file": "2022 Sven Ulreich (cropped).jpg",
+      "crop": {
+        "x": 0.0345,
+        "y": 0,
+        "s": 0.9078
+      },
+      "face": {
+        "x": 0.37796562910079956,
+        "y": 0.15664860606193542,
+        "w": 0.3913220167160034,
+        "h": 0.2561144232749939
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2022-07-30",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q61886": {
       "file": "Takashi Inui IAA September 2013.JPG",
@@ -2094,6 +2324,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
     },
+    "Q74548": {
+      "file": "Chris Wood (cropped).jpg",
+      "crop": {
+        "x": 0.2286,
+        "y": 0.0676,
+        "s": 0.5121
+      },
+      "face": {
+        "x": 0.39414674043655396,
+        "y": 0.17212387919425964,
+        "w": 0.19196665287017822,
+        "h": 0.12062281370162964
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2025-07-19 13:46:05",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q75857": {
       "file": "Nuri Sahin (14695882250).jpg",
       "crop": {
@@ -2157,6 +2410,52 @@
         "how": "subcategory",
         "names": true,
         "date": "6 February 2025, 20:28",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q80236": {
+      "file": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2700 by Stepro-2.jpg",
+      "crop": {
+        "x": 0.3633,
+        "y": 0.027,
+        "s": 0.3352
+      },
+      "face": {
+        "x": 0.47121912240982056,
+        "y": 0.09952221065759659,
+        "w": 0.12588191032409668,
+        "h": 0.0839076116681099
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2019-03-09",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q80306": {
+      "file": "Giorgio Chiellini (edited).jpg",
+      "crop": {
+        "x": 0.0535,
+        "y": 0,
+        "s": 0.6173
+      },
+      "face": {
+        "x": 0.20319518446922302,
+        "y": 0.10110006481409073,
+        "w": 0.2840588688850403,
+        "h": 0.21676316857337952
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "Taken on 3 September 2015",
         "dateFits": true,
         "faces": 1
       },
@@ -2531,6 +2830,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
     },
+    "Q115859": {
+      "file": "Zdravko Kuzmanovic.jpg",
+      "crop": {
+        "x": 0.1271,
+        "y": 0,
+        "s": 0.666
+      },
+      "face": {
+        "x": 0.289054811000824,
+        "y": 0.2592664062976837,
+        "w": 0.3746439218521118,
+        "h": 0.5625162124633789
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2007-09-16",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q116980": {
       "file": "Gennaro Gattuso Audi Cup 2009.jpg",
       "crop": {
@@ -2830,6 +3152,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q129810": {
+      "file": "Kevin-Volland-August2018.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0517,
+        "s": 1
+      },
+      "face": {
+        "x": 0.22869883477687836,
+        "y": 0.23851503431797028,
+        "w": 0.5376483798027039,
+        "h": 0.40317684412002563
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2018-08-19 14:17:40",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q131234": {
       "file": "Toni Kroos Real Madrid 2021.jpg",
       "crop": {
@@ -3106,6 +3451,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q150921": {
+      "file": "Marko Marin - SV Werder Bremen (2).jpg",
+      "crop": {
+        "x": 0.1759,
+        "y": 0,
+        "s": 0.5748
+      },
+      "face": {
+        "x": 0.3938462734222412,
+        "y": 0.2706398069858551,
+        "w": 0.22073125839233398,
+        "h": 0.3313259780406952
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2009-07-15",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q151025": {
       "file": "Jakub Błaszczykowski.jpg",
       "crop": {
@@ -3220,6 +3588,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q151518": {
+      "file": "Alfred Duncan.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0208,
+        "s": 0.8564
+      },
+      "face": {
+        "x": 0.18025436997413635,
+        "y": 0.14871138334274292,
+        "w": 0.37571224570274353,
+        "h": 0.2146090865135193
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2024-04-04",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q151838": {
       "file": "Axel Witsel USMNT v Belgium Mar 28 2026-207.jpg",
@@ -3382,6 +3773,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
     },
+    "Q155049": {
+      "file": "Ron-Robert Zieler.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "s": 1
+      },
+      "face": {
+        "x": 0.2983647882938385,
+        "y": 0.20774978399276733,
+        "w": 0.47649064660072327,
+        "h": 0.38179028034210205
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2017-07-12",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q156822": {
       "file": "Lucio 2019 (cropped).jpg",
       "crop": {
@@ -3445,6 +3859,29 @@
         "how": "category",
         "names": true,
         "date": "2026-07-02 20:58:53",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q161069": {
+      "file": "Photo of David Silva.jpg",
+      "crop": {
+        "x": 0.2297,
+        "y": 0.1297,
+        "s": 0.4763
+      },
+      "face": {
+        "x": 0.3674408197402954,
+        "y": 0.35618504881858826,
+        "w": 0.18259888887405396,
+        "h": 0.27415934205055237
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2011-06-03 10:59:03",
         "dateFits": true,
         "faces": 1
       },
@@ -3773,6 +4210,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
     },
+    "Q167828": {
+      "file": "LevYashin.JPG",
+      "crop": {
+        "x": 0,
+        "y": 0.076,
+        "s": 1
+      },
+      "face": {
+        "x": 0.14424903690814972,
+        "y": 0.25090014934539795,
+        "w": 0.5641465783119202,
+        "h": 0.4228695034980774
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "15 November 1965",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q168029": {
       "file": "Pav-in-Tot.JPG",
       "crop": {
@@ -3818,6 +4278,52 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
+    },
+    "Q168740": {
+      "file": "Juan Mata 271801a.jpg",
+      "crop": {
+        "x": 0.1541,
+        "y": 0,
+        "s": 0.8459
+      },
+      "face": {
+        "x": 0.3668752908706665,
+        "y": 0.18857638537883759,
+        "w": 0.35804808139801025,
+        "h": 0.33536309003829956
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2012-05-21",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q169005": {
+      "file": "Daniel schwaab.jpg",
+      "crop": {
+        "x": 0.0729,
+        "y": 0,
+        "s": 0.7929
+      },
+      "face": {
+        "x": 0.2362387776374817,
+        "y": 0.17525242269039154,
+        "w": 0.32039618492126465,
+        "h": 0.26565808057785034
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": null,
+        "dateFits": false,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q169098": {
       "file": "Ajax selectie seizoen 1981 1982 nr. 140a E. Ophof speler, nr. 15a F. Rijka, Bestanddeelnr 253-8568.jpg",
@@ -3865,6 +4371,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
     },
+    "Q170452": {
+      "file": "Adriano 2009.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0117,
+        "s": 0.9048
+      },
+      "face": {
+        "x": 0.06710129976272583,
+        "y": 0.14297321438789368,
+        "w": 0.43429529666900635,
+        "h": 0.2864711880683899
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2011-10-09",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q171295": {
       "file": "Pavel Nedvěd.jpg",
       "crop": {
@@ -3887,6 +4416,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
+    },
+    "Q171583": {
+      "file": "LondonHouseAmsterdam1966 Bobby Charlton.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0248,
+        "s": 1
+      },
+      "face": {
+        "x": 0.2101314514875412,
+        "y": 0.20627811551094055,
+        "w": 0.46791404485702515,
+        "h": 0.3299753963947296
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "1966-10-25",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q173139": {
       "file": "George Weah in 2019 (cropped) mod-2.jpg",
@@ -4210,6 +4762,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
     },
+    "Q180553": {
+      "file": "Alexis Sánchez 2011.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0765,
+        "s": 1
+      },
+      "face": {
+        "x": 0.2657164931297302,
+        "y": 0.2792596220970154,
+        "w": 0.46479910612106323,
+        "h": 0.36816859245300293
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2011-12-28 10:26:10",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q180581": {
       "file": "Milan Baroš3, FCB-SLAVIA 30092018.jpg",
       "crop": {
@@ -4532,6 +5107,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q184269": {
+      "file": "Darijo Srna 2020.jpg",
+      "crop": {
+        "x": 0.3154,
+        "y": 0.0136,
+        "s": 0.5774
+      },
+      "face": {
+        "x": 0.4769587814807892,
+        "y": 0.13857115805149078,
+        "w": 0.27269771695137024,
+        "h": 0.25920629501342773
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2020-06-29",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q184277": {
       "file": "Yaya Touré (cropped).jpg",
       "crop": {
@@ -4692,6 +5290,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
+    },
+    "Q185208": {
+      "file": "Glen Johnson (goalkeeper).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0465,
+        "s": 1
+      },
+      "face": {
+        "x": 0.2492932826280594,
+        "y": 0.2591221332550049,
+        "w": 0.5124741196632385,
+        "h": 0.384168803691864
+      },
+      "provenance": {
+        "how": "commons search",
+        "names": true,
+        "date": "2010-03-23 10:14:43",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q185389": {
       "file": "Dennis Bergkamp 1989, Bestanddeelnr 934-4782.jpg",
@@ -6142,6 +6763,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q220700": {
+      "file": "Omar Sívori at barbershop (Turin, 1957).jpg",
+      "crop": {
+        "x": 0.3345,
+        "y": 0.0093,
+        "s": 0.3365
+      },
+      "face": {
+        "x": 0.45470374822616577,
+        "y": 0.12556931376457214,
+        "w": 0.1316908597946167,
+        "h": 0.14728093147277832
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "1957-08",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q222086": {
       "file": "Mia Hamm 2010 cropped.jpg",
       "crop": {
@@ -6441,6 +7085,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
     },
+    "Q251683": {
+      "file": "Ángel Di María 2017.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0053,
+        "s": 1
+      },
+      "face": {
+        "x": 0.23169788718223572,
+        "y": 0.1852494329214096,
+        "w": 0.6139931678771973,
+        "h": 0.40986019372940063
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2017-11-11 21:26:42",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q252190": {
       "file": "Shaqiri 20180705.jpg",
       "crop": {
@@ -6556,6 +7223,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
     },
+    "Q266613": {
+      "file": "Wayne Rooney (50121495731) (cropped).jpg",
+      "crop": {
+        "x": 0.1167,
+        "y": 0,
+        "s": 0.7174
+      },
+      "face": {
+        "x": 0.3866734206676483,
+        "y": 0.0960986390709877,
+        "w": 0.32224133610725403,
+        "h": 0.21167388558387756
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2018-08-19 19:29",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q273715": {
       "file": "Jordan Henderson England v Ghana 23 June 2026-029 (cropped).jpg",
       "crop": {
@@ -6601,6 +7291,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
+    },
+    "Q275841": {
+      "file": "Masato Morishige -off.jpg",
+      "crop": {
+        "x": 0.2445,
+        "y": 0.0131,
+        "s": 0.639
+      },
+      "face": {
+        "x": 0.40238749980926514,
+        "y": 0.08219409734010696,
+        "w": 0.2396068572998047,
+        "h": 0.07971452921628952
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2010-05-22 15:59",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q276026": {
       "file": "Cagliari Calcio 1971-10-03 Gigi Riva.png",
@@ -7016,6 +7729,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
     },
+    "Q313089": {
+      "file": "Butland 2018.jpg",
+      "crop": {
+        "x": 0.1302,
+        "y": 0,
+        "s": 0.6875
+      },
+      "face": {
+        "x": 0.3648701012134552,
+        "y": 0.1094980537891388,
+        "w": 0.2881908118724823,
+        "h": 0.20433834195137024
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2018-06-24",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q313170": {
       "file": "Jan Vertonghen Belgium.jpg",
       "crop": {
@@ -7108,6 +7844,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q314661": {
+      "file": "Jaroslav Drobný (Fußballspieler) - Hertha BSC Berlin (2).jpg",
+      "crop": {
+        "x": 0.1928,
+        "y": 0,
+        "s": 0.666
+      },
+      "face": {
+        "x": 0.39125698804855347,
+        "y": 0.3116759955883026,
+        "w": 0.34355807304382324,
+        "h": 0.51582932472229
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2009-07-11",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q315697": {
       "file": "Draxler Schalke 2015.jpg",
       "crop": {
@@ -7153,6 +7912,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q325075": {
+      "file": "Simon Terodde 1. FC Köln (33947800528).jpg",
+      "crop": {
+        "x": 0.14,
+        "y": 0.1074,
+        "s": 0.6289
+      },
+      "face": {
+        "x": 0.36998510360717773,
+        "y": 0.23014822602272034,
+        "w": 0.25608015060424805,
+        "h": 0.17074060440063477
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-07-29 13:24",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q326159": {
       "file": "NiclasFüllkrug (cropped).jpg",
@@ -7292,6 +8074,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q339252": {
+      "file": "Loris-Karius-2015-07.jpg",
+      "crop": {
+        "x": 0.2887,
+        "y": 0.0029,
+        "s": 0.517
+      },
+      "face": {
+        "x": 0.48162296414375305,
+        "y": 0.10964751988649368,
+        "w": 0.20353373885154724,
+        "h": 0.13713118433952332
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2015-07-11",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q342489": {
       "file": "Antonio de Oliveira Filho (Careca) 01.jpg",
       "crop": {
@@ -7314,6 +8119,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q348857": {
+      "file": "Gary Neville crop.jpg",
+      "crop": {
+        "x": 0.2029,
+        "y": 0,
+        "s": 0.6558
+      },
+      "face": {
+        "x": 0.4541367292404175,
+        "y": 0.14277857542037964,
+        "w": 0.25869160890579224,
+        "h": 0.21886733174324036
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2006-12-09",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q349125": {
       "file": "Lovren in Zenit (cropped).jpg",
@@ -7360,6 +8188,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q356797": {
+      "file": "Joel Campbell - Costa Rica (2015).jpg",
+      "crop": {
+        "x": 0.0188,
+        "y": 0.0184,
+        "s": 0.9032
+      },
+      "face": {
+        "x": 0.2889939844608307,
+        "y": 0.19994229078292847,
+        "w": 0.37955400347709656,
+        "h": 0.2726995348930359
+      },
+      "provenance": {
+        "how": "commons search",
+        "names": true,
+        "date": "2015-07-19 17:47:10",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q357984": {
       "file": "Kevin De Bruyne USMNT v Belgium Mar 28 2026-30.jpg",
@@ -7493,6 +8344,29 @@
         "how": "category",
         "names": true,
         "date": "2015-06-16 19:22:50",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q380830": {
+      "file": "Mattia Destro (cropped).jpg",
+      "crop": {
+        "x": 0.3197,
+        "y": 0,
+        "s": 0.6618
+      },
+      "face": {
+        "x": 0.5816260576248169,
+        "y": 0.15266361832618713,
+        "w": 0.2872476577758789,
+        "h": 0.34864529967308044
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2012-09-07 21:38:06",
         "dateFits": true,
         "faces": 1
       },
@@ -7660,6 +8534,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
     },
+    "Q440277": {
+      "file": "Trainingseinheit auf Schalke – Carlos Zambrano.jpg",
+      "crop": {
+        "x": 0.3133,
+        "y": 0.0551,
+        "s": 0.4109
+      },
+      "face": {
+        "x": 0.43579423427581787,
+        "y": 0.2309381067752838,
+        "w": 0.16977578401565552,
+        "h": 0.25344473123550415
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2010-04-20 17:55:02",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q448291": {
       "file": "Gerald Vanenburg (1981).jpg",
       "crop": {
@@ -7705,6 +8602,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
+    },
+    "Q457302": {
+      "file": "20150616 - Portugal - Italie - Genève - Nicola Sansone.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "s": 1
+      },
+      "face": {
+        "x": 0.27536553144454956,
+        "y": 0.17693577706813812,
+        "w": 0.4226199984550476,
+        "h": 0.28178900480270386
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2015-06-16 19:21:10",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q458101": {
       "file": "20150616 - Portugal - Italie - Genève - Ciro Immobile 1.jpg",
@@ -7752,6 +8672,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
     },
+    "Q459707": {
+      "file": "DK-Chel15 (19).jpg",
+      "crop": {
+        "x": 0.1554,
+        "y": 0,
+        "s": 0.6441
+      },
+      "face": {
+        "x": 0.36551570892333984,
+        "y": 0.15546981990337372,
+        "w": 0.25450599193573,
+        "h": 0.2356814593076706
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2015-10-25 16:22:16",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q459830": {
       "file": "Steven Gerrard in Thailand (12775079374).jpg",
       "crop": {
@@ -7774,6 +8717,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
+    },
+    "Q467187": {
+      "file": "Mike Havenaar - 2011 (cropped).jpg",
+      "crop": {
+        "x": 0.3393,
+        "y": 0,
+        "s": 0.4651
+      },
+      "face": {
+        "x": 0.5287063121795654,
+        "y": 0.07362427562475204,
+        "w": 0.19988250732421875,
+        "h": 0.1299368143081665
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2011-02-05 13:05",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q472300": {
       "file": "2014-05-30 Austria - Iceland football match, Marcel Sabitzer 0828-crop.jpg",
@@ -7820,6 +8786,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
+    },
+    "Q482955": {
+      "file": "Edwin van der Sar Web Summit.jpg",
+      "crop": {
+        "x": 0.2895,
+        "y": 0,
+        "s": 0.3987
+      },
+      "face": {
+        "x": 0.4330099821090698,
+        "y": 0.15732723474502563,
+        "w": 0.15641051530838013,
+        "h": 0.2348558008670807
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2015-11-03 14:01",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q483027": {
       "file": "Maldini2008.JPG",
@@ -8120,6 +9109,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q493184": {
+      "file": "Chelsea Ladies 1 Notts County Ladies 0 (19588375493) (2).jpg",
+      "crop": {
+        "x": 0.391,
+        "y": 0.0148,
+        "s": 0.337
+      },
+      "face": {
+        "x": 0.5013226270675659,
+        "y": 0.07347945868968964,
+        "w": 0.14782297611236572,
+        "h": 0.09840863943099976
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2015-08-01 14:20",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q503137": {
       "file": "Nacho Fernández.jpg",
       "crop": {
@@ -8188,6 +9200,98 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
+    },
+    "Q509374": {
+      "file": "Cuadrado 2017 (edited).jpg",
+      "crop": {
+        "x": 0.2069,
+        "y": 0.0505,
+        "s": 0.4981
+      },
+      "face": {
+        "x": 0.3430963158607483,
+        "y": 0.17190033197402954,
+        "w": 0.18681859970092773,
+        "h": 0.1400263011455536
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2017-05-21 15:37:53",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q509489": {
+      "file": "PASCAL GROSS.jpg",
+      "crop": {
+        "x": 0.161,
+        "y": 0,
+        "s": 0.7561
+      },
+      "face": {
+        "x": 0.5105233192443848,
+        "y": 0.16423651576042175,
+        "w": 0.2961459755897522,
+        "h": 0.25928398966789246
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-08-03 20:06",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q515938": {
+      "file": "Alex Teixeira Santos2015.jpg",
+      "crop": {
+        "x": 0.2278,
+        "y": 0.0014,
+        "s": 0.5272
+      },
+      "face": {
+        "x": 0.3824869692325592,
+        "y": 0.1852625012397766,
+        "w": 0.20172283053398132,
+        "h": 0.22165179252624512
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2015-09-11",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q516921": {
+      "file": "André Ayew.jpg",
+      "crop": {
+        "x": 0.4882,
+        "y": 0.046,
+        "s": 0.367
+      },
+      "face": {
+        "x": 0.623711347579956,
+        "y": 0.13537026941776276,
+        "w": 0.13762116432189941,
+        "h": 0.10315772891044617
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2010-04-30",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q520721": {
       "file": "Leon Goretzka Ecuador v Germany 25 June 2026-159.jpg",
@@ -8304,6 +9408,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q558874": {
+      "file": "Shuichi Gonda (2010).jpg",
+      "crop": {
+        "x": 0.1421,
+        "y": 0,
+        "s": 0.6322
+      },
+      "face": {
+        "x": 0.3328689932823181,
+        "y": 0.16844402253627777,
+        "w": 0.25498831272125244,
+        "h": 0.25490468740463257
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2010-05-22 15:59",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q558887": {
       "file": "Hiroki Sakai.jpg",
       "crop": {
@@ -8349,6 +9476,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q563881": {
+      "file": "Pajtim Kasami 2016.jpg",
+      "crop": {
+        "x": 0.1548,
+        "y": 0,
+        "s": 0.6478
+      },
+      "face": {
+        "x": 0.33069735765457153,
+        "y": 0.10740164667367935,
+        "w": 0.293481707572937,
+        "h": 0.2142515778541565
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2016-08-08 17:55:18",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q576614": {
       "file": "Luis Aragones 2011.jpg",
@@ -8459,6 +9609,29 @@
         "how": "category",
         "names": true,
         "date": "2026-07-07 12:36:03",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q649788": {
+      "file": "Juanmi (cropped).jpg",
+      "crop": {
+        "x": 0.2473,
+        "y": 0.0072,
+        "s": 0.5872
+      },
+      "face": {
+        "x": 0.38845235109329224,
+        "y": 0.09342813491821289,
+        "w": 0.22858285903930664,
+        "h": 0.10803857445716858
+      },
+      "provenance": {
+        "how": "second look",
+        "names": false,
+        "date": "2012-07-06 21:40",
         "dateFits": true,
         "faces": 1
       },
@@ -8649,6 +9822,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q713627": {
+      "file": "Lukáš Hrádecký, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg",
+      "crop": {
+        "x": 0.0884,
+        "y": 0,
+        "s": 0.8476
+      },
+      "face": {
+        "x": 0.26176193356513977,
+        "y": 0.14151853322982788,
+        "w": 0.3551780879497528,
+        "h": 0.27403977513313293
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2022-07-31 13:45:13",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q714116": {
       "file": "Thorgan Hazard 2014 (cropped).jpg",
       "crop": {
@@ -8694,6 +9890,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q869214": {
+      "file": "Orjan Nyland France v Norway 26 June 26-023.jpg",
+      "crop": {
+        "x": 0.2656,
+        "y": 0.0916,
+        "s": 0.5267
+      },
+      "face": {
+        "x": 0.49153149127960205,
+        "y": 0.17733603715896606,
+        "w": 0.24005401134490967,
+        "h": 0.16000431776046753
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-26 14:32:43",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q921324": {
       "file": "Alex Grimaldo France v Spain 7.24.26-005.jpg",
@@ -8810,6 +10029,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
     },
+    "Q982113": {
+      "file": "Mu Kanazaki FCN 2013.jpg",
+      "crop": {
+        "x": 0.1974,
+        "y": 0.0065,
+        "s": 0.711
+      },
+      "face": {
+        "x": 0.4136136770248413,
+        "y": 0.17613056302070618,
+        "w": 0.2666998505592346,
+        "h": 0.1958254873752594
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2013-06-23",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q1029982": {
       "file": "Selectie Nederlands elftal in Zeist 16a, 17a Peter Bosz, Bestanddeelnr 934-2144.jpg",
       "crop": {
@@ -8850,6 +10092,75 @@
         "how": "category",
         "names": true,
         "date": "2025",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q1083432": {
+      "file": "Kieran Trippier 2018-07-14.jpg",
+      "crop": {
+        "x": 0.1018,
+        "y": 0,
+        "s": 0.4657
+      },
+      "face": {
+        "x": 0.29456037282943726,
+        "y": 0.1802964210510254,
+        "w": 0.1874019205570221,
+        "h": 0.28131821751594543
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-07-14",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q1101455": {
+      "file": "France - England U19, 20150331 12.JPG",
+      "crop": {
+        "x": 0.2601,
+        "y": 0.0629,
+        "s": 0.4992
+      },
+      "face": {
+        "x": 0.4153791666030884,
+        "y": 0.1730315089225769,
+        "w": 0.198807954788208,
+        "h": 0.14534443616867065
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2015-03-31 19:37:34",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q1194162": {
+      "file": "4f3c0a4ec8960-Verónica Boquete, Praza Pública, 2012.jpg",
+      "crop": {
+        "x": 0.248,
+        "y": 0.1211,
+        "s": 0.5135
+      },
+      "face": {
+        "x": 0.4008866548538208,
+        "y": 0.342125803232193,
+        "w": 0.212246835231781,
+        "h": 0.31866833567619324
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2012",
         "dateFits": true,
         "faces": 1
       },
@@ -9063,6 +10374,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q2057994": {
+      "file": "Kristian kabasele.jpg",
+      "crop": {
+        "x": 0.196,
+        "y": 0.0056,
+        "s": 0.4917
+      },
+      "face": {
+        "x": 0.3955145478248596,
+        "y": 0.09277845919132233,
+        "w": 0.20733660459518433,
+        "h": 0.13206617534160614
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2012-03-24",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q2092171": {
+      "file": "Denis Suárez (3).jpg",
+      "crop": {
+        "x": 0.184,
+        "y": 0.0004,
+        "s": 0.6144
+      },
+      "face": {
+        "x": 0.3139048218727112,
+        "y": 0.13471347093582153,
+        "w": 0.2622527480125427,
+        "h": 0.20979782938957214
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2012-07-06 19:34",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q2113669": {
       "file": "Algérie - Arménie - 20140531 - Essaid Belkalem.jpg",
       "crop": {
@@ -9224,6 +10581,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q2705713": {
+      "file": "Allan Nyom.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "s": 1
+      },
+      "face": {
+        "x": 0.24403780698776245,
+        "y": 0.1744524985551834,
+        "w": 0.4857216477394104,
+        "h": 0.3237694501876831
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "21 July 2012 (original upload date)",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q2843080": {
       "file": "Enner Valencia (24735821595) (cropped).jpg",
       "crop": {
@@ -9246,6 +10626,52 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q2876432": {
+      "file": "Algérie - Arménie - 20140531 - Aissa Mandi.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0788,
+        "s": 1
+      },
+      "face": {
+        "x": 0.2867294251918793,
+        "y": 0.26797911524772644,
+        "w": 0.4352859556674957,
+        "h": 0.28827783465385437
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2014-05-31 17:01:28",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q3099240": {
+      "file": "20171114 AUT URU 4513.jpg",
+      "crop": {
+        "x": 0.238,
+        "y": 0,
+        "s": 0.5422
+      },
+      "face": {
+        "x": 0.3776565492153168,
+        "y": 0.20483413338661194,
+        "w": 0.23492547869682312,
+        "h": 0.3526870906352997
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2017-11-14 20:41:51",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q3275904": {
       "file": "Emiliano Martinez Argentina v Egypt 7 July 2026-093 (cropped).jpg",
@@ -9339,6 +10765,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q3718523": {
+      "file": "Ricardo Pereira 2018.jpg",
+      "crop": {
+        "x": 0.0712,
+        "y": 0,
+        "s": 0.6324
+      },
+      "face": {
+        "x": 0.17559802532196045,
+        "y": 0.07030083984136581,
+        "w": 0.3034929633140564,
+        "h": 0.15486764907836914
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-06-30",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q3855340": {
       "file": "Aymeric Laporte France v Spain 7.24.26-033.jpg",
       "crop": {
@@ -9379,6 +10828,29 @@
         "how": "P18",
         "names": true,
         "date": "2026-07-19 16:38:52",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q4025656": {
+      "file": "Łukasz Teodorczyk.jpg",
+      "crop": {
+        "x": 0.0765,
+        "y": 0,
+        "s": 0.8338
+      },
+      "face": {
+        "x": 0.31367331743240356,
+        "y": 0.14125889539718628,
+        "w": 0.3360813856124878,
+        "h": 0.22587203979492188
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2011-02-25 13:29:33",
         "dateFits": true,
         "faces": 1
       },
@@ -9500,6 +10972,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q5879014": {
+      "file": "Geronimo Rulli Argentina v Spain 19 July 2026-055.jpg",
+      "crop": {
+        "x": 0.0467,
+        "y": 0.0056,
+        "s": 0.8557
+      },
+      "face": {
+        "x": 0.19708466529846191,
+        "y": 0.16109265387058258,
+        "w": 0.36575937271118164,
+        "h": 0.24384133517742157
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-07-19 14:57:56",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q5951550": {
+      "file": "Juan Musso Argentina v Spain 19 July 2026-261.jpg",
+      "crop": {
+        "x": 0.0907,
+        "y": 0.025,
+        "s": 0.765
+      },
+      "face": {
+        "x": 0.38787949085235596,
+        "y": 0.16764917969703674,
+        "w": 0.321494996547699,
+        "h": 0.21436282992362976
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-07-19 18:20:24",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q5981954": {
       "file": "Lucas-Vázquez-2025-2.jpg",
       "crop": {
@@ -9522,6 +11040,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
+    },
+    "Q6147586": {
+      "file": "Jamie Vardy 18 Ağustos 2019.jpg",
+      "crop": {
+        "x": 0.2387,
+        "y": 0.0183,
+        "s": 0.4996
+      },
+      "face": {
+        "x": 0.3351477384567261,
+        "y": 0.10080960392951965,
+        "w": 0.20547455549240112,
+        "h": 0.1175900399684906
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2019-08-18 16:42:43",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q6186603": {
       "file": "240609 FC 서울 팬사인회 (Jesse Lingard).jpg",
@@ -9591,6 +11132,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q8338725": {
+      "file": "Algérie - Arménie - 20140531 - Riyad Mahrez (cropped).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0235,
+        "s": 1
+      },
+      "face": {
+        "x": 0.24110762774944305,
+        "y": 0.2596966624259949,
+        "w": 0.4621368646621704,
+        "h": 0.35878992080688477
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2014-05-31 17:01:19",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q10526787": {
       "file": "Wataru Endo at Iran-Japan pre-match conference.jpg",
@@ -9683,6 +11247,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
+    },
+    "Q10856523": {
+      "file": "Antonio Sanabria France v Paraguay 4 July 2026-021.jpg",
+      "crop": {
+        "x": 0.0905,
+        "y": 0.0228,
+        "s": 0.8383
+      },
+      "face": {
+        "x": 0.23108944296836853,
+        "y": 0.1597936749458313,
+        "w": 0.3813342750072479,
+        "h": 0.2541896402835846
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-07-04 16:15:55",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q11091593": {
       "file": "Junior Alonso France v Paraguay 4 July 2026-034.jpg",
@@ -9845,6 +11432,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q14623217": {
+      "file": "2012 2013 - Sergi Samper - Flickr - Castroquini-FCB (cropped).jpg",
+      "crop": {
+        "x": 0.2386,
+        "y": 0.0083,
+        "s": 0.6218
+      },
+      "face": {
+        "x": 0.4230038821697235,
+        "y": 0.15053366124629974,
+        "w": 0.23331168293952942,
+        "h": 0.16429953277111053
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2012-11-25 10:07",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q14640027": {
       "file": "Jonathan Tah Ecuador v Germany 25 June 2026-116.jpg",
       "crop": {
@@ -9868,6 +11478,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q14831282": {
+      "file": "Norway Italy - June 2025 A 20 - Giovanni Di Lorenzo.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0333,
+        "s": 1
+      },
+      "face": {
+        "x": 0.41582489013671875,
+        "y": 0.2384014129638672,
+        "w": 0.4922255873680115,
+        "h": 0.3645409941673279
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2025-06-06 18:23:55",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q14856634": {
       "file": "Vincent Janssen at Timbers v Dynamo 1 November 2026 05.jpg",
       "crop": {
@@ -9885,6 +11518,29 @@
         "how": "category",
         "names": true,
         "date": "2026-11-01 20:17:57",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q15065431": {
+      "file": "Aleksandr Golovin.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0329,
+        "s": 1
+      },
+      "face": {
+        "x": 0.2777177691459656,
+        "y": 0.23123854398727417,
+        "w": 0.44013649225234985,
+        "h": 0.29329800605773926
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2017-06-17 15:51:17",
         "dateFits": true,
         "faces": 1
       },
@@ -9937,6 +11593,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
     },
+    "Q15406583": {
+      "file": "Portrait Corentin Tolisso (fév 2023).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.1016,
+        "s": 1
+      },
+      "face": {
+        "x": 0.25612562894821167,
+        "y": 0.3127041757106781,
+        "w": 0.5828911066055298,
+        "h": 0.43696776032447815
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2023-02-09 20:23:54",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q15521306": {
       "file": "Bernardo Silva Croatia v Portugal 2 July 2026-238.jpg",
       "crop": {
@@ -9959,6 +11638,121 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
+    },
+    "Q15830919": {
+      "file": "Norway Italy - June 2025 A 27 (Daniele Rugani).jpg",
+      "crop": {
+        "x": 0.0354,
+        "y": 0.0079,
+        "s": 0.8646
+      },
+      "face": {
+        "x": 0.36405277252197266,
+        "y": 0.18102103471755981,
+        "w": 0.35357457399368286,
+        "h": 0.24317413568496704
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2025-06-06 18:24:31",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q15915040": {
+      "file": "Andy Robertson Scotland v Bolivia 6 June 2026-34.jpg",
+      "crop": {
+        "x": 0.277,
+        "y": 0.0321,
+        "s": 0.4178
+      },
+      "face": {
+        "x": 0.40601789951324463,
+        "y": 0.11509260535240173,
+        "w": 0.1680648922920227,
+        "h": 0.11203600466251373
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-06 15:39:59",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q15943423": {
+      "file": "Joachim Andersen 17102026 (1).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "s": 0.8375
+      },
+      "face": {
+        "x": 0.2371596097946167,
+        "y": 0.21245373785495758,
+        "w": 0.333621621131897,
+        "h": 0.34614038467407227
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-10-17 14:44:13",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q15956282": {
+      "file": "Breel Embolo 2018.jpg",
+      "crop": {
+        "x": 0.2856,
+        "y": 0,
+        "s": 0.6621
+      },
+      "face": {
+        "x": 0.5772518515586853,
+        "y": 0.09182257205247879,
+        "w": 0.2799943685531616,
+        "h": 0.1500207781791687
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-10-01 20:07:57",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q15963873": {
+      "file": "Thomas Partey 5 England v Ghana at 2026 Fifa World Cup by YantsImages 02 (cropped).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0265,
+        "s": 1
+      },
+      "face": {
+        "x": 0.42136549949645996,
+        "y": 0.20313841104507446,
+        "w": 0.4295227527618408,
+        "h": 0.2796311378479004
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-24 01:03:48",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q15963931": {
       "file": "Munir El Haddadi - 31 Oct 2025.jpg",
@@ -10121,6 +11915,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
     },
+    "Q16648816": {
+      "file": "Yerry Mina, Colombia NT presidential send-off, Jun 2026.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0122,
+        "s": 1
+      },
+      "face": {
+        "x": 0.10040348768234253,
+        "y": 0.18931370973587036,
+        "w": 0.5132003426551819,
+        "h": 0.37620067596435547
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-04",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q16665941": {
       "file": "N'Golo Kante France v Senegal 16 June 2026-397.jpg",
       "crop": {
@@ -10161,6 +11978,29 @@
         "how": "third look",
         "names": false,
         "date": "2026-03-31 19:04:32",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q16852194": {
+      "file": "Morten Thorsby Morocco v Norway 7 June 2026-30.jpg",
+      "crop": {
+        "x": 0.0089,
+        "y": 0.0096,
+        "s": 0.9764
+      },
+      "face": {
+        "x": 0.31437015533447266,
+        "y": 0.21402014791965485,
+        "w": 0.3769065737724304,
+        "h": 0.25119298696517944
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-07 14:57:03",
         "dateFits": true,
         "faces": 1
       },
@@ -10397,6 +12237,75 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q18125392": {
+      "file": "Oliver Burke.jpg",
+      "crop": {
+        "x": 0.1908,
+        "y": 0,
+        "s": 0.6553
+      },
+      "face": {
+        "x": 0.39422258734703064,
+        "y": 0.1417059600353241,
+        "w": 0.2513398230075836,
+        "h": 0.17481964826583862
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2016-08-08 17:54:21",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q18128628": {
+      "file": "Matt Targett 20140923.jpg",
+      "crop": {
+        "x": 0.1796,
+        "y": 0,
+        "s": 0.6995
+      },
+      "face": {
+        "x": 0.344137966632843,
+        "y": 0.14761145412921906,
+        "w": 0.2908649444580078,
+        "h": 0.22275473177433014
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2014-09-23 20:34",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q18142105": {
+      "file": "Paddy McNair 17102026 (2).jpg",
+      "crop": {
+        "x": 0.3014,
+        "y": 0,
+        "s": 0.6296
+      },
+      "face": {
+        "x": 0.49290305376052856,
+        "y": 0.10312273353338242,
+        "w": 0.2674124836921692,
+        "h": 0.19379922747612
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-10-17 14:47:03",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q18157457": {
       "file": "Kristoffer Ajer Morocco v Norway 7 June 2026-57.jpg",
       "crop": {
@@ -10466,6 +12375,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q18336397": {
+      "file": "Dominic Solanke YouTube 2024.png",
+      "crop": {
+        "x": 0,
+        "y": 0.0868,
+        "s": 1
+      },
+      "face": {
+        "x": 0.13298508524894714,
+        "y": 0.25778141617774963,
+        "w": 0.6034001111984253,
+        "h": 0.3828766644001007
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2024-02-29",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q18342471": {
+      "file": "PreMatchWolf (cropped).jpg",
+      "crop": {
+        "x": 0.2239,
+        "y": 0.0332,
+        "s": 0.453
+      },
+      "face": {
+        "x": 0.2672687768936157,
+        "y": 0.15838150680065155,
+        "w": 0.2175440788269043,
+        "h": 0.27318334579467773
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2021-09-19 07:29:13",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q18394009": {
       "file": "2019-03-09 Fußball, Männer, 1. Bundesliga, FC Bayern München - VfL Wolfsburg StP 2722 by Stepro (cropped).jpg",
       "crop": {
@@ -10506,6 +12461,29 @@
         "how": "P18",
         "names": true,
         "date": "2026-06-23 16:16:44",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q18616995": {
+      "file": "Loftus-Cheek 20180624.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0059,
+        "s": 1
+      },
+      "face": {
+        "x": 0.24294231832027435,
+        "y": 0.19929516315460205,
+        "w": 0.5099101066589355,
+        "h": 0.38225603103637695
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-06-24",
         "dateFits": true,
         "faces": 1
       },
@@ -10604,6 +12582,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q18649709": {
+      "file": "Borja Mayoral 2016.png",
+      "crop": {
+        "x": 0.0119,
+        "y": 0,
+        "s": 0.97
+      },
+      "face": {
+        "x": 0.23062071204185486,
+        "y": 0.22697758674621582,
+        "w": 0.4959935247898102,
+        "h": 0.51134192943573
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2016-03-03",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q18670270": {
       "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2137 by Stepro (cropped).jpg",
       "crop": {
@@ -10650,6 +12651,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q18921648": {
+      "file": "Ismael Diaz England v Panama 27 June 26-176.jpg",
+      "crop": {
+        "x": 0.08,
+        "y": 0.0389,
+        "s": 0.8758
+      },
+      "face": {
+        "x": 0.24468833208084106,
+        "y": 0.21095724403858185,
+        "w": 0.3550523519515991,
+        "h": 0.23668013513088226
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-27 17:50:12",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q18924954": {
+      "file": "Lucas Hernandez France v Senegal 16 June 2026-394.jpg",
+      "crop": {
+        "x": 0.1846,
+        "y": 0.0335,
+        "s": 0.656
+      },
+      "face": {
+        "x": 0.2766806483268738,
+        "y": 0.12969103455543518,
+        "w": 0.3148951530456543,
+        "h": 0.20992955565452576
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-16 15:54:35",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q19116103": {
       "file": "André onana (cropped).jpg",
       "crop": {
@@ -10690,6 +12737,75 @@
         "how": "P18",
         "names": true,
         "date": "2026-06-25 16:50:00",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q19345715": {
+      "file": "Exequiel Palacios Argentina v Spain 19 July 2026-022.jpg",
+      "crop": {
+        "x": 0.1749,
+        "y": 0.0101,
+        "s": 0.6483
+      },
+      "face": {
+        "x": 0.3043127655982971,
+        "y": 0.12838619947433472,
+        "w": 0.27637720108032227,
+        "h": 0.18425700068473816
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-07-19 14:32:45",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q19362872": {
+      "file": "Jorge Carrascal in 2022.jpg",
+      "crop": {
+        "x": 0.2081,
+        "y": 0,
+        "s": 0.6296
+      },
+      "face": {
+        "x": 0.4463329613208771,
+        "y": 0.12361353635787964,
+        "w": 0.23612603545188904,
+        "h": 0.15133970975875854
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2022-04-20",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q19509544": {
+      "file": "20171114 AUT URU 4530.jpg",
+      "crop": {
+        "x": 0.1509,
+        "y": 0,
+        "s": 0.666
+      },
+      "face": {
+        "x": 0.28039366006851196,
+        "y": 0.3185461461544037,
+        "w": 0.35251104831695557,
+        "h": 0.5293081998825073
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2017-11-14 20:42:07",
         "dateFits": true,
         "faces": 1
       },
@@ -10788,6 +12904,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q19787021": {
+      "file": "Haji Wright Australia v USA 19 June 2026-76.jpg",
+      "crop": {
+        "x": 0.0218,
+        "y": 0,
+        "s": 0.9068
+      },
+      "face": {
+        "x": 0.29957759380340576,
+        "y": 0.14646315574645996,
+        "w": 0.3883541226387024,
+        "h": 0.25892335176467896
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-19 14:33:24",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q19871581": {
       "file": "Tyler Adams Australia v USA 19 June 2026-271.jpg",
       "crop": {
@@ -10880,6 +13019,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q20090225": {
+      "file": "Nicolò Barella in 2021 (cropped).jpg",
+      "crop": {
+        "x": 0.0858,
+        "y": 0,
+        "s": 0.8105
+      },
+      "face": {
+        "x": 0.26946064829826355,
+        "y": 0.19048386812210083,
+        "w": 0.36112889647483826,
+        "h": 0.3419954180717468
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2021-03-28 22:58:24",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q20093885": {
+      "file": "Borna sosa.jpg",
+      "crop": {
+        "x": 0.0591,
+        "y": 0,
+        "s": 0.9409
+      },
+      "face": {
+        "x": 0.4611460566520691,
+        "y": 0.18331418931484222,
+        "w": 0.40703916549682617,
+        "h": 0.32511287927627563
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2018-07-07",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q20190657": {
       "file": "FC Liefering versus SK Austria Klagenfurt April 2016 19.JPG",
       "crop": {
@@ -10920,6 +13105,29 @@
         "how": "category",
         "names": true,
         "date": "2026-06-14 18:23:00",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q20641574": {
+      "file": "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0300.jpg",
+      "crop": {
+        "x": 0.3848,
+        "y": 0.0735,
+        "s": 0.2453
+      },
+      "face": {
+        "x": 0.4647773206233978,
+        "y": 0.1478605419397354,
+        "w": 0.09736177325248718,
+        "h": 0.09734351933002472
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2019-10-02",
         "dateFits": true,
         "faces": 1
       },
@@ -10972,6 +13180,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q20730338": {
+      "file": "Ola Aina 2016.jpg",
+      "crop": {
+        "x": 0.2612,
+        "y": 0,
+        "s": 0.6186
+      },
+      "face": {
+        "x": 0.4504196345806122,
+        "y": 0.13510487973690033,
+        "w": 0.2394888699054718,
+        "h": 0.20790551602840424
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2016-10-26 20:00",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q20743436": {
       "file": "Giovani Lo Celso Argentina v Egypt 7 July 2026-038.jpg",
       "crop": {
@@ -10989,6 +13220,29 @@
         "how": "P18",
         "names": true,
         "date": "2026-07-07 11:25:36",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q20745071": {
+      "file": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3873 by Stepro.jpg",
+      "crop": {
+        "x": 0.1702,
+        "y": 0.0731,
+        "s": 0.3489
+      },
+      "face": {
+        "x": 0.26033517718315125,
+        "y": 0.1557270884513855,
+        "w": 0.16157609224319458,
+        "h": 0.16163304448127747
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2020-03-10",
         "dateFits": true,
         "faces": 1
       },
@@ -11087,6 +13341,98 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q20932574": {
+      "file": "2018-02-22 Entrainement excel-29 Taiwo Awoniyi.jpg",
+      "crop": {
+        "x": 0.3135,
+        "y": 0.0205,
+        "s": 0.4522
+      },
+      "face": {
+        "x": 0.441703200340271,
+        "y": 0.1104053407907486,
+        "w": 0.18168270587921143,
+        "h": 0.12113544344902039
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-02-22 12:53:04",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q20992981": {
+      "file": "Benjamin-Henrichs-2015-08.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.1093,
+        "s": 1
+      },
+      "face": {
+        "x": 0.21874265372753143,
+        "y": 0.3105800151824951,
+        "w": 0.5709642767906189,
+        "h": 0.4281838536262512
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2015-08-09",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q20993942": {
+      "file": "20180327 UEFA Euro 2019 Qualifiers AUT-MKD Dorian Babunski 850 5100.jpg",
+      "crop": {
+        "x": 0.301,
+        "y": 0,
+        "s": 0.5219
+      },
+      "face": {
+        "x": 0.42912063002586365,
+        "y": 0.15134590864181519,
+        "w": 0.22040686011314392,
+        "h": 0.33082494139671326
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-03-27",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q20994068": {
+      "file": "Pervis Estupinan Cote D'Ivoire v Ecuador 14 June 2026-73.jpg",
+      "crop": {
+        "x": 0.1227,
+        "y": 0.0965,
+        "s": 0.7322
+      },
+      "face": {
+        "x": 0.1913251280784607,
+        "y": 0.2047334462404251,
+        "w": 0.3502289652824402,
+        "h": 0.2334873527288437
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-14 18:54:38",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q20994118": {
       "file": "Rodri France v Spain 7.24.26-095.jpg",
       "crop": {
@@ -11127,6 +13473,29 @@
         "how": "P18",
         "names": true,
         "date": "2022-06-24",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q21084036": {
+      "file": "Suat Serdar.jpg",
+      "crop": {
+        "x": 0.2654,
+        "y": 0.0066,
+        "s": 0.6224
+      },
+      "face": {
+        "x": 0.5202397108078003,
+        "y": 0.09601566195487976,
+        "w": 0.27612507343292236,
+        "h": 0.15451639890670776
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-10-01 19:56:10",
         "dateFits": true,
         "faces": 1
       },
@@ -11294,6 +13663,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-26"
     },
+    "Q21693199": {
+      "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3321 by Stepro (cropped).jpg",
+      "crop": {
+        "x": 0.324,
+        "y": 0,
+        "s": 0.5224
+      },
+      "face": {
+        "x": 0.49680963158607483,
+        "y": 0.10137498378753662,
+        "w": 0.23717167973518372,
+        "h": 0.22208821773529053
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2022-07-30",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q22005877": {
       "file": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2233 by Stepro.jpg",
       "crop": {
@@ -11432,6 +13824,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q23041943": {
+      "file": "Matty Cash.jpg",
+      "crop": {
+        "x": 0.1178,
+        "y": 0.0092,
+        "s": 0.782
+      },
+      "face": {
+        "x": 0.3532255291938782,
+        "y": 0.17492911219596863,
+        "w": 0.30013030767440796,
+        "h": 0.20121222734451294
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2016-08-08 17:53:14",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q23413053": {
       "file": "Marcos Senesi Argentina v Egypt 7 July 2026-024.jpg",
       "crop": {
@@ -11523,6 +13938,98 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q23762815": {
+      "file": "Dušan Vlahović 20261002 (1) (cropped).JPG",
+      "crop": {
+        "x": 0.0765,
+        "y": 0,
+        "s": 0.7148
+      },
+      "face": {
+        "x": 0.35650157928466797,
+        "y": 0.12493614107370377,
+        "w": 0.30112695693969727,
+        "h": 0.22181373834609985
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-10-02 20:12:04",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q23771427": {
+      "file": "Dávid Hancko.jpg",
+      "crop": {
+        "x": 0.2067,
+        "y": 0,
+        "s": 0.5835
+      },
+      "face": {
+        "x": 0.39369824528694153,
+        "y": 0.12647482752799988,
+        "w": 0.23376139998435974,
+        "h": 0.17975729703903198
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2024-04-25 21:03:02",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q23887767": {
+      "file": "AxelDisasi (cropped).jpg",
+      "crop": {
+        "x": 0.1733,
+        "y": 0.0844,
+        "s": 0.7338
+      },
+      "face": {
+        "x": 0.2721427083015442,
+        "y": 0.2177816927433014,
+        "w": 0.3357285261154175,
+        "h": 0.25168439745903015
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2019-09-01",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q23887939": {
+      "file": "Nikola Milenković 2018.jpg",
+      "crop": {
+        "x": 0.1064,
+        "y": 0,
+        "s": 0.6068
+      },
+      "face": {
+        "x": 0.22225867211818695,
+        "y": 0.09697932004928589,
+        "w": 0.26666975021362305,
+        "h": 0.19991198182106018
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2018-06-27 20:39:03",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q23908113": {
       "file": "Unai Simon France v Spain 7.24.26-066.jpg",
@@ -11639,6 +14146,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q26255506": {
+      "file": "Portrait - Diogo Dalot (Man's Health).jpg",
+      "crop": {
+        "x": 0.274,
+        "y": 0.1381,
+        "s": 0.4478
+      },
+      "face": {
+        "x": 0.33986520767211914,
+        "y": 0.22371023893356323,
+        "w": 0.18514806032180786,
+        "h": 0.12342128157615662
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2021-03-15",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q26266244": {
+      "file": "Noussair Mazraoui France v Morocco 9 July 2026-125 (cropped).jpg",
+      "crop": {
+        "x": 0.1957,
+        "y": 0.0053,
+        "s": 0.655
+      },
+      "face": {
+        "x": 0.40310239791870117,
+        "y": 0.12727893888950348,
+        "w": 0.3093351721763611,
+        "h": 0.25263601541519165
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-07-09 16:51:00",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q26897360": {
       "file": "0K8A8679 (53462213445).jpg",
       "crop": {
@@ -11679,6 +14232,52 @@
         "how": "P18",
         "names": true,
         "date": "2026-06-16 16:25:50",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q26932598": {
+      "file": "Achraf Hakimi France v Morocco 9 July 2026-037.jpg",
+      "crop": {
+        "x": 0.3864,
+        "y": 0.022,
+        "s": 0.2468
+      },
+      "face": {
+        "x": 0.4662153720855713,
+        "y": 0.10352551937103271,
+        "w": 0.11847567558288574,
+        "h": 0.1778947412967682
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2026-07-09 15:33:54",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q26934107": {
+      "file": "Justin Kluivert 2023.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0353,
+        "s": 1
+      },
+      "face": {
+        "x": 0.16119053959846497,
+        "y": 0.2624534070491791,
+        "w": 0.4974239766597748,
+        "h": 0.39974114298820496
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2023-06-23",
         "dateFits": true,
         "faces": 1
       },
@@ -11846,6 +14445,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
     },
+    "Q27518278": {
+      "file": "Joey Veerman sc Heerenveen.png",
+      "crop": {
+        "x": 0.0329,
+        "y": 0,
+        "s": 0.9407
+      },
+      "face": {
+        "x": 0.34810853004455566,
+        "y": 0.21731019020080566,
+        "w": 0.36608386039733887,
+        "h": 0.3453459143638611
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2020-09-26",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q27569376": {
       "file": "Trent Alexander-Arnold 2018 (cropped).jpg",
       "crop": {
@@ -11869,6 +14491,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-27"
     },
+    "Q27651401": {
+      "file": "Florian Neuhaus - 2022236201412 2022-08-24 Champions for Charity - Sven - 1D X MK II - 4831 - B70I6841.jpg",
+      "crop": {
+        "x": 0.1627,
+        "y": 0,
+        "s": 0.666
+      },
+      "face": {
+        "x": 0.2642117440700531,
+        "y": 0.32467958331108093,
+        "w": 0.34595707058906555,
+        "h": 0.5194128751754761
+      },
+      "provenance": {
+        "how": "commons search",
+        "names": true,
+        "date": "2022-08-24",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q27914817": {
       "file": "Nikola Moro Croatia v Portugal 2 July 2026-035.jpg",
       "crop": {
@@ -11886,6 +14531,29 @@
         "how": "category",
         "names": true,
         "date": "2026-07-02 18:33:03",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q27974879": {
+      "file": "Harvey Barnes 2022.jpg",
+      "crop": {
+        "x": 0.171,
+        "y": 0.3793,
+        "s": 0.7318
+      },
+      "face": {
+        "x": 0.39238297939300537,
+        "y": 0.5317320227622986,
+        "w": 0.2948463559150696,
+        "h": 0.20675361156463623
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2022-04-23",
         "dateFits": true,
         "faces": 1
       },
@@ -11938,6 +14606,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q28056787": {
+      "file": "Facundo Medina Argentina v Spain 19 July 2026-212 (cropped).jpg",
+      "crop": {
+        "x": 0.0081,
+        "y": 0.0068,
+        "s": 0.9919
+      },
+      "face": {
+        "x": 0.4011472463607788,
+        "y": 0.1827031373977661,
+        "w": 0.4164959788322449,
+        "h": 0.2635852098464966
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-07-19 17:11:23",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q28058687": {
       "file": "Cristian Romero Argentina v Egypt 7 July 2026-255.jpg",
       "crop": {
@@ -11955,6 +14646,29 @@
         "how": "category",
         "names": true,
         "date": "2026-07-07 13:33:04",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q28059260": {
+      "file": "Dean Henderson England v Panama 27 June 26-039.jpg",
+      "crop": {
+        "x": 0.1195,
+        "y": 0.0078,
+        "s": 0.7232
+      },
+      "face": {
+        "x": 0.36998116970062256,
+        "y": 0.14749270677566528,
+        "w": 0.296673059463501,
+        "h": 0.19779977202415466
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-27 16:53:05",
         "dateFits": true,
         "faces": 1
       },
@@ -12145,6 +14859,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q28861547": {
+      "file": "Raphinha Brazil V Morocco 13 June 2026-208.jpg",
+      "crop": {
+        "x": 0.1934,
+        "y": 0.0464,
+        "s": 0.5437
+      },
+      "face": {
+        "x": 0.4168873429298401,
+        "y": 0.13206133246421814,
+        "w": 0.2521483898162842,
+        "h": 0.16808858513832092
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-13 19:11:33",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q28933132": {
       "file": "Jorgen Strand Larsen France v Norway 26 June 26-133.jpg",
       "crop": {
@@ -12283,6 +15020,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q29624459": {
+      "file": "Scott McTominay Scotland v Bolivia 6 June 2026-41.jpg",
+      "crop": {
+        "x": 0.0337,
+        "y": 0,
+        "s": 0.9391
+      },
+      "face": {
+        "x": 0.21590080857276917,
+        "y": 0.1713952124118805,
+        "w": 0.39437106251716614,
+        "h": 0.2629096210002899
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-06 15:58:09",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q29901014": {
       "file": "Derek Cornelius Canada v Qatar 18 June 2026-033.jpg",
       "crop": {
@@ -12375,6 +15135,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-11-30"
     },
+    "Q30045780": {
+      "file": "Amine Gouiri (2017).jpg",
+      "crop": {
+        "x": 0.2914,
+        "y": 0.0133,
+        "s": 0.4787
+      },
+      "face": {
+        "x": 0.428298681974411,
+        "y": 0.11009113490581512,
+        "w": 0.18876102566719055,
+        "h": 0.12483587861061096
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2017-12-01 11:35",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q30055335": {
       "file": "Rafael Leao Croatia v Portugal 2 July 2026-187.jpg",
       "crop": {
@@ -12392,6 +15175,29 @@
         "how": "category",
         "names": true,
         "date": "2026-07-02 20:07:44",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q30118244": {
+      "file": "Montassar Talbi 2021.jpg",
+      "crop": {
+        "x": 0.3792,
+        "y": 0.0105,
+        "s": 0.4822
+      },
+      "face": {
+        "x": 0.5793145298957825,
+        "y": 0.103835828602314,
+        "w": 0.19759434461593628,
+        "h": 0.13170170783996582
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2021-11-07 00:47:14",
         "dateFits": true,
         "faces": 1
       },
@@ -12443,6 +15249,52 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q30330390": {
+      "file": "Leo Ostigard Morocco v Norway 7 June 2026-42.jpg",
+      "crop": {
+        "x": 0.0513,
+        "y": 0.03,
+        "s": 0.87
+      },
+      "face": {
+        "x": 0.3257759213447571,
+        "y": 0.16894879937171936,
+        "w": 0.4005841612815857,
+        "h": 0.2670527398586273
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-07 14:59:07",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q30729096": {
+      "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2724 (cropped).jpg",
+      "crop": {
+        "x": 0.2222,
+        "y": 0.0044,
+        "s": 0.2805
+      },
+      "face": {
+        "x": 0.2906182110309601,
+        "y": 0.05438275262713432,
+        "w": 0.12830016016960144,
+        "h": 0.0943591445684433
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2023-10-04",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q30881092": {
       "file": "Lisandro Martinez Argentina v Egypt 7 July 2026-343 (cropped).jpg",
@@ -12513,6 +15365,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q33296979": {
+      "file": "Santiago Giménez.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "s": 1
+      },
+      "face": {
+        "x": 0.3108922839164734,
+        "y": 0.1880854219198227,
+        "w": 0.47923457622528076,
+        "h": 0.383259654045105
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2025-03-17",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q33297140": {
       "file": "Alexis Mac Allister Argentina v Spain 19 July 2026-162 (cropped).jpg",
       "crop": {
@@ -12553,6 +15428,52 @@
         "how": "category",
         "names": true,
         "date": "2020-11-11",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q36371294": {
+      "file": "Matvei Safonov 2020.jpg",
+      "crop": {
+        "x": 0.2661,
+        "y": 0.0099,
+        "s": 0.4998
+      },
+      "face": {
+        "x": 0.3887292444705963,
+        "y": 0.11506887525320053,
+        "w": 0.2004891335964203,
+        "h": 0.1411885917186737
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2020-03-09",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q36696865": {
+      "file": "Trevoh Chalobah England v Panama 27 June 26-051.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0702,
+        "s": 0.967
+      },
+      "face": {
+        "x": 0.29982125759124756,
+        "y": 0.24007414281368256,
+        "w": 0.4222097396850586,
+        "h": 0.2813904285430908
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-27 16:56:07",
         "dateFits": true,
         "faces": 1
       },
@@ -12674,6 +15595,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q42728914": {
+      "file": "Rodrygo.jpg",
+      "crop": {
+        "x": 0.0219,
+        "y": 0.0244,
+        "s": 0.7267
+      },
+      "face": {
+        "x": 0.20160189270973206,
+        "y": 0.15286582708358765,
+        "w": 0.28023362159729004,
+        "h": 0.1576177179813385
+      },
+      "provenance": {
+        "how": "commons search",
+        "names": true,
+        "date": "2026",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q43381082": {
       "file": "Nicolas Gonzalez Argentina v Egypt 7 July 2026-026.jpg",
       "crop": {
@@ -12714,6 +15658,29 @@
         "how": "P18",
         "names": true,
         "date": "2026-04-16 21:53:10",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q43769705": {
+      "file": "Yann Aurel Bisseck 1. FC Köln (33947266338) (cropped).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0544,
+        "s": 1
+      },
+      "face": {
+        "x": 0.2726265788078308,
+        "y": 0.2895529568195343,
+        "w": 0.48331254720687866,
+        "h": 0.3746708929538727
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-07-29 14:28",
         "dateFits": true,
         "faces": 1
       },
@@ -12789,6 +15756,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q45179405": {
+      "file": "Anthony Gordon England v Ghana 23 June 2026-017.jpg",
+      "crop": {
+        "x": 0.1583,
+        "y": 0.0435,
+        "s": 0.6275
+      },
+      "face": {
+        "x": 0.39611655473709106,
+        "y": 0.1488901823759079,
+        "w": 0.281188428401947,
+        "h": 0.18744300305843353
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-23 15:16:55",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q45369082": {
+      "file": "Chris Führich 1. FC Köln (48569396262).jpg",
+      "crop": {
+        "x": 0.1053,
+        "y": 0.1788,
+        "s": 0.6629
+      },
+      "face": {
+        "x": 0.3165135383605957,
+        "y": 0.3224256932735443,
+        "w": 0.24859946966171265,
+        "h": 0.1657317578792572
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-07-29 14:54",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q46126025": {
       "file": "Ridle Baku 2020-09-20 Fußball, Männer, 1. Bundesliga, RB Leipzig - 1. FSV Mainz 05 1DX 1394 by Stepro (cropped).jpg",
       "crop": {
@@ -12806,6 +15819,29 @@
         "how": "P18",
         "names": true,
         "date": "2020-09-20",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q46694474": {
+      "file": "Albert Sambi Lokonga Arsenal v Everton - 52222904853 (cropped).jpg",
+      "crop": {
+        "x": 0.1692,
+        "y": 0,
+        "s": 0.6515
+      },
+      "face": {
+        "x": 0.37987756729125977,
+        "y": 0.1483066827058792,
+        "w": 0.24709200859069824,
+        "h": 0.1852022260427475
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2022-07-16 19:07:05",
         "dateFits": true,
         "faces": 1
       },
@@ -12858,6 +15894,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q47088780": {
+      "file": "Jaka Bijol.jpg",
+      "crop": {
+        "x": 0.1706,
+        "y": 0,
+        "s": 0.6322
+      },
+      "face": {
+        "x": 0.380838543176651,
+        "y": 0.09836766123771667,
+        "w": 0.23713597655296326,
+        "h": 0.13880909979343414
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2018-07-28 02:32:02",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q47170176": {
       "file": "Jules Kounde France v Senegal 16 June 2026-449 (cropped).jpg",
       "crop": {
@@ -12880,6 +15939,29 @@
       },
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
+    },
+    "Q47467341": {
+      "file": "Lewis Ferguson Scotland v Bolivia 6 June 2026-52.jpg",
+      "crop": {
+        "x": 0.0556,
+        "y": 0,
+        "s": 0.9438
+      },
+      "face": {
+        "x": 0.22718486189842224,
+        "y": 0.15736062824726105,
+        "w": 0.41635748744010925,
+        "h": 0.27749669551849365
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-06 15:59:03",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
     },
     "Q49167084": {
       "file": "2025-05-16 Hamburger SV Miro Muheim (cropped).jpg",
@@ -12996,6 +16078,75 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q52990659": {
+      "file": "Antoine Semenyo 2023.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "s": 1
+      },
+      "face": {
+        "x": 0.273060142993927,
+        "y": 0.1720990091562271,
+        "w": 0.5338435173034668,
+        "h": 0.4125613570213318
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2023-01-27",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q53280628": {
+      "file": "Ozan kabak.jpg",
+      "crop": {
+        "x": 0.0971,
+        "y": 0.0178,
+        "s": 0.8581
+      },
+      "face": {
+        "x": 0.32936012744903564,
+        "y": 0.20301532745361328,
+        "w": 0.3698663115501404,
+        "h": 0.2968637943267822
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2019-01-20",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q53394040": {
+      "file": "Mert Müldür 18 Fenerbahçe 20260805 (5).JPG",
+      "crop": {
+        "x": 0.0779,
+        "y": 0.1522,
+        "s": 0.8578
+      },
+      "face": {
+        "x": 0.3137645125389099,
+        "y": 0.33803272247314453,
+        "w": 0.3216681480407715,
+        "h": 0.21444237232208252
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-08-05 20:38:14",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q54861644": {
       "file": "Joe Scally Australia v USA 19 June 2026-68.jpg",
       "crop": {
@@ -13088,6 +16239,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q56043276": {
+      "file": "Robert Sanchez 2022.jpg",
+      "crop": {
+        "x": 0.1735,
+        "y": 0,
+        "s": 0.6547
+      },
+      "face": {
+        "x": 0.422931045293808,
+        "y": 0.12466102093458176,
+        "w": 0.2842395603656769,
+        "h": 0.2127973437309265
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2022-07-30 14:59:11",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q56085180": {
       "file": "Jonathan David Canada v Qatar 18 June 2026-242.jpg",
       "crop": {
@@ -13128,6 +16302,29 @@
         "how": "category",
         "names": true,
         "date": "2026-06-23 15:32:14",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q56254739": {
+      "file": "Hidemasa Morita 17102026 (3).jpg",
+      "crop": {
+        "x": 0.1964,
+        "y": 0,
+        "s": 0.6159
+      },
+      "face": {
+        "x": 0.2761510908603668,
+        "y": 0.11736472696065903,
+        "w": 0.28204092383384705,
+        "h": 0.23086166381835938
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-10-17 14:47:22",
         "dateFits": true,
         "faces": 1
       },
@@ -13180,6 +16377,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q56752774": {
+      "file": "Harvey Elliott in 2022.jpg",
+      "crop": {
+        "x": 0.0109,
+        "y": 0.0192,
+        "s": 0.844
+      },
+      "face": {
+        "x": 0.3313036859035492,
+        "y": 0.20520806312561035,
+        "w": 0.3431791365146637,
+        "h": 0.2575734853744507
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2022-07-21",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q56868118": {
       "file": "William Saliba France v Paraguay 4 July 2026-183.jpg",
       "crop": {
@@ -13226,6 +16446,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q57242266": {
+      "file": "Julian Araujo.jpg",
+      "crop": {
+        "x": 0.2875,
+        "y": 0.0239,
+        "s": 0.4088
+      },
+      "face": {
+        "x": 0.4188573956489563,
+        "y": 0.13000833988189697,
+        "w": 0.1655901074409485,
+        "h": 0.14576953649520874
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2019-06-22 21:32:48",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q57456997": {
+      "file": "GAE - Ajax - 53464014017 (Brian Brobbey).jpg",
+      "crop": {
+        "x": 0.4041,
+        "y": 0.0014,
+        "s": 0.4113
+      },
+      "face": {
+        "x": 0.5633349418640137,
+        "y": 0.08331926167011261,
+        "w": 0.15426886081695557,
+        "h": 0.09451836347579956
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2024-01-14 14:45:14",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q58323172": {
       "file": "Bruno Guimaraes Brazil V Morocco 13 June 2026-78.jpg",
       "crop": {
@@ -13266,6 +16532,29 @@
         "how": "P18",
         "names": true,
         "date": "2026-07-06 20:53:34",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q59306386": {
+      "file": "Bukayo Saka England v Panama 27 June 26-108 (cropped).jpg",
+      "crop": {
+        "x": 0.1341,
+        "y": 0.0143,
+        "s": 0.792
+      },
+      "face": {
+        "x": 0.44682663679122925,
+        "y": 0.16774815320968628,
+        "w": 0.3312750458717346,
+        "h": 0.2278311848640442
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-27 17:21:53",
         "dateFits": true,
         "faces": 1
       },
@@ -13525,6 +16814,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-01"
     },
+    "Q62085431": {
+      "file": "Go Ahead Eagles - Feyenoord - 53679351240 (Ayase Ueda 02).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0436,
+        "s": 1
+      },
+      "face": {
+        "x": 0.35508236289024353,
+        "y": 0.20796751976013184,
+        "w": 0.5467104911804199,
+        "h": 0.36399030685424805
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2024-04-25 19:35:23",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q63384759": {
+      "file": "Martin Zubimendi Argentina v Spain 19 July 2026-231 (cropped).jpg",
+      "crop": {
+        "x": 0.2523,
+        "y": 0.0223,
+        "s": 0.2939
+      },
+      "face": {
+        "x": 0.3412761986255646,
+        "y": 0.09568887948989868,
+        "w": 0.11803528666496277,
+        "h": 0.09887774288654327
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-07-19 17:41:55",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q64009388": {
       "file": "1E3A0093parade des éléphants champions d'Afrique 2023 - 22.jpg",
       "crop": {
@@ -13657,6 +16992,29 @@
         "how": "second look",
         "names": false,
         "date": "2024-01-14",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q65925174": {
+      "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2672 (Xavi Simons).jpg",
+      "crop": {
+        "x": 0.2759,
+        "y": 0.0287,
+        "s": 0.564
+      },
+      "face": {
+        "x": 0.4268116056919098,
+        "y": 0.14883941411972046,
+        "w": 0.2121623456478119,
+        "h": 0.13958337903022766
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2023-10-04",
         "dateFits": true,
         "faces": 1
       },
@@ -13801,6 +17159,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q67085348": {
+      "file": "Rodrigo Riquelme 2020.png",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "s": 1
+      },
+      "face": {
+        "x": 0.192214697599411,
+        "y": 0.19085003435611725,
+        "w": 0.4281006157398224,
+        "h": 0.30926984548568726
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2020-10-01",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q67999144": {
       "file": "Luka Sucic Croatia v Portugal 2 July 2026-062.jpg",
       "crop": {
@@ -13841,6 +17222,29 @@
         "how": "category",
         "names": true,
         "date": "2023",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q72603655": {
+      "file": "Amad Diallo Cote D'Ivoire v Ecuador 14 June 2026-256 (cropped 2).jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0455,
+        "s": 1
+      },
+      "face": {
+        "x": 0.38128024339675903,
+        "y": 0.22841668128967285,
+        "w": 0.4717862010002136,
+        "h": 0.314538836479187
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-14 21:03:38",
         "dateFits": true,
         "faces": 1
       },
@@ -13893,6 +17297,75 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q78752401": {
+      "file": "Malo Gusto France v Senegal 16 June 2026-399.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "s": 1
+      },
+      "face": {
+        "x": 0.2092587649822235,
+        "y": 0.1540517807006836,
+        "w": 0.4262251555919647,
+        "h": 0.28410524129867554
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-16 15:54:50",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q80314837": {
+      "file": "Maximilian Beier Ecuador v Germany 25 June 2026-221.jpg",
+      "crop": {
+        "x": 0.4207,
+        "y": 0.0646,
+        "s": 0.3509
+      },
+      "face": {
+        "x": 0.5239442586898804,
+        "y": 0.13421255350112915,
+        "w": 0.1412510871887207,
+        "h": 0.09415793418884277
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-25 17:43:41",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q81741599": {
+      "file": "Loïc-Badé-2025.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0714,
+        "s": 1
+      },
+      "face": {
+        "x": 0.24518893659114838,
+        "y": 0.31082117557525635,
+        "w": 0.4029422402381897,
+        "h": 0.3019390106201172
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2025-09-03 12:14:00",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q83264648": {
       "file": "Nathan Patterson Scotland v Bolivia 6 June 2026-1.jpg",
       "crop": {
@@ -13916,6 +17389,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q83639138": {
+      "file": "Igor Thiago Brazil V Morocco 13 June 2026-120.jpg",
+      "crop": {
+        "x": 0.2091,
+        "y": 0.0677,
+        "s": 0.5077
+      },
+      "face": {
+        "x": 0.2690698504447937,
+        "y": 0.1422128677368164,
+        "w": 0.24371540546417236,
+        "h": 0.16247618198394775
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-13 18:38:19",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q84158344": {
       "file": "Nick Woltemade Ecuador v Germany 25 June 2026-069.jpg",
       "crop": {
@@ -13933,6 +17429,29 @@
         "how": "P18",
         "names": true,
         "date": "2026-06-25 15:56:39",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q85872272": {
+      "file": "Julio Enciso France v Paraguay 4 July 2026-039.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "s": 1
+      },
+      "face": {
+        "x": 0.3196102976799011,
+        "y": 0.16582167148590088,
+        "w": 0.420715868473053,
+        "h": 0.28046903014183044
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-07-04 16:19:36",
         "dateFits": true,
         "faces": 1
       },
@@ -13979,6 +17498,52 @@
         "how": "category",
         "names": true,
         "date": "2026-06-25 16:49:54",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q87767569": {
+      "file": "Willian Pacho Ecuador v Germany 25 June 2026-228 (cropped).jpg",
+      "crop": {
+        "x": 0.1818,
+        "y": 0,
+        "s": 0.7315
+      },
+      "face": {
+        "x": 0.3909182548522949,
+        "y": 0.11001577228307724,
+        "w": 0.3282632827758789,
+        "h": 0.26052212715148926
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-25 17:47:20",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q94699949": {
+      "file": "Florian Wirtz Ecuador v Germany 25 June 2026-007.jpg",
+      "crop": {
+        "x": 0.1565,
+        "y": 0.0444,
+        "s": 0.6941
+      },
+      "face": {
+        "x": 0.31834304332733154,
+        "y": 0.18382279574871063,
+        "w": 0.27671104669570923,
+        "h": 0.18447767198085785
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-25 15:23:41",
         "dateFits": true,
         "faces": 1
       },
@@ -14048,6 +17613,29 @@
         "how": "category",
         "names": true,
         "date": "2026-06-19 14:31:30",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q96396963": {
+      "file": "Nuno Mendes.jpg",
+      "crop": {
+        "x": 0.194,
+        "y": 0,
+        "s": 0.7234
+      },
+      "face": {
+        "x": 0.41563260555267334,
+        "y": 0.17822566628456116,
+        "w": 0.3016427755355835,
+        "h": 0.3573998510837555
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2021-04-02",
         "dateFits": true,
         "faces": 1
       },
@@ -14422,6 +18010,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q105956269": {
+      "file": "Iliman Ndiaye France v Senegal 16 June 2026-243.jpg",
+      "crop": {
+        "x": 0.1076,
+        "y": 0.0402,
+        "s": 0.7567
+      },
+      "face": {
+        "x": 0.438453733921051,
+        "y": 0.1746867299079895,
+        "w": 0.3280103802680969,
+        "h": 0.21866178512573242
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-16 14:29:00",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q106805131": {
       "file": "Anthony Elanga France v Sweden 6.30.26-025.jpg",
       "crop": {
@@ -14462,6 +18073,29 @@
         "how": "category",
         "names": true,
         "date": "2026-06-30 18:07:29",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q107094087": {
+      "file": "Nathan Ngoy Belgium v USA 6 July 2026-137.jpg",
+      "crop": {
+        "x": 0.3531,
+        "y": 0.0284,
+        "s": 0.2911
+      },
+      "face": {
+        "x": 0.40841999650001526,
+        "y": 0.1485883891582489,
+        "w": 0.12368109822273254,
+        "h": 0.18573307991027832
+      },
+      "provenance": {
+        "how": "commons search",
+        "names": true,
+        "date": "2026-07-06 20:45:37",
         "dateFits": true,
         "faces": 1
       },
@@ -14537,6 +18171,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q107985608": {
+      "file": "James Trafford England v Ghana 23 June 2026-027.jpg",
+      "crop": {
+        "x": 0.1856,
+        "y": 0.0342,
+        "s": 0.6277
+      },
+      "face": {
+        "x": 0.31759774684906006,
+        "y": 0.15886180102825165,
+        "w": 0.25230246782302856,
+        "h": 0.16821222007274628
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-23 15:18:37",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q108156269": {
+      "file": "Zakaria El Ouahdi France v Morocco 9 July 2026-202.jpg",
+      "crop": {
+        "x": 0.202,
+        "y": 0.0376,
+        "s": 0.4764
+      },
+      "face": {
+        "x": 0.4013187289237976,
+        "y": 0.13689939677715302,
+        "w": 0.18449175357818604,
+        "h": 0.12299008667469025
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-07-09 17:51:39",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q108200391": {
       "file": "Koni De Winter USMNT v Belgium Mar 28 2026-36 (cropped).jpg",
       "crop": {
@@ -14577,6 +18257,29 @@
         "how": "category",
         "names": true,
         "date": "2021-12-18",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q108910786": {
+      "file": "Maghnes Akliouche France v Senegal 16 June 2026-404.jpg",
+      "crop": {
+        "x": 0.1458,
+        "y": 0.032,
+        "s": 0.7151
+      },
+      "face": {
+        "x": 0.30904245376586914,
+        "y": 0.18695363402366638,
+        "w": 0.2681158185005188,
+        "h": 0.17877578735351562
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-06-16 15:55:08",
         "dateFits": true,
         "faces": 1
       },
@@ -14675,6 +18378,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q111280241": {
+      "file": "Warren Zaire-Emery France v Senegal 16 June 2026-271.jpg",
+      "crop": {
+        "x": 0.3511,
+        "y": 0.0104,
+        "s": 0.324
+      },
+      "face": {
+        "x": 0.47014254331588745,
+        "y": 0.0753607451915741,
+        "w": 0.12935972213745117,
+        "h": 0.08622358739376068
+      },
+      "provenance": {
+        "how": "subcategory",
+        "names": true,
+        "date": "2026-06-16 14:38:11",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q111336539": {
       "file": "Nico Paz Argentina v Spain 19 July 2026-026.jpg",
       "crop": {
@@ -14767,6 +18493,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q112184628": {
+      "file": "Dean Huijsen 2024.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0.0114,
+        "s": 1
+      },
+      "face": {
+        "x": 0.1624315083026886,
+        "y": 0.17405551671981812,
+        "w": 0.49450400471687317,
+        "h": 0.3405453562736511
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2024-07-31",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q112813857": {
       "file": "Jarell Quansah England v Ghana 23 June 2026-056.jpg",
       "crop": {
@@ -14807,6 +18556,29 @@
         "how": "P18",
         "names": true,
         "date": "2026-06-18 17:24:06",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q113488911": {
+      "file": "1 adam wharton 2026 (Adam Wharton).jpg",
+      "crop": {
+        "x": 0.1739,
+        "y": 0.0359,
+        "s": 0.621
+      },
+      "face": {
+        "x": 0.28177571296691895,
+        "y": 0.14925949275493622,
+        "w": 0.2707751989364624,
+        "h": 0.18726851046085358
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-05-24 17:22:39",
         "dateFits": true,
         "faces": 1
       },
@@ -15020,6 +18792,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q115937989": {
+      "file": "Rayan 2026.png",
+      "crop": {
+        "x": 0.0535,
+        "y": 0,
+        "s": 0.8697
+      },
+      "face": {
+        "x": 0.2284427285194397,
+        "y": 0.14584533870220184,
+        "w": 0.4031795859336853,
+        "h": 0.3405117392539978
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-01-27",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q115978703": {
       "file": "Diego Gomez France v Paraguay 4 July 2026-141 (cropped).jpg",
       "crop": {
@@ -15089,6 +18884,29 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q117041294": {
+      "file": "Matias Fernandez-Pardo Belgium v USA 6 July 2026-248.jpg",
+      "crop": {
+        "x": 0.2238,
+        "y": 0.0735,
+        "s": 0.6582
+      },
+      "face": {
+        "x": 0.3236537575721741,
+        "y": 0.18140915036201477,
+        "w": 0.2987985610961914,
+        "h": 0.1991880238056183
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-07-06 22:04:51",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q118473161": {
       "file": "Pau Cubarsí.jpg",
       "crop": {
@@ -15135,6 +18953,52 @@
       "approvedBy": "Alex",
       "approvedOn": "2026-12-04"
     },
+    "Q121422889": {
+      "file": "Victor Munoz France v Spain 7.24.26-017.jpg",
+      "crop": {
+        "x": 0.0812,
+        "y": 0,
+        "s": 0.821
+      },
+      "face": {
+        "x": 0.2667895555496216,
+        "y": 0.16195273399353027,
+        "w": 0.3236119747161865,
+        "h": 0.21576622128486633
+      },
+      "provenance": {
+        "how": "commons search",
+        "names": true,
+        "date": "2026-07-14 14:55:02",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q121829403": {
+      "file": "Luc de Fougerolles Canada v Qatar 18 June 2026-092.jpg",
+      "crop": {
+        "x": 0.1074,
+        "y": 0.0295,
+        "s": 0.798
+      },
+      "face": {
+        "x": 0.23701900243759155,
+        "y": 0.17095226049423218,
+        "w": 0.34638965129852295,
+        "h": 0.23090362548828125
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-18 17:57:25",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
     "Q122971833": {
       "file": "Ayyoub Bouaddi Morocco v Norway 7 June 2026-71 (cropped).jpg",
       "crop": {
@@ -15152,6 +19016,52 @@
         "how": "category",
         "names": true,
         "date": "2026-06-07 15:06:18",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q124745247": {
+      "file": "Robin Risser France v Morocco 9 July 2026-058.jpg",
+      "crop": {
+        "x": 0.3758,
+        "y": 0.0282,
+        "s": 0.292
+      },
+      "face": {
+        "x": 0.45233190059661865,
+        "y": 0.1498207449913025,
+        "w": 0.12337416410446167,
+        "h": 0.18532207608222961
+      },
+      "provenance": {
+        "how": "category",
+        "names": true,
+        "date": "2026-07-09 15:35:51",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q126436400": {
+      "file": "Gessime Yassine France v Morocco 9 July 2026-081.jpg",
+      "crop": {
+        "x": 0.0743,
+        "y": 0,
+        "s": 0.8262
+      },
+      "face": {
+        "x": 0.35126519203186035,
+        "y": 0.1538442075252533,
+        "w": 0.3410261869430542,
+        "h": 0.22729811072349548
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-07-09 15:57:52",
         "dateFits": true,
         "faces": 1
       },
@@ -15244,6 +19154,29 @@
         "how": "subcategory",
         "names": true,
         "date": "6 August 2025, 19:26:28",
+        "dateFits": true,
+        "faces": 1
+      },
+      "approvedBy": "Alex",
+      "approvedOn": "2026-12-04"
+    },
+    "Q133698867": {
+      "file": "Yan Diomande Cote D'Ivoire v Ecuador 14 June 2026-17 (cropped).jpg",
+      "crop": {
+        "x": 0.082,
+        "y": 0.0007,
+        "s": 0.8489
+      },
+      "face": {
+        "x": 0.28359341621398926,
+        "y": 0.1505160629749298,
+        "w": 0.36956197023391724,
+        "h": 0.2463616132736206
+      },
+      "provenance": {
+        "how": "P18",
+        "names": true,
+        "date": "2026-06-14 18:20:14",
         "dateFits": true,
         "faces": 1
       },
