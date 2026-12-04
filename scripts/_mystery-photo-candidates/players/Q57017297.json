@@ -471,5 +471,23 @@
   "clean": 0,
   "best": "Samu Chukwueze.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"samuel chukwueze\" filetype:bitmap filew:>499",
+   "\"samu chukwueze\" filetype:bitmap filew:>499"
+  ],
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: a joining word": 1,
+   "a scene, by its text": 4,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 1,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:52:38.367Z"
  }
 }
