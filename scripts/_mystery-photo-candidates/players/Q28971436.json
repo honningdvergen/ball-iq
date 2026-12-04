@@ -314,7 +314,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -33,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.335,
+     "sharp": 1486,
+     "quality": null,
+     "lum": 105,
+     "pitch": -14,
+     "faces": 1,
+     "facePx": 182
+    },
+    "face": {
+     "x": 0.2640688419342041,
+     "y": 0.1327904760837555,
+     "w": 0.364738404750824,
+     "h": 0.24306708574295044,
+     "conf": 0.8512507677078247
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -359,7 +386,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -9,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.084,
+     "sharp": 1339,
+     "quality": null,
+     "lum": 74,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 112
+    },
+    "face": {
+     "x": 0.36136412620544434,
+     "y": 0.1587231308221817,
+     "w": 0.22449809312820435,
+     "h": 0.14966200292110443,
+     "conf": 0.947500467300415
+    },
+    "crop": {
+     "x": 0.2238,
+     "y": 0.0367,
+     "s": 0.5345,
+     "side": 1782,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 81,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -404,7 +469,19 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -448,9 +525,31 @@
     "579 x 772: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T02:29:24.614Z"
+ "at": "2026-12-04T02:29:24.614Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:26:25.513Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Evan Ndicka Cote D'Ivoire v Ecuador 14 June 2026-19.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
