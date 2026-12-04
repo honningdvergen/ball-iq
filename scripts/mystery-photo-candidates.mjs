@@ -1114,6 +1114,7 @@ if (PHASE === 'sheet') {
     const r = heads.get(path);
     const whole = r?.ok && Number.isFinite(r.headTop) ? headCrop(r, { w: md.width, h: md.height }, r.yaw, { headTop: r.headTop }) : null;
     const k = whole?.ok ? whole : c.cloud.crop;
+    if (!k) return null;
     let src = path;
     const need = SHEET_PX / k.s, step = STEPS.find((w) => w >= need) || STEPS[STEPS.length - 1];
     const below = STEPS.filter((x) => x < (c.original?.w || 0)), w = below.length ? Math.min(step, below[below.length - 1]) : 0;
@@ -1143,16 +1144,26 @@ if (PHASE === 'sheet') {
     const t = pool.filter((x) => isTop(x.c, man)).sort((a, b) => topOld(a.c, man) - topOld(b.c, man) || facePxOrig(b.c) * b.c.cloud.measures.sharp - facePxOrig(a.c) * a.c.cloud.measures.sharp)[0];
     const g = t || pool.filter((x) => isGood(x.c, man)).sort(best)[0];
     const pick = g || pool.filter((x) => !x.how).sort((a, b) => a.c.cloud.rank - b.c.cloud.rank)[0];
+    // REVIEW=weak: for a player with nothing at the top level or the earlier bar, his
+    // least-turned clear one-face frame, struck or not, for Alex's eye (4 Dec 2026).
+    if (process.env.REVIEW === 'weak') {
+      if (t || g) continue;
+      const all = [...(man.candidates || []).map((c) => ({ c, how: '' })), ...(man.secondLook?.list || []).map((c) => ({ c, how: 'second look' }))]
+        .filter((x) => x.c.cloud?.measures?.faces === 1 && existsSync(thumbPath(id, x.c)) && facePxOrig(x.c) >= 120 && (x.c.cloud.measures.sharp || 0) >= 300 && inPlayingDays(x.c, man));
+      const w = all.sort((a, b) => Math.abs(a.c.cloud.measures.yaw) + Math.abs(a.c.cloud.measures.pitch ?? 0) - Math.abs(b.c.cloud.measures.yaw) - Math.abs(b.c.cloud.measures.pitch ?? 0) || b.c.cloud.measures.sharp - a.c.cloud.measures.sharp)[0];
+      if (w) picks.push({ id, man, c: w.c, how: w.how, top: false, good: false }); else none.push(man);
+      continue;
+    }
     if (pick) picks.push({ id, man, c: pick.c, how: pick.how, top: !!t, good: !!g }); else none.push(man);
   }
   // REVIEW=1: only the top-level frames, as Alex's approve/reject page.
-  if (process.env.REVIEW) { const kept = picks.filter((x) => (process.env.REVIEW === 'good' ? !x.top && x.good : x.top)); none.length = 0; picks.length = 0; picks.push(...kept); }
+  if (process.env.REVIEW) { const kept = picks.filter((x) => (process.env.REVIEW === 'weak' ? true : process.env.REVIEW === 'good' ? !x.top && x.good : x.top)); none.length = 0; picks.length = 0; picks.push(...kept); }
   measureHeads(picks.map((x) => thumbPath(x.id, x.c)));
   const tops = [], good = [], short = [];
   for (const x of picks) {
     const cut = await crop(x.id, x.c, 320);
     if (!cut) { none.push(x.man); continue; }
-    if (x.top) tops.push({ ...x, ...cut }); else if (x.good) good.push({ ...x, ...cut, why: topShort(x.c, x.man) }); else short.push({ ...x, ...cut, why: shortOf(x.c, x.man) || 'no thumbnail' });
+    if (x.top) tops.push({ ...x, ...cut }); else if (x.good) good.push({ ...x, ...cut, why: topShort(x.c, x.man) }); else short.push({ ...x, ...cut, why: x.c.cloud?.strike ? `${x.c.cloud.strike} (turn ${x.c.cloud.measures.yaw}°, tilt ${x.c.cloud.measures.pitch}°, sharp ${x.c.cloud.measures.sharp})` : shortOf(x.c, x.man) || 'no thumbnail' });
   }
   const order = (x, y) => ERAS.indexOf(x.man.era) - ERAS.indexOf(y.man.era) || x.man.rank - y.man.rank;
   tops.sort(order); good.sort(order); short.sort(order);
@@ -1174,8 +1185,8 @@ h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:22px;margin:28px 0
 <h2>Best we have, but not good enough (${short.length})</h2><p>Each player's best frame, and why it falls short. These need a better photo.</p><div class="g">${short.map((x) => card(x, x.why)).join('')}</div>
 <h2>No frame passes at all (${none.length})</h2><p>${none.map((x) => esc(x.name)).join(' · ')}</p></body></html>`;
   const sheetOut = `${WORK}/${process.env.SHEET_OUT || 'cloud-picks.html'}`;
-  const shown = process.env.REVIEW === 'good' ? good : tops;
-  writeFileSync(sheetOut, process.env.REVIEW ? reviewPage(shown, { esc, m, card, near: process.env.REVIEW === 'good' }) : html);
+  const shown = process.env.REVIEW === 'weak' ? short : process.env.REVIEW === 'good' ? good : tops;
+  writeFileSync(sheetOut, process.env.REVIEW ? reviewPage(shown, { esc, m, card, near: process.env.REVIEW === 'weak' ? 'weak' : process.env.REVIEW === 'good' }) : html);
   // With REVIEW, the review set beside it: per player the exact picture and
   // crop the page shows, in the shape apply-mystery-photo-approvals.mjs reads.
   if (process.env.REVIEW) {
@@ -1428,7 +1439,7 @@ function reviewPage(tops, { esc, m, near = false }) {
     const notes = [near ? x.why : '', x.how, topOld(x.c, x.man) ? `from ${yearOf(x.c.date) || 'no date'}: does he still look like this?` : ''].filter(Boolean);
     return `<article class="c${x.how ? ' look' : ''}" data-id="${esc(x.id)}" data-file="${esc(x.c.file)}" data-name="${esc(x.man.name)}"><a href="${esc(x.c.page)}" target="_blank" rel="noopener" title="Open on Commons"><img loading="lazy" alt="${esc(x.man.name)}" src="${x.src}"></a><h3>${esc(x.man.name)}${isNow(x.man) ? '<span class="tag">now</span>' : ''}</h3><p class="meta">${yearOf(x.c.date) || 'undated'} · circle ${x.px} px · turn ${m(x.c).yaw}° · tilt ${m(x.c).pitch}° · sharp ${m(x.c).sharp} · face ${Math.round(facePxOrig(x.c))} px</p>${notes.map((n) => `<p class="f">${esc(n)}</p>`).join('')}<div class="b"><button class="yes" data-v="yes" type="button">Approve</button><button class="no" data-v="no" type="button">Reject</button></div><div class="why" hidden>${['not him', 'bad crop', 'looks too old', 'not top level', 'other'].map((w) => `<button type="button" data-why="${w}">${w}</button>`).join('')}</div></article>`;
   };
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${near ? 'Mystery photo near-misses' : 'Mystery photo review'}</title>
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${near === 'weak' ? 'Mystery photo best we have' : near ? 'Mystery photo near-misses' : 'Mystery photo review'}</title>
 <style>:root{--bg:#e7e4df;--ink:#121110;--panel:#fff;--mute:#5b5650;--line:#d3cec7;--brick:#c8371e;--ok:#1f7a3f;--okbg:#e3f1e7;--nobg:#f6e3df}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531;--ok:#5cc985;--okbg:#18301f;--nobg:#3a1d17;--brick:#ee6a50}}
 :root[data-theme=dark]{--bg:#171513;--ink:#eeeae4;--panel:#221f1c;--mute:#a9a39b;--line:#3a3531;--ok:#5cc985;--okbg:#18301f;--nobg:#3a1d17;--brick:#ee6a50}
@@ -1447,8 +1458,8 @@ h1{font-size:28px;line-height:1.1;margin:24px 0 8px}h2{font-size:20px;margin:28p
 .why{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.why button{font-size:11.5px;padding:2px 8px}.why button[aria-pressed=true]{background:var(--brick);color:#fff;border-color:var(--brick)}
 .tag{display:inline-block;font-size:10px;padding:0 5px;border:1px solid var(--brick);color:var(--brick);border-radius:8px;margin-left:5px;vertical-align:middle;font-weight:400}
 .warn{color:var(--brick);font-weight:600}a{color:inherit}.hide{display:none}[hidden]{display:none!important}</style></head><body>
-<h1>${near ? 'Mystery photo near-misses' : 'Mystery photo review'}</h1>
-<p class="lead">${near ? `${tops.length} players whose best photo narrowly misses your top-level numbers (the red line says which check it misses). Your verdicts showed the numbers do not decide it: your eye does.` : `${tops.length} players have a photo at your top level.`} Approve or reject each one; your choices save as you tap, and I read them back from here. Tap a face to open it on Commons. A dashed red border means the photo came from a second look (its file name does not spell out his name), so check it is him. A red year line on a current player means an older photo: does he still look like this? Nothing goes live until you approve it, and approved photos still go to the Mac's import with the exact crop you see.</p>
+<h1>${near === 'weak' ? 'Mystery photo: best we have' : near ? 'Mystery photo near-misses' : 'Mystery photo review'}</h1>
+<p class="lead">${near === 'weak' ? `${tops.length} well-known players with nothing at your bar: each one's best frame on Commons, the least turned clear face, with the red line saying what is wrong. Approve only what you would be happy to show; for many of these there is nothing better on Commons.` : near ? `${tops.length} players whose best photo narrowly misses your top-level numbers (the red line says which check it misses). Your verdicts showed the numbers do not decide it: your eye does.` : `${tops.length} players have a photo at your top level.`} Approve or reject each one; your choices save as you tap, and I read them back from here. Tap a face to open it on Commons. A dashed red border means the photo came from a second look (its file name does not spell out his name), so check it is him. A red year line on a current player means an older photo: does he still look like this? Nothing goes live until you approve it, and approved photos still go to the Mac's import with the exact crop you see.</p>
 <div class="bar"><span class="n" id="count">0 of ${tops.length} decided</span><span class="s" id="split"></span><span class="s" id="state">Connecting…</span><div class="flt" role="group" aria-label="Show"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="open" aria-pressed="false">Undecided</button><button type="button" data-f="yes" aria-pressed="false">Approved</button><button type="button" data-f="no" aria-pressed="false">Rejected</button></div></div>
 ${groups.map((g) => `<section><h2>${esc(g.e)} (${g.xs.length})</h2><div class="g">${g.xs.map(card).join('')}</div></section>`).join('')}
 <script>
