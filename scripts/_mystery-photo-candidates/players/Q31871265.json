@@ -868,5 +868,19 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"timothy weah\" filetype:bitmap filew:>499"
+  ],
+  "found": 172,
+  "removed": {
+   "already in his list, or already set aside there": 149,
+   "file name: a joining word": 2,
+   "outside his category: his whole name not in its file name or title": 21
+  },
+  "added": 0,
+  "at": "2026-12-04T06:49:02.352Z"
  }
 }

@@ -40,5 +40,30 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Pierre-Emile Højbjerg.jpg",
+   "description: another player's last name",
+   "trafford"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pierre emile hojbjerg\" filetype:bitmap filew:>499"
+  ],
+  "found": 164,
+  "removed": {
+   "file name: another player's last name": 4,
+   "file name: a joining word": 1,
+   "file name: its name is about a club or a place, not him": 144,
+   "description: another player's last name": 1,
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 11,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T06:48:48.368Z"
  }
 }

@@ -340,18 +340,67 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "Joel Campbell - Costa Rica (2015).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Joel_Campbell_-_Costa_Rica_(2015).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Joel_Campbell_-_Costa_Rica_%282015%29.jpg/500px-Joel_Campbell_-_Costa_Rica_%282015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 696,
+    "original": false
+   },
+   "original": {
+    "w": 603,
+    "h": 839,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Joel_Campbell_-_Costa_Rica_%282015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Victor Araiza",
+   "date": "2015-07-19 17:47:10",
+   "object": "Joel Campbell - Costa Rica (2015)",
+   "desc": "Costa Rica national football team",
+   "cats": [
+    "Group photographs of Costa Rica national association football team",
+    "Group photographs of national association football teams in 2015"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "joelcampbellcostarica2015",
+   "photoNumber": null,
+   "query": "joel campbell",
+   "passed": [
+    "found by a search of all of Commons for \"joel campbell\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "603 x 839: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-03T18:12:51.519Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T05:13:22.024Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 1,
-  "clean": 0,
-  "best": "Joel Campbell.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"joel campbell\" filetype:bitmap filew:>499"
+  ],
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "file name: its name is about a club or a place, not him": 1,
+   "file name: another player's last name": 2,
+   "under 400 px, or very wide": 3,
+   "outside his category: his whole name not in its file name or title": 3,
+   "licence or author": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T06:49:22.319Z"
  }
 }

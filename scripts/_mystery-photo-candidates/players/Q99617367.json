@@ -266,5 +266,21 @@
   "clean": 0,
   "best": "Francisco Conceição.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"francisco conceicao\" filetype:bitmap filew:>499"
+  ],
+  "found": 26,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "file name: a joining word": 4,
+   "file name: another player's last name": 7,
+   "outside his category: his whole name not in its file name or title": 9,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:49:08.354Z"
  }
 }
