@@ -336,3 +336,13 @@ html.biq-cb .wd-ct.is-yellow{background:#85C0F9;color:#04203A;-webkit-text-fill-
   @media (max-height:700px){.rc-pic .wd-cg.is-tall{--cap:40px;}}
 }
 .rc-pic .wd-cg .wd-ct:not(.is-green):not(.is-yellow){background:rgba(0,0,0,0.42);color:rgba(255,255,255,0.9);-webkit-text-fill-color:rgba(255,255,255,0.9);}
+/* THE SCORE OVER THE GRID (4 Dec 2026, Alex on the finished card: too much
+   room above the grid, and the score in the top left "not really sitting
+   right"). Every other part of Footle's card is centred (the grid, the answer,
+   the button), so the score and its verdict are centred over the grid too, the
+   verdict standing on the number's foot, and the grid comes 12px closer.
+   Footle's card only (.is-footle, set by FootballWordle's card through
+   DailyDone); a plain class, since old phones lack the parent selector. */
+.rc.is-footle .rc-hero:not(.is-name){justify-content:center;align-items:flex-end;min-height:0;}
+.rc.is-footle .rc-hero:not(.is-name) .rc-say{padding-bottom:5px;}
+.rc.is-footle .rc-pic{margin-top:14px;}

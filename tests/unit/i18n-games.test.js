@@ -8,6 +8,11 @@
 //     markup the same scenarios produced on main before step 3 (d5d4cbc7). Do
 //     not regenerate the golden to make this pass: a diff here IS an English
 //     regression.
+//     INTENDED CHANGE, 4 Dec 2026 (Alex on the finished Footle card: the score sits
+//     centred over the grid). Footle's result card gains the class is-footle, so its
+//     section reads class="rc is-bare is-footle". Only the five Footle cards moved;
+//     the golden was edited by replacing exactly that string, nothing else.
+//
 //     INTENDED CHANGE, 2 Dec 2026 (the won finishes, design session batch 2; Alex: "yes build them
 //     all"). Twelve entries were replaced, and only those, each proven to equal the old entry with
 //     these rules applied: a won Footle's and Trail's "The answer was X" / "It was X" note became
