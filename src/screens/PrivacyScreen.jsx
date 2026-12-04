@@ -47,9 +47,9 @@ export const PrivacyScreen = React.memo(function PrivacyScreen({ onClose }) {
     }}>
       <div style={{
         position: "sticky", top: 0,
-        background: "rgba(11,12,16,0.95)",
-        backdropFilter: "blur(12px)",
-        WebkitBackdropFilter: "blur(12px)",
+        // Opaque, in the page colour, over its hairline: at 95% the big title
+        // scrolled under it showed through as a ghost (round 11, 4 Dec 2026).
+        background: "var(--bg)",
         borderBottom: "1px solid var(--border2)",
         // Phase 6a Item 1: safe-area-inset-top so the back button isn't
         // hidden behind the iOS status bar / notch in PWA standalone mode.
