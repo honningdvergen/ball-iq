@@ -2069,7 +2069,7 @@ export default {
   'rt.aria': 'Valora {app}',
   'rt.enjoying': '¿Te gusta {app}?',
   'rt.sub': 'Nos encantaría saber qué tal te va.',
-  'rt.loving': '¡Me encanta! 😄',
+  'rt.loving': 'Me encanta', // No emoji, no exclamation, as the English (4 Dec 2026). Not yet read by a native reviewer.
   'rt.mailSubject': 'Opinión sobre {app}',
   'rt.mailBody': '¿Qué podría mejorar?\n\n',
   'rt.thanks': 'Gracias: cuéntanos qué podemos arreglar',
@@ -2077,7 +2077,7 @@ export default {
   'rt.glad': '¡Qué bien que te guste!',
   'rt.gladSub': 'Una valoración rápida ayuda a otros aficionados a encontrar la app, ¡y solo son 5 segundos!',
   'rt.search': 'Busca «{app}» en la App Store o en Google Play',
-  'rt.rate': 'Valorar {app} ⭐',
+  'rt.rate': 'Valorar {app}',
   'rt.later': 'Quizá luego',
   'lr.aria': 'Confirmar la salida de la sala',
   'lr.title': '¿Salir de la sala?',
