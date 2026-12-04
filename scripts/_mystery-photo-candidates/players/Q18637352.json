@@ -737,5 +737,15 @@
   "clean": 4,
   "best": "Eric Bailly in 2023 (cropped).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18637352 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "already in his list, or already set aside there": 10
+  },
+  "added": 0,
+  "at": "2026-12-04T23:04:41.295Z"
  }
 }
