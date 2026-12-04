@@ -50,6 +50,16 @@
    "Kehl 2012-07-04 001 (cropped).jpg",
    "its text names another player",
    "\"neven subotic\""
+  ],
+  [
+   "2016209185653 2016-07-27 Champions for Charity - Sven - 1D X - 0116 - DV3P4709 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209185938 2016-07-27 Champions for Charity - Sven - 1D X - 0265 - DV3P4858 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
   ]
  ],
  "candidates": [
@@ -347,5 +357,18 @@
   "clean": 1,
   "best": "Sebastian Kehl.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q141354 filetype:bitmap filew:>499",
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "a scene, by its name": 2,
+   "under 400 px, or very wide": 1,
+   "description: another player's last name": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:29:15.980Z"
  }
 }

@@ -519,5 +519,16 @@
   "clean": 1,
   "best": "2016-02-01 1054 Christoph Metzelder (cropped).JPG",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q152984 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:29:21.965Z"
  }
 }
