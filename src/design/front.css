@@ -86,6 +86,8 @@ button.fd-signin{border:0;background:none;font-family:inherit;cursor:pointer;-we
 .fd-hero-badges{display:inline-flex;flex-wrap:wrap;gap:8px}
 
 /* date line */
+/* A /#clubs link lands the section below the 57px sticky header. */
+.fd-sec[id]{scroll-margin-top:72px}
 .fd-date{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;padding:20px 0 6px;scroll-margin-top:72px}
 .fd-date-d{font-size:15px;font-weight:700;letter-spacing:-.01em}
 .fd-date-eds{font-size:13.5px;color:var(--t3)}
