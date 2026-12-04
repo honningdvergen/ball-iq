@@ -1813,5 +1813,24 @@
   },
   "added": 0,
   "at": "2026-12-04T07:35:00.133Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 343,
+  "removed": {
+   "a scene, by its name": 3,
+   "already in his lists": 327,
+   "shown for another player": 2,
+   "description: another player's last name": 2,
+   "also in another person's category": 6,
+   "dated before he was 15": 2,
+   "face: a scene, not a portrait (\"Supporters\")": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:35:06.123Z",
+  "sharpFloor": 600
  }
 }

@@ -106,5 +106,105 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:34:58.888Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 18,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 4,
+   "description: another player's last name": 5,
+   "under 400 px, or very wide": 1,
+   "face: profile: not facing the camera": 3
+  },
+  "measured": 4,
+  "kept": 1,
+  "list": [
+   {
+    "order": 2,
+    "file": "Gio Reyna Belgium v USA 6 July 2026-193.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gio_Reyna_Belgium_v_USA_6_July_2026-193.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Gio_Reyna_Belgium_v_USA_6_July_2026-193.jpg/500px-Gio_Reyna_Belgium_v_USA_6_July_2026-193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 750,
+     "original": false
+    },
+    "original": {
+     "w": 3333,
+     "h": 5000,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gio_Reyna_Belgium_v_USA_6_July_2026-193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "date": "2026-07-06 21:25:59",
+    "object": "Gio Reyna Belgium v USA 6 July 2026-193",
+    "desc": "Gio Reyna during Belgium v United States at the 2026 FIFA World Cup",
+    "cats": [
+     "2026 FIFA World Cup Match 94, United States v Belgium",
+     "Giovanni Reyna",
+     "WikiPortraits at 2026 FIFA World Cup (Belgium v United States, 6 July 2026)"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Giovanni Reyna"
+     ]
+    ],
+    "photoKey": "gioreynabelgiumvusa6july2026193",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Giovanni Reyna\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2026, after he was 15",
+     "3333 x 5000: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 22,
+      "roll": -1,
+      "eyes": 2,
+      "noseOffset": 0.192,
+      "sharp": 2919,
+      "quality": null,
+      "lum": 97,
+      "faceShare": 0.42,
+      "pitch": 5,
+      "faces": 1,
+      "facePx": 121
+     },
+     "face": {
+      "x": 0.37453997135162354,
+      "y": 0.15957222878932953,
+      "w": 0.24127304553985596,
+      "h": 0.16084356606006622,
+      "conf": 0.8693633079528809
+     },
+     "crop": {
+      "x": 0.1621,
+      "y": 0.0284,
+      "s": 0.5745,
+      "side": 1915,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 69,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T08:34:18.073Z",
+  "sharpFloor": 600
  }
 }

@@ -142,5 +142,114 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:35:02.158Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 33,
+  "removed": {
+   "already in his lists": 3,
+   "not a picture": 3,
+   "shown for another player": 1,
+   "also in another person's category": 9,
+   "under 400 px, or very wide": 10,
+   "no standard-width thumbnail": 2,
+   "face: no face": 2,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 5,
+  "kept": 1,
+  "list": [
+   {
+    "order": 3,
+    "file": "토트넘-유벤투스 이적설에 직접 답한 김민재 1m 42s.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%ED%86%A0%ED%8A%B8%EB%84%98-%EC%9C%A0%EB%B2%A4%ED%88%AC%EC%8A%A4_%EC%9D%B4%EC%A0%81%EC%84%A4%EC%97%90_%EC%A7%81%EC%A0%91_%EB%8B%B5%ED%95%9C_%EA%B9%80%EB%AF%BC%EC%9E%AC_1m_42s.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%ED%86%A0%ED%8A%B8%EB%84%98-%EC%9C%A0%EB%B2%A4%ED%88%AC%EC%8A%A4_%EC%9D%B4%EC%A0%81%EC%84%A4%EC%97%90_%EC%A7%81%EC%A0%91_%EB%8B%B5%ED%95%9C_%EA%B9%80%EB%AF%BC%EC%9E%AC_1m_42s.jpg/500px-%ED%86%A0%ED%8A%B8%EB%84%98-%EC%9C%A0%EB%B2%A4%ED%88%AC%EC%8A%A4_%EC%9D%B4%EC%A0%81%EC%84%A4%EC%97%90_%EC%A7%81%EC%A0%91_%EB%8B%B5%ED%95%9C_%EA%B9%80%EB%AF%BC%EC%9E%AC_1m_42s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 667,
+     "original": false
+    },
+    "original": {
+     "w": 1159,
+     "h": 1546,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/%ED%86%A0%ED%8A%B8%EB%84%98-%EC%9C%A0%EB%B2%A4%ED%88%AC%EC%8A%A4_%EC%9D%B4%EC%A0%81%EC%84%A4%EC%97%90_%EC%A7%81%EC%A0%91_%EB%8B%B5%ED%95%9C_%EA%B9%80%EB%AF%BC%EC%9E%AC_1m_42s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 3.0",
+    "author": "GOAL TV",
+    "date": "2021-06-07",
+    "object": "토트넘-유벤투스 이적설에 직접 답한 김민재 1m 42s",
+    "desc": "#토트넘#유벤투스#김민재#국가대표 광고 및 비즈니스 문의: alex.kim@goal.com 골닷컴 코리아 : http://www.goal.com/kr GOAL TV 유튜브 : https://www.youtube.com/goaltvkorea GOAL TV 네이버TV : https://tv.naver.com/goalkorea GOAL TV 아프리카TV : http://bj.afreecatv.com/garosugoal10 골닷컴 코리아 인스타그램 : https://www.instagram.com/goal_korea/ 골닷컴 코리아 페이스북 : https://www.facebook.com/GoalKorea/",
+    "cats": [
+     "Association football players from South Korea in 2021",
+     "Black coordination",
+     "Black sweatshirts",
+     "Kim Min-jae (footballer) in 2021",
+     "Male sportspeople with black hair in South Korea",
+     "Men looking left",
+     "Men wearing black shirts",
+     "Sportspeople from South Korea in 2021"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Kim Min-jae (footballer)",
+      "Kim Min-jae (footballer) in 2021"
+     ]
+    ],
+    "photoKey": "1m42s",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Kim Min-jae (footballer) in 2021\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2021, after he was 15",
+     "1159 x 1546: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -3,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.025,
+      "sharp": 1302,
+      "quality": null,
+      "lum": 82,
+      "faceShare": 0.443,
+      "pitch": -2,
+      "faces": 1,
+      "facePx": 222
+     },
+     "face": {
+      "x": 0.24203051626682281,
+      "y": 0.17957958579063416,
+      "w": 0.44318145513534546,
+      "h": 0.33217063546180725,
+      "conf": 0.7842047214508057
+     },
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "s": 1,
+      "side": 1159,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 85,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T08:36:14.180Z",
+  "sharpFloor": 600
  }
 }

@@ -1816,5 +1816,21 @@
   },
   "added": 0,
   "at": "2026-12-04T07:35:00.547Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 92,
+  "removed": {
+   "already in his lists": 66,
+   "also in another person's category": 23,
+   "under 400 px, or very wide": 1,
+   "face: no face": 2
+  },
+  "measured": 2,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:35:20.092Z",
+  "sharpFloor": 600
  }
 }
