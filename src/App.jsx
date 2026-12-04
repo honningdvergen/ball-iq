@@ -1963,7 +1963,7 @@ function DailySocialProof({ score, total }) {
       <div style={{ display: "flex", alignItems: "baseline", gap: 12, marginBottom: 4 }}>
         <div style={{
           fontSize: 48,
-          fontWeight: 900,
+          fontWeight: 800,
           letterSpacing: -2,
           color: "var(--t1)",
           lineHeight: 1,
@@ -2118,7 +2118,7 @@ function ResetPasswordOverlay() {
     <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,zIndex:1200,background:"var(--bg)",display:"flex",alignItems:"center",justifyContent:"center",padding:20}}>
       <div style={{width:"100%",maxWidth:360,textAlign:"center"}}>
         <span className={`mark-well${done ? " is-grn" : ""}`} style={{marginBottom:14}} aria-hidden="true">{done ? <Check size={24} strokeWidth={2.2} /> : <KeyRound size={24} strokeWidth={2.2} />}</span>
-        <div style={{fontSize:20,fontWeight:900,color:"var(--t1)",marginBottom:6}}>{done ? tl("ap.pwUpdated") : tl("ap.pwSet")}</div>
+        <div style={{fontSize:20,fontWeight:800,color:"var(--t1)",marginBottom:6}}>{done ? tl("ap.pwUpdated") : tl("ap.pwSet")}</div>
         {done ? (
           <div style={{fontSize:14,color:"var(--t2)"}}>{tl("ap.pwWelcome")}</div>
         ) : (
@@ -7895,7 +7895,7 @@ function AppInner() {
           <div style={{position:"fixed",top:0,right:0,bottom:0,left:0,inset:0,background:"rgba(0,0,0,0.75)",zIndex:998,display:"flex",alignItems:"flex-end",animation:"fadeIn 0.2s ease"}} onClick={cancelShareName}>
             <div ref={shareNameRef} tabIndex={-1} role="dialog" aria-modal="true" aria-label={t("sn.aria")} style={{width:"100%",maxHeight:"85vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:"var(--bg)",borderRadius:"20px 20px 0 0",padding:"28px 24px calc(40px + env(safe-area-inset-bottom, 34px))",textAlign:"center",animation:"slideUp 0.3s cubic-bezier(0.22,1,0.36,1)"}} onClick={e => e.stopPropagation()}>
               <div style={{marginBottom:12}}><span className="mark-well is-grn" aria-hidden="true"><Share size={22} strokeWidth={2.2} /></span></div>
-              <div style={{fontSize:20,fontWeight:900,marginBottom:8,color:"var(--t1)"}}>{t("sn.title")}</div>
+              <div style={{fontSize:20,fontWeight:800,marginBottom:8,color:"var(--t1)"}}>{t("sn.title")}</div>
               <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.6,marginBottom:20}}>
                 {rich(t("sn.body"), { b: <b style={{color:"var(--t1)"}}>{t("sn.quote", { n: dailyScore || 0 })}</b> })}
               </div>
@@ -8035,7 +8035,7 @@ function AppInner() {
               <div aria-hidden="true" style={{width:56,height:56,borderRadius:16,margin:"0 auto 12px",display:"flex",alignItems:"center",justifyContent:"center",background:"rgba(88,204,2,0.14)",border:"1px solid rgba(88,204,2,0.30)"}}>
                 <Trophy size={26} strokeWidth={2.25} color="#58CC02" />
               </div>
-              <div style={{fontSize:20,fontWeight:900,color:"var(--t1)",marginBottom:6}}>
+              <div style={{fontSize:20,fontWeight:800,color:"var(--t1)",marginBottom:6}}>
                 {pendingChallenge.name ? t("ch.scored", { name: pendingChallenge.name, n: pendingChallenge.score }) : t("ch.friendScored", { n: pendingChallenge.score })}
               </div>
               <div style={{fontSize:14,color:"var(--t2)",lineHeight:1.5,marginBottom:20}}>
@@ -8099,7 +8099,7 @@ function AppInner() {
               <div style={{fontSize:44,marginBottom:8}} aria-hidden="true">
                 {challengeResult.mine > challengeResult.theirs ? "🏆" : challengeResult.mine === challengeResult.theirs ? "🤝" : "😤"}
               </div>
-              <div style={{fontSize:20,fontWeight:900,color:"var(--t1)",marginBottom:16}}>
+              <div style={{fontSize:20,fontWeight:800,color:"var(--t1)",marginBottom:16}}>
                 {challengeResult.mine > challengeResult.theirs ? t("ch.beat", { name: challengeResult.name || t("ch.yourFriendLc") })
                   : challengeResult.mine === challengeResult.theirs ? t("ch.level", { name: challengeResult.name || t("ch.yourFriendLc") })
                   : t("ch.takes", { name: challengeResult.name || t("ts.yourFriend") })}
@@ -8107,13 +8107,13 @@ function AppInner() {
               <div style={{display:"flex",flexDirection:"column",gap:8,marginBottom:20}}>
                 <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",padding:"12px 14px",background:"var(--s2)",border:"1px solid var(--border)",borderRadius:12}}>
                   <span style={{fontSize:14,fontWeight:700,color:"var(--t1)"}}>{t("mp.youCap")}</span>
-                  <span style={{fontSize:16,fontWeight:900,color:"var(--t1)"}}>{challengeResult.mine}/7</span>
+                  <span style={{fontSize:16,fontWeight:800,color:"var(--t1)"}}>{challengeResult.mine}/7</span>
                 </div>
                 <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",padding:"12px 14px",background:"var(--s2)",border:"1px solid var(--border)",borderRadius:12}}>
                   <span style={{fontSize:14,fontWeight:700,color:"var(--t2)"}}>
                     {challengeResult.name || t("ts.yourFriend")}{challengeResult.yesterday ? t("ch.yesterdayScore") : ""}
                   </span>
-                  <span style={{fontSize:16,fontWeight:900,color:"var(--t2)"}}>{challengeResult.theirs}/7</span>
+                  <span style={{fontSize:16,fontWeight:800,color:"var(--t2)"}}>{challengeResult.theirs}/7</span>
                 </div>
               </div>
               <button
@@ -8164,7 +8164,7 @@ function AppInner() {
                 {levelUpOverlay.Icon && <levelUpOverlay.Icon size={80} strokeWidth={1.6} color="var(--gold)" />}
               </div>
               <div style={{fontSize:14,color:"var(--gold)",fontWeight:700,letterSpacing:0.3,marginBottom:8}}>{t("lu.promoted")}</div>
-              <div style={{fontSize:32,fontWeight:900,color:"#fff",letterSpacing:"-0.5px",marginBottom:12}}>{levelName(levelUpOverlay.name)}</div>
+              <div style={{fontSize:32,fontWeight:800,color:"#fff",letterSpacing:"-0.5px",marginBottom:12}}>{levelName(levelUpOverlay.name)}</div>
               <div style={{fontSize:14,color:"rgba(255,255,255,0.6)"}}>{t("lu.keep")}</div>
             </div>
             <button onClick={() => setLevelUpOverlay(null)} style={{marginTop:40,minHeight:44,padding:"12px 32px",background:"var(--accent)",color:"var(--grn-ink)",border:"none",borderRadius:999,boxShadow:"0 8px 22px -8px rgba(88,204,2,0.55)",fontSize:15,fontWeight:700,fontFamily:"inherit",cursor:"pointer"}}>{t("lu.go")}</button>

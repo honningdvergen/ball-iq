@@ -176,7 +176,7 @@ html.is-android .dr-take { padding-bottom: var(--foot-clear); }
 /* The season. */
 .dr-season { padding: 14px 4px 20px; animation: drRise 260ms ease-out both; }
 .dr-record { display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.dr-record-n { font-size: 52px; line-height: 1; font-weight: 900; letter-spacing: -0.03em; color: var(--t1); font-variant-numeric: tabular-nums; }
+.dr-record-n { font-size: 52px; line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: var(--t1); font-variant-numeric: tabular-nums; }
 .dr-record-n i { font-style: normal; color: var(--t3); margin: 0 2px; font-weight: 700; }
 .dr-record-l { font-size: 12.5px; font-weight: 600; color: var(--t3); }
 .dr-ticker {
@@ -189,7 +189,7 @@ html.is-android .dr-take { padding-bottom: var(--foot-clear); }
 .dr-ticker i.is-l { background: var(--red, #FF4747); }
 .dr-tick-note { margin-top: 2px; text-align: center; font-size: 12px; color: var(--t3); font-variant-numeric: tabular-nums; }
 .dr-final { margin-top: 12px; text-align: center; animation: drRise 260ms ease-out both; }
-.dr-points { font-size: 30px; line-height: 1; font-weight: 900; color: var(--dr); font-variant-numeric: tabular-nums; }
+.dr-points { font-size: 30px; line-height: 1; font-weight: 800; color: var(--dr); font-variant-numeric: tabular-nums; }
 .dr-points small { font-size: 16px; font-weight: 800; color: var(--t2); }
 .dr-goals { margin-top: 5px; font-size: 13px; color: var(--t2); font-variant-numeric: tabular-nums; }
 .dr-par { margin-top: 3px; font-size: 12.5px; color: var(--t3); font-variant-numeric: tabular-nums; }

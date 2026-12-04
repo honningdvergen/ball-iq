@@ -199,8 +199,8 @@ function MatePageName({ name, color }) {
   const [el, fits] = useOneLineFits(name);
   return (
     <div ref={el} style={fits
-      ? { fontSize: 30, fontWeight: 900, color, letterSpacing: "-0.02em", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }
-      : { fontSize: 24, fontWeight: 900, color, letterSpacing: "-0.02em", lineHeight: 1.15, textWrap: "balance", overflowWrap: "anywhere" }}>
+      ? { fontSize: 30, fontWeight: 800, color, letterSpacing: "-0.02em", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }
+      : { fontSize: 24, fontWeight: 800, color, letterSpacing: "-0.02em", lineHeight: 1.15, textWrap: "balance", overflowWrap: "anywhere" }}>
       {name}
     </div>
   );
@@ -2151,7 +2151,7 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
             <div onClick={(e) => e.stopPropagation()}
                  style={{ position: "relative", background: pal.bg, border: `1.5px solid ${pal.accent}66`, borderRadius: 22, padding: "20px 22px 18px", width: "100%", maxWidth: 340, boxShadow: "0 20px 60px rgba(0,0,0,0.6)" }}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 14 }}>
-                <span style={{ fontSize: 10, fontWeight: 900, letterSpacing: 2, color: pal.accent, border: `1px solid ${pal.accent}66`, borderRadius: 999, padding: "3px 9px" }}>{t("pf.EXAMPLE")}</span>
+                <span style={{ fontSize: 10, fontWeight: 800, letterSpacing: 2, color: pal.accent, border: `1px solid ${pal.accent}66`, borderRadius: 999, padding: "3px 9px" }}>{t("pf.EXAMPLE")}</span>
                 <button type="button" onClick={dismissSample} aria-label={t("pf.close")}
                         style={{ width: 44, height: 44, margin: "-6px -8px -6px 0", borderRadius: 999, border: "none", background: "rgba(255,255,255,0.10)", color: pal.text, fontSize: 16, fontWeight: 800, fontFamily: "inherit", cursor: "pointer", lineHeight: 1, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>&#10005;</button>
               </div>
@@ -2161,10 +2161,10 @@ function ProfileScreenImpl({ profile, setProfile, stats, xp, loginStreak, bestLo
                       line carries the tier and nothing sits under the number.
                       The example kept "OVERALL" and "GOLD" below it for a day
                       after the card itself lost them. */}
-                  <div style={{ fontSize: 10, fontWeight: 900, letterSpacing: 2.6, color: pal.text }}>
+                  <div style={{ fontSize: 10, fontWeight: 800, letterSpacing: 2.6, color: pal.text }}>
                     <span style={{ opacity: 0.5 }}>BALL IQ</span><span aria-hidden="true" style={{ opacity: 0.35 }}> · </span><span style={{ color: pal.accent }}>{tierName("gold")}</span>
                   </div>
-                  <div style={{ fontSize: 64, fontWeight: 900, color: pal.accent, lineHeight: 1.02, letterSpacing: -3, marginTop: 6, fontVariantNumeric: "tabular-nums" }}>85</div>
+                  <div style={{ fontSize: 64, fontWeight: 800, color: pal.accent, lineHeight: 1.02, letterSpacing: -3, marginTop: 6, fontVariantNumeric: "tabular-nums" }}>85</div>
                 </div>
                 {/* A line icon in the tier's colour, like every other icon on
                     this screen. It was the trophy emoji, drawn by the phone's

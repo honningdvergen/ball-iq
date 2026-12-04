@@ -612,6 +612,10 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // INTENDED CHANGE, 4 Dec 2026 (round 11: the league picker's code loses its tracking). One entry
 // moved, "profile: league picker open". The rule, exact: the seven code discs drop
 // "letter-spacing:0.02em". At Larger Text "LIGA" measured 31.9px in the 32px disc with it.
+// INTENDED CHANGE, 4 Dec 2026 (round 11, type group 1: weight 900 is not in the type scale and
+// becomes 800). The rule, exact: 'font-weight:900' becomes 'font-weight:800'. 28 entries (twelve
+// Profile, seven friend, nine Settings), 86 weights. The old golden rewritten by it equals the new
+// render byte for byte. The Hot Streak results keep 900: that screen is not this round's to touch.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

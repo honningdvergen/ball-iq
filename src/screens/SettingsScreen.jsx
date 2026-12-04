@@ -459,7 +459,7 @@ function SettingsScreenImpl({ settings, onUpdate, onClearStats, onClearSeen, onB
               style={{width:56,height:56,borderRadius:14,marginBottom:8,display:"block",marginLeft:"auto",marginRight:"auto"}}
             />
             <div className="about-card-meta-wrap">
-              <div className="about-card-name" style={{fontSize:24,fontWeight:900,color:"var(--t1)",letterSpacing:"-0.4px"}}>Ball <em style={{color:"var(--accent)",fontStyle:"normal"}}>IQ</em></div>
+              <div className="about-card-name" style={{fontSize:24,fontWeight:800,color:"var(--t1)",letterSpacing:"-0.4px"}}>Ball <em style={{color:"var(--accent)",fontStyle:"normal"}}>IQ</em></div>
               <div style={{fontSize:13,color:"var(--t2)",marginTop:4}}>{t("st.tagline")}</div>
               {/* 1.1: real installed build version (no more stale "1.0.0 BETA"). */}
               <div style={{fontSize:12,color:"var(--t3)",marginTop:3}}>v{appVer}</div>

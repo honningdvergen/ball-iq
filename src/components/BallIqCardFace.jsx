@@ -124,7 +124,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
               looks a bit awkward like that"); the card's colour already says the
               tier, the word is kept for saying aloud and for eyes that cannot
               tell the tones apart. */}
-          <div style={{ fontSize: k(10, 11), fontWeight: k(900, 800), letterSpacing: k(3.4, "0.3em"), lineHeight: k(undefined, 1), color: pal.text }}>
+          <div style={{ fontSize: k(10, 11), fontWeight: 800, letterSpacing: k(3.4, "0.3em"), lineHeight: k(undefined, 1), color: pal.text }}>
             <span style={{ opacity: 0.5 }}>BALL IQ</span>
             {played ? <><span style={{ opacity: 0.35 }}> · </span><span style={{ color: pal.accent }}>{tierName(card.tier)}</span></> : null}
           </div>
@@ -146,7 +146,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
                   card was three labels round one number. Alex: "does overall
                   need to be there? it is kind of obvious". "BALL IQ" above
                   names the number and now carries the tier. Two lines shorter. */}
-              <div style={{ fontSize: k(86, 92), fontWeight: 900, color: pal.accent, lineHeight: k(1.02, 0.9), letterSpacing: k(-4, "-0.05em"), marginTop: k(6, 10), fontVariantNumeric: "tabular-nums" }}>{card.overall}</div>
+              <div style={{ fontSize: k(86, 92), fontWeight: 800, color: pal.accent, lineHeight: k(1.02, 0.9), letterSpacing: k(-4, "-0.05em"), marginTop: k(6, 10), fontVariantNumeric: "tabular-nums" }}>{card.overall}</div>
               {/* A gold number on a short record: say when the card turns, so the
                   hold reads as a goal and not as gold that failed to arrive. */}
               {card.goldIn > 0 && (
@@ -162,7 +162,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
                   optical height. */}
               {/* Still read as a skeleton bar on the simulator on 27 Oct, at
                   58px too. A question mark says "not known yet" at any size. */}
-              <div style={{ fontSize: 72, fontWeight: 900, color: pal.text, opacity: 0.3, lineHeight: 88 / 72, marginTop: 6 }} aria-label={t("cf.noRating")}>?</div>
+              <div style={{ fontSize: 72, fontWeight: 800, color: pal.text, opacity: 0.3, lineHeight: 88 / 72, marginTop: 6 }} aria-label={t("cf.noRating")}>?</div>
               {/* "UNRATED" over six blank dashes is the first thing a new
                   player sees on their OWN profile, and it reads as broken
                   rather than as something to earn. The card is the app's
@@ -175,7 +175,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
                   the guard that stops a rating appearing after one answer. */}
               {answered ? (
                 <div style={{ marginTop: 10, display: "flex", flexDirection: "column", alignItems: "center", gap: 5 }}>
-                  <div style={{ fontSize: 11, fontWeight: 900, letterSpacing: 1.4, color: pal.text, opacity: 0.7 }}>
+                  <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: 1.4, color: pal.text, opacity: 0.7 }}>
                     {rich(t("cf.more", { count: MIN_RATED_ANSWERS - answered }), { n: MIN_RATED_ANSWERS - answered })}
                   </div>
                   <div aria-hidden="true" style={{ width: 108, height: 4, borderRadius: 999, background: tint(pal.text, 0.18), overflow: "hidden" }}>
@@ -183,7 +183,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
                   </div>
                 </div>
               ) : (
-                <div style={{ fontSize: 11, fontWeight: 900, letterSpacing: 1.4, color: pal.text, opacity: 0.7, marginTop: 10 }}>
+                <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: 1.4, color: pal.text, opacity: 0.7, marginTop: 10 }}>
                   {rich(t("cf.answer"), { n: MIN_RATED_ANSWERS })}
                 </div>
               )}
@@ -263,13 +263,13 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
             }}>
               <span aria-hidden="true" style={{ width: 8, height: 8, borderRadius: "50%", flexShrink: 0, background: lift(r.color) }} />
               <span style={{ flex: 1, minWidth: 0, fontSize: lab.size, fontWeight: k(800, 700), letterSpacing: lab.tracking, color: pal.text, opacity: k(0.72, 0.62), overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-                {r.abbr}{pickable ? <span role="img" aria-label={t("cf.change", { c: compName(r) })} style={{ opacity: 0.55, marginLeft: k(5, "var(--bq-chev, 5px)"), fontWeight: 900 }}>›</span> : null}
+                {r.abbr}{pickable ? <span role="img" aria-label={t("cf.change", { c: compName(r) })} style={{ opacity: 0.55, marginLeft: k(5, "var(--bq-chev, 5px)"), fontWeight: 800 }}>›</span> : null}
               </span>
               {has ? (
-                <span style={{ fontSize: k(21, 16), fontWeight: k(900, 800), color: r.rating === best ? pal.accent : pal.text, opacity: r.rating === best ? 1 : k(0.92, 1), fontVariantNumeric: "tabular-nums" }}>{r.rating}</span>
+                <span style={{ fontSize: k(21, 16), fontWeight: 800, color: r.rating === best ? pal.accent : pal.text, opacity: r.rating === best ? 1 : k(0.92, 1), fontVariantNumeric: "tabular-nums" }}>{r.rating}</span>
               ) : soft ? (
                 <span aria-label={t("cf.prov", { c: compName(r), r: r.rating, n: r.answered, min: MIN_RATED_ANSWERS })}
-                  style={{ fontSize: k(21, 16), fontWeight: k(900, 800), color: pal.text, opacity: 0.45, fontVariantNumeric: "tabular-nums" }}>{r.rating}</span>
+                  style={{ fontSize: k(21, 16), fontWeight: 800, color: pal.text, opacity: 0.45, fontVariantNumeric: "tabular-nums" }}>{r.rating}</span>
               ) : (
                 /* A short rule, not an em-dash: at this size a dash beside a
                    label reads as a hyphen. This reads as an empty slot. */

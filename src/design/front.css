@@ -124,7 +124,7 @@ button.fd-signin{border:0;background:none;font-family:inherit;cursor:pointer;-we
    6-letter teaser gets a hair wider rather than squashing the letters. */
 /* Footle's chip is the app's own mark: F on the green tile (HomeScreen's
    .fh-tile-green). Replaced the 38px mini worked-example grid on 2026-09-05. */
-.fd-card.fd-daily .fd-card-ic.fd-fmark,.fd-card-ic.fd-fmark{background:var(--grn);border-color:transparent;color:var(--grn-ink);font-weight:900;font-size:21px;letter-spacing:-.02em;line-height:1}
+.fd-card.fd-daily .fd-card-ic.fd-fmark,.fd-card-ic.fd-fmark{background:var(--grn);border-color:transparent;color:var(--grn-ink);font-weight:800;font-size:21px;letter-spacing:-.02em;line-height:1}
 /* ⚠️ Three classes on purpose: the per-mode tint below (.fd-daily .fd-card-ic,
    colour-mixed from --mode) ties a two-class selector and comes later, so the
    first cut of this rule lost and the F painted white on a transparent tile

@@ -184,7 +184,7 @@ body.biq-web.in-focused-play .wd-grid{--wd-chrome:474px;}
 }
 .wd-result{background:var(--s1);border:1px solid var(--border);border-radius:14px;padding:13px 14px;text-align:center;display:flex;flex-direction:column;gap:6px;animation:wdFadeIn 320ms ease;}
 @keyframes wdFadeIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
-.wd-result-title{font-size:21px;font-weight:900;letter-spacing:-0.4px;line-height:1.15;color:var(--text);}
+.wd-result-title{font-size:21px;font-weight:800;letter-spacing:-0.4px;line-height:1.15;color:var(--text);}
 /* The one line that says what you actually did. The panel used to print a bare
    "+30 XP" and never showed the guess count at all — the single fact a Footle
    player is proud of. One pill, one line, where two lines and a margin were. */
