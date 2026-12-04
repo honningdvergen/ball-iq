@@ -1,0 +1,55 @@
+# Mystery Player race (pass and play's fifth mode) to its end by Give up, on
+# one phone: two players, one guess each, then a third name typed and left
+# unsent so the guess box keeps its focus, and Give up from below the list.
+# The first tap must arm IN PLACE (b9d3594e gave the race the daily's fix: the
+# press keeps the box's focus); the second ends the race.
+# Words from src/i18n/en.js (race.desc, lp.start, lp.ready, race.yourGuess,
+# mp.giveUp, mp.giveUpArmed, race.nobody, lp.wins, race.another).
+appId: app.balliq
+tags: [multiplayer]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- runFlow: { file: ../subflows/tab.yaml, env: { TAB: "multiplayer" } }
+- extendedWaitUntil: { visible: "Challenge your mates", timeout: 15000 }
+- tapOn: "Pass and play.*"
+- extendedWaitUntil: { visible: ".*Player 1.*", timeout: 15000 }
+- scrollUntilVisible: { element: ".*Take turns, first to name them wins.*", direction: DOWN, centerElement: true }
+- tapOn: ".*Take turns, first to name them wins.*"
+- scrollUntilVisible: { element: "Start with 2 players.*", direction: DOWN, centerElement: true }
+- tapOn: "Start with 2 players.*"
+- runFlow:
+    when: { visible: ".*I.m ready.*" }
+    commands:
+      - tapOn: ".*I.m ready.*"
+- extendedWaitUntil: { visible: ".*your guess.*", timeout: 30000 }
+- takeScreenshot: "race-1-start"
+- tapOn: ".*your guess.*"
+- inputText: "Harry Kane"
+- pressKey: Enter
+- runFlow:
+    when: { visible: ".*I.m ready.*" }
+    commands:
+      - tapOn: ".*I.m ready.*"
+- tapOn: ".*your guess.*"
+- eraseText: 40
+- inputText: "Lionel Messi"
+- pressKey: Enter
+- runFlow:
+    when: { visible: ".*I.m ready.*" }
+    commands:
+      - tapOn: ".*I.m ready.*"
+# A name typed and not sent: the box keeps its focus, as a player's would.
+- tapOn: ".*your guess.*"
+- eraseText: 40
+- inputText: "Erling Haaland"
+- scrollUntilVisible: { element: "Give up and reveal", direction: DOWN, timeout: 60000 }
+- takeScreenshot: "race-2-before-give-up"
+- tapOn: "Give up and reveal"
+- waitForAnimationToEnd: { timeout: 4000 }
+- takeScreenshot: "race-3-armed-in-place"
+- assertVisible: "Tap again to give up.*"
+- tapOn: "Tap again to give up.*"
+- extendedWaitUntil: { visible: ".*(Nobody got it|wins).*", timeout: 20000 }
+- takeScreenshot: "race-9-finish"
+- assertVisible: ".*Play another.*"
+- runFlow: ../subflows/assert-alive.yaml

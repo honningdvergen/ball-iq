@@ -26,13 +26,20 @@ tags: [daily]
     direction: DOWN
     timeout: 60000
 - tapOn: "Give up and reveal"
-# Known in 214 (HQ fixes it in the next build): with the guess box still
-# focused from typing, the first tap jumps the page to the top, so the armed
-# "Tap again" is below the fold. A player scrolls back down to it; so does this.
-- scrollUntilVisible: { element: "Tap again to give up.*", direction: DOWN, timeout: 60000 }
+# Build 215 on: the first tap arms IN PLACE (24a8f968, the press keeps the
+# guess box's focus). Before, the page jumped to the top with the box focused
+# and this step needed a scroll back. No scroll here: if the armed line is not
+# where the finger was, this fails and the film shows the jump.
+- waitForAnimationToEnd: { timeout: 4000 }
+- takeScreenshot: "mystery-4-armed-in-place"
+- assertVisible: "Tap again to give up.*"
 - tapOn: "Tap again to give up.*"
 - extendedWaitUntil:
     visible: ".*(Revealed after|Solved in).*"
     timeout: 20000
+# The answer must land ON SCREEN (b9d3594e: the result scroll now runs two
+# frames after the card renders; before it, WebKit left the name above the top).
+- waitForAnimationToEnd: { timeout: 4000 }
 - takeScreenshot: "mystery-9-finish"
+- assertVisible: ".*The answer.*"
 - runFlow: ../subflows/assert-alive.yaml
