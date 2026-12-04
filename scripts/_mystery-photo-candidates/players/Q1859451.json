@@ -1,0 +1,164 @@
+{
+ "id": "Q1859451",
+ "name": "Aleksandar Tonev",
+ "era": "playing now",
+ "rank": 7783,
+ "category": "Aleksandar Tonev",
+ "categoriesOnRecord": [
+  "Aleksandar Tonev"
+ ],
+ "p18": [
+  "Alex tonev.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Aleksandar Tonev"
+   ],
+   "files": 8,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 8,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Alex tonev.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alex_tonev.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alex_tonev.jpg/500px-Alex_tonev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 1384,
+    "h": 2073,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alex_tonev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Biso",
+   "date": "2010-11-24",
+   "object": "Alex tonev",
+   "desc": "Aleksandar Tonev (Bulgarian: Александър Тонев) (born 2 February 1990) is a Bulgarian footballer, currently playing for CSKA Sofia[1]. He is offensive midfielder and winger, but is sometimes employed in a secondary role as a striker.",
+   "cats": [
+    "Aleksandar Tonev"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Aleksandar Tonev"
+    ]
+   ],
+   "photoKey": "alextonev",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1384 x 2073: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Aleksandar Tonev.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Tonev.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Aleksandar_Tonev.JPG/500px-Aleksandar_Tonev.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 834,
+    "original": false
+   },
+   "original": {
+    "w": 1861,
+    "h": 3103,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Aleksandar_Tonev.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Litexfan",
+   "date": "7 September 2010, 17:59:09 (according to",
+   "object": "Aleksandar Tonev",
+   "desc": "Aleksandar Tonev",
+   "cats": [
+    "Aleksandar Tonev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Tonev"
+    ]
+   ],
+   "photoKey": "aleksandartonev",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Tonev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1861 x 3103: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Aleksandar Tonev 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_Tonev_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Aleksandar_Tonev_2011.jpg/500px-Aleksandar_Tonev_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 633,
+    "original": false
+   },
+   "original": {
+    "w": 897,
+    "h": 1136,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Aleksandar_Tonev_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gorączniak",
+   "date": "2011-10-15 00:17",
+   "object": "Aleksandar Tonev 2011",
+   "desc": "Bulgarian association football player Aleksandar Tonev",
+   "cats": [
+    "Aleksandar Tonev"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Aleksandar Tonev"
+    ]
+   ],
+   "photoKey": "aleksandartonev2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Aleksandar Tonev\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "897 x 1136: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:42:04.129Z"
+}

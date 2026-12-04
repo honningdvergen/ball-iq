@@ -1,0 +1,165 @@
+{
+ "id": "Q43769705",
+ "name": "Yann Aurel Bisseck",
+ "era": "playing now",
+ "rank": 6785,
+ "category": "Yann Aurel Bisseck",
+ "categoriesOnRecord": [
+  "Yann Aurel Bisseck"
+ ],
+ "p18": [
+  "Yann Aurel Bisseck 1. FC Köln (32881343417).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yann Aurel Bisseck"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yann Aurel Bisseck 1. FC Köln (32881343417).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_(32881343417).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2832881343417%29.jpg/500px-Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2832881343417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 6240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2832881343417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 14:28",
+   "object": "Yann Aurel Bisseck 1. FC Köln (32881343417)",
+   "desc": "Yann Aurel Bisseck 1. FC Köln",
+   "cats": [
+    "Men's association football players of 1. FC Köln",
+    "Yann Aurel Bisseck"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yann Aurel Bisseck"
+    ]
+   ],
+   "photoKey": "yannaurelbisseck1fckoln32881343417",
+   "photoNumber": "32881343417",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4160 x 6240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Yann Aurel Bisseck 1. FC Köln (33947266338) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_(33947266338)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2833947266338%29_%28cropped%29.jpg/500px-Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2833947266338%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 3012,
+    "h": 3884,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2833947266338%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 14:28",
+   "object": "Yann Aurel Bisseck 1. FC Köln (33947266338) (cropped)",
+   "desc": "Yann Aurel Bisseck.",
+   "cats": [
+    "Yann Aurel Bisseck"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yann Aurel Bisseck"
+    ]
+   ],
+   "photoKey": "yannaurelbisseck1fckoln33947266338",
+   "photoNumber": "33947266338",
+   "passed": [
+    "in his own category \"Yann Aurel Bisseck\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3012 x 3884: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Yann Aurel Bisseck 1. FC Köln (33947266338).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_(33947266338).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2833947266338%29.jpg/500px-Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2833947266338%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4160,
+    "h": 6240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Yann_Aurel_Bisseck_1._FC_K%C3%B6ln_%2833947266338%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "dronepicr",
+   "date": "2018-07-29 14:28",
+   "object": "Yann Aurel Bisseck 1. FC Köln (33947266338)",
+   "desc": "Yann Aurel Bisseck.",
+   "cats": [
+    "Yann Aurel Bisseck"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yann Aurel Bisseck"
+    ]
+   ],
+   "photoKey": "yannaurelbisseck1fckoln33947266338",
+   "photoNumber": "33947266338",
+   "passed": [
+    "in his own category \"Yann Aurel Bisseck\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4160 x 6240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:40:38.041Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "Q492506",
+ "name": "Michael Agazzi",
+ "era": "stopped in 2015 or later",
+ "rank": 7742,
+ "category": "Michael Agazzi",
+ "categoriesOnRecord": [
+  "Michael Agazzi"
+ ],
+ "p18": [
+  "Michael Agazzi.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Michael Agazzi"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Michael Agazzi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Michael_Agazzi.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Michael_Agazzi.jpg/500px-Michael_Agazzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 830,
+    "original": false
+   },
+   "original": {
+    "w": 1345,
+    "h": 2233,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Michael_Agazzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "AssassinsCreed",
+   "date": "2012-03-04",
+   "object": "Michael Agazzi",
+   "desc": "Michael Agazzi prima della partita di Serie A, Siena - Cagliari del 4 marzo 2012.",
+   "cats": [
+    "Michael Agazzi"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Michael Agazzi"
+    ]
+   ],
+   "photoKey": "michaelagazzi",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "1345 x 2233: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:42:00.029Z"
+}

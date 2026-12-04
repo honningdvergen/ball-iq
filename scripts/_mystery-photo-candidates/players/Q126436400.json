@@ -1,0 +1,244 @@
+{
+ "id": "Q126436400",
+ "name": "Gessime Yassine",
+ "era": "playing now",
+ "rank": 6885,
+ "category": "Gessime Yassine",
+ "categoriesOnRecord": [
+  "Gessime Yassine"
+ ],
+ "p18": [
+  "Gessime Yassine France v Morocco 9 July 2026-081.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 5,
+  "file name: a joining word": 2,
+  "description: another player's last name": 4,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gessime Yassine"
+   ],
+   "files": 18,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 18,
+ "someoneElse": [
+  [
+   "Chemsdine Talbi against Paraguay.jpg",
+   "another player's whole name",
+   "chemsdine talbi"
+  ],
+  [
+   "Chemsdine Talbi during Moroccan national anthem against Paraguay (cropped).jpg",
+   "another player's whole name",
+   "chemsdine talbi"
+  ],
+  [
+   "Chemsdine Talbi warming up with Morocco.jpg",
+   "a joining word",
+   "with"
+  ],
+  [
+   "Moroccan national team vs Paraguay.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Neil El Aynaoui warming up against Paraguay 2 (cropped).jpg",
+   "another player's whole name",
+   "neil el aynaoui"
+  ],
+  [
+   "Neil El Aynaoui warming up against Paraguay 2.jpg",
+   "another player's whole name",
+   "neil el aynaoui"
+  ],
+  [
+   "Neil El Aynaoui warming up against Paraguay.jpg",
+   "another player's whole name",
+   "neil el aynaoui"
+  ]
+ ],
+ "doubts": [
+  [
+   "Gessime Yassine (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Gessime Yassine against Paraguay 2 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Gessime Yassine against Paraguay 2.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Bilal El Khannouss\")"
+  ],
+  [
+   "Gessime Yassine against Paraguay.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Bilal El Khannouss\")"
+  ],
+  [
+   "Gessime Yassine during Moroccan national anthem against Paraguay (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Gessime Yassine in action against Paraguay.jpg",
+   "description: another player's last name",
+   "march"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gessime Yassine France v Morocco 9 July 2026-081.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gessime_Yassine_France_v_Morocco_9_July_2026-081.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Gessime_Yassine_France_v_Morocco_9_July_2026-081.jpg/500px-Gessime_Yassine_France_v_Morocco_9_July_2026-081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Gessime_Yassine_France_v_Morocco_9_July_2026-081.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 15:57:52",
+   "object": "Gessime Yassine France v Morocco 9 July 2026-081",
+   "desc": "Gessime Yassine during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Gessime Yassine",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gessime Yassine"
+    ]
+   ],
+   "photoKey": "gessimeyassinefrancevmorocco9july2026081",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gessime Yassine France v Morocco 9 July 2026-041.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gessime_Yassine_France_v_Morocco_9_July_2026-041.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Gessime_Yassine_France_v_Morocco_9_July_2026-041.jpg/500px-Gessime_Yassine_France_v_Morocco_9_July_2026-041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gessime_Yassine_France_v_Morocco_9_July_2026-041.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 15:34:04",
+   "object": "Gessime Yassine France v Morocco 9 July 2026-041",
+   "desc": "Gessime Yassine during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Gessime Yassine",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gessime Yassine"
+    ]
+   ],
+   "photoKey": "gessimeyassinefrancevmorocco9july2026041",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gessime Yassine\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Gessime Yassine France v Morocco 9 July 2026-200.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gessime_Yassine_France_v_Morocco_9_July_2026-200.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Gessime_Yassine_France_v_Morocco_9_July_2026-200.jpg/500px-Gessime_Yassine_France_v_Morocco_9_July_2026-200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5000,
+    "h": 3333,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Gessime_Yassine_France_v_Morocco_9_July_2026-200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-09 17:51:30",
+   "object": "Gessime Yassine France v Morocco 9 July 2026-200",
+   "desc": "Gessime Yassine during France v Morocco at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 97, France v Morocco",
+    "Amine Sbaï",
+    "Gessime Yassine",
+    "WikiPortraits at 2026 FIFA World Cup (France v Morocco, 9 July 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gessime Yassine"
+    ]
+   ],
+   "photoKey": "gessimeyassinefrancevmorocco9july2026200",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gessime Yassine\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5000 x 3333: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:41:02.135Z"
+}

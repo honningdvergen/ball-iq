@@ -1,0 +1,64 @@
+{
+ "id": "Q120509822",
+ "name": "Assane Diao",
+ "era": "stopped in 2015 or later",
+ "rank": 7433,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Assane Diao France v Senegal 16 June 2026-241.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Assane Diao France v Senegal 16 June 2026-241.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Assane_Diao_France_v_Senegal_16_June_2026-241.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Assane_Diao_France_v_Senegal_16_June_2026-241.jpg/500px-Assane_Diao_France_v_Senegal_16_June_2026-241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Assane_Diao_France_v_Senegal_16_June_2026-241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-16 14:28:36",
+   "object": "Assane Diao France v Senegal 16 June 2026-241",
+   "desc": "Assane Diao during France v Senegal on 16 June 2026 at the 2026 FIFA World Cup at NY/NJ Stadium in East Rutherford, NJ",
+   "cats": [
+    "2026 FIFA World Cup Match 17, France v Senegal",
+    "Assane Diao",
+    "WikiPortraits at 2026 FIFA World Cup (France v Senegal, 16 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "assanediaofrancevsenegal16june2026241",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:41:46.034Z"
+}

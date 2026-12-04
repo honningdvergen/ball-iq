@@ -1,0 +1,165 @@
+{
+ "id": "Q56223006",
+ "name": "Carlos Augusto",
+ "era": "playing now",
+ "rank": 7361,
+ "category": "Carlos Augusto Zopolato Neves",
+ "categoriesOnRecord": [
+  "Carlos Augusto Zopolato Neves"
+ ],
+ "p18": [
+  "FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08) 15.jpg"
+ ],
+ "removed": {
+  "a scene, by its text": 3,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carlos Augusto Zopolato Neves"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Carlos Augusto, Monza v Alessandria (2021) 01 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_Augusto,_Monza_v_Alessandria_(2021)_01_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Carlos_Augusto%2C_Monza_v_Alessandria_%282021%29_01_%28cropped%29.jpg/500px-Carlos_Augusto%2C_Monza_v_Alessandria_%282021%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1968,
+    "h": 2953,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Carlos_Augusto%2C_Monza_v_Alessandria_%282021%29_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nehme1499",
+   "date": "2021-11-01 15:43:43",
+   "object": "Carlos Augusto, Monza v Alessandria (2021) 01 (cropped)",
+   "desc": "Monza 1-0 Alessandria, Serie B 2020-21",
+   "cats": [
+    "Carlos Augusto Zopolato Neves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Augusto Zopolato Neves"
+    ]
+   ],
+   "photoKey": "carlosaugustomonzavalessandria202101",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Augusto Zopolato Neves\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1968 x 2953: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Carlos Augusto, Monza v Alessandria (2021) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_Augusto,_Monza_v_Alessandria_(2021)_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Carlos_Augusto%2C_Monza_v_Alessandria_%282021%29_01.jpg/500px-Carlos_Augusto%2C_Monza_v_Alessandria_%282021%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Carlos_Augusto%2C_Monza_v_Alessandria_%282021%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nehme1499",
+   "date": "2021-11-01 15:43:43",
+   "object": "Carlos Augusto, Monza v Alessandria (2021) 01",
+   "desc": "Monza 1-0 Alessandria, Serie B 2020-21",
+   "cats": [
+    "Carlos Augusto Zopolato Neves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Augusto Zopolato Neves"
+    ]
+   ],
+   "photoKey": "carlosaugustomonzavalessandria202101",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Augusto Zopolato Neves\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Carlos Augusto, Monza v Alessandria (2021) 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carlos_Augusto,_Monza_v_Alessandria_(2021)_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Carlos_Augusto%2C_Monza_v_Alessandria_%282021%29_02.jpg/500px-Carlos_Augusto%2C_Monza_v_Alessandria_%282021%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Carlos_Augusto%2C_Monza_v_Alessandria_%282021%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nehme1499",
+   "date": "2021-11-01 15:43:52",
+   "object": "Carlos Augusto, Monza v Alessandria (2021) 02",
+   "desc": "Monza 1-0 Alessandria, Serie B 2020-21",
+   "cats": [
+    "Carlos Augusto Zopolato Neves"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Carlos Augusto Zopolato Neves"
+    ]
+   ],
+   "photoKey": "carlosaugustomonzavalessandria202102",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Carlos Augusto Zopolato Neves\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:41:22.205Z"
+}

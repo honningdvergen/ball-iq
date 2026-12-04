@@ -1,0 +1,392 @@
+{
+ "id": "Q51128205",
+ "name": "Oliver Christensen",
+ "era": "stopped in 2015 or later",
+ "rank": 7406,
+ "category": "Oliver Christensen",
+ "categoriesOnRecord": [
+  "Oliver Christensen"
+ ],
+ "p18": [
+  "Christensen2022.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "his whole name is not in its name or description": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oliver Christensen"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "David de Gea and Oliver Christensen 25072026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Christensen2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christensen2022.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Christensen2022.jpg/500px-Christensen2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 655,
+    "original": false
+   },
+   "original": {
+    "w": 742,
+    "h": 972,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Christensen2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Metroit1984",
+   "date": "2022-06-25 11:33",
+   "object": "Christensen2022",
+   "desc": "Oliver Christensen",
+   "cats": [
+    "Oliver Christensen"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oliver Christensen"
+    ]
+   ],
+   "photoKey": "christensen2022",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "742 x 972: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Oliver Christensen 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Christensen_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Oliver_Christensen_2025.jpg/500px-Oliver_Christensen_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 1080,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Oliver_Christensen_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "AlejandroGiovino",
+   "date": "2025-03-15",
+   "object": "Oliver Christensen 2025",
+   "desc": "Oliver Christensen 2025, Salernitana",
+   "cats": [
+    "Oliver Christensen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Christensen"
+    ]
+   ],
+   "photoKey": "oliverchristensen2025",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Christensen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1080 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Oliver Christensen 25072026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Christensen_25072026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Oliver_Christensen_25072026_%282%29.jpg/500px-Oliver_Christensen_25072026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 474,
+    "original": false
+   },
+   "original": {
+    "w": 3348,
+    "h": 3172,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Oliver_Christensen_25072026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 14:12:44",
+   "object": "Oliver Christensen 25072026 (2)",
+   "desc": "Oliver Christensen warming up at Loftus Road prior to the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Oliver Christensen",
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Christensen"
+    ]
+   ],
+   "photoKey": "oliverchristensen250720262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Christensen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3348 x 3172: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "OliverChristensen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:OliverChristensen.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/OliverChristensen.jpg/500px-OliverChristensen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 1920,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/OliverChristensen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "AlejandroGiovino",
+   "date": "2025-03-15",
+   "object": "OliverChristensen",
+   "desc": "Oliver Christensen, Salernitana. 2025",
+   "cats": [
+    "Oliver Christensen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Christensen"
+    ]
+   ],
+   "photoKey": "oliverchristensen",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Christensen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1536 x 1920: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Oliver Christensen 25072026 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Christensen_25072026_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Oliver_Christensen_25072026_%285%29.jpg/500px-Oliver_Christensen_25072026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 2465,
+    "h": 2592,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Oliver_Christensen_25072026_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 17:25:51",
+   "object": "Oliver Christensen 25072026 (5)",
+   "desc": "Oliver Christensen signing autographs after the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Oliver Christensen",
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Christensen"
+    ]
+   ],
+   "photoKey": "oliverchristensen250720265",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Christensen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2465 x 2592: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Oliver Christensen 25072026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Christensen_25072026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Oliver_Christensen_25072026_%281%29.jpg/500px-Oliver_Christensen_25072026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 435,
+    "original": false
+   },
+   "original": {
+    "w": 4468,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Oliver_Christensen_25072026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 13:53:27",
+   "object": "Oliver Christensen 25072026 (1)",
+   "desc": "Oliver Christensen inside the Loftus Road prior to the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Oliver Christensen",
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Christensen"
+    ]
+   ],
+   "photoKey": "oliverchristensen250720261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Christensen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "4468 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Oliver Christensen 25072026 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Christensen_25072026_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Oliver_Christensen_25072026_%283%29.jpg/500px-Oliver_Christensen_25072026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Oliver_Christensen_25072026_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 14:13:01",
+   "object": "Oliver Christensen 25072026 (3)",
+   "desc": "Oliver Christensen warming up at Loftus Road prior to the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Oliver Christensen",
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Christensen"
+    ]
+   ],
+   "photoKey": "oliverchristensen250720263",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Christensen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Oliver Christensen 25072026 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Christensen_25072026_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Oliver_Christensen_25072026_%284%29.jpg/500px-Oliver_Christensen_25072026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Oliver_Christensen_25072026_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 14:13:49",
+   "object": "Oliver Christensen 25072026 (4)",
+   "desc": "Oliver Christensen warming up at Loftus Road prior to the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Oliver Christensen",
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Oliver Christensen"
+    ]
+   ],
+   "photoKey": "oliverchristensen250720264",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Oliver Christensen\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 8,
+ "at": "2026-12-04T02:41:34.082Z"
+}

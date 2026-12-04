@@ -1,0 +1,105 @@
+{
+ "id": "Q1526376",
+ "name": "Giovanni Sio",
+ "era": "playing now",
+ "rank": 7796,
+ "category": "Giovanni Sio",
+ "categoriesOnRecord": [
+  "Giovanni Sio"
+ ],
+ "p18": [
+  "Stade rennais - Le Havre AC 20150708 12.JPG"
+ ],
+ "removed": {
+  "file name: a joining word": 12,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Giovanni Sio"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - 03.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Echauffement 4.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Giovanni Sio 1.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Giovanni Sio 2.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Giovanni Sio 3.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Sio Armand.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Stade rennais vs USM Alger, July 16th 2016 - Sio Koudri Henrique.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 42.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs FC Basel 47.JPG",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 06.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 07.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League FC Salzburg vs. FC Basel 10.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "Stade rennais - Le Havre AC 20150708 12.JPG",
+   "description: another player's last name",
+   "paul"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:42:08.048Z"
+}

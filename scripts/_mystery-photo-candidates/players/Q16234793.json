@@ -1,0 +1,126 @@
+{
+ "id": "Q16234793",
+ "name": "Adam Marušić",
+ "era": "stopped in 2015 or later",
+ "rank": 7130,
+ "category": "Adam Marušić",
+ "categoriesOnRecord": [
+  "Adam Marušić"
+ ],
+ "p18": [
+  "Adam Marušić.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 9,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Adam Marušić"
+   ],
+   "files": 11,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 11,
+ "someoneElse": [
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 047.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Zenit vs. SS Lazio, 4 November 2020 - 053.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Frosinone Calcio - Benito Stirpe - vs Lazio 0-1 4 2 2019 ANT 2974 - Adam Marušić (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Frosinone Calcio - Benito Stirpe - vs Lazio 0-1 4 2 2019 ANT 2974.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 005.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 008.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 014.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 030.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "SS Lazio vs. FC Zenit, 24 November 2020 - 034.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Adam Marušić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adam_Maru%C5%A1i%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Adam_Maru%C5%A1i%C4%87.jpg/500px-Adam_Maru%C5%A1i%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 670,
+    "original": false
+   },
+   "original": {
+    "w": 955,
+    "h": 1280,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Adam_Maru%C5%A1i%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Biso",
+   "date": "2019-03-22 20:11:17",
+   "object": "Adam Marušić",
+   "desc": "Adam Marušić ( born 17 October 1992) is a Montenegrin footballer who plays as a wide midfielder for Italian club S.S. Lazio and the Montenegro national team.",
+   "cats": [
+    "Adam Marušić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Adam Marušić"
+    ]
+   ],
+   "photoKey": "adammarusic",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "955 x 1280: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:41:06.046Z"
+}

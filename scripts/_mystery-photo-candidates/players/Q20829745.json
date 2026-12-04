@@ -1,0 +1,122 @@
+{
+ "id": "Q20829745",
+ "name": "Ben Godfrey",
+ "era": "playing now",
+ "rank": 7922,
+ "category": "Ben Godfrey",
+ "categoriesOnRecord": [
+  "Ben Godfrey"
+ ],
+ "p18": [
+  "Ben Godfrey 2019-05-06 1.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 18
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ben Godfrey"
+   ],
+   "files": 24,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 24,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ben Godfrey 15-08-2015 1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_Godfrey_15-08-2015_1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ben_Godfrey_15-08-2015_1.jpg/500px-Ben_Godfrey_15-08-2015_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 796,
+    "original": false
+   },
+   "original": {
+    "w": 1089,
+    "h": 1733,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ben_Godfrey_15-08-2015_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mattythewhite",
+   "date": "2015-08-15",
+   "object": "Ben Godfrey 15-08-2015 1",
+   "desc": "Ben Godfrey warming up for York City against Hartlepool United at Bootham Crescent , York on 15 August 2015",
+   "cats": [
+    "Ben Godfrey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ben Godfrey"
+    ]
+   ],
+   "photoKey": "bengodfrey150820151",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ben Godfrey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1089 x 1733: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ben Godfrey 15-08-2015 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_Godfrey_15-08-2015_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ben_Godfrey_15-08-2015_2.jpg/500px-Ben_Godfrey_15-08-2015_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 935,
+    "original": false
+   },
+   "original": {
+    "w": 886,
+    "h": 1657,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Ben_Godfrey_15-08-2015_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mattythewhite",
+   "date": "2015-08-15 14:57:23",
+   "object": "Ben Godfrey 15-08-2015 2",
+   "desc": "Ben Godfrey warming up for York City against Hartlepool United at Bootham Crescent , York on 15 August 2015",
+   "cats": [
+    "Ben Godfrey"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ben Godfrey"
+    ]
+   ],
+   "photoKey": "bengodfrey150820152",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ben Godfrey\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "886 x 1657: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:42:12.169Z"
+}
