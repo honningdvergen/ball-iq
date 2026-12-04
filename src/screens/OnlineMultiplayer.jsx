@@ -1970,8 +1970,9 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
             </div>
           )}
           {/* The progression payoff every other ending has and this one did
-              not. Same "+N XP earned ⚡" line as the solo result screens, so a
-              live win visibly counts toward the same level as everything else.
+              not. The same "+N XP earned" line as the solo result screens (key
+              rs.xpEarned, quiet t3 at 500, round 11), so a live win visibly
+              counts toward the same level as everything else.
               Recomputed from getMpXP rather than passed down — the award itself
               fires from the once-per-room effect in MultiplayerLobby, and this
               must never be the thing that pays it.
@@ -1982,8 +1983,8 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
               computed here on the client and sent as a delta to increment_xp,
               which adds what it is given; the server knows nothing of the result. */}
           {gamePlayed && myPlayer && (
-            <div style={{ marginTop: 10, fontSize: 14, fontWeight: 800, color: 'var(--accent)' }}>
-              {tNow('mp.xp', { n: getMpXP(outcome.won, myPlayer.score || 0) })}
+            <div style={{ marginTop: 10, fontSize: 14, fontWeight: 500, color: 'var(--t3)' }}>
+              {tNow('rs.xpEarned', { n: getMpXP(outcome.won, myPlayer.score || 0) })}
             </div>
           )}
         </div>

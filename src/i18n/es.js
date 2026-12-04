@@ -1608,7 +1608,6 @@ export default {
   'mp.allOut': 'Todos eliminados en la P{q}',
   'mp.finished': 'Has quedado {r}',
   'mp.finishedPlace': 'Has quedado en el puesto {r}',
-  'mp.xp': '+{n} XP ganados ⚡',
   'mp.draws_one': ', {n} empate', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.draws_other': ', {n} empates', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.lastStanding': 'El último en pie',
