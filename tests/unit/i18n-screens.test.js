@@ -609,6 +609,9 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // pencil becomes role="img" named "Edit your name" in place of aria-hidden); a mate's row loses
 // "View <name>'s profile"; the card's league row loses its label and its chevron, aria-hidden
 // before, carries it as role="img". The old golden rewritten by them equals the new render.
+// INTENDED CHANGE, 4 Dec 2026 (round 11: the league picker's code loses its tracking). One entry
+// moved, "profile: league picker open". The rule, exact: the seven code discs drop
+// "letter-spacing:0.02em". At Larger Text "LIGA" measured 31.9px in the 32px disc with it.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
