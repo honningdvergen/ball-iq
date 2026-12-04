@@ -146,6 +146,11 @@ const { renderAll, SCENARIOS } = await import('./i18n-home-nav.scenarios.js');
 // has its old template (placeholders captured as printed) rewritten to its new one, React-escaped.
 // The golden was proven to re-serialise byte for byte first, and the old golden rewritten by that
 // rule equals the new render byte for byte. Script: r11c/golden.py in the round 11 scratchpad.
+// INTENDED CHANGE, 4 Dec 2026 (Alex: "Yes, both"; Home subtitles that were cut at 320 with Larger
+// Text). The rule, exact: the row piece <span class="t7s-p">Whose career is this?</span> becomes
+// <span class="t7s-p">Whose career is it?</span>, and <span class="t7s-p">Guess who from clues</span>
+// becomes two pieces, <span class="t7s-p">Guess who</span><span class="t7s-p"> · from clues</span>.
+// Nothing else moved.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-home-nav.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context: a 15 KB "expected"
@@ -229,12 +234,12 @@ const STEP2_EN = {
   'home.daily7.sub': "7 questions · ~3 min",
   'home.daily7.inProgress': "In progress · {n} of 7",
   'home.daily7.ariaDone': "Daily 7 complete: {score} out of 7",
-  'home.trail.sub': "Whose career is this?",
+  'home.trail.sub': "Whose career is it?",
   'home.trail.doneSub': "Done · today's player",
   'home.top10.sub': "Name all ten · 3 lives",
   'home.top10.found': "{n} of 10 found",
   'home.top10.ariaDone': "Today's Top 10: done, {n} out of 10. Review",
-  'home.mystery.sub': "Guess who from clues",
+  'home.mystery.sub': "Guess who · from clues",
   'home.mystery.doneSub': "Done · guess who",
   'home.mystery.guessesIn_one': "{count} guess in · keep hunting",
   'home.mystery.guessesIn_other': "{count} guesses in · keep hunting",

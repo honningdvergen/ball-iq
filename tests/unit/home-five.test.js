@@ -20,7 +20,7 @@ describe('the fifth row', () => {
     const g = G('guest, nothing played, Top 10 day (all five games)');
     const r = rows(g);
     expect(r.map((x) => x.key)).toEqual(['footle', 'daily', 'trail', 'top10', 'mystery']);
-    expect(r[4]).toMatchObject({ style: '--mode:#B9A5FF;--mode-rgb:139,108,240', sub: 'Guess who from clues', cta: 'Play' });
+    expect(r[4]).toMatchObject({ style: '--mode:#B9A5FF;--mode-rgb:139,108,240', sub: 'Guess who · from clues', cta: 'Play' });
     expect(g).toContain('aria-label="0/5 today, open History">0/5 today');
     expect(g).toContain('<span class="t7s-name">Mystery Player</span><span class="t7s-no">No. 88</span>');
     // Once on the whole screen.
