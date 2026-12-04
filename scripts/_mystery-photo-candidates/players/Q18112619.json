@@ -100,7 +100,7 @@
      "noseOffset": 0.172,
      "sharp": 600,
      "quality": null,
-     "lum": 94,
+     "lum": 124,
      "faceShare": 0.419,
      "pitch": 17,
      "faces": 1,
@@ -234,7 +234,19 @@
     "1000 x 667: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
@@ -329,5 +341,15 @@
   },
   "added": 1,
   "at": "2026-12-04T20:23:29.427Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T23:32:22.640Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Sandro Ramirez v Eibar 2014.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
