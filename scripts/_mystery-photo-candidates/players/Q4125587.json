@@ -824,7 +824,7 @@
      }
     },
     "score": 45,
-    "rank": 2
+    "rank": 3
    }
   },
   {
@@ -998,7 +998,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 43,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.384,
+     "sharp": 138,
+     "quality": null,
+     "lum": 101,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.5408681035041809,
+     "y": 0.18773774802684784,
+     "w": 0.0931667685508728,
+     "h": 0.062140122056007385,
+     "conf": 0.7689065933227539
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 8,
@@ -1039,7 +1066,45 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 15,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.122,
+     "sharp": 322,
+     "quality": null,
+     "lum": 97,
+     "faceShare": 0.42,
+     "pitch": 11,
+     "faces": 1,
+     "facePx": 58
+    },
+    "face": {
+     "x": 0.47755223512649536,
+     "y": 0.1560191810131073,
+     "w": 0.11509472131729126,
+     "h": 0.07668828964233398,
+     "conf": 0.9191420674324036
+    },
+    "crop": {
+     "x": 0.3829,
+     "y": 0.0934,
+     "s": 0.274,
+     "side": 913,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 6,
@@ -1073,5 +1138,15 @@
   },
   "added": 2,
   "at": "2026-12-04T07:28:48.083Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:33:34.805Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 8,
+  "pass": 3,
+  "clean": 2,
+  "best": "Victor Lindelof France v Sweden 6.30.26-236.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
