@@ -894,5 +894,21 @@
   "clean": 2,
   "best": "20171114 AUT URU 4555 Vecino.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"matias vecino\" filetype:bitmap filew:>499"
+  ],
+  "found": 122,
+  "removed": {
+   "already in his list, or already set aside there": 33,
+   "file name: another player's whole name": 3,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 73,
+   "under 400 px, or very wide": 11
+  },
+  "added": 0,
+  "at": "2026-12-04T05:49:00.338Z"
  }
 }
