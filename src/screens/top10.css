@@ -320,7 +320,7 @@
 .t10-slow{padding:8px max(0px, calc((100% - 100vw) / 2 + 24px)) 24px;}
 /* Under 640 tall the pill comes 20 below the line, not 28, so it clears the fold sooner. */
 @media (max-height: 639px){.t10-slow .state-pill{margin-top:20px;}}
-.t10lib-mark{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:26px;padding:0 5px;border-radius:7px;color:#fff;-webkit-text-fill-color:#fff;font-size:11px;font-weight:800;letter-spacing:.04em;}
+.t10lib-mark{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:26px;padding:0 5px;border-radius:7px;color:#fff;-webkit-text-fill-color:#fff;font-size:12px;font-weight:800;letter-spacing:.04em;}
 .t10lib-mark.is-light{color:#14161c;-webkit-text-fill-color:#14161c;box-shadow:inset 0 0 0 1px rgba(0,0,0,0.18);}
 .t10lib-mark.is-daily{background:rgba(var(--t10-rgb),0.22);color:var(--t10);-webkit-text-fill-color:var(--t10);font-size:14px;}
 
