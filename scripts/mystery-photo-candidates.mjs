@@ -1377,6 +1377,7 @@ async function faceLookOf(id, refs, embed, mode = 'tree') {
     // His name from his own category when the file lacks it (the face look's first exception).
     const named = first.step === WHOLE ? { ...m, object: `${names[0]} | ${m.object || ''}` } : m;
     const doubt = first.step === WHOLE ? identityDoubt(named, ctx) : first;
+    const inMatchF = mode === 'match' && paths.some((p) => (cache.walk.matchFolders || []).includes(p[p.length - 1]));
     let others = [];
     if (doubt && doubt.step === "also in another person's category" && /another player/.test(doubt.why)) {
       const theirCats = (m.cats || []).filter((c) => otherPlayerIn(c.replace(/\([^)]*\)/g, ' '), player, names, index));
@@ -1384,12 +1385,13 @@ async function faceLookOf(id, refs, embed, mode = 'tree') {
       const rest = identityDoubt({ ...named, cats: (m.cats || []).filter((c) => !theirCats.includes(c)) }, ctx);
       if (rest || !others.length) { bump(rest ? rest.step : doubt.step); continue; }
     } else if (first.step !== WHOLE) { bump(first.step); continue; }
-    else if (doubt) { bump(doubt.step); continue; }
+    else if (doubt && !(inMatchF && doubt.step === 'its text names another player')) { bump(doubt.step); continue; }
     // A match photo filed under other players names them in its description too;
     // for those files the two-way face match decides, and the names are shown.
+    // In a match folder (matchlook) the same: the face decides, the names are shown.
     const x = otherInDescription(`${m.object || ''}. ${m.desc || ''}`, player, people, known);
-    if (x && !others.length) { bump(`description: ${x.how}`); continue; }
-    if (x) descNames.set(m.file, x.word);
+    if (x && !others.length && !inMatchF) { bump(`description: ${x.how}`); continue; }
+    if (x) descNames.set(m.file, x.word); else if (doubt && inMatchF) descNames.set(m.file, doubt.why);
     if (metas.some((x2) => photoKey(x2.file) === photoKey(m.file))) { bump('the same photograph twice'); continue; }
     if (others.length) cofiled.set(m.file, others);
     metas.push({ ...m, paths, direct, isP18: false, how: 'face match' });
@@ -1404,7 +1406,7 @@ async function faceLookOf(id, refs, embed, mode = 'tree') {
   for (const c of list) {
     const f = S.m[c.file];
     if (!f) { bump('thumbnail not fetched'); continue; }
-    const v = pass.judge(c.file, player, 'category');
+    const v = pass.judge(c.file, player, 'category', { matchFolder: mode === 'match' && (cache.walk.files[c.file] || []).some((p) => (cache.walk.matchFolders || []).includes(p[p.length - 1])) });
     const flags = v.ok ? Object.entries(v.flags).filter(([, b]) => b).map(([k]) => k) : [];
     if (v.ok && (f.pitch ?? 0) > 15) flags.push('lookingDown');
     out.measured++;

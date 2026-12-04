@@ -261,7 +261,7 @@ export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRA
   }
 
   // ── The verdict on one file for one player ──────────────────────────────────
-  function judge(file, player, how) {
+  function judge(file, player, how, opts = {}) {
     const m = S.meta[file] || fallbackMeta[file];
     const v = { file, how, ok: false, strike: null };
     if (!m) { v.strike = 'no Commons record'; return v; }
@@ -280,7 +280,8 @@ export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRA
     if (art) { v.strike = `not a photograph of him ("${art[0]}" in its name, description or categories)`; return v; }
     // On a candidate a scene word strikes it; on his own Wikidata image it is a flag for the reader.
     if (scene && how === 'category') { v.strike = `a scene, not a portrait ("${scene[0]}")`; return v; }
-    if (how === 'category' && nameRule(m.file, player)) { v.strike = 'the file name names someone else too'; return v; }
+    // In a match folder (matchlook) a match title names others by design; his face decides there.
+    if (how === 'category' && !opts.matchFolder && nameRule(m.file, player)) { v.strike = 'the file name names someone else too'; return v; }
     const f = S.m[m.file];
     if (!f) { v.strike = 'not measured'; return v; }
     if (f.faces !== 1) { v.strike = f.faces ? 'more than one face' : 'no face'; return v; }
