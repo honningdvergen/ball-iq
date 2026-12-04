@@ -69,6 +69,11 @@
    "Artem Kravets - Артем Кравец (21731116023).jpg",
    "its text names another player",
    "\"diego costa\""
+  ],
+  [
+   "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636355.jpg",
+   "depicts: also in a category of another player (\"Vitorino Antunes\")",
+   ""
   ]
  ],
  "candidates": [
@@ -249,20 +254,1574 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 4,
+   "file": "UNICEF IMG 8422 (22270834882).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UNICEF_IMG_8422_(22270834882).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/UNICEF_IMG_8422_%2822270834882%29.jpg/500px-UNICEF_IMG_8422_%2822270834882%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 800,
+    "original": false
+   },
+   "original": {
+    "w": 750,
+    "h": 1200,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/UNICEF_IMG_8422_%2822270834882%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "UNICEF Ukraine from Kyiv, Ukraine",
+   "date": "2015-10-12 21:25",
+   "object": "UNICEF IMG 8422 (22270834882)",
+   "desc": "IMG_8422",
+   "cats": [
+    "2015-10-12 Ukraine vs Spain",
+    "Artem Kravets",
+    "UNICEF in Kyiv",
+    "UNICEF in Ukraine, 2015"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "unicefimg842222270834882",
+   "photoNumber": "22270834882",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "750 x 1200: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Матч «Металлург» З - «Динамо» 2-4. 23 ноября 2014 года — 489004.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_489004.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_489004.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_489004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 878,
+    "original": false
+   },
+   "original": {
+    "w": 515,
+    "h": 904,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_489004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Alexey Novik",
+   "date": "2014-11-23",
+   "object": "Матч «Металлург» З - «Динамо» 2-4. 23 ноября 2014 года — 489004",
+   "desc": "Матч «Металлург» З - «Динамо» 2-4. 23 ноября 2014 года",
+   "cats": [
+    "2014-11-23 Metalurh Zaporizhzhia vs Dynamo Kyiv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "24232014489004",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "515 x 904: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 10 сентября 2017 года — 793289.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._10_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793289.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._10_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793289.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._10_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793289.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._10_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_793289.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2017-09-10",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 10 сентября 2017 года — 793289",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 10 сентября 2017 года",
+   "cats": [
+    "2017-09-10 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30102017793289",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Матч «Динамо» - «Карпаты» 5-0. 29 июля 2017 года — 782930.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_5-0._29_%D0%B8%D1%8E%D0%BB%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_782930.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_5-0._29_%D0%B8%D1%8E%D0%BB%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_782930.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_5-0._29_%D0%B8%D1%8E%D0%BB%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_782930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_5-0._29_%D0%B8%D1%8E%D0%BB%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_782930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2017-07-29",
+   "object": "Матч «Динамо» - «Карпаты» 5-0. 29 июля 2017 года — 782930",
+   "desc": "Матч «Динамо» - «Карпаты» 5-0. 29 июля 2017 года",
+   "cats": [
+    "2017-07-29 Dynamo Kyiv vs Karpaty Lviv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "50292017782930",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Матч «Динамо» - «Львов» 3-1. 19 сентября 2020 года — 1140255.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1140255.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1140255.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1140255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1140255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2020-09-19",
+   "object": "Матч «Динамо» - «Львов» 3-1. 19 сентября 2020 года — 1140255",
+   "desc": "Матч «Динамо» - «Львов» 3-1. 19 сентября 2020 года",
+   "cats": [
+    "2020-09-19 Dynamo Kyiv vs Lviv",
+    "Artem Kravets",
+    "Maks Čelić",
+    "Yehor Klymenchuk,"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "311920201140255",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Матч «Динамо» - «Металлист» 2-0. 31 октября 2015 года — 647186.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB_2-0._31_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_647186.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB_2-0._31_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_647186.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB_2-0._31_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_647186.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB_2-0._31_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_647186.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-10-31",
+   "object": "Матч «Динамо» - «Металлист» 2-0. 31 октября 2015 года — 647186",
+   "desc": "Матч «Динамо» - «Металлист» 2-0. 31 октября 2015 года",
+   "cats": [
+    "2015-10-31 Dynamo Kyiv vs Metalist Kharkiv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20312015647186",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Матч «Олимпик» - «Динамо» 1-2. 17 сентября 2017 года — 795754.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%BA%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_1-2._17_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_795754.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%BA%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_1-2._17_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_795754.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%BA%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_1-2._17_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_795754.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%BA%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_1-2._17_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2017_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_795754.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2017-09-17",
+   "object": "Матч «Олимпик» - «Динамо» 1-2. 17 сентября 2017 года — 795754",
+   "desc": "Матч «Олимпик» - «Динамо» 1-2. 17 сентября 2017 года",
+   "cats": [
+    "2017-09-17 Olimpik Donetsk vs Dynamo Kyiv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "12172017795754",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Открытая тренировка сборной Украины. 3 октября 2016 года — 715098.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_715098.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_715098.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_715098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._3_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_715098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2016-10-03",
+   "object": "Открытая тренировка сборной Украины. 3 октября 2016 года — 715098",
+   "desc": "Открытая тренировка сборной Украины. 3 октября 2016 года",
+   "cats": [
+    "2016-10-03 Ukraine national football team open training",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "32016715098",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Тренировка сборной Украины на базе «Динамо». 20 мая 2016 года — 684204.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%BD%D0%B0_%D0%B1%D0%B0%D0%B7%D0%B5_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._20_%D0%BC%D0%B0%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_684204.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%BD%D0%B0_%D0%B1%D0%B0%D0%B7%D0%B5_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._20_%D0%BC%D0%B0%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_684204.jpg/500px-%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%BD%D0%B0_%D0%B1%D0%B0%D0%B7%D0%B5_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._20_%D0%BC%D0%B0%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_684204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/%D0%A2%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%BD%D0%B0_%D0%B1%D0%B0%D0%B7%D0%B5_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB._20_%D0%BC%D0%B0%D1%8F_2016_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_684204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2016-05-20",
+   "object": "Тренировка сборной Украины на базе «Динамо». 20 мая 2016 года — 684204",
+   "desc": "Тренировка сборной Украины на базе «Динамо». 20 мая 2016 года",
+   "cats": [
+    "2016-05-20 Ukraine national football team open training",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "202016684204",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Матч «Динамо» - «Львов» 3-1. 19 сентября 2020 года. Часть II — 1140330.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_1140330.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_1140330.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_1140330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_1140330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Yuliia Perekopaiko",
+   "date": "2020-09-19",
+   "object": "Матч «Динамо» - «Львов» 3-1. 19 сентября 2020 года. Часть II — 1140330",
+   "desc": "Матч «Динамо» - «Львов» 3-1. 19 сентября 2020 года. Часть II",
+   "cats": [
+    "2020-09-19 Dynamo Kyiv vs Lviv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "31192020ii1140330",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Матч «Динамо» - «Львов» 3-1. 19 сентября 2020 года. Часть II — 1140403.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_1140403.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_1140403.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_1140403.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1230,
+    "h": 820,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9B%D1%8C%D0%B2%D0%BE%D0%B2%C2%BB_3-1._19_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_II_%E2%80%94_1140403.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Yuliia Perekopaiko",
+   "date": "2020-09-19",
+   "object": "Матч «Динамо» - «Львов» 3-1. 19 сентября 2020 года. Часть II — 1140403",
+   "desc": "Матч «Динамо» - «Львов» 3-1. 19 сентября 2020 года. Часть II",
+   "cats": [
+    "2020-09-19 Dynamo Kyiv vs Lviv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "31192020ii1140403",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1230 x 820: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Матч «Динамо» - «Металлист» 1-0. Одна восьмая финала Кубка УЕФА. 12 марта 2009 года — 26164.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB_1-0._%D0%9E%D0%B4%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B0%D1%8F_%D1%84%D0%B8%D0%BD%D0%B0%D0%BB%D0%B0_%D0%9A%D1%83%D0%B1%D0%BA%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._12_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_26164.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB_1-0._%D0%9E%D0%B4%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B0%D1%8F_%D1%84%D0%B8%D0%BD%D0%B0%D0%BB%D0%B0_%D0%9A%D1%83%D0%B1%D0%BA%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._12_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_26164.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB_1-0._%D0%9E%D0%B4%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B0%D1%8F_%D1%84%D0%B8%D0%BD%D0%B0%D0%BB%D0%B0_%D0%9A%D1%83%D0%B1%D0%BA%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._12_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_26164.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 427,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 512,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%B8%D1%81%D1%82%C2%BB_1-0._%D0%9E%D0%B4%D0%BD%D0%B0_%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B0%D1%8F_%D1%84%D0%B8%D0%BD%D0%B0%D0%BB%D0%B0_%D0%9A%D1%83%D0%B1%D0%BA%D0%B0_%D0%A3%D0%95%D0%A4%D0%90._12_%D0%BC%D0%B0%D1%80%D1%82%D0%B0_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_26164.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2009-03-12",
+   "object": "Матч «Динамо» - «Металлист» 1-0. Одна восьмая финала Кубка УЕФА. 12 марта 2009 года — 26164",
+   "desc": "Матч «Динамо» - «Металлист» 1-0. Одна восьмая финала Кубка УЕФА. 12 марта 2009 года",
+   "cats": [
+    "2009-03-12 Dynamo Kyiv vs Metalist Kharkiv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "1012200926164",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 512: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 16,
+   "file": "Матч «Металлург» З - «Динамо» 2-4. 23 ноября 2014 года — 488900.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_488900.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_488900.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_488900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 421,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 505,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_488900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Alexey Novik",
+   "date": "2014-11-23",
+   "object": "Матч «Металлург» З - «Динамо» 2-4. 23 ноября 2014 года — 488900",
+   "desc": "Матч «Металлург» З - «Динамо» 2-4. 23 ноября 2014 года",
+   "cats": [
+    "2014-11-23 Metalurh Zaporizhzhia vs Dynamo Kyiv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "24232014488900",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "600 x 505: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 17,
+   "file": "Матч «Динамо» - «Валенсия» 1-1. 18 февраля 2009 года — 23923.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%81%D0%B8%D1%8F%C2%BB_1-1._18_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_23923.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%81%D0%B8%D1%8F%C2%BB_1-1._18_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_23923.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%81%D0%B8%D1%8F%C2%BB_1-1._18_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_23923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 405,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 486,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%81%D0%B8%D1%8F%C2%BB_1-1._18_%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F_2009_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_23923.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2009-02-18",
+   "object": "Матч «Динамо» - «Валенсия» 1-1. 18 февраля 2009 года — 23923",
+   "desc": "Матч «Динамо» - «Валенсия» 1-1. 18 февраля 2009 года",
+   "cats": [
+    "2009-02-18 Dynamo Kyiv vs Valencia",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "1118200923923",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "600 x 486: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 18,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632078.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632078.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632078.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632078.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632078.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632078",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632078",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 19,
+   "file": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636379.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636379.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636379.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636379.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636379.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-09-26",
+   "object": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636379",
+   "desc": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года",
+   "cats": [
+    "2015-09-26 Dynamo Kyiv vs Hoverla Uzhhorod",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20262015636379",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 20,
+   "file": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636391.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636391.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636391.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636391.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636391.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-09-26",
+   "object": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636391",
+   "desc": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года",
+   "cats": [
+    "2015-09-26 Dynamo Kyiv vs Hoverla Uzhhorod",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20262015636391",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 21,
+   "file": "Матч «Динамо» - «Карпаты» 3-0. 15 августа 2015 года — 622856.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_3-0._15_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_622856.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_3-0._15_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_622856.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_3-0._15_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_622856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%9A%D0%B0%D1%80%D0%BF%D0%B0%D1%82%D1%8B%C2%BB_3-0._15_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_622856.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-08-15",
+   "object": "Матч «Динамо» - «Карпаты» 3-0. 15 августа 2015 года — 622856",
+   "desc": "Матч «Динамо» - «Карпаты» 3-0. 15 августа 2015 года",
+   "cats": [
+    "2015-08-15 Dynamo Kyiv vs Karpaty Lviv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30152015622856",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 22,
+   "file": "Открытая тренировка сборной Украины. 31 августа 2015 года — 628448.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._31_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_628448.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._31_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_628448.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._31_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_628448.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._31_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_628448.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-08-31",
+   "object": "Открытая тренировка сборной Украины. 31 августа 2015 года — 628448",
+   "desc": "Открытая тренировка сборной Украины. 31 августа 2015 года",
+   "cats": [
+    "2015-08-31 Ukraine national football team open training",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "312015628448",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 23,
+   "file": "Открытая тренировка сборной Украины. 31 августа 2015 года — 628636.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._31_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_628636.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._31_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_628636.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._31_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_628636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B0%D1%8F_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D0%BE%D0%B9_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B._31_%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_628636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-08-31",
+   "object": "Открытая тренировка сборной Украины. 31 августа 2015 года — 628636",
+   "desc": "Открытая тренировка сборной Украины. 31 августа 2015 года",
+   "cats": [
+    "2015-08-31 Ukraine national football team open training",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "312015628636",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 24,
+   "file": "Открытые тренировки сборных Украины и Испании. 11 октября 2015 года — 640113.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640113.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640113.jpg/500px-%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B5_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8_%D1%81%D0%B1%D0%BE%D1%80%D0%BD%D1%8B%D1%85_%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%8B_%D0%B8_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8._11_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_640113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-10-11",
+   "object": "Открытые тренировки сборных Украины и Испании. 11 октября 2015 года — 640113",
+   "desc": "Открытые тренировки сборных Украины и Испании. 11 октября 2015 года",
+   "cats": [
+    "2015-10-11 Ukraine national football team open training",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "112015640113",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 25,
+   "file": "Украина - Испания 0-1. 12 октября 2015 года — 641012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641012.jpg/500px-%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/%D0%A3%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0_-_%D0%98%D1%81%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F_0-1._12_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_641012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-10-12",
+   "object": "Украина - Испания 0-1. 12 октября 2015 года — 641012",
+   "desc": "Украина - Испания 0-1. 12 октября 2015 года",
+   "cats": [
+    "2015-10-12 Ukraine vs Spain",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "01122015641012",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 26,
+   "file": "Матч «Заря» - «Динамо» 2-2. часть 2. 13 сентября 2014 года — 459740.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%97%D0%B0%D1%80%D1%8F%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-2._%D1%87%D0%B0%D1%81%D1%82%D1%8C_2._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_459740.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%97%D0%B0%D1%80%D1%8F%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-2._%D1%87%D0%B0%D1%81%D1%82%D1%8C_2._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_459740.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%97%D0%B0%D1%80%D1%8F%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-2._%D1%87%D0%B0%D1%81%D1%82%D1%8C_2._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_459740.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 400,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%97%D0%B0%D1%80%D1%8F%C2%BB_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-2._%D1%87%D0%B0%D1%81%D1%82%D1%8C_2._13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_459740.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2014-09-13",
+   "object": "Матч «Заря» - «Динамо» 2-2. часть 2. 13 сентября 2014 года — 459740",
+   "desc": "Матч «Заря» - «Динамо» 2-2. часть 2. 13 сентября 2014 года",
+   "cats": [
+    "2014-09-13 Zorya Luhansk vs Dynamo Kyiv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "222132014459740",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "600 x 400: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "Матч «Металлург» З - «Динамо» 2-4. 23 ноября 2014 года — 488972.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_488972.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_488972.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_488972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 366,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 439,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%9C%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%83%D1%80%D0%B3%C2%BB_%D0%97_-_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_2-4._23_%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_2014_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_488972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Alexey Novik",
+   "date": "2014-11-23",
+   "object": "Матч «Металлург» З - «Динамо» 2-4. 23 ноября 2014 года — 488972",
+   "desc": "Матч «Металлург» З - «Динамо» 2-4. 23 ноября 2014 года",
+   "cats": [
+    "2014-11-23 Metalurh Zaporizhzhia vs Dynamo Kyiv",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "24232014488972",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "600 x 439: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632354.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632354.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632354.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632354.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632354.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632354",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632354",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636531.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636531.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636531.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636531.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636531.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-09-26",
+   "object": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636531",
+   "desc": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года",
+   "cats": [
+    "2015-09-26 Dynamo Kyiv vs Hoverla Uzhhorod",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20262015636531",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632358.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632358.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632358.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632358.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632358.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632358",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632358",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636543.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636543.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636543.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636543.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636543.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-09-26",
+   "object": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636543",
+   "desc": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года",
+   "cats": [
+    "2015-09-26 Dynamo Kyiv vs Hoverla Uzhhorod",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20262015636543",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632362.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632362.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632362.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632362.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632362.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632362",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632362",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636603.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636603.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636603.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636603.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636603.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-09-26",
+   "object": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636603",
+   "desc": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года",
+   "cats": [
+    "2015-09-26 Dynamo Kyiv vs Hoverla Uzhhorod",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20262015636603",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632390.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632390.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632390.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632390",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632390",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636635.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636635.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636635.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636635.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636635.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-09-26",
+   "object": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636635",
+   "desc": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года",
+   "cats": [
+    "2015-09-26 Dynamo Kyiv vs Hoverla Uzhhorod",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20262015636635",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632394.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632394.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632394.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632394.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632394.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632394",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632394",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636639.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636639.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636639.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636639.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636639.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-09-26",
+   "object": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636639",
+   "desc": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года",
+   "cats": [
+    "2015-09-26 Dynamo Kyiv vs Hoverla Uzhhorod",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20262015636639",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 38,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632398.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632398.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632398.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632398.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632398.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632398",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632398",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 39,
+   "file": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636647.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636647.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636647.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636647.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%93%D0%BE%D0%B2%D0%B5%D1%80%D0%BB%D0%B0%C2%BB_2-0._26_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_636647.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Olga Shcherbytska",
+   "date": "2015-09-26",
+   "object": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года — 636647",
+   "desc": "Матч «Динамо» - «Говерла» 2-0. 26 сентября 2015 года",
+   "cats": [
+    "2015-09-26 Dynamo Kyiv vs Hoverla Uzhhorod",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "20262015636647",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 40,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632406.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632406.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632406.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632406",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632406",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 41,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632430.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632430.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632430.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632430",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632430",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 42,
+   "file": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632434.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632434.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632434.jpg/500px-%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632434.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 615,
+    "h": 410,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%8F%C2%BB_3-0._12_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2015_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_632434.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Dynamomania.com",
+   "date": "2015-09-12",
+   "object": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года — 632434",
+   "desc": "Матч «Динамо» - «Александрия» 3-0. 12 сентября 2015 года",
+   "cats": [
+    "2015-09-12 Dynamo Kyiv vs Oleksandriya",
+    "Artem Kravets"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "30122015632434",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "615 x 410: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T00:03:13.212Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:51:38.564Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 1,
-  "clean": 0,
-  "best": "Artem kravets.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -433,5 +1992,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:31:33.263Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q512820 filetype:bitmap filew:>499",
+  "found": 58,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "it depicts another player too": 5,
+   "shown for another player": 1,
+   "under 400 px, or very wide": 4,
+   "also in another person's category": 1
+  },
+  "added": 39,
+  "at": "2026-12-04T21:02:55.323Z"
  }
 }

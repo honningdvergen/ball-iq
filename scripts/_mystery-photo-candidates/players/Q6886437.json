@@ -991,5 +991,13 @@
   ],
   "at": "2026-12-04T11:22:02.849Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6886437 filetype:bitmap filew:>499",
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-04T21:08:24.383Z"
  }
 }

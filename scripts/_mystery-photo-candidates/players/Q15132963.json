@@ -170,5 +170,24 @@
   "list": [],
   "at": "2026-12-04T11:06:02.805Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Audi- quattro-Cup 08.JPG",
+   "depicts: also in a category of another player (\"Javi Fuego\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15132963 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "it depicts another player too": 6,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:04:43.247Z"
  }
 }

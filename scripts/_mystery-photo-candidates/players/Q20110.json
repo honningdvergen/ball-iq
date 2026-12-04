@@ -893,5 +893,15 @@
   "list": [],
   "at": "2026-12-03T11:47:59.128Z",
   "sharpFloor": 300
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q20110 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T21:10:02.390Z"
  }
 }

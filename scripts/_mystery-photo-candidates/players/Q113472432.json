@@ -409,5 +409,25 @@
   "list": [],
   "single": false,
   "at": "2026-12-03T20:36:13.513Z"
+ },
+ "doubts": [
+  [
+   "Carlos Baleba and Yankuba Minteh 24012026 (1).jpg",
+   "depicts: its text names another player",
+   "yankuba minteh"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q113472432 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "it depicts another player too": 1,
+   "a scene, by its text": 2,
+   "its text names another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:07:57.351Z"
  }
 }

@@ -186,5 +186,16 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-03T10:29:31.950Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q47778 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "a scene, by its name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:12:14.399Z"
  }
 }

@@ -277,6 +277,16 @@
    "James Rodriguez 2022.jpg",
    "description: another player's last name",
    "mario"
+  ],
+  [
+   "Argentina - Colombia 2022 (28).jpg",
+   "depicts: description: another player's last name",
+   "mario"
+  ],
+  [
+   "Argentina - Colombia 2022 (28) (cropped 2).jpg",
+   "depicts: description: another player's last name",
+   "mario"
   ]
  ],
  "candidates": [
@@ -1991,5 +2001,18 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:32:49.400Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q368441 filetype:bitmap filew:>499",
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "it depicts another player too": 2,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "description: another player's last name": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:12:11.288Z"
  }
 }

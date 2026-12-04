@@ -78,6 +78,26 @@
    "Brentford v Sunderland 05092026 (02).jpg",
    "its text names another player",
    "\"igor thiago\""
+  ],
+  [
+   "Sunderland Players 05092026 (2).jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
+  ],
+  [
+   "Sunderland Players 05092026 (3).jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
+  ],
+  [
+   "Sunderland Players waiting 05092026 (1).jpg",
+   "depicts: also in a category of another player (\"Granit Xhaka\")",
+   ""
+  ],
+  [
+   "Sunderland Players 05092026 (1).jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
   ]
  ],
  "candidates": [
@@ -1032,5 +1052,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:31:37.607Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q122789696 filetype:bitmap filew:>499",
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 22,
+   "under 400 px, or very wide": 1,
+   "also in another person's category": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T21:04:27.273Z"
  }
 }

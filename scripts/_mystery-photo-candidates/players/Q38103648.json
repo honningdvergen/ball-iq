@@ -328,5 +328,16 @@
   },
   "added": 0,
   "at": "2026-12-04T07:38:02.400Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q38103648 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "no date, or a date outside his playing years": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T21:03:15.233Z"
  }
 }

@@ -908,20 +908,92 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 13,
+   "file": "Giggs sitting - Oct 2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giggs_sitting_-_Oct_2010.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Giggs_sitting_-_Oct_2010.jpg/500px-Giggs_sitting_-_Oct_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1024,
+    "h": 683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Giggs_sitting_-_Oct_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Gordon Flood from Trim, Ireland",
+   "date": "2010-10-16 15:39",
+   "object": "Giggs sitting - Oct 2010",
+   "desc": "_MG_8114",
+   "cats": [
+    "Manchester United FC vs West Bromwich Albion FC, 16 October, 2010",
+    "Ryan Giggs"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "giggssittingoct2010",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1024 x 683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "San Siro Museum, Milan (Ank Kumar, Infosys Limited) 20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Siro_Museum,_Milan_(Ank_Kumar,_Infosys_Limited)_20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/San_Siro_Museum%2C_Milan_%28Ank_Kumar%2C_Infosys_Limited%29_20.jpg/500px-San_Siro_Museum%2C_Milan_%28Ank_Kumar%2C_Infosys_Limited%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4608,
+    "h": 3456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/San_Siro_Museum%2C_Milan_%28Ank_Kumar%2C_Infosys_Limited%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ank kumar",
+   "date": "2014-07-26 11:46:46",
+   "object": "San Siro Museum, Milan (Ank Kumar, Infosys Limited) 20",
+   "desc": "San Siro Museum, Milan (Ank Kumar, Infosys Limited)",
+   "cats": [
+    "Association football pennants of England",
+    "Association football pennants of Italy",
+    "Ryan Giggs",
+    "San Siro museum - Interior"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "sansiromuseummilanankkumarinfosyslimited20",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4608 x 3456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 12,
  "at": "2026-12-03T17:36:44.809Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-03T18:51:09.334Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 10,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -1034,5 +1106,18 @@
   },
   "added": 0,
   "at": "2026-12-04T07:38:46.166Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q10524 filetype:bitmap filew:>499",
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "it depicts another player too": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "a scene, by its name": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T21:12:21.306Z"
  }
 }

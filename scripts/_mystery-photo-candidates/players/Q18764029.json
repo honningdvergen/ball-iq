@@ -18,19 +18,374 @@
  "categoriesRead": [],
  "capped": false,
  "listed": 1,
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Inter Miami CF 3-1 UNAM (6 August 2025) 17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_3-1_UNAM_(6_August_2025)_17.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_17.jpg/500px-Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-08-06 20:44:45",
+   "object": "Inter Miami CF 3-1 UNAM (6 August 2025) 17",
+   "desc": "Inter Miami CF hosted Mexico’s Pumas UNAM on 6 August 2025 for the 2025 Leagues Cup in the Chase Stadium located in Fort Lauderdale, Florida.",
+   "cats": [
+    "Adalberto Carrasquilla",
+    "Inter Miami CF v UNAM, 6 August 2025",
+    "José Caicedo",
+    "Pedro Vite",
+    "Piero Quispe",
+    "Rubén Duarte",
+    "Tadeo Allende",
+    "Telasco Segovia",
+    "Tomás Avilés"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf31unam6august202517",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Inter Miami CF 3-1 UNAM (6 August 2025) 20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_3-1_UNAM_(6_August_2025)_20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_20.jpg/500px-Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-08-06 20:54:12",
+   "object": "Inter Miami CF 3-1 UNAM (6 August 2025) 20",
+   "desc": "Inter Miami CF hosted Mexico’s Pumas UNAM on 6 August 2025 for the 2025 Leagues Cup in the Chase Stadium located in Fort Lauderdale, Florida.",
+   "cats": [
+    "Adalberto Carrasquilla",
+    "Inter Miami CF v UNAM, 6 August 2025",
+    "Ismael Cornejo",
+    "José Caicedo",
+    "Pablo Bennevendo",
+    "Rubén Duarte"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf31unam6august202520",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Inter Miami CF 3-1 UNAM (6 August 2025) 21.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_3-1_UNAM_(6_August_2025)_21.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_21.jpg/500px-Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-08-06 20:54:10",
+   "object": "Inter Miami CF 3-1 UNAM (6 August 2025) 21",
+   "desc": "Inter Miami CF hosted Mexico’s Pumas UNAM on 6 August 2025 for the 2025 Leagues Cup in the Chase Stadium located in Fort Lauderdale, Florida.",
+   "cats": [
+    "Adalberto Carrasquilla",
+    "Inter Miami CF v UNAM, 6 August 2025",
+    "Ismael Cornejo",
+    "José Caicedo",
+    "Pablo Bennevendo",
+    "Pedro Vite",
+    "Rubén Duarte"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf31unam6august202521",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Inter Miami CF 3-1 UNAM (6 August 2025) 28.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_3-1_UNAM_(6_August_2025)_28.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_28.jpg/500px-Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-08-06 21:07:13",
+   "object": "Inter Miami CF 3-1 UNAM (6 August 2025) 28",
+   "desc": "Inter Miami CF hosted Mexico’s Pumas UNAM on 6 August 2025 for the 2025 Leagues Cup in the Chase Stadium located in Fort Lauderdale, Florida.",
+   "cats": [
+    "Inter Miami CF v UNAM, 6 August 2025",
+    "Rubén Duarte"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf31unam6august202528",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Inter Miami CF 3-1 UNAM (6 August 2025) 30.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_3-1_UNAM_(6_August_2025)_30.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_30.jpg/500px-Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-08-06 21:20:18",
+   "object": "Inter Miami CF 3-1 UNAM (6 August 2025) 30",
+   "desc": "Inter Miami CF hosted Mexico’s Pumas UNAM on 6 August 2025 for the 2025 Leagues Cup in the Chase Stadium located in Fort Lauderdale, Florida.",
+   "cats": [
+    "Adalberto Carrasquilla",
+    "Guillermo Martínez Ayala",
+    "Inter Miami CF v UNAM, 6 August 2025",
+    "Maximiliano Falcón",
+    "Miguel Angel Paul Hernandez",
+    "Nathan Silva",
+    "Rubén Duarte",
+    "Álvaro Angulo",
+    "Ángel Jesús Rico Reyes"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf31unam6august202530",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Inter Miami CF 3-1 UNAM (6 August 2025) 31.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_3-1_UNAM_(6_August_2025)_31.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_31.jpg/500px-Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-08-06 21:20:17",
+   "object": "Inter Miami CF 3-1 UNAM (6 August 2025) 31",
+   "desc": "Inter Miami CF hosted Mexico’s Pumas UNAM on 6 August 2025 for the 2025 Leagues Cup in the Chase Stadium located in Fort Lauderdale, Florida.",
+   "cats": [
+    "Guillermo Martínez Ayala",
+    "Inter Miami CF v UNAM, 6 August 2025",
+    "Miguel Angel Paul Hernandez",
+    "Nathan Silva",
+    "Rubén Duarte",
+    "Álvaro Angulo",
+    "Ángel Jesús Rico Reyes"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf31unam6august202531",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Inter Miami CF 3-1 UNAM (6 August 2025) 32.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_3-1_UNAM_(6_August_2025)_32.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_32.jpg/500px-Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-08-06 21:20:17",
+   "object": "Inter Miami CF 3-1 UNAM (6 August 2025) 32",
+   "desc": "Inter Miami CF hosted Mexico’s Pumas UNAM on 6 August 2025 for the 2025 Leagues Cup in the Chase Stadium located in Fort Lauderdale, Florida.",
+   "cats": [
+    "Adalberto Carrasquilla",
+    "Fafà Picault",
+    "Guillermo Martínez Ayala",
+    "Inter Miami CF v UNAM, 6 August 2025",
+    "Maximiliano Falcón",
+    "Miguel Angel Paul Hernandez",
+    "Nathan Silva",
+    "Piero Quispe",
+    "Rubén Duarte",
+    "Álvaro Angulo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf31unam6august202532",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Inter Miami CF 3-1 UNAM (6 August 2025) 33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inter_Miami_CF_3-1_UNAM_(6_August_2025)_33.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_33.jpg/500px-Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 1616,
+    "h": 1080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Inter_Miami_CF_3-1_UNAM_%286_August_2025%29_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "TheSoccerBoy",
+   "date": "2025-08-06 21:20:15",
+   "object": "Inter Miami CF 3-1 UNAM (6 August 2025) 33",
+   "desc": "Inter Miami CF hosted Mexico’s Pumas UNAM on 6 August 2025 for the 2025 Leagues Cup in the Chase Stadium located in Fort Lauderdale, Florida.",
+   "cats": [
+    "Adalberto Carrasquilla",
+    "Fafà Picault",
+    "Guillermo Martínez Ayala",
+    "Inter Miami CF v UNAM, 6 August 2025",
+    "Maximiliano Falcón",
+    "Miguel Angel Paul Hernandez",
+    "Nathan Silva",
+    "Piero Quispe",
+    "Rubén Duarte",
+    "Álvaro Angulo"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "intermiamicf31unam6august202533",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1616 x 1080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-04T00:10:34.615Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:02:56.798Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -70,5 +425,23 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:38:41.212Z"
+ },
+ "doubts": [
+  [
+   "UNAM huddle.jpg",
+   "depicts: also in a category of another player (\"Keylor Navas in 2025\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q18764029 filetype:bitmap filew:>499",
+  "found": 13,
+  "removed": {
+   "it depicts another player too": 4,
+   "also in another person's category": 1
+  },
+  "added": 8,
+  "at": "2026-12-04T21:08:51.284Z"
  }
 }

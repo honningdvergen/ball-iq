@@ -140,20 +140,92 @@
     "score": 54,
     "rank": 1
    }
+  },
+  {
+   "order": 2,
+   "file": "0K8A0378 (53535514426).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:0K8A0378_(53535514426).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/0K8A0378_%2853535514426%29.jpg/500px-0K8A0378_%2853535514426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 459,
+    "original": false
+   },
+   "original": {
+    "w": 2823,
+    "h": 2590,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/0K8A0378_%2853535514426%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fédération Guinéenne Football",
+   "date": "2024-02-02 21:40",
+   "object": "0K8A0378 (53535514426)",
+   "desc": "0K8A0378",
+   "cats": [
+    "Democratic Republic of the Congo vs Guinea, 2 February 2024",
+    "Issiaga Sylla in 2024",
+    "Silas Katompa Mvumpa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "0k8a037853535514426",
+   "photoNumber": "53535514426",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2823 x 2590: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "0K8A0380 (53535835489).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:0K8A0380_(53535835489).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/0K8A0380_%2853535835489%29.jpg/500px-0K8A0380_%2853535835489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 426,
+    "original": false
+   },
+   "original": {
+    "w": 2439,
+    "h": 2080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/0K8A0380_%2853535835489%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "Public domain",
+   "author": "Fédération Guinéenne Football",
+   "date": "2024-02-02 21:44",
+   "object": "0K8A0380 (53535835489)",
+   "desc": "0K8A0380",
+   "cats": [
+    "Democratic Republic of the Congo vs Guinea, 2 February 2024",
+    "Issiaga Sylla in 2024",
+    "Silas Katompa Mvumpa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "0k8a038053535835489",
+   "photoNumber": "53535835489",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "2439 x 2080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T00:08:19.247Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:02:02.582Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 1,
-  "clean": 1,
-  "best": "Silas Katompa Mvumpa.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -228,5 +300,15 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:31:53.182Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56678276 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 2,
+  "at": "2026-12-04T21:07:23.253Z"
  }
 }

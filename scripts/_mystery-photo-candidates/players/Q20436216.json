@@ -36,6 +36,11 @@
    "Grischa Prömel.jpg",
    "description: another player's last name",
    "mane"
+  ],
+  [
+   "Portugal x Alemanha - Futebol masculino - Olimpíadas Rio 2016 (28673409970).jpg",
+   "depicts: also in a category of another player (\"Philipp Max\")",
+   ""
   ]
  ],
  "candidates": [],
@@ -130,5 +135,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:31:49.271Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q20436216 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "it depicts another player too": 5,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:05:19.243Z"
  }
 }

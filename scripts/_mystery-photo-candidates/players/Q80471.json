@@ -170,6 +170,81 @@
    "Werder Bremen 2007.jpg",
    "its text names another player",
    "\"diego ribas da cunha\""
+  ],
+  [
+   "2016209202938 2016-07-27 Champions for Charity - Sven - 1D X - 1372 - DV3P5965 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209190959 2016-07-27 Champions for Charity - Sven - 1D X II - 0328 - AK8I0165 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209190933 2016-07-27 Champions for Charity - Sven - 1D X II - 0302 - AK8I0139 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209190959 2016-07-27 Champions for Charity - Sven - 1D X II - 0329 - AK8I0166 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209202837 2016-07-27 Champions for Charity - Sven - 1D X - 1342 - DV3P5935 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209190933 2016-07-27 Champions for Charity - Sven - 1D X II - 0306 - AK8I0143 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209194636 2016-07-27 Champions for Charity - Sven - 1D X - 1041 - DV3P5634 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209194200 2016-07-27 Champions for Charity - Sven - 1D X - 0922 - DV3P5515 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209202937 2016-07-27 Champions for Charity - Sven - 1D X - 1369 - DV3P5962 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209190958 2016-07-27 Champions for Charity - Sven - 1D X II - 0324 - AK8I0161 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209191001 2016-07-27 Champions for Charity - Sven - 1D X II - 0330 - AK8I0167 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209203221 2016-07-27 Champions for Charity - Sven - 1D X - 1447 - DV3P6040 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209194639 2016-07-27 Champions for Charity - Sven - 1D X - 1047 - DV3P5640 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209185935 2016-07-27 Champions for Charity - Sven - 1D X - 0256 - DV3P4849 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209190943 2016-07-27 Champions for Charity - Sven - 1D X II - 0315 - AK8I0152 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
   ]
  ],
  "candidates": [
@@ -597,20 +672,50 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 7,
+   "file": "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Training_Germany_national_team_before_the_match_against_Brazil_at_the_FIFA_World_Cup_2014-07-07_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Training_Germany_national_team_before_the_match_against_Brazil_at_the_FIFA_World_Cup_2014-07-07_%285%29.jpg/500px-Training_Germany_national_team_before_the_match_against_Brazil_at_the_FIFA_World_Cup_2014-07-07_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 667,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Training_Germany_national_team_before_the_match_against_Brazil_at_the_FIFA_World_Cup_2014-07-07_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Danilo Borges/ copa2014.gov.br Licença Creative Commons Atribuição 3.0 Brasil",
+   "date": "2014-07-07 17:07:51",
+   "object": "Training Germany national team before the match against Brazil at the FIFA World Cup 2014-07-07 (5)",
+   "desc": "Coaching the German national team for one day before the semifinal game of the world championship in 2014 against Brazil 2014-07-07",
+   "cats": [
+    "Germany at the 2014 FIFA World Cup",
+    "Miroslav Klose"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "traininggermanynationalteambeforethematchagainstbrazilatthefifaworldcup201407075",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "667 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 6,
  "at": "2026-12-02T20:19:43.254Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:45:10.988Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 5,
-  "pass": 1,
-  "clean": 0,
-  "best": "Miroslav Klose 5dec2006.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -699,5 +804,20 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:32:26.477Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q80471 filetype:bitmap filew:>499",
+  "found": 59,
+  "removed": {
+   "it depicts another player too": 9,
+   "already in his list, or already set aside there": 30,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "description: another player's last name": 15,
+   "no date, or a date outside his playing years": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:10:27.311Z"
  }
 }

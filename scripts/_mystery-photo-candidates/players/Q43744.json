@@ -148,6 +148,16 @@
    "Gerd Müller - El Gráfico 2857.jpg",
    "description: another player's last name",
    "julio"
+  ],
+  [
+   "Bundesarchiv B 145 Bild-F025342-0009, Bonn, Landesvertretung Bayern, Fußballmanschaft.jpg",
+   "depicts: also in a category of another player (\"Franz Beckenbauer in 1967\")",
+   ""
+  ],
+  [
+   "Bayer-Munchen traint in Olympisch Stadion, G Muller en trainer Udo Katlek, Bestanddeelnr 926-2637.jpg",
+   "depicts: also in a category of another player (\"Udo Lattek\")",
+   ""
   ]
  ],
  "candidates": [
@@ -405,20 +415,51 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 5,
+   "file": "Bundesarchiv B 145 Bild-F025342-0006, Bonn, Landesvertretung Bayern, Fußballmanschaft.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F025342-0006,_Bonn,_Landesvertretung_Bayern,_Fu%C3%9Fballmanschaft.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bundesarchiv_B_145_Bild-F025342-0006%2C_Bonn%2C_Landesvertretung_Bayern%2C_Fu%C3%9Fballmanschaft.jpg/500px-Bundesarchiv_B_145_Bild-F025342-0006%2C_Bonn%2C_Landesvertretung_Bayern%2C_Fu%C3%9Fballmanschaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 484,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Bundesarchiv_B_145_Bild-F025342-0006%2C_Bonn%2C_Landesvertretung_Bayern%2C_Fu%C3%9Fballmanschaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0 de",
+   "author": "Detlef Gräfingholt",
+   "date": "9 August 1967 date QS:P571,+1967-08-09T0",
+   "object": "Bonn, Landesvertretung Bayern, Fußballmanschaft",
+   "desc": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . Staatsmin. Heubl, Bayer. Landesvertretung, empfängt die Fußballmannschaft Bayern-München (Europa-Cup-Sieger)",
+   "cats": [
+    "Franz Heubl",
+    "Gerd Müller (footballer)",
+    "Players of FC Bayern München 1967/1968"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bundesarchivb145bildf0253420006bonnlandesvertretungbayernfussballmanschaft",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 1967, after he was 15",
+    "800 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-02T20:47:07.970Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T22:28:15.393Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -512,5 +553,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:32:44.602Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q43744 filetype:bitmap filew:>499",
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "art, by its name": 4,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 1,
+   "art, by its text or categories": 1,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T21:10:33.374Z"
  }
 }

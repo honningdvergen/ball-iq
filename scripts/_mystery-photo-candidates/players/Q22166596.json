@@ -151,5 +151,23 @@
   "list": [],
   "at": "2026-12-04T11:09:09.788Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "05-05-2016 - Sevilla FC - FC Shakhtar Donetsk - 3-1 (26235556264).jpg",
+   "depicts: its text names another player",
+   "unai emery"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q22166596 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "its text names another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:06:53.250Z"
  }
 }

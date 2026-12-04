@@ -210,5 +210,22 @@
   "list": [],
   "at": "2026-12-04T11:07:51.785Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Zen-CZ (2).jpg",
+   "depicts: also in a category of another player (\"Milan Borjan\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q24084219 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:05:25.266Z"
  }
 }

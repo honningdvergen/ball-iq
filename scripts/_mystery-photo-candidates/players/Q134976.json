@@ -525,6 +525,46 @@
    "Pressekonferenz Kölner Sportjahr 2019-3161.jpg",
    "description: another player's last name",
    "winter"
+  ],
+  [
+   "2018-01-06-Mangal Döner Podolski-5862.jpg",
+   "depicts: description: another player's last name",
+   "bonner"
+  ],
+  [
+   "2016209185647 2016-07-27 Champions for Charity - Sven - 1D X - 0105 - DV3P4698 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209185647 2016-07-27 Champions for Charity - Sven - 1D X - 0103 - DV3P4696 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209185646 2016-07-27 Champions for Charity - Sven - 1D X - 0101 - DV3P4694 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209203140 2016-07-27 Champions for Charity - Sven - 1D X - 1402 - DV3P5995 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209185945 2016-07-27 Champions for Charity - Sven - 1D X - 0278 - DV3P4871 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209185709 2016-07-27 Champions for Charity - Sven - 1D X - 0125 - DV3P4718 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
+  ],
+  [
+   "2016209203141 2016-07-27 Champions for Charity - Sven - 1D X - 1405 - DV3P5998 mod.jpg",
+   "depicts: description: another player's last name",
+   "schumacher"
   ]
  ],
  "candidates": [
@@ -2352,20 +2392,753 @@
     "score": 39,
     "rank": 9
    }
+  },
+  {
+   "order": 26,
+   "file": "Lukas Podolski 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lukas_Podolski_2019.jpg/500px-Lukas_Podolski_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 681,
+    "original": false
+   },
+   "original": {
+    "w": 2026,
+    "h": 2761,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lukas_Podolski_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:24",
+   "object": "Lukas Podolski 2019",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski2019",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2026 x 2761: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 27,
+   "file": "2026PodolskiDoenerSaarbruecken.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026PodolskiDoenerSaarbruecken.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2026PodolskiDoenerSaarbruecken.jpg/500px-2026PodolskiDoenerSaarbruecken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3530,
+    "h": 2648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2026PodolskiDoenerSaarbruecken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Stefan Oemisch",
+   "date": "2026-10-09 15:03:40",
+   "object": "2026PodolskiDoenerSaarbruecken",
+   "desc": "Nach der Insolvenz des Traditionscafés Schubert in der Sulzbachstraße in Saarbrücken nutzt nun nach vorübergehendem Leerstand eine Filiale der Mangal-Dönerkette von Lukas Podolski die Räumlichkeiten",
+   "cats": [
+    "Döner Kebab restaurants in Saarbrücken",
+    "Mangal-Döner Restaurants",
+    "Sulzbachstraße (Saarbrücken)"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2026podolskidoenersaarbruecken",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3530 x 2648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 28,
+   "file": "Podolskibenefiz.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Podolskibenefiz.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Podolskibenefiz.jpg/500px-Podolskibenefiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Podolskibenefiz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "CHR!S",
+   "date": "2013-05-20",
+   "object": "Podolskibenefiz",
+   "desc": "Podolski Charitygame Cologne",
+   "cats": [
+    "Lukas Podolski in 2013"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "podolskibenefiz",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "4000 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Lukas Podolski - 2019202170506 2019-07-21 Champions for Charity - 0678 - AK8I4459.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170506_2019-07-21_Champions_for_Charity_-_0678_-_AK8I4459.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Lukas_Podolski_-_2019202170506_2019-07-21_Champions_for_Charity_-_0678_-_AK8I4459.jpg/500px-Lukas_Podolski_-_2019202170506_2019-07-21_Champions_for_Charity_-_0678_-_AK8I4459.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 5472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lukas_Podolski_-_2019202170506_2019-07-21_Champions_for_Charity_-_0678_-_AK8I4459.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:06",
+   "object": "Lukas Podolski - 2019202170506 2019-07-21 Champions for Charity - 0678 - AK8I4459",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217050620190721championsforcharity0678ak8i4459",
+   "photoNumber": "2019202170506",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3648 x 5472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Lukas Podolski - 2019202170506 2019-07-21 Champions for Charity - 0680 - AK8I4461.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170506_2019-07-21_Champions_for_Charity_-_0680_-_AK8I4461.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Lukas_Podolski_-_2019202170506_2019-07-21_Champions_for_Charity_-_0680_-_AK8I4461.jpg/500px-Lukas_Podolski_-_2019202170506_2019-07-21_Champions_for_Charity_-_0680_-_AK8I4461.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 5472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Lukas_Podolski_-_2019202170506_2019-07-21_Champions_for_Charity_-_0680_-_AK8I4461.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:06",
+   "object": "Lukas Podolski - 2019202170506 2019-07-21 Champions for Charity - 0680 - AK8I4461",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217050620190721championsforcharity0680ak8i4461",
+   "photoNumber": "2019202170506",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3648 x 5472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Lukas Podolski - 2019202170527 2019-07-21 Champions for Charity - 0281 - 5DSR2579.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170527_2019-07-21_Champions_for_Charity_-_0281_-_5DSR2579.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Lukas_Podolski_-_2019202170527_2019-07-21_Champions_for_Charity_-_0281_-_5DSR2579.jpg/500px-Lukas_Podolski_-_2019202170527_2019-07-21_Champions_for_Charity_-_0281_-_5DSR2579.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4037,
+    "h": 6055,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Lukas_Podolski_-_2019202170527_2019-07-21_Champions_for_Charity_-_0281_-_5DSR2579.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:27",
+   "object": "Lukas Podolski - 2019202170527 2019-07-21 Champions for Charity - 0281 - 5DSR2579",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217052720190721championsforcharity02815dsr2579",
+   "photoNumber": "2019202170527",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4037 x 6055: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Lukas Podolski - 2019202170527 2019-07-21 Champions for Charity - 0284 - 5DSR2582.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170527_2019-07-21_Champions_for_Charity_-_0284_-_5DSR2582.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lukas_Podolski_-_2019202170527_2019-07-21_Champions_for_Charity_-_0284_-_5DSR2582.jpg/500px-Lukas_Podolski_-_2019202170527_2019-07-21_Champions_for_Charity_-_0284_-_5DSR2582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4037,
+    "h": 6055,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Lukas_Podolski_-_2019202170527_2019-07-21_Champions_for_Charity_-_0284_-_5DSR2582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:27",
+   "object": "Lukas Podolski - 2019202170527 2019-07-21 Champions for Charity - 0284 - 5DSR2582",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217052720190721championsforcharity02845dsr2582",
+   "photoNumber": "2019202170527",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4037 x 6055: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "Arsenal FC, Emirates stadium ( Ank kumar, Infosys) 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsenal_FC,_Emirates_stadium_(_Ank_kumar,_Infosys)_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Arsenal_FC%2C_Emirates_stadium_%28_Ank_kumar%2C_Infosys%29_01.jpg/500px-Arsenal_FC%2C_Emirates_stadium_%28_Ank_kumar%2C_Infosys%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3456,
+    "h": 4608,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Arsenal_FC%2C_Emirates_stadium_%28_Ank_kumar%2C_Infosys%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Ank Kumar",
+   "date": "2013-02-17 15:13:38",
+   "object": "Arsenal FC, Emirates stadium ( Ank kumar, Infosys) 01",
+   "desc": "Arsenal FC, Emirates stadium ( Ank kumar, Infosys)",
+   "cats": [
+    "Emirates Stadium"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "arsenalfcemiratesstadiumankkumarinfosys01",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "3456 x 4608: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "Lukas Podolski - 2019202170507 2019-07-21 Champions for Charity - 0684 - AK8I4465.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0684_-_AK8I4465.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0684_-_AK8I4465.jpg/500px-Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0684_-_AK8I4465.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3159,
+    "h": 4738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0684_-_AK8I4465.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:07",
+   "object": "Lukas Podolski - 2019202170507 2019-07-21 Champions for Charity - 0684 - AK8I4465",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217050720190721championsforcharity0684ak8i4465",
+   "photoNumber": "2019202170507",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3159 x 4738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "Lukas Podolski - 2019202170530 2019-07-21 Champions for Charity - 0298 - 5DSR2596.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170530_2019-07-21_Champions_for_Charity_-_0298_-_5DSR2596.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lukas_Podolski_-_2019202170530_2019-07-21_Champions_for_Charity_-_0298_-_5DSR2596.jpg/500px-Lukas_Podolski_-_2019202170530_2019-07-21_Champions_for_Charity_-_0298_-_5DSR2596.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 4198,
+    "h": 6297,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lukas_Podolski_-_2019202170530_2019-07-21_Champions_for_Charity_-_0298_-_5DSR2596.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:30",
+   "object": "Lukas Podolski - 2019202170530 2019-07-21 Champions for Charity - 0298 - 5DSR2596",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217053020190721championsforcharity02985dsr2596",
+   "photoNumber": "2019202170530",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "4198 x 6297: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "Lukas Podolski - 2019202170507 2019-07-21 Champions for Charity - 0685 - AK8I4466.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0685_-_AK8I4466.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0685_-_AK8I4466.jpg/500px-Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0685_-_AK8I4466.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3159,
+    "h": 4738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0685_-_AK8I4466.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:07",
+   "object": "Lukas Podolski - 2019202170507 2019-07-21 Champions for Charity - 0685 - AK8I4466",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217050720190721championsforcharity0685ak8i4466",
+   "photoNumber": "2019202170507",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3159 x 4738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "Lukas Podolski - 2019202170507 2019-07-21 Champions for Charity - 0689 - AK8I4470.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0689_-_AK8I4470.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0689_-_AK8I4470.jpg/500px-Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0689_-_AK8I4470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3159,
+    "h": 4738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Lukas_Podolski_-_2019202170507_2019-07-21_Champions_for_Charity_-_0689_-_AK8I4470.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:07",
+   "object": "Lukas Podolski - 2019202170507 2019-07-21 Champions for Charity - 0689 - AK8I4470",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217050720190721championsforcharity0689ak8i4470",
+   "photoNumber": "2019202170507",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3159 x 4738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 38,
+   "file": "Lukas Podolski - 2019202170508 2019-07-21 Champions for Charity - 0692 - AK8I4473.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170508_2019-07-21_Champions_for_Charity_-_0692_-_AK8I4473.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Lukas_Podolski_-_2019202170508_2019-07-21_Champions_for_Charity_-_0692_-_AK8I4473.jpg/500px-Lukas_Podolski_-_2019202170508_2019-07-21_Champions_for_Charity_-_0692_-_AK8I4473.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 5472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Lukas_Podolski_-_2019202170508_2019-07-21_Champions_for_Charity_-_0692_-_AK8I4473.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:08",
+   "object": "Lukas Podolski - 2019202170508 2019-07-21 Champions for Charity - 0692 - AK8I4473",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217050820190721championsforcharity0692ak8i4473",
+   "photoNumber": "2019202170508",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3648 x 5472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 39,
+   "file": "Lukas Podolski - 2019202170508 2019-07-21 Champions for Charity - 0693 - AK8I4474.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170508_2019-07-21_Champions_for_Charity_-_0693_-_AK8I4474.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lukas_Podolski_-_2019202170508_2019-07-21_Champions_for_Charity_-_0693_-_AK8I4474.jpg/500px-Lukas_Podolski_-_2019202170508_2019-07-21_Champions_for_Charity_-_0693_-_AK8I4474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 5472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Lukas_Podolski_-_2019202170508_2019-07-21_Champions_for_Charity_-_0693_-_AK8I4474.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:08",
+   "object": "Lukas Podolski - 2019202170508 2019-07-21 Champions for Charity - 0693 - AK8I4474",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217050820190721championsforcharity0693ak8i4474",
+   "photoNumber": "2019202170508",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3648 x 5472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 40,
+   "file": "Lukas Podolski - 2019202170509 2019-07-21 Champions for Charity - 0697 - AK8I4478.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170509_2019-07-21_Champions_for_Charity_-_0697_-_AK8I4478.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lukas_Podolski_-_2019202170509_2019-07-21_Champions_for_Charity_-_0697_-_AK8I4478.jpg/500px-Lukas_Podolski_-_2019202170509_2019-07-21_Champions_for_Charity_-_0697_-_AK8I4478.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 5472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Lukas_Podolski_-_2019202170509_2019-07-21_Champions_for_Charity_-_0697_-_AK8I4478.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:09",
+   "object": "Lukas Podolski - 2019202170509 2019-07-21 Champions for Charity - 0697 - AK8I4478",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217050920190721championsforcharity0697ak8i4478",
+   "photoNumber": "2019202170509",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3648 x 5472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 41,
+   "file": "Lukas Podolski - 2019202170509 2019-07-21 Champions for Charity - 0700 - AK8I4481.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170509_2019-07-21_Champions_for_Charity_-_0700_-_AK8I4481.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Lukas_Podolski_-_2019202170509_2019-07-21_Champions_for_Charity_-_0700_-_AK8I4481.jpg/500px-Lukas_Podolski_-_2019202170509_2019-07-21_Champions_for_Charity_-_0700_-_AK8I4481.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3648,
+    "h": 5472,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Lukas_Podolski_-_2019202170509_2019-07-21_Champions_for_Charity_-_0700_-_AK8I4481.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:09",
+   "object": "Lukas Podolski - 2019202170509 2019-07-21 Champions for Charity - 0700 - AK8I4481",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217050920190721championsforcharity0700ak8i4481",
+   "photoNumber": "2019202170509",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "3648 x 5472: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 42,
+   "file": "Lukas Podolski - 2019202170524 2019-07-21 Champions for Charity - 0720 - AK8I4501.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0720_-_AK8I4501.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0720_-_AK8I4501.jpg/500px-Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0720_-_AK8I4501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0720_-_AK8I4501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:24",
+   "object": "Lukas Podolski - 2019202170524 2019-07-21 Champions for Charity - 0720 - AK8I4501",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217052420190721championsforcharity0720ak8i4501",
+   "photoNumber": "2019202170524",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 43,
+   "file": "Lukas Podolski - 2019202170524 2019-07-21 Champions for Charity - 0721 - AK8I4502.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0721_-_AK8I4502.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0721_-_AK8I4502.jpg/500px-Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0721_-_AK8I4502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0721_-_AK8I4502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:24",
+   "object": "Lukas Podolski - 2019202170524 2019-07-21 Champions for Charity - 0721 - AK8I4502",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217052420190721championsforcharity0721ak8i4502",
+   "photoNumber": "2019202170524",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 44,
+   "file": "Lukas Podolski - 2019202170524 2019-07-21 Champions for Charity - 0723 - AK8I4504.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0723_-_AK8I4504.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0723_-_AK8I4504.jpg/500px-Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0723_-_AK8I4504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5472,
+    "h": 3648,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Lukas_Podolski_-_2019202170524_2019-07-21_Champions_for_Charity_-_0723_-_AK8I4504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sven Mandel",
+   "date": "2019-07-21 17:05:24",
+   "object": "Lukas Podolski - 2019202170524 2019-07-21 Champions for Charity - 0723 - AK8I4504",
+   "desc": "Lukas Podolski during Champions for Charity at BayArena, Leverkusen, Nordrhein-Westfalen, Germany on 2019-07-21, Photo: Sven Mandel",
+   "cats": [
+    "Lukas Podolski - Champions for Charity 2019"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lukaspodolski201920217052420190721championsforcharity0723ak8i4504",
+   "photoNumber": "2019202170524",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "5472 x 3648: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 25,
  "at": "2026-12-02T20:23:28.040Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-02T21:50:28.777Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 25,
-  "pass": 9,
-  "clean": 1,
-  "best": "Lukas Podolski, Germany national football team (01).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "photographers": {
   "version": 1,
   "uploaders": [
@@ -2419,5 +3192,19 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:32:47.157Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q134976 filetype:bitmap filew:>499",
+  "found": 83,
+  "removed": {
+   "already in his list, or already set aside there": 51,
+   "the owner rejected this photograph (an earlier pick of his, not approved)": 2,
+   "description: another player's last name": 8,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 1
+  },
+  "added": 19,
+  "at": "2026-12-04T21:10:47.451Z"
  }
 }

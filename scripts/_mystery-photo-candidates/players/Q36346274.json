@@ -101,5 +101,15 @@
   "list": [],
   "at": "2026-12-04T11:09:30.046Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q36346274 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "shown for another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:07:10.363Z"
  }
 }

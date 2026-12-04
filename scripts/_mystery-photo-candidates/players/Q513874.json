@@ -112,20 +112,52 @@
     "score": 43,
     "rank": 1
    }
+  },
+  {
+   "order": 2,
+   "file": "Paok-spartak (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Paok-spartak_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Paok-spartak_%281%29.jpg/500px-Paok-spartak_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 384,
+    "original": false
+   },
+   "original": {
+    "w": 1302,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Paok-spartak_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Эдгар Брещанов",
+   "date": "2018-08-11 16:28:39",
+   "object": "Paok-spartak (1)",
+   "desc": "PAOK VS. Spartak Moscow 8 august 2018",
+   "cats": [
+    "Aleksandr Lomovitskiy",
+    "Dimitris Pelkas",
+    "José Ángel Crespo",
+    "PAOK VS. Spartak Moscow 8 august 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "paokspartak1",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1302 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T00:06:00.879Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T04:56:08.723Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 1,
-  "clean": 0,
-  "best": "José Ángel Crespo.JPG",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -181,5 +213,15 @@
   "list": [],
   "at": "2026-12-04T11:07:38.136Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q513874 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T21:05:05.234Z"
  }
 }

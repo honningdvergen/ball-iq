@@ -98,5 +98,17 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:31:51.172Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q25367692 filetype:bitmap filew:>499",
+  "found": 10,
+  "removed": {
+   "it depicts another player too": 6,
+   "under 400 px, or very wide": 2,
+   "no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T21:05:31.311Z"
  }
 }

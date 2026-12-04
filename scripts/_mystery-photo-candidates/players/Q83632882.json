@@ -94,6 +94,11 @@
    "Dewsburyhall.jpg",
    "its text names another player",
    "\"luis diaz\""
+  ],
+  [
+   "Manchester United v Leicester City, 2 April 2022 (30).jpg",
+   "depicts: description: another player's last name",
+   "trafford"
   ]
  ],
  "candidates": [
@@ -328,5 +333,16 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:31:37.606Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q83632882 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T21:04:15.235Z"
  }
 }
