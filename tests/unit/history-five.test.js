@@ -51,7 +51,7 @@ const split = (html) => ({ phone: html.slice(0, html.indexOf('<div class="daily-
 const row = (html, ymd) => {
   const [y, m, d] = ymd.split('-').map(Number);
   const sub = new Date(y, m - 1, d).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
-  const hit = [...split(html).phone.matchAll(/<div class="hs-row" role="group" aria-label="([^"]*)">.*?<\/span><\/span>(.*?)<\/div>/g)].find((x) => x[1].includes(` ${sub} `) || x[1].includes(` ${sub} —`));
+  const hit = [...split(html).phone.matchAll(/<div class="hs-row" role="group" aria-label="([^"]*)">.*?<\/span><\/span>(.*?)<\/div>/g)].find((x) => x[1].includes(` ${sub} `) || x[1].includes(` ${sub}.`));
   if (!hit) return null;
   const cells = hit[2].split(/(?=<span class="hs-c"|<button)/).filter(Boolean);
   const mark = (c) => (c.startsWith('<button') ? 'play' : c.includes('hs-ok') ? 'tick' : c.includes('hs-x') ? 'cross' : c.includes('<b>') ? 'score' : c.includes('<u>') ? 'dot' : c.includes('<s>') ? 'dash' : 'empty');

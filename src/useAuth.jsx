@@ -1620,7 +1620,7 @@ export function AuthProvider({ children }) {
       img = await new Promise((resolve, reject) => {
         const i = new Image()
         i.onload = () => resolve(i)
-        i.onerror = () => reject(new Error('Image decode failed (format may be unsupported — e.g. HEIC)'))
+        i.onerror = () => reject(new Error('Image decode failed. The format may be unsupported, for example HEIC.'))
         i.src = dataURL
       })
     } catch (e) {
@@ -1684,7 +1684,7 @@ export function AuthProvider({ children }) {
     // crash happens on low-RAM devices). This catches any future caller
     // that uploads a blob without going through the cropper path.
     if (file.size > 10 * 1024 * 1024) {
-      return { error: 'Photo is too large — please pick one under 10MB' }
+      return { error: 'Photo is too large. Please pick one under 10MB' }
     }
 
     // 1. Pull the live session — need the access_token for the Bearer header

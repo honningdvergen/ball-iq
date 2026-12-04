@@ -340,7 +340,7 @@ describe('a day\'s name is one line', () => {
     expect(gaps).toContain('<span class="hs-day"><span>Sun</span><span>Oct 18</span></span>');
     expect(text(gaps)).not.toContain('|Today|Oct 20|');
     // The sentence for a screen reader still names the date.
-    expect(gaps).toContain('role="group" aria-label="Today Oct 20 — Footle solved in 3, Daily 7 not played, Transfer Trail not played, Top 10 not played, Mystery Player not played"');
+    expect(gaps).toContain('role="group" aria-label="Today Oct 20. Footle solved in 3, Daily 7 not played, Transfer Trail not played, Top 10 not played, Mystery Player not played"');
   });
   it('one line in the stylesheet too: 16/500 in a soft white, tabular, and the weekday gives way before the date does', () => {
     const rules = CSS.replace(/\/\*[\s\S]*?\*\//g, '');
@@ -418,7 +418,7 @@ describe('what a phone shows', () => {
   it('Today is the first day for everyone; a first-day player gets their result and the one line', () => {
     for (const [k, p] of Object.entries(ALL)) {
       const list = p.slice(p.indexOf('</div><div class="hs-row"') + 6);
-      expect(list.slice(0, 200), k).toMatch(/^<div class="hs-row" role="group" aria-label="Today Oct 20 — /);
+      expect(list.slice(0, 200), k).toMatch(/^<div class="hs-row" role="group" aria-label="Today Oct 20\. /);
     }
     expect(text(firstDay)).toContain('|Today|check|play|play|play|play|Each day you play gets a row here|');
     expect((firstDay.match(/class="hs-play"/g) || []).length).toBe(4);
@@ -468,7 +468,7 @@ describe('what a phone shows', () => {
     expect((gaps.match(/<section class="gp-list hs-list is-five">/g) || []).length).toBe(1);
   });
   it('every row keeps its sentence for a screen reader, and no label sits on a bare span or div', () => {
-    expect(gaps).toContain('role="group" aria-label="Sun Oct 18 — Footle not solved, Daily 7 5 of 7, Transfer Trail solved in 2, Top 10 6 of 10"');
+    expect(gaps).toContain('role="group" aria-label="Sun Oct 18. Footle not solved, Daily 7 5 of 7, Transfer Trail solved in 2, Top 10 6 of 10"');
     expect(gaps).toContain('role="status" aria-label="1-day daily streak, best 6"');
     // The countdown's words are its sentence; it carries no label of its own.
     expect(gaps).toContain('<div class="hs-count">New puzzles in <b>12h 0m</b></div>');
