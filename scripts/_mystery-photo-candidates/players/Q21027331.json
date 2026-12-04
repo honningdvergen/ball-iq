@@ -172,5 +172,22 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pablo fornals\" filetype:bitmap filew:>499"
+  ],
+  "found": 22,
+  "removed": {
+   "already in his list, or already set aside there": 12,
+   "file name: another player's last name": 2,
+   "file name: its name is about a club or a place, not him": 1,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 5,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:10:32.951Z"
  }
 }

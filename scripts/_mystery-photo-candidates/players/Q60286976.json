@@ -776,18 +776,62 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 10,
+   "file": "Maxence Lacroix France v Paraguay 4 July 2026-088.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxence_Lacroix_France_v_Paraguay_4_July_2026-088.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Maxence_Lacroix_France_v_Paraguay_4_July_2026-088.jpg/500px-Maxence_Lacroix_France_v_Paraguay_4_July_2026-088.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Maxence_Lacroix_France_v_Paraguay_4_July_2026-088.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-04 16:59:38",
+   "object": "Maxence Lacroix France v Paraguay 4 July 2026-088",
+   "desc": "Maxence Lacroix during France v Paraguay at the 2026 FIFA World Cup",
+   "cats": [
+    "WikiPortraits at 2026 FIFA World Cup (France v Paraguay, 4 July 2026)"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "maxencelacroixfrancevparaguay4july2026088",
+   "photoNumber": null,
+   "query": "maxence lacroix",
+   "passed": [
+    "found by a search of all of Commons for \"maxence lacroix\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 9,
  "at": "2026-12-03T23:42:24.767Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T04:11:26.719Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 9,
-  "pass": 4,
-  "clean": 3,
-  "best": "Maxence Lacroix France v Spain 7.24.26-170.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"maxence lacroix\" filetype:bitmap filew:>499"
+  ],
+  "found": 49,
+  "removed": {
+   "already in his list, or already set aside there": 25,
+   "outside his category: his whole name not in its file name or title": 16,
+   "under 400 px, or very wide": 7
+  },
+  "added": 1,
+  "at": "2026-12-04T06:11:20.971Z"
  }
 }

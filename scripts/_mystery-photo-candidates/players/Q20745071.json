@@ -1561,5 +1561,19 @@
   "clean": 0,
   "best": "2020-03-10 Fußball, Männer, UEFA Champions League Achtelfinale, RB Leipzig - Tottenham Hotspur 1DX 3873 by Stepro.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nordi mukiele\" filetype:bitmap filew:>499"
+  ],
+  "found": 90,
+  "removed": {
+   "already in his list, or already set aside there": 56,
+   "under 400 px, or very wide": 4,
+   "outside his category: his whole name not in its file name or title": 30
+  },
+  "added": 0,
+  "at": "2026-12-04T06:10:28.946Z"
  }
 }

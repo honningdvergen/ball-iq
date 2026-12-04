@@ -189,5 +189,20 @@
   "clean": 0,
   "best": "Maximilian Beier Ecuador v Germany 25 June 2026-221.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"maximilian beier\" filetype:bitmap filew:>499"
+  ],
+  "found": 36,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 31,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:08:18.820Z"
  }
 }
