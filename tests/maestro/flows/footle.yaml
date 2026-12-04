@@ -1,0 +1,22 @@
+# Footle from Home to its finish by the losing path: six guesses of the same
+# letter (normal mode takes any letters of the right length).
+appId: app.balliq
+tags: [daily]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Footle.*"
+- extendedWaitUntil:
+    visible: "ENTER.*"
+    timeout: 20000
+- repeat:
+    times: 6
+    commands:
+      - repeat:
+          times: 14
+          commands:
+            - tapOn: "Q(,.*)?"
+      - tapOn: "ENTER.*"
+- extendedWaitUntil:
+    visible: ".*answer was.*"
+    timeout: 20000
+- runFlow: ../subflows/assert-alive.yaml

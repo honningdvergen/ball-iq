@@ -1,0 +1,8 @@
+# Pass and play: from the Multiplayer tab into the local setup.
+appId: app.balliq
+tags: [social]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Multiplayer"
+- tapOn: "Pass and play.*"
+- runFlow: ../subflows/assert-alive.yaml

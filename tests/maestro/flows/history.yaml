@@ -1,0 +1,9 @@
+# The History tab (past dailies) opens without a dead end.
+appId: app.balliq
+tags: [shell]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "History"
+- runFlow: ../subflows/assert-alive.yaml
+- tapOn: "Home"
+- assertVisible: "Today.s puzzles.*"

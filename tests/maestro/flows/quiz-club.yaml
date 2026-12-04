@@ -1,0 +1,12 @@
+# A club quiz from the Quiz picker, found by the search box, played to Results.
+appId: app.balliq
+tags: [quiz]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Quiz.*"
+- tapOn: "Find your club"
+- inputText: "wrex"
+- tapOn: "Wrexham"
+- tapOn: "Start quiz"
+- runFlow: ../subflows/answer-ten.yaml
+- runFlow: ../subflows/assert-alive.yaml

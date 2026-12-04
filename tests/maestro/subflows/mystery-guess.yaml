@@ -1,0 +1,8 @@
+# One Mystery Player guess: type the start of a name, take the first suggestion.
+appId: app.balliq
+---
+- tapOn: "Type a player.*"
+- inputText: ${Q}
+- tapOn:
+    text: "Guess .*"
+    index: 0

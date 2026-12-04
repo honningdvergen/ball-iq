@@ -1,0 +1,15 @@
+# Mid-quiz, the app goes to the background and comes back; then a cold restart.
+appId: app.balliq
+tags: [shell]
+---
+- runFlow: ../subflows/fresh-guest.yaml
+- tapOn: "Daily 7.*"
+- extendedWaitUntil: { visible: "A .*", timeout: 20000 }
+- tapOn: { text: "A .*", index: 0 }
+- pressKey: Home
+- launchApp: { appId: app.balliq, stopApp: false }
+- runFlow: ../subflows/assert-alive.yaml
+- stopApp
+- launchApp: { appId: app.balliq, stopApp: false }
+- extendedWaitUntil: { visible: "(Today.s puzzles|A ).*", timeout: 30000 }
+- runFlow: ../subflows/assert-alive.yaml

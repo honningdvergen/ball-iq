@@ -1,0 +1,15 @@
+# A first launch as a brand-new guest, marked as a test device.
+# Clears the app's data, then cold-starts it WITH app.balliq://test-device so the
+# mark (src/lib/testDevice.js) is in place before any game can record a result.
+appId: app.balliq
+---
+- clearState
+- openLink: app.balliq://test-device
+- extendedWaitUntil:
+    visible: "Skip"
+    timeout: 45000
+- tapOn: "Skip"
+- extendedWaitUntil:
+    visible: "Today.s puzzles.*"
+    timeout: 20000
+- runFlow: assert-alive.yaml
