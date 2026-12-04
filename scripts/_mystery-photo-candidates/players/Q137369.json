@@ -1,0 +1,219 @@
+{
+ "id": "Q137369",
+ "name": "Jens Stryger Larsen",
+ "era": "playing now",
+ "rank": 3948,
+ "category": "Jens Stryger Larsen",
+ "categoriesOnRecord": [
+  "Jens Stryger Larsen"
+ ],
+ "p18": [
+  "Ebreichsdorf vs. Austria Wien (Cup) 2017-07-14 (078) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 10,
+  "his whole name is not in its name or description": 17,
+  "under 400 px, or very wide": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Jens Stryger Larsen"
+   ],
+   "files": 34,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 34,
+ "someoneElse": [
+  [
+   "20160714 EL Austria vs Kukesi 1653.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "20160714 EL Austria vs Kukesi 1654.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Ebreichsdorf vs. Austria Wien (Cup) 2017-07-14 (003).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ebreichsdorf vs. Austria Wien (Cup) 2017-07-14 (078) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Ebreichsdorf vs. Austria Wien (Cup) 2017-07-14 (078).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 08.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 09.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "FC Red Bull Salzburg vs FK Austria Wien (19. März 2017) 12.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Red Bull Salzburg vs. Austria Wien 02.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Red Bull Salzburg vs. Austria Wien 04.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Norsh-Zen (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norsh-Zen_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Norsh-Zen_%288%29.jpg/500px-Norsh-Zen_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 743,
+    "original": false
+   },
+   "original": {
+    "w": 653,
+    "h": 970,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Norsh-Zen_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2013-07-30 21:24:14",
+   "object": "Norsh-Zen (8)",
+   "desc": "Jens Stryger Larsen",
+   "cats": [
+    "Jens Stryger Larsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jens Stryger Larsen"
+    ]
+   ],
+   "photoKey": "norshzen8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jens Stryger Larsen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "653 x 970: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Norsh-Zen (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Norsh-Zen_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Norsh-Zen_%284%29.jpg/500px-Norsh-Zen_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 825,
+    "original": false
+   },
+   "original": {
+    "w": 607,
+    "h": 1002,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Norsh-Zen_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2013-07-30 22:45:32",
+   "object": "Norsh-Zen (4)",
+   "desc": "Jens Stryger Larsen",
+   "cats": [
+    "Jens Stryger Larsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jens Stryger Larsen"
+    ]
+   ],
+   "photoKey": "norshzen4",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jens Stryger Larsen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "607 x 1002: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Larsen, Jens Stryger BIF 11-12 DEN WP.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Larsen,_Jens_Stryger_BIF_11-12_DEN_WP.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Larsen%2C_Jens_Stryger_BIF_11-12_DEN_WP.JPG/500px-Larsen%2C_Jens_Stryger_BIF_11-12_DEN_WP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1579,
+    "h": 2367,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Larsen%2C_Jens_Stryger_BIF_11-12_DEN_WP.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Northside",
+   "date": "2011-07-08",
+   "object": "Larsen, Jens Stryger BIF 11-12 DEN WP",
+   "desc": "Jens Stryger Larsen as Player from Bröndby IF",
+   "cats": [
+    "FC St. Pauli - Brøndby IF, 8 July 2011",
+    "Jens Stryger Larsen"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Jens Stryger Larsen"
+    ]
+   ],
+   "photoKey": "larsenjensstrygerbif1112denwp",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Jens Stryger Larsen\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1579 x 2367: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:28:14.543Z"
+}

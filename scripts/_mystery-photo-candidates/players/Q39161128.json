@@ -1,0 +1,119 @@
+{
+ "id": "Q39161128",
+ "name": "Johan Vásquez",
+ "era": "playing now",
+ "rank": 4048,
+ "category": "Johan Vásquez",
+ "categoriesOnRecord": [
+  "Johan Vásquez"
+ ],
+ "p18": [
+  "Johan Vásquez.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Johan Vásquez"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Johan Vásquez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Johan_V%C3%A1squez.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Johan_V%C3%A1squez.jpg/500px-Johan_V%C3%A1squez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 591,
+    "original": false
+   },
+   "original": {
+    "w": 635,
+    "h": 750,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Johan_V%C3%A1squez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Selección Nacional de México",
+   "date": "2022-01-01",
+   "object": "Johan Vásquez",
+   "desc": "Johan Vásquez en 2022.",
+   "cats": [
+    "Johan Vásquez"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Johan Vásquez"
+    ]
+   ],
+   "photoKey": "johanvasquez",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "635 x 750: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Johan Vásquez.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Johan_V%C3%A1squez.png",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Johan_V%C3%A1squez.png/500px-Johan_V%C3%A1squez.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 625,
+    "original": false
+   },
+   "original": {
+    "w": 564,
+    "h": 705,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Johan_V%C3%A1squez.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Selección Nacional de México",
+   "date": "2025-03-25",
+   "object": "Johan Vásquez",
+   "desc": "Johan Vásquez en 2025",
+   "cats": [
+    "Johan Vásquez"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Johan Vásquez"
+    ]
+   ],
+   "photoKey": "johanvasquez",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Johan Vásquez\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "564 x 705: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:28:38.412Z"
+}

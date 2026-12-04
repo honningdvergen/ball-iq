@@ -1,0 +1,187 @@
+{
+ "id": "Q55956044",
+ "name": "Arijanet Muric",
+ "era": "playing now",
+ "rank": 4323,
+ "category": "Arijanet Muric",
+ "categoriesOnRecord": [
+  "Arijanet Muric"
+ ],
+ "p18": [
+  "Muriqi (cropped).jpg",
+  "Aro Muric.jpg",
+  "Goalkeeper Arijanet Muric (36243874430-cropped2).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Arijanet Muric"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Muriqi (cropped).jpg",
+   "another player's last name",
+   "muriqi"
+  ],
+  [
+   "Muriqi (cropped2).jpg",
+   "another player's last name",
+   "muriqi"
+  ],
+  [
+   "Muriqi.jpg",
+   "another player's last name",
+   "muriqi"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Goalkeeper Arijanet Muric (36243874430-cropped2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goalkeeper_Arijanet_Muric_(36243874430-cropped2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Goalkeeper_Arijanet_Muric_%2836243874430-cropped2%29.jpg/500px-Goalkeeper_Arijanet_Muric_%2836243874430-cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 370,
+    "original": false
+   },
+   "original": {
+    "w": 1522,
+    "h": 1126,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Goalkeeper_Arijanet_Muric_%2836243874430-cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Brad Tutterow",
+   "date": "2017-07-29 16:13",
+   "object": "Goalkeeper Arijanet Muric (36243874430-cropped2)",
+   "desc": "Manchester City vs Tottenham Hotspur at Nissan Stadium in Nashville, TN",
+   "cats": [
+    "Arijanet Muric",
+    "Manchester City vs Tottenham Hotspur, 29 July 2017"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Arijanet Muric"
+    ]
+   ],
+   "photoKey": "goalkeeperarijanetmuric36243874430cropped2",
+   "photoNumber": "36243874430",
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1522 x 1126: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Goalkeeper Arijanet Muric (36243874430-cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goalkeeper_Arijanet_Muric_(36243874430-cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Goalkeeper_Arijanet_Muric_%2836243874430-cropped%29.jpg/500px-Goalkeeper_Arijanet_Muric_%2836243874430-cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 369,
+    "original": false
+   },
+   "original": {
+    "w": 1900,
+    "h": 1404,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Goalkeeper_Arijanet_Muric_%2836243874430-cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Brad Tutterow",
+   "date": "2017-07-29 16:13",
+   "object": "Goalkeeper Arijanet Muric (36243874430-cropped)",
+   "desc": "Manchester City vs Tottenham Hotspur at Nissan Stadium in Nashville, TN",
+   "cats": [
+    "Arijanet Muric",
+    "Manchester City vs Tottenham Hotspur, 29 July 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Arijanet Muric"
+    ]
+   ],
+   "photoKey": "goalkeeperarijanetmuric36243874430",
+   "photoNumber": "36243874430",
+   "passed": [
+    "in his own category \"Arijanet Muric\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1900 x 1404: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Goalkeeper Arijanet Muric (36243874430).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Goalkeeper_Arijanet_Muric_(36243874430).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Goalkeeper_Arijanet_Muric_%2836243874430%29.jpg/500px-Goalkeeper_Arijanet_Muric_%2836243874430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 4762,
+    "h": 3164,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Goalkeeper_Arijanet_Muric_%2836243874430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Brad Tutterow",
+   "date": "2017-07-29 16:13",
+   "object": "Goalkeeper Arijanet Muric (36243874430)",
+   "desc": "Manchester City vs Tottenham Hotspur at Nissan Stadium in Nashville, TN",
+   "cats": [
+    "Arijanet Muric",
+    "Manchester City vs Tottenham Hotspur, 29 July 2017"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Arijanet Muric"
+    ]
+   ],
+   "photoKey": "goalkeeperarijanetmuric36243874430",
+   "photoNumber": "36243874430",
+   "passed": [
+    "in his own category \"Arijanet Muric\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "4762 x 3164: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:29:34.436Z"
+}

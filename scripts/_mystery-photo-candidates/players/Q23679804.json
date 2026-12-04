@@ -1,0 +1,152 @@
+{
+ "id": "Q23679804",
+ "name": "Mathías Olivera",
+ "era": "playing now",
+ "rank": 4041,
+ "category": "Mathías Olivera",
+ "categoriesOnRecord": [
+  "Mathías Olivera"
+ ],
+ "p18": [
+  "Mathías Olivera WC2022.jpg"
+ ],
+ "removed": {
+  "not a picture": 2,
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 2,
+  "its text names another player": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mathías Olivera"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (32296097660).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (32636765156).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (32675169285).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "URUGUAY vs BRASIL SUDAMERICANO SUB 20 (José Luis Rodríguez Bebanz).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7037-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7083-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7133-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7138-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7163-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7167-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7171-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7172-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ],
+  [
+   "URUGUAY 5 – PANAMÁ 0 - 220611-7205-jikatu.jpg",
+   "its text names another player",
+   "\"nicolas de la cruz\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mathías Olivera 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Math%C3%ADas_Olivera_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Math%C3%ADas_Olivera_2017.jpg/500px-Math%C3%ADas_Olivera_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 647,
+    "original": false
+   },
+   "original": {
+    "w": 2077,
+    "h": 2689,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Math%C3%ADas_Olivera_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Agencia de Noticias ANDES",
+   "date": "2017-01-30 20:57",
+   "object": "Mathías Olivera 2017",
+   "desc": "ARGENTINA URUGUAY 7 MAV",
+   "cats": [
+    "Argentina U20 v Uruguay U20, 30 January 2017",
+    "Mathías Olivera"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mathías Olivera"
+    ]
+   ],
+   "photoKey": "mathiasolivera2017",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mathías Olivera\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2077 x 2689: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:28:34.493Z"
+}

@@ -1,0 +1,169 @@
+{
+ "id": "Q26405823",
+ "name": "Malang Sarr",
+ "era": "playing now",
+ "rank": 4020,
+ "category": "Malang Sarr",
+ "categoriesOnRecord": [
+  "Malang Sarr"
+ ],
+ "p18": [
+  "Malang Sarr - 2021 FIFA Club World Cup Final (cropped).jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 18
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Malang Sarr"
+   ],
+   "files": 27,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Malang Sarr - 2021 FIFA Club World Cup Final (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malang_Sarr_-_2021_FIFA_Club_World_Cup_Final_(cropped).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Malang_Sarr_-_2021_FIFA_Club_World_Cup_Final_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 499,
+    "h": 646,
+    "original": true
+   },
+   "original": {
+    "w": 499,
+    "h": 646,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Malang_Sarr_-_2021_FIFA_Club_World_Cup_Final_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 4.0",
+   "author": "محمد امین انصاری",
+   "date": "2022-02-13 00:25:30",
+   "object": "Malang Sarr - 2021 FIFA Club World Cup Final (cropped)",
+   "desc": "فینال جام باشگاه های جهان ۲۰۲۱، چلسی ۲ - ۱ پالمیراس",
+   "cats": [
+    "2021 FIFA Club World Cup Final",
+    "Malang Sarr"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Malang Sarr"
+    ]
+   ],
+   "photoKey": "malangsarr2021fifaclubworldcupfinal",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "499 x 646: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Malang Sarr 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malang_Sarr_2021.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Malang_Sarr_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 453,
+    "h": 775,
+    "original": true
+   },
+   "original": {
+    "w": 453,
+    "h": 775,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Malang_Sarr_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2021-12-08",
+   "object": "Malang Sarr 2021",
+   "desc": "Malang Sarr with Chelsea in a Champions League game against Zenit Saint Petersburg.",
+   "cats": [
+    "FC Zenit Saint Petersburg v Chelsea F.C., 8 December 2021",
+    "Malang Sarr"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malang Sarr"
+    ]
+   ],
+   "photoKey": "malangsarr2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malang Sarr\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "453 x 775: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Loc-Nicca (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loc-Nicca_(5).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Loc-Nicca_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 477,
+    "h": 858,
+    "original": true
+   },
+   "original": {
+    "w": 477,
+    "h": 858,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Loc-Nicca_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-02-22 23:36:24",
+   "object": "Loc-Nicca (5)",
+   "desc": "Malang Sarr",
+   "cats": [
+    "FC Lokomotiv Moscow vs. Nice, 22 February 2018",
+    "Malang Sarr"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Malang Sarr"
+    ]
+   ],
+   "photoKey": "locnicca5",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Malang Sarr\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "477 x 858: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:28:22.633Z"
+}

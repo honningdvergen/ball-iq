@@ -1,0 +1,42 @@
+{
+ "id": "Q8080968",
+ "name": "Łukasz Skorupski",
+ "era": "playing now",
+ "rank": 4261,
+ "category": "Łukasz Skorupski",
+ "categoriesOnRecord": [
+  "Łukasz Skorupski"
+ ],
+ "p18": [
+  "Lukaszskorupski.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Łukasz Skorupski"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "DSC 0499 skorupski.jpg",
+   "description: another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:29:10.437Z"
+}

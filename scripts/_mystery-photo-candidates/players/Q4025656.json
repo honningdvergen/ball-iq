@@ -1,0 +1,389 @@
+{
+ "id": "Q4025656",
+ "name": "Łukasz Teodorczyk",
+ "era": "playing now",
+ "rank": 4242,
+ "category": "Łukasz Teodorczyk",
+ "categoriesOnRecord": [
+  "Łukasz Teodorczyk"
+ ],
+ "p18": [
+  "Łukasz Teodorczyk.jpg"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: a joining word": 2,
+  "its text names another player": 5,
+  "his whole name is not in its name or description": 34,
+  "also in another person's category": 1,
+  "under 400 px, or very wide": 9
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Łukasz Teodorczyk"
+   ],
+   "files": 59,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 59,
+ "someoneElse": [
+  [
+   "FC Red Bull Salzburg vs. RSC Anderlecht (Testspiel 7. Juli 2017) 22.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Антолин Алькараз и Лукаш Теодорчик - Lukasz Teodorczyk and Antolin Alcaraz (16870588815).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Лукаш Теодорчик - Lukasz Teodorczyk (16248224984).jpg",
+   "its text names another player",
+   "\"miguel veloso\""
+  ],
+  [
+   "Лукаш Теодорчик - Lukasz Teodorczyk (16663280667).jpg",
+   "its text names another player",
+   "\"miguel veloso\""
+  ],
+  [
+   "Лукаш Теодорчик - Lukasz Teodorczyk (16684463889).jpg",
+   "its text names another player",
+   "\"miguel veloso\""
+  ],
+  [
+   "Dynamo Kyiv - Manchester City (2016-02-24) 2.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Nicolás Otamendi\")"
+  ],
+  [
+   "Dynamo Kyiv - Manchester City (2016-02-24).jpg",
+   "its text names another player",
+   "\"nicolas otamendi\""
+  ],
+  [
+   "Mecz towarzyski, Polska - KPS.jpg",
+   "its text names another player",
+   "\"arkadiusz milik\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Łukasz Teodorczyk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Teodorczyk.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%C5%81ukasz_Teodorczyk.jpg/500px-%C5%81ukasz_Teodorczyk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 744,
+    "original": false
+   },
+   "original": {
+    "w": 2694,
+    "h": 4008,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/%C5%81ukasz_Teodorczyk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Zbigniew Luchciński / ksppolonia.pl",
+   "date": "2011-02-25 13:29:33",
+   "object": "Łukasz Teodorczyk",
+   "desc": "Łukasz Teodorczyk, player of Polonia Warszawa (2011)",
+   "cats": [
+    "Łukasz Teodorczyk"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Łukasz Teodorczyk"
+    ]
+   ],
+   "photoKey": "lukaszteodorczyk",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "2694 x 4008: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Lukasz Teodorczyk 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lukasz_Teodorczyk_2015.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lukasz_Teodorczyk_2015.jpg/500px-Lukasz_Teodorczyk_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 427,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 768,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lukasz_Teodorczyk_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Илья Хохлов",
+   "date": "2015-02-26",
+   "object": "Lukasz Teodorczyk 2015",
+   "desc": "Łukasz Teodorczyk podczas gry w barwach Dynama Kijów w meczu Ligi Europejskiej w 2015 roku",
+   "cats": [
+    "2015-02-26 Dynamo Kyiv vs Guingamp",
+    "Łukasz Teodorczyk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Teodorczyk"
+    ]
+   ],
+   "photoKey": "lukaszteodorczyk2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Teodorczyk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 768: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Łukasz Teodorczyk, Mecz towarzyski, Polska - KPS (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Teodorczyk,_Mecz_towarzyski,_Polska_-_KPS_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%C5%81ukasz_Teodorczyk%2C_Mecz_towarzyski%2C_Polska_-_KPS_%28cropped%29.jpg/500px-%C5%81ukasz_Teodorczyk%2C_Mecz_towarzyski%2C_Polska_-_KPS_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 653,
+    "original": false
+   },
+   "original": {
+    "w": 806,
+    "h": 1053,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%C5%81ukasz_Teodorczyk%2C_Mecz_towarzyski%2C_Polska_-_KPS_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Kodryk750",
+   "date": "2018-06-25",
+   "object": "Łukasz Teodorczyk, Mecz towarzyski, Polska - KPS (cropped)",
+   "desc": "Mecz towarzyski pomiędzy reprezentacją Polski a KP Starogard",
+   "cats": [
+    "Łukasz Teodorczyk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Teodorczyk"
+    ]
+   ],
+   "photoKey": "lukaszteodorczykmecztowarzyskipolskakps",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Teodorczyk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "806 x 1053: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Łukasz Teodorczyk Lech Poznań 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_Teodorczyk_Lech_Pozna%C5%84_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%C5%81ukasz_Teodorczyk_Lech_Pozna%C5%84_2013.jpg/500px-%C5%81ukasz_Teodorczyk_Lech_Pozna%C5%84_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/%C5%81ukasz_Teodorczyk_Lech_Pozna%C5%84_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 3.0",
+   "author": "Roger Gor",
+   "date": "2013-04-21 16:48",
+   "object": "Łukasz Teodorczyk Lech Poznań 2013",
+   "desc": "Łukasz Teodorczyk, polski piłkarz",
+   "cats": [
+    "Łukasz Teodorczyk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Teodorczyk"
+    ]
+   ],
+   "photoKey": "lukaszteodorczyklechpoznan2013",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Teodorczyk\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1600 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Metalurg - Dynamo Kyiv (2015-12-04).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metalurg_-_Dynamo_Kyiv_(2015-12-04).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Metalurg_-_Dynamo_Kyiv_%282015-12-04%29.jpg/500px-Metalurg_-_Dynamo_Kyiv_%282015-12-04%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 472,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 850,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Metalurg_-_Dynamo_Kyiv_%282015-12-04%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Валерий Дудуш",
+   "date": "2015-12-04",
+   "object": "Metalurg - Dynamo Kyiv (2015-12-04)",
+   "desc": "Lukasz Teodorczyk (Dynamo Kyiv) preparing to shoot against Metalurg Zaporizhya (Premier Liga, Ukraine).",
+   "cats": [
+    "2015-12-04 Metalurh Zaporizhzhia vs Dynamo Kyiv",
+    "Łukasz Teodorczyk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Teodorczyk"
+    ]
+   ],
+   "photoKey": "metalurgdynamokyiv20151204",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Teodorczyk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 850: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Metalurg - Dynamo Kyiv (2015-12-04) 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metalurg_-_Dynamo_Kyiv_(2015-12-04)_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Metalurg_-_Dynamo_Kyiv_%282015-12-04%29_2.jpg/500px-Metalurg_-_Dynamo_Kyiv_%282015-12-04%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 373,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 672,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Metalurg_-_Dynamo_Kyiv_%282015-12-04%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Валерий Дудуш",
+   "date": "2015-12-04",
+   "object": "Metalurg - Dynamo Kyiv (2015-12-04) 2",
+   "desc": "Duel between Lukasz Teodorczyk (Kyiv, 91, blue) and Artur Kuznetsov (Metalurg, 15, white) during Metalurg Zaporizhya - Dynamo Kyiv (Premier Liga, Ukraine).",
+   "cats": [
+    "2015-12-04 Metalurh Zaporizhzhia vs Dynamo Kyiv",
+    "Łukasz Teodorczyk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Teodorczyk"
+    ]
+   ],
+   "photoKey": "metalurgdynamokyiv201512042",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Teodorczyk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 672: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Metalurg - Dynamo Kyiv (2015-12-04) 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Metalurg_-_Dynamo_Kyiv_(2015-12-04)_3.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Metalurg_-_Dynamo_Kyiv_%282015-12-04%29_3.jpg/500px-Metalurg_-_Dynamo_Kyiv_%282015-12-04%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 332,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 598,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Metalurg_-_Dynamo_Kyiv_%282015-12-04%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Валерий Дудуш",
+   "date": "2015-12-04",
+   "object": "Metalurg - Dynamo Kyiv (2015-12-04) 3",
+   "desc": "Lukasz Teodorczyk (Dynamo Kyiv) celebrating his goal against Metalurg Zaporizhya (Premier Liga, Ukraine).",
+   "cats": [
+    "2015-12-04 Metalurh Zaporizhzhia vs Dynamo Kyiv",
+    "Łukasz Teodorczyk"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Łukasz Teodorczyk"
+    ]
+   ],
+   "photoKey": "metalurgdynamokyiv201512043",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Łukasz Teodorczyk\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 598: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-04T02:29:06.918Z"
+}

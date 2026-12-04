@@ -1,0 +1,65 @@
+{
+ "id": "Q17308148",
+ "name": "Nahitan Nández",
+ "era": "playing now",
+ "rank": 4275,
+ "category": "Nahitan Nández",
+ "categoriesOnRecord": [
+  "Nahitan Nández"
+ ],
+ "p18": [
+  "Urug tren (3) - копия.jpg"
+ ],
+ "removed": {
+  "not a picture": 17,
+  "file name: another player's last name": 1,
+  "description: another player's last name": 2,
+  "under 400 px, or very wide": 4,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nahitan Nández"
+   ],
+   "files": 10,
+   "skipped": []
+  },
+  {
+   "path": [
+    "Nahitan Nández",
+    "Nahitan Nández in 2018"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 27,
+ "someoneElse": [
+  [
+   "2018 FIFA World Cup Group A march EGY-URU - Warm-up.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "doubts": [
+  [
+   "Urug tren (3) - копия.jpg",
+   "description: another player's last name",
+   "cesar"
+  ],
+  [
+   "Urug tren (6) - копия.jpg",
+   "description: another player's last name",
+   "cesar"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:29:16.448Z"
+}

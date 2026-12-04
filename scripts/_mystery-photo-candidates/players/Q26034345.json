@@ -1,0 +1,132 @@
+{
+ "id": "Q26034345",
+ "name": "Amine Harit",
+ "era": "playing now",
+ "rank": 4018,
+ "category": "Amine Harit",
+ "categoriesOnRecord": [
+  "Amine Harit"
+ ],
+ "p18": [
+  "Harit.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4,
+  "a scene, by its name": 91,
+  "file name: a joining word": 4,
+  "under 400 px, or very wide": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Amine Harit"
+   ],
+   "files": 107,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 107,
+ "someoneElse": [
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 31.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 34.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 35.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "2018 FIFA World Cup Group B march IRN-MAR 36.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Iran vs morocco 10.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Iran vs morocco 13.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Iran vs Morocco 19.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Malcom and Harit.jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Amine Harit.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Rouzbeh Cheshmi in 2018\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Harit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Harit.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Harit.jpg/500px-Harit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 797,
+    "original": false
+   },
+   "original": {
+    "w": 1401,
+    "h": 2233,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Harit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Nawfel Ajari",
+   "date": "2023-09-12 21:57:06",
+   "object": "Harit",
+   "desc": "Amine Harit lors de Maroc - Burkina Faso le 12 septembre 2023",
+   "cats": [
+    "Amine Harit"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Amine Harit"
+    ]
+   ],
+   "photoKey": "harit",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1401 x 2233: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:28:18.440Z"
+}

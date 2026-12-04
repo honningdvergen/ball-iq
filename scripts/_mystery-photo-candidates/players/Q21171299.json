@@ -1,0 +1,168 @@
+{
+ "id": "Q21171299",
+ "name": "Albert Guðmundsson",
+ "era": "playing now",
+ "rank": 4305,
+ "category": "Albert Guðmundsson",
+ "categoriesOnRecord": [
+  "Albert Guðmundsson"
+ ],
+ "p18": [
+  "Albert Guðmundsson (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Albert Guðmundsson"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Albert Guðmundsson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Albert_Gu%C3%B0mundsson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Albert_Gu%C3%B0mundsson.jpg/500px-Albert_Gu%C3%B0mundsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 663,
+    "original": false
+   },
+   "original": {
+    "w": 860,
+    "h": 1140,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Albert_Gu%C3%B0mundsson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Светлана Бекетова",
+   "date": "2018-06-26 20:11:05",
+   "object": "Albert Guðmundsson",
+   "desc": "Сборная Исландии уступает Хорватии и покидает ЧМ-2018",
+   "cats": [
+    "2018 FIFA World Cup Match 40, Iceland v Croatia",
+    "Albert Guðmundsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Albert Guðmundsson"
+    ]
+   ],
+   "photoKey": "albertgudmundsson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Albert Guðmundsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "860 x 1140: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Albert Guðmundsson 25072026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Albert_Gu%C3%B0mundsson_25072026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Albert_Gu%C3%B0mundsson_25072026_%281%29.jpg/500px-Albert_Gu%C3%B0mundsson_25072026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Albert_Gu%C3%B0mundsson_25072026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 15:36:41",
+   "object": "Albert Guðmundsson 25072026 (1)",
+   "desc": "Albert Guðmundsson during the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Albert Guðmundsson",
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Albert Guðmundsson"
+    ]
+   ],
+   "photoKey": "albertgudmundsson250720261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Albert Guðmundsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Albert Guðmundsson 25072026 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Albert_Gu%C3%B0mundsson_25072026_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Albert_Gu%C3%B0mundsson_25072026_%282%29.jpg/500px-Albert_Gu%C3%B0mundsson_25072026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 5184,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Albert_Gu%C3%B0mundsson_25072026_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-07-25 15:36:47",
+   "object": "Albert Guðmundsson 25072026 (2)",
+   "desc": "Albert Guðmundsson during the match between Queens Park Rangers and ACF Fiorentina.",
+   "cats": [
+    "Albert Guðmundsson",
+    "Queens Park Rangers v ACF Fiorentina, 25 July 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Albert Guðmundsson"
+    ]
+   ],
+   "photoKey": "albertgudmundsson250720262",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Albert Guðmundsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "5184 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:29:20.471Z"
+}

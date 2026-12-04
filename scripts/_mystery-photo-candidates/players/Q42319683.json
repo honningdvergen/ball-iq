@@ -1,0 +1,63 @@
+{
+ "id": "Q42319683",
+ "name": "Martin Erlić",
+ "era": "everyone else",
+ "rank": 4319,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Martin Erlic Croatia v Portugal 2 July 2026-017.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Martin Erlic Croatia v Portugal 2 July 2026-017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Martin_Erlic_Croatia_v_Portugal_2_July_2026-017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Martin_Erlic_Croatia_v_Portugal_2_July_2026-017.jpg/500px-Martin_Erlic_Croatia_v_Portugal_2_July_2026-017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Martin_Erlic_Croatia_v_Portugal_2_July_2026-017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-07-02 18:24:41",
+   "object": "Martin Erlic Croatia v Portugal 2 July 2026-017",
+   "desc": "Martin Erlic during Croatia v Portugal on 2 July 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "Martin Erlić",
+    "WikiPortraits at 2026 FIFA World Cup (Croatia v Portugal, 2 July 2026)"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "martinerliccroatiavportugal2july2026017",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T02:29:26.416Z"
+}

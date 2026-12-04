@@ -1,0 +1,124 @@
+{
+ "id": "Q1355390",
+ "name": "Pontus Jansson",
+ "era": "playing now",
+ "rank": 4222,
+ "category": "Pontus Jansson",
+ "categoriesOnRecord": [
+  "Pontus Jansson"
+ ],
+ "p18": [
+  "Pontus Jansson (Malmö FF, 2023).jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 5,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pontus Jansson"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pontus Jansson (Malmö FF, 2023).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pontus_Jansson_(Malm%C3%B6_FF,_2023).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Pontus_Jansson_%28Malm%C3%B6_FF%2C_2023%29.jpg/500px-Pontus_Jansson_%28Malm%C3%B6_FF%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 703,
+    "original": false
+   },
+   "original": {
+    "w": 1416,
+    "h": 1992,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Pontus_Jansson_%28Malm%C3%B6_FF%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jakob Persson",
+   "date": "2023-07-22 16:22:07",
+   "object": "Pontus Jansson (Malmö FF, 2023)",
+   "desc": "Pontus Jansson (Malmö FF) during the 2023 Allsvenskan match between AIK and Malmö FF played in Solna.",
+   "cats": [
+    "AIK v Malmö FF, 22 July 2023",
+    "Pontus Jansson"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pontus Jansson"
+    ]
+   ],
+   "photoKey": "pontusjanssonmalmoff2023",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "1416 x 1992: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Pontus Sven Gustav Jansson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pontus_Sven_Gustav_Jansson.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Pontus_Sven_Gustav_Jansson.jpg/500px-Pontus_Sven_Gustav_Jansson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 440,
+    "original": false
+   },
+   "original": {
+    "w": 1050,
+    "h": 925,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Pontus_Sven_Gustav_Jansson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2019-03-07",
+   "object": "Pontus Sven Gustav Jansson",
+   "desc": "Pontus Jansson",
+   "cats": [
+    "2018 FIFA World Cup Match 12, Sweden v Korea Republic",
+    "Pontus Jansson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Pontus Jansson"
+    ]
+   ],
+   "photoKey": "pontussvengustavjansson",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Pontus Jansson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1050 x 925: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:28:54.496Z"
+}

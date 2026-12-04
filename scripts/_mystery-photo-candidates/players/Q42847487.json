@@ -1,0 +1,200 @@
+{
+ "id": "Q42847487",
+ "name": "Billy Gilmour",
+ "era": "playing now",
+ "rank": 4320,
+ "category": "Billy Gilmour (footballer)",
+ "categoriesOnRecord": [
+  "Billy Gilmour (footballer)"
+ ],
+ "p18": [
+  "Billy Gilmour 2021-08-07 1 (cropped) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: its name is about a club or a place, not him": 1,
+  "file name: a joining word": 1,
+  "description: another player's last name": 3,
+  "his whole name is not in its name or description": 6,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Billy Gilmour (footballer)"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "-2021-12-14 Norwich City V Aston Villa, (0-2) (5).JPG",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "First Minister meets with Scottish National Football Team - 55168603663.jpg",
+   "a joining word",
+   "with"
+  ]
+ ],
+ "doubts": [
+  [
+   "Billy Gilmour 2021-08-07 1 (cropped) (cropped).jpg",
+   "description: another player's last name",
+   "james"
+  ],
+  [
+   "Billy Gilmour 2021-08-07 1 (cropped).jpg",
+   "description: another player's last name",
+   "james"
+  ],
+  [
+   "Billy Gilmour 2021-08-07 1.jpg",
+   "description: another player's last name",
+   "james"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Billy Gilmour, 2018 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Billy_Gilmour,_2018_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Billy_Gilmour%2C_2018_%28cropped%29.jpg/500px-Billy_Gilmour%2C_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 678,
+    "original": false
+   },
+   "original": {
+    "w": 655,
+    "h": 888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Billy_Gilmour%2C_2018_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Goodreg3",
+   "date": "2018-12-27 23:54:26",
+   "object": "Billy Gilmour, 2018 (cropped)",
+   "desc": "Billy Gilmour",
+   "cats": [
+    "Billy Gilmour (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Billy Gilmour (footballer)"
+    ]
+   ],
+   "photoKey": "billygilmour2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Billy Gilmour (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "655 x 888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Billy Gilmour, 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Billy_Gilmour,_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Billy_Gilmour%2C_2018.jpg/500px-Billy_Gilmour%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 598,
+    "original": false
+   },
+   "original": {
+    "w": 1125,
+    "h": 1345,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Billy_Gilmour%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Goodreg3",
+   "date": "2018-12-27 23:54:26",
+   "object": "Billy Gilmour, 2018",
+   "desc": "Billy Gilmour",
+   "cats": [
+    "Billy Gilmour (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Billy Gilmour (footballer)"
+    ]
+   ],
+   "photoKey": "billygilmour2018",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Billy Gilmour (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1125 x 1345: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Chelsea 7 Grimsby 1 (48798190337).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_7_Grimsby_1_(48798190337).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Chelsea_7_Grimsby_1_%2848798190337%29.jpg/500px-Chelsea_7_Grimsby_1_%2848798190337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2592,
+    "h": 3888,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Chelsea_7_Grimsby_1_%2848798190337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "2019-09-25 18:46",
+   "object": "Chelsea 7 Grimsby 1 (48798190337)",
+   "desc": "Billy Gilmour",
+   "cats": [
+    "Billy Gilmour (footballer)",
+    "Men wearing blue association football jerseys",
+    "Number 47 on association football kits",
+    "Photographs by Chelsea Debs in September 2019"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Billy Gilmour (footballer)"
+    ]
+   ],
+   "photoKey": "chelsea7grimsby148798190337",
+   "photoNumber": "48798190337",
+   "passed": [
+    "in his own category \"Billy Gilmour (footballer)\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "2592 x 3888: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T02:29:30.459Z"
+}

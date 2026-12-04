@@ -1,0 +1,212 @@
+{
+ "id": "Q19060781",
+ "name": "Viktor Kovalenko",
+ "era": "playing now",
+ "rank": 4027,
+ "category": "Viktor Kovalenko (footballer)",
+ "categoriesOnRecord": [
+  "Viktor Kovalenko (footballer)"
+ ],
+ "p18": [
+  "Viktor Kovalenko 132316.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 39
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Viktor Kovalenko (footballer)"
+   ],
+   "files": 45,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 45,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Viktor Kovalenko 132316.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Viktor_Kovalenko_132316.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Viktor_Kovalenko_132316.jpg/500px-Viktor_Kovalenko_132316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 524,
+    "original": false
+   },
+   "original": {
+    "w": 527,
+    "h": 552,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Viktor_Kovalenko_132316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяц",
+   "date": "2015-08-25",
+   "object": "Viktor Kovalenko 132316",
+   "desc": "Viktor Kovalenko playing for Shakhtar. Віктор Вікторович Коваленко",
+   "cats": [
+    "2015-08-25 Shakhtar Donetsk vs Rapid Wien",
+    "Viktor Kovalenko (footballer)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Viktor Kovalenko (footballer)"
+    ]
+   ],
+   "photoKey": "viktorkovalenko132316",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "527 x 552: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Viktor Kovalenko (footballer).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Viktor_Kovalenko_(footballer).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Viktor_Kovalenko_%28footballer%29.jpg/500px-Viktor_Kovalenko_%28footballer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 607,
+    "original": false
+   },
+   "original": {
+    "w": 600,
+    "h": 728,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Viktor_Kovalenko_%28footballer%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Богдан Заяць",
+   "date": "2016-03-06",
+   "object": "Viktor Kovalenko (footballer)",
+   "desc": "Віктор Коваленко - український футболіст",
+   "cats": [
+    "2016-03-06 Shakhtar Donetsk vs Vorskla Poltava",
+    "Viktor Kovalenko (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Viktor Kovalenko (footballer)"
+    ]
+   ],
+   "photoKey": "viktorkovalenkofootballer",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Viktor Kovalenko (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "600 x 728: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Viktor Kovalenko 2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Viktor_Kovalenko_2015.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Viktor_Kovalenko_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 459,
+    "h": 600,
+    "original": true
+   },
+   "original": {
+    "w": 459,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Viktor_Kovalenko_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олександр Осіпов",
+   "date": "2015-09-11",
+   "object": "Viktor Kovalenko 2015",
+   "desc": "Віктор Коваленко під час виступів за Шахтар",
+   "cats": [
+    "2015-09-11 Metalist Kharkiv vs Shakhtar Donetsk",
+    "Viktor Kovalenko (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Viktor Kovalenko (footballer)"
+    ]
+   ],
+   "photoKey": "viktorkovalenko2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Viktor Kovalenko (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "459 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Viktor Kovalenko 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Viktor_Kovalenko_2016.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Viktor_Kovalenko_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 490,
+    "h": 529,
+    "original": true
+   },
+   "original": {
+    "w": 490,
+    "h": 529,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Viktor_Kovalenko_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олександр Осіпов",
+   "date": "2016-03-17",
+   "object": "Viktor Kovalenko 2016",
+   "desc": "Віктор Коваленко - футболіст Шахтаря (Донецьк)",
+   "cats": [
+    "2016-03-17 Anderlecht vs Shakhtar Donetsk",
+    "Viktor Kovalenko (footballer)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Viktor Kovalenko (footballer)"
+    ]
+   ],
+   "photoKey": "viktorkovalenko2016",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Viktor Kovalenko (footballer)\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "490 x 529: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T02:28:30.523Z"
+}
