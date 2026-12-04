@@ -46,7 +46,7 @@ html.pf-sub .hdr:not(.sp-top){display:none !important;} /* !important: an instal
 .profile-screen .sp .pd-recal-x{display:grid;place-items:center;}
 
 /* ── A section's name: Home's small grey spaced capitals, 20 under the block before, 10 over its own. */
-.profile-screen .sp .home-section-title{display:block;margin:20px 4px 10px;padding:0;font-size:11px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
+.profile-screen .sp .home-section-title{display:block;margin:20px 4px 9px;padding:0;font-size:12px;line-height:1;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--t3);-webkit-text-fill-color:var(--t3);font-variant-numeric:tabular-nums;}
 
 /* ── One card of rows. The fill is the card's, a hairline between rows, every row 68 high (11
    above and below the 46px well, the hairline inside the 68). */

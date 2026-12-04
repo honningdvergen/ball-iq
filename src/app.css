@@ -181,8 +181,9 @@ button,input,select,textarea{font-family:inherit;}
 .numeric{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-0.02em;}
 .numeric-mono{font-family:var(--font);font-variant-numeric:tabular-nums;font-weight:700;}
 
-/* Eyebrow label — small uppercase pill-less header */
-.ds-eyebrow{font-size:11px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--t3);font-family:var(--font);}
+/* Eyebrow label: small uppercase pill-less header. 12, the type floor (4 Dec 2026); the
+   line box held at the 14 the 11px label had, so no section moves. */
+.ds-eyebrow{font-size:12px;line-height:1.1667;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--t3);font-family:var(--font);}
 
 /* 3D "Duolingo" primary button — bright green face, darker rim, press translates Y.
    Use only for the signature primary CTA of a screen. Applied via the .btn-3d
@@ -3598,7 +3599,7 @@ html.biq-offline main.app::after{content:"";display:block;height:calc(var(--biq-
   .hdr { display: flex !important; }
   .hdr .logo { display: block !important; }
   .ds-eyebrow {
-    font-size: 11px !important;
+    font-size: 12px !important;
     color: var(--t3) !important;
   }
   .play-card:hover {

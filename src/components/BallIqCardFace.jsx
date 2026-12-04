@@ -124,7 +124,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
               looks a bit awkward like that"); the card's colour already says the
               tier, the word is kept for saying aloud and for eyes that cannot
               tell the tones apart. */}
-          <div style={{ fontSize: k(10, 11), fontWeight: 800, letterSpacing: k(3.4, "0.3em"), lineHeight: k(undefined, 1), color: pal.text }}>
+          <div style={{ fontSize: k(10, 12), fontWeight: 800, letterSpacing: k(3.4, "0.3em"), lineHeight: k(undefined, 11 / 12), color: pal.text }}>
             <span style={{ opacity: 0.5 }}>BALL IQ</span>
             {played ? <><span style={{ opacity: 0.35 }}> · </span><span style={{ color: pal.accent }}>{tierName(card.tier)}</span></> : null}
           </div>
@@ -150,7 +150,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
               {/* A gold number on a short record: say when the card turns, so the
                   hold reads as a goal and not as gold that failed to arrive. */}
               {card.goldIn > 0 && (
-                <div style={{ fontSize: k(11.5, 11), fontWeight: 700, color: pal.text, opacity: 0.6, marginTop: k(4, 8) }}>{t("cf.goldIn", { count: card.goldIn, n: card.goldIn })}</div>
+                <div style={{ fontSize: k(11.5, 12), fontWeight: 700, color: pal.text, opacity: 0.6, marginTop: k(4, 8) }}>{t("cf.goldIn", { count: card.goldIn, n: card.goldIn })}</div>
               )}
             </>
           ) : (
@@ -175,7 +175,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
                   the guard that stops a rating appearing after one answer. */}
               {answered ? (
                 <div style={{ marginTop: 10, display: "flex", flexDirection: "column", alignItems: "center", gap: 5 }}>
-                  <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: 1.4, color: pal.text, opacity: 0.7 }}>
+                  <div style={{ fontSize: 12, fontWeight: 800, letterSpacing: 1.4, color: pal.text, opacity: 0.7 }}>
                     {rich(t("cf.more", { count: MIN_RATED_ANSWERS - answered }), { n: MIN_RATED_ANSWERS - answered })}
                   </div>
                   <div aria-hidden="true" style={{ width: 108, height: 4, borderRadius: 999, background: tint(pal.text, 0.18), overflow: "hidden" }}>
@@ -183,7 +183,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
                   </div>
                 </div>
               ) : (
-                <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: 1.4, color: pal.text, opacity: 0.7, marginTop: 10 }}>
+                <div style={{ fontSize: 12, fontWeight: 800, letterSpacing: 1.4, color: pal.text, opacity: 0.7, marginTop: 10 }}>
                   {rich(t("cf.answer"), { n: MIN_RATED_ANSWERS })}
                 </div>
               )}
@@ -233,7 +233,7 @@ export default function BallIqCardFace({ card, played, answered = 0, avatar, nam
           // capitals; a long one ("BUNDESLIGA") is set closer and ends in an
           // ellipsis before it would shrink under 11.
           const long = (r.abbr || "").length >= 8;
-          const lab = kit ? { size: 11, tracking: long ? "var(--bq-ls-long, 0.04em)" : "var(--bq-ls, 0.12em)" } : faceLabelType(r.abbr, 13);
+          const lab = kit ? { size: 12, tracking: long ? "var(--bq-ls-long, 0.04em)" : "var(--bq-ls, 0.12em)" } : faceLabelType(r.abbr, 13);
           // ⚠️ THE AFFORDANCE LIVES INSIDE THE LABEL, NOT BESIDE THE NUMBER.
           // This card's geometry is mirrored pixel-for-pixel by the canvas
           // share render in App.jsx (generateShareCard, type "iq") — a saved
