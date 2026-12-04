@@ -18,7 +18,7 @@ import { maybeRequestReview } from '../lib/review.js';
 import { ProfilePic } from '../components/ProfilePic.jsx';
 import { FitName } from '../components/FitName.jsx';
 import { ordinalText } from '../i18n/names.js';
-import { CalendarDays, Check, Crown, Dices, DoorOpen, Equal, Flag, Gamepad2, KeyRound, Link2, Medal, Pencil, Share, Skull, Swords, Target, Trophy, UserPlus, Zap } from 'lucide-react';
+import { CalendarDays, Check, Crown, Dices, DoorClosed, DoorOpen, Equal, Flag, Gamepad2, KeyRound, Link2, Medal, Pencil, Share, Skull, Swords, Target, Trophy, UserPlus, Zap } from 'lucide-react';
 // The invite and result share texts are in the sharer's language (i18n step
 // 6), and since step 7 the whole lobby, game and podium (the mp.* keys; each
 // component subscribes with useT and prints through tNow). The questions are
@@ -1012,7 +1012,7 @@ function LobbyError({ error, kind, onExit, onRetry, onPlayDaily }) {
   // So the 'gone' branch is not an error screen at all. It says what happened
   // in plain words, drops the retry, and offers the one thing this person can
   // still do — the same decision LobbyEnded already made for the guest who
-  // was IN the room when it died. The wave, not the warning triangle: nothing
+  // was IN the room when it died. A closed door, not a warning triangle: nothing
   // here is their fault.
   useT();
   const gone = kind === 'gone';
@@ -1029,7 +1029,9 @@ function LobbyError({ error, kind, onExit, onRetry, onPlayDaily }) {
         <div className="page-title">{tNow("mp.lobby")}</div>
       </div>
       <div style={{ padding: "40px 20px", textAlign: "center", maxWidth: 360, margin: "0 auto" }}>
-        <div style={{ fontSize: 48, marginBottom: 12 }}>{gone ? "\u{1F44B}" : "⚠️"}</div>
+        {/* A drawn mark, not an emoji (4 Dec 2026): a closed door for a room that ended. A room
+            that failed to load shows no mark: the line under it says what went wrong. */}
+        {gone ? <div style={{ lineHeight: 0, marginBottom: 12 }} aria-hidden="true"><span className="mark-well"><DoorClosed size={24} strokeWidth={2.2} /></span></div> : null}
         <div style={{ fontSize: 16, fontWeight: 600, color: "var(--text)", marginBottom: 8 }}>
           {gone ? tNow("mp.closed") : tNow("mp.loadRoomFail")}
         </div>
@@ -2946,7 +2948,7 @@ function MultiplayerGameplay({ room, players, myPlayer, isHost, actions, onExit 
               background: 'var(--s1)', border: '1px solid rgba(239,68,68,0.35)',
               borderRadius: 20, padding: '30px 22px 22px',
             }}>
-              <div style={{ fontSize: 54, marginBottom: 10 }}>💀</div>
+              <div style={{ lineHeight: 0, marginBottom: 10 }} aria-hidden="true"><span className="mark-well is-lg is-red"><Skull size={30} strokeWidth={2.2} /></span></div>
               <div style={{ fontSize: 20, fontWeight: 800, color: 'var(--text)', marginBottom: 6 }}>
                 {tNow('mp.koOn', { q: (myPlayer?.eliminated_at_q ?? 0) + 1 })}
               </div>

@@ -43,8 +43,10 @@ describe('a dead invite link is a door, not a wall', () => {
     expect(block).toMatch(/gone \? tNow\("mp\.closed"\)/);
     expect(readFileSync(fileURLToPath(new URL('../../src/i18n/en.js', import.meta.url)), 'utf8')).toContain("'mp.closed': 'That room has closed',");
     expect(block).toMatch(/gone && onPlayDaily/);
-    // Not a warning triangle: nothing here is the visitor's fault.
-    expect(block).toMatch(/gone \? "\\u\{1F44B\}" : "⚠️"/);
+    // Not a warning triangle: nothing here is the visitor's fault. A drawn closed door
+    // since 4 Dec 2026 (no emoji on screen), and no mark at all on a load failure.
+    expect(block).toMatch(/gone \? <div[^>]*aria-hidden="true"><span className="mark-well"><DoorClosed /);
+    expect(block).not.toMatch(/"⚠️"|\\u\{1F44B\}/);
   });
 
   it('counts how often an invite outlives its room', () => {
