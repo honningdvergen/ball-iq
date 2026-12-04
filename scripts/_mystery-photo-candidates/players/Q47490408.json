@@ -1,0 +1,136 @@
+{
+ "id": "Q47490408",
+ "name": "Cheick Doucouré",
+ "era": "playing now",
+ "rank": 8107,
+ "category": "Cheick Doucouré",
+ "categoriesOnRecord": [
+  "Cheick Doucouré"
+ ],
+ "p18": [
+  "Lens - Sochaux (23-11-2019) 81.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 11
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Cheick Doucouré"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Entraînement RC Lens - 2 août 2018 18.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Entraînement RC Lens - 2 août 2018 81.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Entraînement RC Lens - 4 janvier 2019 27.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Sochaux (23-11-2019) 53.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Sochaux (23-11-2019) 81.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens-Niort (21-12-2019) 68.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - AS Nancy-Lorraine (19-01-2019) 86.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (14-03-2021) 73.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Grenoble Foot 38 (24-11-2018) 100.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 37.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 47.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Cheick Doucouré.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cheick_Doucour%C3%A9.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Cheick_Doucour%C3%A9.jpg/500px-Cheick_Doucour%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1226,
+    "original": false
+   },
+   "original": {
+    "w": 838,
+    "h": 2055,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Cheick_Doucour%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bigmatbasket",
+   "date": "2021-09-26 22:26:20",
+   "object": "Cheick Doucouré",
+   "desc": "Cheick Doucouré à la 83e minute du match contre l'Olympique de Marseille, le 26 septembre 2021 au stade Vélodrome de Marseille",
+   "cats": [
+    "Cheick Doucouré",
+    "Olympique de Marseille - RC Lens, 26 septembre 2021"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Cheick Doucouré"
+    ]
+   ],
+   "photoKey": "cheickdoucoure",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Cheick Doucouré\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "838 x 2055: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-04T00:08:33.240Z"
+}

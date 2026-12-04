@@ -1,0 +1,53 @@
+{
+ "id": "Q932907",
+ "name": "Daniel Opare",
+ "era": "stopped in 2015 or later",
+ "rank": 8076,
+ "category": "Daniel Opare",
+ "categoriesOnRecord": [
+  "Daniel Opare"
+ ],
+ "p18": [
+  "Daniel Opare 2014.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 3,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Daniel Opare"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 20.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Group C FC Salzburg vs. Standard Lüttich 28.JPG",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "UEFA Euro League Gruppe C FC Salzburg vs. Standard Lüttich 27.JPG",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:08:29.189Z"
+}

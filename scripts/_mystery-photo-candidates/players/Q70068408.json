@@ -1,0 +1,73 @@
+{
+ "id": "Q70068408",
+ "name": "Arnaud Kalimuendo",
+ "era": "playing now",
+ "rank": 8052,
+ "category": "Arnaud Kalimuendo",
+ "categoriesOnRecord": [
+  "Arnaud Kalimuendo"
+ ],
+ "p18": [
+  "Kalimuendo asse srfc 2425.png"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "file name: another player's last name": 7,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Arnaud Kalimuendo"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Lens - PSG (10-09-2020) 37.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 26 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 26.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Stade Rennais (20-08-2023) 61.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - FC Metz (14-03-2021) 72.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 49.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 68.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T00:08:25.202Z"
+}
