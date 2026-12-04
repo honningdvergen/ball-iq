@@ -906,7 +906,7 @@ describe('no copy left behind in the source', () => {
     expect(read('lib/shareMessage.js')).toMatch(/import \{ t \} from '\.\.\/i18n\/index\.js';/);
     expect(en['share.challenge']).toBe('{what} No. {edition}: {score}. Can you beat it?');
     expect(read('screens/SettingsScreen.jsx')).toContain('const text = t("share.app");');
-    expect(en['share.app']).toBe('⚽ Ball IQ — the football quiz for real fans. https://balliq.app/get');
+    expect(en['share.app']).toBe('⚽ Ball IQ, the football quiz for real fans. https://balliq.app/get');
     expect(read('lib/resultVerdict.js')).toContain('"Ballon d\'Or form"');
   });
   it('es.js stays lazy: nothing in src/ imports it statically', () => {

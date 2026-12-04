@@ -21,9 +21,9 @@ export const STEP5_EN = {
   'share.footleHard': "Hard",
   'share.trailGot_one': "Got it on {count} club",
   'share.trailGot_other': "Got it on {count} clubs",
-  'share.trailMissed': "Didn't get it — X/{max}",
+  'share.trailMissed': "Didn't get it. X/{max}",
   'share.trailStreak': "🔥 {n}-day Trail streak",
   'share.top10Streak': "🔥 {n}-day Top 10 streak",
   'share.challenge': "{what} No. {edition}: {score}. Can you beat it?",
-  'share.app': "⚽ Ball IQ — the football quiz for real fans. https://balliq.app/get",
+  'share.app': "⚽ Ball IQ, the football quiz for real fans. https://balliq.app/get",
 };

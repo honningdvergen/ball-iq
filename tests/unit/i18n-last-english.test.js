@@ -21,6 +21,12 @@
 // other three dailies send it; Alex: "Yes, build it". useShare's
 // dailyShareLines is gone, and the three checks on it here are now checks on
 // the new message. tests/unit/share-one-message.test.js pins every line.
+//
+// INTENDED CHANGE, 4 Dec 2026 (round 11: no long dash in English copy). The reference
+// below moved with the share keys, and only where a spaced long dash stood: the per-mode
+// headers take a middle dot ("Ball IQ · Daily 7", in Spanish too), the Footle, Hot Streak and
+// score lines a full stop and a capital, the multiplayer draw "We're settling it in the
+// rematch", the email toast "{a} is correct" and "It was {a}. Today's seven are waiting".
 import { describe, it, expect, beforeAll, afterAll, beforeEach, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -60,18 +66,18 @@ const OLD = {
     const msgs = {
       daily: (() => {
         const dots = Array.from({ length: total }, (_, i) => i < score ? '🟢' : '🔴').join('');
-        return `⚽ ${APP} — Daily 7\n${dots}\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`;
+        return `⚽ ${APP} · Daily 7\n${dots}\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`;
       })(),
       classic: (() => {
         const medal = pct === 100 ? '🏆' : pct >= 80 ? '🔥' : pct >= 60 ? '⚽' : '😅';
-        return `${medal} ${APP} — Classic Quiz\n${OLD.verdict(pct)}\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`;
+        return `${medal} ${APP} · Classic Quiz\n${OLD.verdict(pct)}\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`;
       })(),
-      survival: `🔥 ${APP} — Survival\n${score} in a row before missing one\n${beat}\n${url}`,
-      hotstreak: `⚡🔥 ${APP} — Hot Streak\n${score} correct in 60 seconds (${total} answered)\n${beat}\n${url}`,
-      truefalse: `✅ ${APP} — True or False\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`,
-      legends: `📜 ${APP} — Legends & History\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`,
-      local: `🤝 ${APP} — Local Multiplayer\nFinal scores in — settle it on the rematch.\n${beat}\n${url}`,
-      chaos: `🎭 ${APP} — Chaos\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`,
+      survival: `🔥 ${APP} · Survival\n${score} in a row before missing one\n${beat}\n${url}`,
+      hotstreak: `⚡🔥 ${APP} · Hot Streak\n${score} correct in 60 seconds (${total} answered)\n${beat}\n${url}`,
+      truefalse: `✅ ${APP} · True or False\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`,
+      legends: `📜 ${APP} · Legends & History\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`,
+      local: `🤝 ${APP} · Local Multiplayer\nFinal scores are in. Settle it on the rematch.\n${beat}\n${url}`,
+      chaos: `🎭 ${APP} · Chaos\n${score}/${total} correct · ${pct}% accuracy\n${beat}\n${url}`,
     };
     return msgs[mode] || msgs.classic;
   },
@@ -84,12 +90,12 @@ const OLD = {
       const wLink = '⚽ https://balliq.app/footle';
       const n = data.num > 0 ? ` #${data.num}` : '';
       const cl = data.clue ? ' (with a clue 💡)' : '';
-      if (data.failed) return `Footle${n} got me${cl} — can you do better? ${wLink}`;
+      if (data.failed) return `Footle${n} got me${cl}. Can you do better? ${wLink}`;
       if (data.score === 1) return `Got Footle${n} on my FIRST guess 🎯 ${wLink}`;
-      return `Got Footle${n} in ${data.score} guesses${cl} — can you beat me? ${wLink}`;
+      return `Got Footle${n} in ${data.score} guesses${cl}. Can you beat me? ${wLink}`;
     }
-    if (type === 'hotstreak') return `I hit a ${data.score}-streak in Hot Streak — beat that ${link}`;
-    if (data?.modeLabel && data?.score != null && data?.total != null) return `I scored ${data.score}/${data.total} on ${data.modeLabel} — can you beat me? ${link}`;
+    if (type === 'hotstreak') return `I hit a ${data.score}-streak in Hot Streak. Beat that ${link}`;
+    if (data?.modeLabel && data?.score != null && data?.total != null) return `I scored ${data.score}/${data.total} on ${data.modeLabel}. Can you beat me? ${link}`;
     return `Can you beat it? ${link}`;
   },
   footleStreak: (streak) => `\n🔥 ${streak}-day Footle streak`,
@@ -105,9 +111,9 @@ const OLD = {
   mpInvite: `⚽ Play me at ${APP}! Tap to join:`,
   mpResult: (oppName, draw, won) => {
     const oppBit = oppName ? ` against ${oppName}` : '';
-    return draw ? `🤝 Dead level${oppBit} on ${APP} — settling it in the rematch. Join us!`
+    return draw ? `🤝 Dead level${oppBit} on ${APP}. We're settling it in the rematch. Join us!`
       : won ? `🏆 Just won an online match${oppBit} on ${APP}! Think you can take me?`
-        : `⚔️ Just went down${oppBit} on ${APP} — rematch incoming. Join us!`;
+        : `⚔️ Just went down${oppBit} on ${APP}. Rematch incoming. Join us!`;
   },
   email: (correct, a) => (correct ? `✓ ${a} is correct. Here's today's Daily 7` : `✗ It was ${a}. Today's seven are waiting`),
 };
@@ -234,7 +240,7 @@ describe('a Spanish player shares in Spanish', () => {
   beforeEach(() => bootLang(store, 'es'));
   it('every builder, product names kept', () => {
     expect(shareMessage({ game: 'daily7', score: 5, url: 'U' }).full).toBe('Acerté 5 en el Daily 7. ¿Me superas?\nU');
-    expect(scoreShareText('classic', { score: 8, total: 10, url: 'U' })).toBe('🔥 Ball IQ — Clásico\nA la escuadra\n8/10 aciertos · 80 % de acierto\n¿Me superas? ⚽\nU');
+    expect(scoreShareText('classic', { score: 8, total: 10, url: 'U' })).toBe('🔥 Ball IQ · Clásico\nA la escuadra\n8/10 aciertos · 80 % de acierto\n¿Me superas? ⚽\nU');
     expect(scoreShareText('hotstreak', { score: 14, total: 20, url: 'U' })).toContain('Crono\n14 aciertos en 60 segundos (20 respondidas)');
     expect(scoreShareLabel('classic', 'Arsenal')).toBe('Quiz de Arsenal');
     expect(NEW_LINE('standard', { modeLabel: 'Arsenal Quiz', shareLabel: scoreShareLabel('classic', 'Arsenal'), score: 9, total: 10 }, 'L')).toBe('He sacado 9/10 en Quiz de Arsenal. ¿Me superas? L');
