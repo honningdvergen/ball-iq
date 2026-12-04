@@ -910,5 +910,26 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:41:43.662Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 172,
+  "removed": {
+   "already in his lists": 149,
+   "also in another person's category": 12,
+   "under 400 px, or very wide": 2,
+   "the same photograph twice": 1,
+   "description: another player's last name": 4,
+   "face: offCentre": 1,
+   "face: soft or blurred face": 1,
+   "face: smallFace, wide, lookingDown": 1,
+   "face: no face": 1
+  },
+  "measured": 4,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:47:09.927Z",
+  "sharpFloor": 600
  }
 }

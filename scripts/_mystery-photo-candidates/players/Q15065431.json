@@ -872,5 +872,21 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:36:28.154Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 27,
+  "removed": {
+   "already in his lists": 19,
+   "also in another person's category": 5,
+   "under 400 px, or very wide": 2,
+   "face: smallFace": 1
+  },
+  "measured": 1,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:45:58.063Z",
+  "sharpFloor": 600
  }
 }

@@ -454,5 +454,21 @@
   "kept": 0,
   "list": [],
   "at": "2026-12-04T11:36:46.513Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 33,
+  "removed": {
+   "already in his lists": 19,
+   "a scene, by its name": 8,
+   "a scene, by its text": 2,
+   "also in another person's category": 4
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:46:51.746Z",
+  "sharpFloor": 600
  }
 }
