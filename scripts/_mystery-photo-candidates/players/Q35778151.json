@@ -398,7 +398,7 @@
      "noseOffset": 0.317,
      "sharp": 208,
      "quality": null,
-     "lum": 92,
+     "lum": 101,
      "pitch": 25,
      "faces": 1,
      "facePx": 72
@@ -1939,7 +1939,34 @@
     "2524 x 3049: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 69,
+     "quality": null,
+     "lum": 147,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 102
+    },
+    "face": {
+     "x": 0.6958884000778198,
+     "y": 0.21857820451259613,
+     "w": 0.20373857021331787,
+     "h": 0.16863615810871124,
+     "conf": 0.7450309991836548
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 23,
@@ -1960,5 +1987,15 @@
   },
   "added": 1,
   "at": "2026-12-04T06:17:37.023Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:09:00.056Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 23,
+  "pass": 1,
+  "clean": 1,
+  "best": "Antonee Robinson Australia v USA 19 June 2026-180.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

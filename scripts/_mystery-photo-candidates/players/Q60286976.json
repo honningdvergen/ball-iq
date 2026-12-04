@@ -175,7 +175,7 @@
      "noseOffset": 0.052,
      "sharp": 1116,
      "quality": null,
-     "lum": 104,
+     "lum": 89,
      "faceShare": 0.42,
      "pitch": 17,
      "faces": 1,
@@ -815,7 +815,47 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 19,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.142,
+     "sharp": 1295,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.42,
+     "pitch": 17,
+     "faces": 1,
+     "facePx": 149
+    },
+    "face": {
+     "x": 0.40378034114837646,
+     "y": 0.14462466537952423,
+     "w": 0.2974277138710022,
+     "h": 0.19822533428668976,
+     "conf": 0.6551221013069153
+    },
+    "crop": {
+     "x": 0.1507,
+     "y": 0,
+     "s": 0.7082,
+     "side": 2360,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 62,
+    "rank": 5
+   }
   }
  ],
  "measuredOnMac": 9,
@@ -833,5 +873,15 @@
   },
   "added": 1,
   "at": "2026-12-04T06:11:20.971Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:08:43.950Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 10,
+  "pass": 5,
+  "clean": 3,
+  "best": "Maxence Lacroix France v Spain 7.24.26-170.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

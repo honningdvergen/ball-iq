@@ -1496,7 +1496,34 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 30,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.271,
+     "sharp": 1301,
+     "quality": null,
+     "lum": 98,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 168
+    },
+    "face": {
+     "x": 0.3986462354660034,
+     "y": 0.1526530385017395,
+     "w": 0.33558470010757446,
+     "h": 0.22372055053710938,
+     "conf": 0.8122478127479553
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
@@ -1513,5 +1540,15 @@
   },
   "added": 1,
   "at": "2026-12-04T06:51:46.334Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:11:40.969Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 1,
+  "clean": 1,
+  "best": "Warren Zaire-Emery France v Senegal 16 June 2026-271.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

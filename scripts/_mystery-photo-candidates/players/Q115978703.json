@@ -254,7 +254,7 @@
      "noseOffset": 0.091,
      "sharp": 1997,
      "quality": null,
-     "lum": 103,
+     "lum": 72,
      "faceShare": 0.42,
      "pitch": 18,
      "faces": 1,
@@ -278,7 +278,7 @@
      }
     },
     "score": 72,
-    "rank": 1
+    "rank": 2
    }
   },
   {
@@ -462,7 +462,45 @@
     "1774 x 3186: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 21,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.165,
+     "sharp": 793,
+     "quality": null,
+     "lum": 125,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 72
+    },
+    "face": {
+     "x": 0.47299060225486755,
+     "y": 0.09209874272346497,
+     "w": 0.1439930498600006,
+     "h": 0.08013349771499634,
+     "conf": 0.8508316874504089
+    },
+    "crop": {
+     "x": 0.3481,
+     "y": 0.0267,
+     "s": 0.3428,
+     "side": 608,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 40,
+    "rank": 1
+   }
   },
   {
    "order": 5,
@@ -502,7 +540,19 @@
     "3333 x 5000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 6,
@@ -542,7 +592,47 @@
     "5000 x 3333: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -7,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.064,
+     "sharp": 301,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 2,
+     "faces": 1,
+     "facePx": 47
+    },
+    "face": {
+     "x": 0.4373687207698822,
+     "y": 0.11585661768913269,
+     "w": 0.0939386785030365,
+     "h": 0.14107400178909302,
+     "conf": 0.8720154166221619
+    },
+    "crop": {
+     "x": 0.3784,
+     "y": 0.001,
+     "s": 0.2237,
+     "side": 1118,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 58,
+    "rank": 3
+   }
   }
  ],
  "measuredOnMac": 3,
@@ -571,5 +661,15 @@
   },
   "added": 3,
   "at": "2026-12-04T06:19:15.216Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T07:09:06.690Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 6,
+  "pass": 3,
+  "clean": 1,
+  "best": "Diego Gomez France v Paraguay 4 July 2026-141 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
