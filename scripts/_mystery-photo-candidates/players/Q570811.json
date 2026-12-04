@@ -292,13 +292,13 @@
   "sharpFloor": 300
  },
  "thirdLook": {
-  "version": 1,
+  "version": 2,
   "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
   "top": {
-   "yaw": 18,
-   "pitch": 10,
-   "sharp": 1000,
-   "faceOrigPx": 600,
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
    "recentFrom": 2022
   },
   "looked": 1,
@@ -308,6 +308,6 @@
   "measured": 0,
   "kept": 0,
   "list": [],
-  "at": "2026-12-03T12:22:53.552Z"
+  "at": "2026-12-04T11:34:09.436Z"
  }
 }
