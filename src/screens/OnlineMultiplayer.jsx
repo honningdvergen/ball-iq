@@ -7,7 +7,7 @@ import { useMultiplayerRoom } from '../useMultiplayerRoom.js';
 import { supabase } from '../supabase.js';
 import { useProfilePhotos } from '../lib/profilePhotos.js';
 import { useAuth } from '../useAuth.jsx';
-import { gameEverStarted, mpOutcome } from '../lib/mpRoom.js';
+import { gameEverStarted, mpOutcome, mpShareOutcome } from '../lib/mpRoom.js';
 import { useMpRetryStatus, mpCreateRoom, mpClaimRematch, mpJoinRoom, mpRevealQuestion, mpSetPlayerName, mpSetPlayerReady, mpStartNextRound } from '../multiplayerRpc.js';
 import { LETTERS, QUESTION_DURATION_MS, INVITE_BASE_URL, buildInviteUrl, pickMultiplayerQuestions, recordMpQuestionsSeen, readMpHistory, recordMpResult, getMpXP, setGuestDisplayName } from '../App.jsx';
 import { Confetti } from '../components/Confetti.jsx';
@@ -1657,7 +1657,10 @@ function LobbyEnded({ players, myPlayer, onExit, room, onRematch, onReport, defa
     const opp = sorted.find(p => p.user_id !== myUserId);
     const opp1 = opp?.name ? tNow("share.mpAgainst", { name: opp.name }) : "";
     // Alone after a game keeps the share it always had (the opponent walked off).
-    const text = tNow(isDraw ? "share.mpDraw" : (isWinner || outcome.alone) ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });
+    // The draw sentence only for a player level at the top (mpShareOutcome): a
+    // room of three can be level at the top while this player came last.
+    const shareAs = mpShareOutcome(players, myUserId, isSurvival ? 'survival' : 'race', { played: gamePlayed, isWinner });
+    const text = tNow(shareAs === 'draw' ? "share.mpDraw" : shareAs === 'won' ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });
     // The copy promises a rematch but the link used to be the bare homepage —
     // an ended room isn't joinable, so spin up the rematch room FIRST (same
     // create as handleRematch) and share its canonical /join/CODE link.

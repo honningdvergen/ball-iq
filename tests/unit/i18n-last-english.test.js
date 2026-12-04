@@ -231,7 +231,8 @@ describe('English share texts are byte-identical', () => {
     // INTENDED CHANGE (3 Dec 2026, round 8): survivalDraw became isDraw. The old line pinned a bug: a
     // race that ended level shared "won" from whoever joined first. The keys and their English are as before.
     // Alone after a game (the opponent left mid-game) is no longer isWinner, and keeps the "won" share it had.
-    expect(mp).toContain('const text = tNow(isDraw ? "share.mpDraw" : (isWinner || outcome.alone) ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });');
+    // Round 13 (4 Dec 2026): the draw sentence is chosen by mpShareOutcome, only for a level leader.
+    expect(mp).toContain('const text = tNow(shareAs === \'draw\' ? "share.mpDraw" : shareAs === \'won\' ? "share.mpWon" : "share.mpLost", { opp: opp1, app: APP_NAME });');
     for (const f of ['src/games/FootballWordle.jsx']) expect(read(f), f).toContain('`\\n${t("share.footleStreak", { count: streak, n: streak })}`'); // count since step 7: Spanish needs the plural
   });
 });
