@@ -88,7 +88,34 @@
     "675 x 864: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.284,
+     "sharp": 530,
+     "quality": null,
+     "lum": 101,
+     "pitch": 4,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.7260637879371643,
+     "y": 0.10081657767295837,
+     "w": 0.11477291584014893,
+     "h": 0.08964742720127106,
+     "conf": 0.7421826124191284
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -132,7 +159,11 @@
     "464 x 943: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -176,9 +207,23 @@
     "449 x 555: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:30:52.562Z"
+ "at": "2026-12-04T16:30:52.562Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:32:20.103Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 0,
+  "clean": 0,
+  "best": null,
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

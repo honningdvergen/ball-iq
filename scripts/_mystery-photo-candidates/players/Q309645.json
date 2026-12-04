@@ -132,7 +132,34 @@
     "1344 x 2000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "crop: tight",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -4,
+     "roll": 2,
+     "eyes": 2,
+     "noseOffset": 0.038,
+     "sharp": 1266,
+     "quality": null,
+     "lum": 165,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 335
+    },
+    "face": {
+     "x": 0.13905400037765503,
+     "y": 0.3617362380027771,
+     "w": 0.6693490743637085,
+     "h": 0.44980567693710327,
+     "conf": 0.7665477991104126
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -176,7 +203,19 @@
     "1315 x 2000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -221,9 +260,59 @@
     "1407 x 2000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 11,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.089,
+     "sharp": 1344,
+     "quality": null,
+     "lum": 138,
+     "faceShare": 0.506,
+     "pitch": 21,
+     "faces": 1,
+     "facePx": 253
+    },
+    "face": {
+     "x": 0.248513862490654,
+     "y": 0.26243793964385986,
+     "w": 0.5060964822769165,
+     "h": 0.35601818561553955,
+     "conf": 0.8513588309288025
+    },
+    "crop": {
+     "x": 0,
+     "y": 0.0442,
+     "s": 1,
+     "side": 1407,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 61,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:26:00.462Z"
+ "at": "2026-12-04T16:26:00.462Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:24:58.270Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Guillermo Stábile - El Gráfico 577.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

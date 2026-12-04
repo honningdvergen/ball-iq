@@ -129,7 +129,47 @@
     "1123 x 1477: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.127,
+     "sharp": 460,
+     "quality": null,
+     "lum": 115,
+     "faceShare": 0.52,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 260
+    },
+    "face": {
+     "x": 0.31193381547927856,
+     "y": 0.2020404040813446,
+     "w": 0.520492672920227,
+     "h": 0.39557507634162903,
+     "conf": 0.6746763586997986
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1123,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 29,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -173,7 +213,34 @@
     "2880 x 1920: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 50,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.627,
+     "sharp": 218,
+     "quality": null,
+     "lum": 101,
+     "pitch": -3,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.518990159034729,
+     "y": 0.21290025115013123,
+     "w": 0.14232611656188965,
+     "h": 0.21357178688049316,
+     "conf": 0.7985873818397522
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -218,7 +285,34 @@
     "2880 x 1920: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 193,
+     "quality": null,
+     "lum": 101,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 68
+    },
+    "face": {
+     "x": 0.5768600702285767,
+     "y": 0.18168652057647705,
+     "w": 0.1353750228881836,
+     "h": 0.20323964953422546,
+     "conf": 0.6017745137214661
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -263,9 +357,61 @@
     "2880 x 1920: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide",
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 20,
+     "roll": -16,
+     "eyes": 2,
+     "noseOffset": 0.132,
+     "sharp": 395,
+     "quality": null,
+     "lum": 82,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 103
+    },
+    "face": {
+     "x": 0.25148141384124756,
+     "y": 0.16236332058906555,
+     "w": 0.2061946988105774,
+     "h": 0.3096129298210144,
+     "conf": 0.6676823496818542
+    },
+    "crop": {
+     "x": 0.0738,
+     "y": 0,
+     "s": 0.4909,
+     "side": 1414,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 27,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T16:23:02.400Z"
+ "at": "2026-12-04T16:23:02.400Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:20:12.150Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 0,
+  "best": "Emilio Butragueño 2015 (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

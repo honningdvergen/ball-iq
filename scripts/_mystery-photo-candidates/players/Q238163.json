@@ -81,7 +81,19 @@
     "1804 x 2396: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Ultras\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -124,7 +136,47 @@
     "881 x 1024: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 24,
+     "roll": 36,
+     "eyes": 2,
+     "noseOffset": 0.152,
+     "sharp": 2457,
+     "quality": null,
+     "lum": 72,
+     "faceShare": 0.42,
+     "pitch": 36,
+     "faces": 1,
+     "facePx": 126
+    },
+    "face": {
+     "x": 0.621399998664856,
+     "y": 0.2981534004211426,
+     "w": 0.2522655725479126,
+     "h": 0.21709871292114258,
+     "conf": 0.8968848586082458
+    },
+    "crop": {
+     "x": 0.3961,
+     "y": 0.1212,
+     "s": 0.6006,
+     "side": 529,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 33,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -167,9 +219,31 @@
     "528 x 725: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:21:04.268Z"
+ "at": "2026-12-04T16:21:04.268Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:17:45.875Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 0,
+  "best": "Pandev Lazio allenamento.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

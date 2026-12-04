@@ -106,7 +106,11 @@
     "493 x 724: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 2,
@@ -150,7 +154,45 @@
     "736 x 1180: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 9,
+     "roll": 10,
+     "eyes": 2,
+     "noseOffset": 0.096,
+     "sharp": 483,
+     "quality": null,
+     "lum": 153,
+     "faceShare": 0.443,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 221
+    },
+    "face": {
+     "x": 0.3543568551540375,
+     "y": 0.17008757591247559,
+     "w": 0.44277194142341614,
+     "h": 0.2760486900806427,
+     "conf": 0.9076443314552307
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 736,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 47,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -196,9 +238,23 @@
     "455 x 701: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:20:38.270Z"
+ "at": "2026-12-04T16:20:38.270Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:15:43.852Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 1,
+  "pass": 1,
+  "clean": 1,
+  "best": "Marcell Jansen 2016.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

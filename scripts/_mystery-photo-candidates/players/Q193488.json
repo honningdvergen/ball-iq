@@ -79,7 +79,48 @@
     "582 x 560: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre",
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 21,
+     "roll": -2,
+     "eyes": 2,
+     "noseOffset": 0.134,
+     "sharp": 535,
+     "quality": null,
+     "lum": 105,
+     "faceShare": 0.42,
+     "pitch": 25,
+     "faces": 1,
+     "facePx": 167
+    },
+    "face": {
+     "x": 0.5526155233383179,
+     "y": 0.21023385226726532,
+     "w": 0.33319002389907837,
+     "h": 0.34633034467697144,
+     "conf": 0.8610551953315735
+    },
+    "crop": {
+     "x": 0.2067,
+     "y": 0,
+     "s": 0.7933,
+     "side": 462,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 22,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -124,7 +165,19 @@
     "1398 x 2020: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "a scene, not a portrait (\"Trophy\")",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -168,7 +221,47 @@
     "733 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 23,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.141,
+     "sharp": 924,
+     "quality": null,
+     "lum": 100,
+     "faceShare": 0.42,
+     "pitch": 26,
+     "faces": 1,
+     "facePx": 124
+    },
+    "face": {
+     "x": 0.4994240403175354,
+     "y": 0.206679105758667,
+     "w": 0.24761801958084106,
+     "h": 0.22671759128570557,
+     "conf": 0.9155530333518982
+    },
+    "crop": {
+     "x": 0.2798,
+     "y": 0.0216,
+     "s": 0.5896,
+     "side": 432,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 30,
+    "rank": 1
+   }
   },
   {
    "order": 4,
@@ -211,9 +304,46 @@
     "700 x 525: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 57,
+     "roll": -14,
+     "eyes": 2,
+     "noseOffset": 0.4,
+     "sharp": 497,
+     "quality": null,
+     "lum": 98,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 192
+    },
+    "face": {
+     "x": 0.433267205953598,
+     "y": 0.3245666027069092,
+     "w": 0.38467153906822205,
+     "h": 0.5130310654640198,
+     "conf": 0.6750797629356384
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T16:23:26.350Z"
+ "at": "2026-12-04T16:23:26.350Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:20:52.112Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 0,
+  "best": "StevenPienaar.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

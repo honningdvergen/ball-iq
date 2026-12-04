@@ -86,7 +86,47 @@
     "756 x 1000: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "offCentre"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.008,
+     "sharp": 4710,
+     "quality": null,
+     "lum": 161,
+     "faceShare": 0.42,
+     "pitch": 13,
+     "faces": 1,
+     "facePx": 200
+    },
+    "face": {
+     "x": 0.2838916778564453,
+     "y": 0.15247806906700134,
+     "w": 0.4004138112068176,
+     "h": 0.3028790354728699,
+     "conf": 0.8735767602920532
+    },
+    "crop": {
+     "x": 0.0088,
+     "y": 0,
+     "s": 0.9534,
+     "side": 721,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -130,9 +170,46 @@
     "2112 x 2816: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 7,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.046,
+     "sharp": 38,
+     "quality": null,
+     "lum": 121,
+     "pitch": 30,
+     "faces": 1,
+     "facePx": 43
+    },
+    "face": {
+     "x": 0.4421786665916443,
+     "y": 0.3578619956970215,
+     "w": 0.0868377685546875,
+     "h": 0.06510394811630249,
+     "conf": 0.746005117893219
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T16:13:12.112Z"
+ "at": "2026-12-04T16:13:12.112Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:04:53.961Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Joshua Kennedy.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

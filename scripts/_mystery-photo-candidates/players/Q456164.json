@@ -92,7 +92,45 @@
     "1101 x 1304: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.007,
+     "sharp": 1868,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.503,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 251
+    },
+    "face": {
+     "x": 0.2172546088695526,
+     "y": 0.20926915109157562,
+     "w": 0.5028983354568481,
+     "h": 0.42465561628341675,
+     "conf": 0.8214782476425171
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 1101,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 88,
+    "rank": 2
+   }
   },
   {
    "order": 2,
@@ -136,7 +174,45 @@
     "1376 x 2058: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 1,
+     "roll": -4,
+     "eyes": 2,
+     "noseOffset": 0.005,
+     "sharp": 2177,
+     "quality": null,
+     "lum": 95,
+     "faceShare": 0.42,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 206
+    },
+    "face": {
+     "x": 0.27656984329223633,
+     "y": 0.18844753503799438,
+     "w": 0.4120931625366211,
+     "h": 0.27546554803848267,
+     "conf": 0.9054201245307922
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 0.9812,
+     "side": 1350,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 89,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -180,7 +256,19 @@
     "1728 x 1296: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -224,9 +312,31 @@
     "6016 x 4016: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T16:14:06.127Z"
+ "at": "2026-12-04T16:14:06.127Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:06:29.866Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 2,
+  "best": "20150616 - Portugal - Italie - Genève - Davide Astori.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

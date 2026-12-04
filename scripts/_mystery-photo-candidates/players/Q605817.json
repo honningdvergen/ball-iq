@@ -97,7 +97,47 @@
     "1268 x 1600: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "lookingDown"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -10,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.082,
+     "sharp": 372,
+     "quality": null,
+     "lum": 129,
+     "faceShare": 0.42,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 67
+    },
+    "face": {
+     "x": 0.31032705307006836,
+     "y": 0.08499565720558167,
+     "w": 0.1334710419178009,
+     "h": 0.10576045513153076,
+     "conf": 0.8701189756393433
+    },
+    "crop": {
+     "x": 0.2295,
+     "y": 0,
+     "s": 0.3178,
+     "side": 403,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 26,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -141,9 +181,31 @@
     "1240 x 1600: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "more than one face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T16:14:34.083Z"
+ "at": "2026-12-04T16:14:34.083Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:07:19.782Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Match legends 2017 CC (5).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

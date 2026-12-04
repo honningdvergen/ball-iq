@@ -97,7 +97,34 @@
     "903 x 1755: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 12,
+     "roll": 12,
+     "eyes": 2,
+     "noseOffset": 0.123,
+     "sharp": 66,
+     "quality": null,
+     "lum": 78,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 73
+    },
+    "face": {
+     "x": 0.45748642086982727,
+     "y": 0.09619280695915222,
+     "w": 0.14528211951255798,
+     "h": 0.07472619414329529,
+     "conf": 0.8451893925666809
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -140,7 +167,11 @@
     "403 x 558: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 3,
@@ -183,7 +214,34 @@
     "675 x 675: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 46,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.313,
+     "sharp": 18,
+     "quality": null,
+     "lum": 95,
+     "pitch": 16,
+     "faces": 1,
+     "facePx": 35
+    },
+    "face": {
+     "x": 0.4883454144001007,
+     "y": 0.15761420130729675,
+     "w": 0.07012060284614563,
+     "h": 0.07009975612163544,
+     "conf": 0.6043021082878113
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -226,7 +284,45 @@
     "949 x 1092: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -4,
+     "roll": -6,
+     "eyes": 2,
+     "noseOffset": 0.043,
+     "sharp": 1680,
+     "quality": null,
+     "lum": 77,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 153
+    },
+    "face": {
+     "x": 0.23609404265880585,
+     "y": 0.19387876987457275,
+     "w": 0.3056058883666992,
+     "h": 0.2657298147678375,
+     "conf": 0.9052120447158813
+    },
+    "crop": {
+     "x": 0.036,
+     "y": 0,
+     "s": 0.7276,
+     "side": 691,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 1
+   }
   },
   {
    "order": 5,
@@ -270,9 +366,23 @@
     "480 x 607: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 5,
- "at": "2026-12-04T16:27:12.477Z"
+ "at": "2026-12-04T16:27:12.477Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:26:42.179Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 1,
+  "clean": 1,
+  "best": "Esteban Granero - Real Sociedad 2016-17.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

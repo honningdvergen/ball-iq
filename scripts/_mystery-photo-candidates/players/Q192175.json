@@ -93,7 +93,11 @@
     "480 x 640: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 2,
@@ -138,7 +142,47 @@
     "2727 x 1917: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "wide"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 0,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.012,
+     "sharp": 1898,
+     "quality": null,
+     "lum": 111,
+     "faceShare": 0.42,
+     "pitch": 3,
+     "faces": 1,
+     "facePx": 141
+    },
+    "face": {
+     "x": 0.30259591341018677,
+     "y": 0.37409645318984985,
+     "w": 0.2815840244293213,
+     "h": 0.40112853050231934,
+     "conf": 0.914962112903595
+    },
+    "crop": {
+     "x": 0.1069,
+     "y": 0.0463,
+     "s": 0.6704,
+     "side": 1828,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 94,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -181,7 +225,34 @@
     "522 x 609: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 29,
+     "roll": 9,
+     "eyes": 2,
+     "noseOffset": 0.207,
+     "sharp": 127,
+     "quality": null,
+     "lum": 105,
+     "pitch": 18,
+     "faces": 1,
+     "facePx": 114
+    },
+    "face": {
+     "x": 0.5440230369567871,
+     "y": 0.10845710337162018,
+     "w": 0.22843486070632935,
+     "h": 0.19590289890766144,
+     "conf": 0.7701160907745361
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -225,9 +296,59 @@
     "532 x 532: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 9,
+     "roll": 6,
+     "eyes": 2,
+     "noseOffset": 0.103,
+     "sharp": 237,
+     "quality": null,
+     "lum": 122,
+     "faceShare": 0.421,
+     "pitch": 5,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.4509720802307129,
+     "y": 0.10980359464883804,
+     "w": 0.12813812494277954,
+     "h": 0.12811574339866638,
+     "conf": 0.7994210720062256
+    },
+    "crop": {
+     "x": 0.3524,
+     "y": 0.0053,
+     "s": 0.3051,
+     "side": 162,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 33,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T16:17:18.223Z"
+ "at": "2026-12-04T16:17:18.223Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:11:55.874Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 0,
+  "best": "Dwight Yorke 2K11.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

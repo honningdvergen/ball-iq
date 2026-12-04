@@ -93,7 +93,47 @@
     "520 x 888: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "smallFace"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": -3,
+     "roll": 4,
+     "eyes": 2,
+     "noseOffset": 0.025,
+     "sharp": 450,
+     "quality": null,
+     "lum": 133,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 71
+    },
+    "face": {
+     "x": 0.5386852025985718,
+     "y": 0.07012449204921722,
+     "w": 0.14299392700195312,
+     "h": 0.08372002840042114,
+     "conf": 0.7265100479125977
+    },
+    "crop": {
+     "x": 0.4435,
+     "y": 0.0018,
+     "s": 0.3405,
+     "side": 177,
+     "serves": {
+      "hero": false,
+      "list": true
+     }
+    },
+    "score": 44,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -136,7 +176,34 @@
     "515 x 706: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -5,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.052,
+     "sharp": 22,
+     "quality": null,
+     "lum": 140,
+     "pitch": 6,
+     "faces": 1,
+     "facePx": 57
+    },
+    "face": {
+     "x": 0.4774373173713684,
+     "y": 0.08931117504835129,
+     "w": 0.1136590838432312,
+     "h": 0.08293982595205307,
+     "conf": 0.9504859447479248
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -180,9 +247,23 @@
     "485 x 403: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-04T16:13:26.118Z"
+ "at": "2026-12-04T16:13:26.118Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:05:05.793Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 0,
+  "best": "Ivan Strinić 2018.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }

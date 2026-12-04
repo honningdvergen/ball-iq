@@ -89,7 +89,45 @@
     "2027 x 3041: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 10,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.079,
+     "sharp": 1373,
+     "quality": null,
+     "lum": 72,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 175
+    },
+    "face": {
+     "x": 0.3720576763153076,
+     "y": 0.15018513798713684,
+     "w": 0.34988653659820557,
+     "h": 0.23326444625854492,
+     "conf": 0.8536994457244873
+    },
+    "crop": {
+     "x": 0.1005,
+     "y": 0,
+     "s": 0.8331,
+     "side": 1689,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 72,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -132,7 +170,34 @@
     "1452 x 1791: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 45,
+     "roll": 8,
+     "eyes": 2,
+     "noseOffset": 0.379,
+     "sharp": 1256,
+     "quality": null,
+     "lum": 98,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 147
+    },
+    "face": {
+     "x": 0.537847101688385,
+     "y": 0.32739296555519104,
+     "w": 0.2943124771118164,
+     "h": 0.23847034573554993,
+     "conf": 0.7602035999298096
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -175,7 +240,34 @@
     "786 x 1048: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": null,
+     "roll": null,
+     "eyes": 0,
+     "noseOffset": null,
+     "sharp": 874,
+     "quality": null,
+     "lum": 64,
+     "pitch": null,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.5813084840774536,
+     "y": 0.28930559754371643,
+     "w": 0.23689091205596924,
+     "h": 0.17758101224899292,
+     "conf": 0.6688672304153442
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 4,
@@ -218,9 +310,59 @@
     "2534 x 3801: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [
+     "dark"
+    ],
+    "clean": false,
+    "measures": {
+     "yaw": 10,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.075,
+     "sharp": 1555,
+     "quality": null,
+     "lum": 63,
+     "faceShare": 0.42,
+     "pitch": 12,
+     "faces": 1,
+     "facePx": 139
+    },
+    "face": {
+     "x": 0.4564676880836487,
+     "y": 0.23310014605522156,
+     "w": 0.2782292366027832,
+     "h": 0.18551474809646606,
+     "conf": 0.9357739686965942
+    },
+    "crop": {
+     "x": 0.2403,
+     "y": 0.0819,
+     "s": 0.6625,
+     "side": 1679,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 52,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T16:16:42.158Z"
+ "at": "2026-12-04T16:16:42.158Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T18:11:06.035Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 4,
+  "pass": 2,
+  "clean": 1,
+  "best": "Otmar Hitzfeld in Bulgaria (cropped).jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
