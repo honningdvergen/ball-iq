@@ -2458,4 +2458,7 @@ export default {
   'mp.beforeLeft_other': '{n} puntos antes de que se fuera',
   // La píldora tras la recarga que repara la app (3 Dec 2026). Not yet read by a native reviewer.
   'ap.healNote': 'Esa pantalla no se cargó. Inténtalo de nuevo.',
+  // La píldora verde del repaso sin respuestas guardadas (round 11, 4 Dec 2026). Not yet read by a native reviewer.
+  'rw.playToday': 'Juega al {g} de hoy',
+  'rw.week': 'Ver tu semana',
 };

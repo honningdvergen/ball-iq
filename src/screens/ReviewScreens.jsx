@@ -9,7 +9,7 @@ import "../i18n/en.js"; // the full English table: not on Home's eager path
 import { useQuestionText } from "../i18n/questionText.js";
 import { rich } from "../i18n/rich.jsx";
 import GameHeader from "../components/GameHeader.jsx";
-import ResultFoot from "../components/ResultFoot.jsx";
+import { reviewNextStep } from "../lib/reviewNext.js";
 
 export function Mini7Strip({ history, today }) {
   const t = useT();
@@ -73,7 +73,20 @@ export function Mini7Strip({ history, today }) {
 // Play Again, no Share. Phase 5x renders the FULL ordered review when
 // allAnswers is present; falls back to the wrongAnswers-only block for
 // Phase 5u-5w days, or to score-card-only for pre-Phase-5u days.
-export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, dailyHistory, loginStreak, onBack }) {
+// The score-only review's two ways on (round 11, 4 Dec 2026, the drawing in
+// r10-out/7-norecord-next): a green pill 40 tall and at most 320 wide, then
+// "Back to Home" as quiet text under it.
+const NEXT_PILL = {
+  display: "flex", alignItems: "center", justifyContent: "center", width: "min(100%, 320px)", height: 40, padding: "0 22px",
+  borderRadius: 999, border: 0, background: "var(--accent)", color: "var(--grn-ink)", WebkitTextFillColor: "var(--grn-ink)",
+  fontWeight: 800, fontSize: 14, lineHeight: 1, fontFamily: "inherit", cursor: "pointer",
+};
+const HOME_TEXT = {
+  height: 40, padding: "0 22px", borderRadius: 999, border: 0, background: "none",
+  color: "var(--t1)", WebkitTextFillColor: "var(--t1)", fontWeight: 700, fontSize: 14, lineHeight: 1, fontFamily: "inherit", cursor: "pointer",
+};
+
+export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, dailyHistory, loginStreak, onBack, nextUp, todayKeys, onWeek }) {
   const t = useT();
   const loc = useQuestionText();
   const todayYMD = dateToYMD(new Date());
@@ -152,9 +165,10 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
           </div>
         </>
       ) : (
-        // Nothing recorded for the day: say so, then the way out the finishes
-        // use, the quiet "Back to Home" pill (round 6, 3 Dec 2026; it was a
-        // dead end with only the arrow at the top). onBack goes Home.
+        // Nothing recorded for the day: say so, then what to do next. The green
+        // pill is the next of today's dailies not yet finished, or the week
+        // (History) once all are done (lib/reviewNext.js; round 11, 4 Dec 2026).
+        // Under it the way out, as quiet text. onBack goes Home.
         <>
           <div style={{
             fontSize:13.5,
@@ -165,7 +179,17 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
           }}>
             {t("rw.noRecord")}
           </div>
-          <ResultFoot onHome={onBack} pill />
+          {(() => {
+            const step = reviewNextStep(nextUp, todayKeys);
+            const go = step.kind === "play" ? step.onTap : onWeek;
+            const label = step.kind === "play" ? t(step.open ? "dd.contToday" : "rw.playToday", { g: step.game }) : t("rw.week");
+            return (
+              <div style={{ marginTop: 18, display: "flex", flexDirection: "column", alignItems: "center", gap: 4 }}>
+                {go && <button type="button" className="rf-pill" onClick={go} style={NEXT_PILL}>{label}</button>}
+                {onBack && <button type="button" className="rf-pill" onClick={onBack} style={HOME_TEXT}>{t("quiz.backHome")}</button>}
+              </div>
+            );
+          })()}
         </>
       )}
     </div>
