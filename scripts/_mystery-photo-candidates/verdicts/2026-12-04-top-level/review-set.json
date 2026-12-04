@@ -554,25 +554,25 @@
  {
   "id": "Q26973015",
   "name": "Brahim Díaz",
-  "file": "Brahim Diaz Morocco v Norway 7 June 2026-36 (cropped).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Brahim_Diaz_Morocco_v_Norway_7_June_2026-36_(cropped).jpg",
+  "file": "Brahim Diaz Morocco v Norway 7 June 2026-36 (cropped 3-4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Brahim_Diaz_Morocco_v_Norway_7_June_2026-36_(cropped_3-4).jpg",
   "crop": {
    "x": 0,
-   "y": 0.1241,
+   "y": 0.0993,
    "s": 1
   },
   "face": {
-   "x": 0.16057780385017395,
-   "y": 0.3442913293838501,
-   "w": 0.534447193145752,
-   "h": 0.4607062339782715
+   "x": 0.17935016751289368,
+   "y": 0.29661738872528076,
+   "w": 0.6329288482666016,
+   "h": 0.47516781091690063
   },
   "how": "category",
   "names": true,
   "look": null,
   "date": "2026-06-07 14:58:44",
   "dateFits": true,
-  "wholeHead": true
+  "wholeHead": false
  },
  {
   "id": "Q127914",
