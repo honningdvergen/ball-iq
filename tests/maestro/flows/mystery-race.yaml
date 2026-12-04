@@ -1,6 +1,6 @@
 # Mystery Player race (pass and play's fifth mode) to its end by Give up, on
-# one phone: two players, one guess each, then a third name typed and left
-# unsent so the guess box keeps its focus, and Give up from below the list.
+# one phone: two players, one guess each, then the guess box focused with the
+# keyboard up, and Give up from below the list.
 # The first tap must arm IN PLACE (b9d3594e gave the race the daily's fix: the
 # press keeps the box's focus); the second ends the race.
 # Words from src/i18n/en.js (race.desc, lp.start, lp.ready, race.yourGuess,
@@ -38,10 +38,10 @@ tags: [multiplayer]
     when: { visible: ".*I.m ready.*" }
     commands:
       - tapOn: ".*I.m ready.*"
-# A name typed and not sent: the box keeps its focus, as a player's would.
+# The box is focused with the keyboard up, as a player's is after sending a
+# guess. (A name typed and left unsent opened the suggestion list, and the
+# scroll's swipe picked it on Android 78: a flow fault, not the app's.)
 - tapOn: ".*your guess.*"
-- eraseText: 40
-- inputText: "Erling Haaland"
 - scrollUntilVisible: { element: "Give up and reveal", direction: DOWN, timeout: 60000 }
 - takeScreenshot: "race-2-before-give-up"
 - tapOn: "Give up and reveal"

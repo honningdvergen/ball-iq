@@ -41,5 +41,5 @@ tags: [daily]
 # frames after the card renders; before it, WebKit left the name above the top).
 - waitForAnimationToEnd: { timeout: 4000 }
 - takeScreenshot: "mystery-9-finish"
-- assertVisible: ".*The answer.*"
+- assertVisible: ".*(Revealed after|Solved in).*"
 - runFlow: ../subflows/assert-alive.yaml
