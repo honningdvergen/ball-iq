@@ -86,7 +86,7 @@ const HOME_TEXT = {
   color: "var(--t1)", WebkitTextFillColor: "var(--t1)", fontWeight: 700, fontSize: 14, lineHeight: 1, fontFamily: "inherit", cursor: "pointer",
 };
 
-export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, dailyHistory, loginStreak, onBack, nextUp, todayKeys, onWeek }) {
+export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, dailyHistory, loginStreak, onBack, nextUp, gameKeys, onWeek }) {
   const t = useT();
   const loc = useQuestionText();
   const todayYMD = dateToYMD(new Date());
@@ -180,7 +180,7 @@ export function DailyReviewScreen({ date, score, wrongAnswers, allAnswers, daily
             {t("rw.noRecord")}
           </div>
           {(() => {
-            const step = reviewNextStep(nextUp, todayKeys);
+            const step = reviewNextStep(nextUp, gameKeys);
             const go = step.kind === "play" ? step.onTap : onWeek;
             const label = step.kind === "play" ? t(step.open ? "dd.contToday" : "rw.playToday", { g: step.game }) : t("rw.week");
             return (

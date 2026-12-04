@@ -57,7 +57,14 @@ describe("routes that promise today's puzzles land on today's puzzles", () => {
     // when what it owes them is a puzzle.
     expect(APP, 'the deep-link whitelist still honours old links')
       .toMatch(/\["home", "daily", "online", "profile"\]/);
-    expect(APP, 'but no handler picks that tab on the player\'s behalf')
+    // 4 Dec 2026 (round 11, item 7, approved on the round 10 page): ONE
+    // handler may open History, the score-only review's "See your week" pill.
+    // reviewNextStep (src/lib/reviewNext.js, tests/unit/review-next.test.js)
+    // shows it only when no daily is left to play today; while one is, the
+    // pill is that daily. Every other handler is still held to the rule.
+    const WEEK = 'onWeek={() => { setScreen("home"); setTab("daily"); }}';
+    expect(APP, 'the one allowed handler').toContain(WEEK);
+    expect(APP.split(WEEK).join(''), 'but no other handler picks that tab on the player\'s behalf')
       .not.toMatch(/setTab\("daily"\)/);
   });
 });

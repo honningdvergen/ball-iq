@@ -6,11 +6,11 @@
 //
 // `nextUp` is the list App.jsx already builds for the finish panel
 // (dailyDoneServices.nextUp: today's unfinished dailies in Home's order, each
-// with its own onTap). `todayKeys` is today's games (lib/todayGames.js,
+// with its own onTap). `gameKeys` is today's games (lib/todayGames.js,
 // dailyDoneServices.day.keys): anything else in the list, such as Ballpark in a
 // preview build, is not one of today's dailies and is never offered here.
-export function reviewNextStep(nextUp, todayKeys) {
-  const keys = Array.isArray(todayKeys) ? todayKeys : [];
+export function reviewNextStep(nextUp, gameKeys) {
+  const keys = Array.isArray(gameKeys) ? gameKeys : [];
   const list = Array.isArray(nextUp) ? nextUp : [];
   const next = list.find((x) => x && keys.includes(x.key) && typeof x.onTap === 'function');
   if (!next) return { kind: 'week' };

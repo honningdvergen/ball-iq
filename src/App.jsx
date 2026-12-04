@@ -8370,7 +8370,7 @@ function AppInner() {
             loginStreak={loginStreak}
             onBack={() => setScreen("home")}
             nextUp={dailyDoneServices.nextUp}
-            todayKeys={dailyDoneServices.day.keys}
+            gameKeys={dailyDoneServices.day.keys}
             onWeek={() => { setScreen("home"); setTab("daily"); }}
           />
         )}
