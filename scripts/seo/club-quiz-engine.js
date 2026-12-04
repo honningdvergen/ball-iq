@@ -805,8 +805,14 @@ if(nx){at++;show();
    else combined. Not a broken handler — a handler that worked invisibly.
    Scrolling unconditionally costs a little motion when the card is already
    framed, and removes an interaction that reads as a dead button. */
-var c=root.querySelector('.bq-card');
-if(c&&c.scrollIntoView){try{c.scrollIntoView({block:'start',behavior:'smooth'})}catch(e){c.scrollIntoView(true)}}}});
+/* Scroll what is SHOWN (4 Dec 2026). The first .bq-card is the question card,
+   and after the last question finish() hides it and shows the result card, so
+   the scroll went to a hidden element and did nothing: the result card's top,
+   the score, was left 166-225px above the screen. Its scroll-margin-top in
+   BQ_CSS keeps the card clear of the sticky site header. */
+var c=res&&!res.hidden?res:root.querySelector('.bq-head .bq-card');
+if(c&&c.scrollIntoView){var rmn=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+try{c.scrollIntoView({block:'start',behavior:rmn?'instant':'smooth'})}catch(e){c.scrollIntoView(true)}}}});
 var lens=root.querySelectorAll('.bq-len button');
 for(var i=0;i<lens.length;i++)lens[i].addEventListener('click',function(e){
 var v=+e.currentTarget.getAttribute('data-n');

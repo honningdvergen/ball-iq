@@ -41,6 +41,10 @@ export function shuffleOptions(r) {
 }
 
 export const BQ_CSS = `  .bq{scroll-margin-top:72px}
+  /* The Next button scrolls the shown card to the top. 72px clears the 57px
+     sticky site header (.fd-head) with room to spare, the same as .bq above.
+     Without it the meter and "Question 3 of 10" sat under the header. */
+  .bq-card{scroll-margin-top:72px}
   .bq-lenl{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--tx4);margin-bottom:7px}
   .bq-len{display:flex;gap:7px;margin-bottom:12px}
   .bq-len button{flex:1;min-height:44px;padding:9px 6px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx3);font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
