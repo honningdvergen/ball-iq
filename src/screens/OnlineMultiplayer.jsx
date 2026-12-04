@@ -30,6 +30,7 @@ const enOrdinal = (n) => { const v = n % 100; return `${n}${v >= 11 && v <= 13 ?
 import { t as tNow, useT, getLang, fmtLocale } from '../i18n/index.js';
 import { rich } from '../i18n/rich.jsx';
 import BackArrow from "../components/BackArrow.jsx";
+import { serverErrorKey, logServerError } from '../lib/serverErrors.js';
 
 // A play-again name too long for its row tries 13 on one line before it takes
 // two lines of 11 (FitName): "Kristoffer Haugland-Johansen" is never cut.
@@ -108,19 +109,13 @@ function OnlineEntry({ onBack, onLobbyEnter, defaultName, defaultAvatar, autoJoi
     });
     if (result.error) {
       // Specific copy for known SQLSTATEs (raised by the SQL functions
-      // with explicit `using errcode = '...'`). The wrapper preserves
-      // PostgrestError.code in result.code on error. Falls back to
-      // generic RPC message for anything unexpected.
-      if (result.code === "53300") {
-        setError(tNow("mp.full"));
-      } else if (result.code === "P0002") {
-        setError(tNow("mp.noRoom"));
-      } else if (result.code === "42P01") {
-        setError(tNow("mp.notAccepting"));
-      } else {
-        console.warn('[handleJoin] joinRoom', result.code || '', result.error);
-        setError(tNow("mp.joinFail"));
-      }
+      // with explicit `using errcode = '...'`; the wrapper preserves
+      // PostgrestError.code in result.code), the connection line for a
+      // dropped connection, a plain line otherwise: lib/serverErrors.js,
+      // the one mapper (round 11, 4 Dec 2026).
+      const err = { message: result.error, code: result.code };
+      logServerError("join", err);
+      setError(tNow(serverErrorKey("join", err)));
       setJoining(false);
       return;
     }
@@ -993,10 +988,11 @@ function LobbyLoading({ onLeave }) {
   );
 }
 
-// useMultiplayerRoom's error, for the player: English as it always was (the
-// raw text, else the fallback); in any other language the fallback, since the
-// raw text is the server's English.
-const mpErrorText = (e) => (e && getLang() === "en" ? e : tNow("mp.notFound"));
+// useMultiplayerRoom's error ('fetch' kind; a room that is gone has its own
+// screen), for the player in either language: the connection line for a
+// dropped connection, never "room not found"; a plain line otherwise
+// (lib/serverErrors.js, round 11, 4 Dec 2026). The raw text: console only.
+const mpErrorText = (e) => { logServerError("lobby", e); return tNow(serverErrorKey("lobby", e)); };
 
 function LobbyError({ error, kind, onExit, onRetry, onPlayDaily }) {
   // Sprint #92 GGG1-#2: previously this screen was a dead end — "Back to Home"

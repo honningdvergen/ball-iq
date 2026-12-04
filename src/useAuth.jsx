@@ -15,6 +15,8 @@ import { perfMark } from './lib/perf.js'
 import { isProfaneUsername } from './lib/profanity.js'
 import { unregisterPush } from './lib/push.js'
 import { syncOwed, clearSyncOwed, markSyncOwed } from './lib/syncOwed.js'
+import { serverErrorKey, logServerError } from './lib/serverErrors.js'
+import { t } from './i18n/index.js'
 
 // PostHog identity (web only). public/ph.js is consent-gated and never loads
 // in the native app, so window.posthog only exists where it may be used. The
@@ -1131,7 +1133,9 @@ export function AuthProvider({ children }) {
           console.log('[OAuth] Browser.open resolved — sheet presented')
         } catch (e) {
           console.log('[OAuth] Browser.open threw', e?.message)
-          return { error: { message: e?.message || 'Could not open sign-in browser' } }
+          // The player's words, never the plugin's English (lib/serverErrors.js; round 11).
+          logServerError('signin', e)
+          return { error: { message: t(serverErrorKey('signin', e)), code: 'signin_browser' } }
         }
       }
       // Session arrives asynchronously when the callback URL fires.
@@ -1532,11 +1536,12 @@ export function AuthProvider({ children }) {
 
       console.log('[OAuth] callback had neither code nor tokens')
       try { await Browser.close() } catch {}
-      return { error: { message: 'Auth callback missing code and tokens' } }
+      return { error: { message: t('se.callback'), code: 'callback_empty' } }
     } catch (e) {
       console.log('[OAuth] exchangeOAuthCallback threw', e?.message)
       try { await Browser.close() } catch {}
-      return { error: { message: e?.message || 'Auth callback parse failed' } }
+      logServerError('callback', e)
+      return { error: { message: t(serverErrorKey('callback', e)), code: 'callback_failed' } }
     }
   }
 
@@ -1697,10 +1702,10 @@ export function AuthProvider({ children }) {
     let blob
     try {
       blob = await resizeImageToBlob(file, 400, 400)
-      if (!blob || blob.size === 0) return { error: 'Empty blob after resize' }
+      if (!blob || blob.size === 0) { console.error('[uploadAvatar] resize: empty blob'); return { error: t('se.photo') } }
     } catch (e) {
       console.error('[uploadAvatar] resize threw', dumpErr(e))
-      return { error: e?.message || 'Resize failed' }
+      return { error: t('se.photo') }
     }
 
     // 3. Upload via REST — POST /storage/v1/object/avatars/{path}

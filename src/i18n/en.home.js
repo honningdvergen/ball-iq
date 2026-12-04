@@ -369,10 +369,8 @@ export default {
   'rem.streak': 'Your {n}-day daily streak ends at midnight — today\'s puzzles are still open 🔥',
   'ap.backOnline': 'Back online',
   'ap.gameFinished': 'That game has finished',
-  'ap.joinFail': 'Couldn\'t join room',
   'ap.loadingApp': 'Loading {app}',
   'ap.offline': 'You’re offline. Progress will sync later.',
-  'ap.pwFail': 'Couldn\'t update the password — try again',
   'ap.pwMismatch': 'Passwords don\'t match',
   'ap.pwNew': 'New password',
   'ap.pwRepeat': 'Repeat new password',
@@ -627,4 +625,13 @@ export default {
   'ap.offlineSignIn': 'You’re offline. Signing\u00a0in needs a connection.',
   // The notice pill after the self-heal's reload (3 Dec 2026; en.js has the why).
   'ap.healNote': 'That screen didn’t load. Try it again.',
+  // A server's error, one line per place (lib/serverErrors.js; 4 Dec 2026; en.js has the why). App.jsx and useAuth.jsx print them.
+  'se.join': 'Couldn’t join the room. Try again in a moment.',
+  'se.lobby': 'Something went wrong at our end. Try again in a moment.',
+  'se.password': 'Couldn’t update the password. Try again in a moment.',
+  'se.samePw': 'That’s already your password. Pick a new one.',
+  'se.signin': 'Couldn’t open the sign-in page. Try again in a moment.',
+  'se.callback': 'Couldn’t finish signing in. Try again in a moment.',
+  'se.photo': 'Couldn’t use that photo. Try another one.',
+  'se.offline': 'Couldn’t reach Ball IQ. Check your connection and try again.',
 };

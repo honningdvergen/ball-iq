@@ -1515,7 +1515,6 @@ export default {
   'mp.full': 'Esta sala está llena',
   'mp.noRoom': 'No hay ninguna sala con ese código: compruébalo con tu colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
   'mp.notAccepting': 'Esta sala no admite jugadores ahora mismo',
-  'mp.joinFail': 'No has podido entrar en la sala. Revisa tu conexión y vuelve a intentarlo.',
   'mp.joiningAria': 'Entrando en la sala',
   'mp.creatingAria': 'Creando la sala',
   'mp.joiningRoom': 'Entrando en la sala…',
@@ -1570,7 +1569,6 @@ export default {
   'mp.closed': 'Esa sala ya está cerrada',
   'mp.loadRoomFail': 'No se ha podido cargar la sala',
   'mp.closedSub': 'Quien la creó la cerró antes de que llegaras. Pídele un enlace nuevo, o juega al reto de hoy mientras tanto.',
-  'mp.notFound': 'La sala no existe o ya no está activa',
   'mp.playD7': 'Juega al Daily 7 de hoy', // Not yet read by a native reviewer (round 8, 3 Dec 2026)
   'mp.requestFail': 'No se ha podido enviar la solicitud. Vuelve a intentarlo',
   'mp.saveAddOne': 'Guarda tus estadísticas y añade a {name} como colega', // Not yet read by a native reviewer (round 7: amigo is colega, 3 Dec 2026)
@@ -1933,7 +1931,6 @@ export default {
   'ap.snagScreen': 'Esta pantalla ha tenido un problema',
   'ap.snagTab': 'Esta pestaña ha tenido un problema',
   'ap.pwMismatch': 'Las contraseñas no coinciden',
-  'ap.pwFail': 'No se ha podido cambiar la contraseña: vuelve a probar',
   'ap.pwUpdated': 'Contraseña actualizada',
   'ap.pwSet': 'Crea una contraseña nueva',
   'ap.pwWelcome': 'Has iniciado sesión: ¡hola de nuevo!',
@@ -1946,7 +1943,6 @@ export default {
   'ap.backOnline': 'Conexión recuperada',
   'ap.offline': 'Sin conexión. Tu progreso se sincronizará luego.',
   'ap.gameFinished': 'Esa partida ya ha terminado',
-  'ap.joinFail': 'No has podido entrar en la sala',
   'ap.loadingApp': 'Cargando {app}',
   'nc.title': 'Notificaciones',
   'nc.close': 'Cerrar las notificaciones',
@@ -2461,4 +2457,13 @@ export default {
   // La píldora verde del repaso sin respuestas guardadas (round 11, 4 Dec 2026). Not yet read by a native reviewer.
   'rw.playToday': 'Juega al {g} de hoy',
   'rw.week': 'Ver tu semana',
+  // Un solo traductor para los errores del servidor (lib/serverErrors.js; round 11, 4 Dec 2026). Not yet read by a native reviewer.
+  'se.join': 'No has podido entrar en la sala. Vuelve a probar en un momento.',
+  'se.lobby': 'Algo ha fallado por nuestra parte. Vuelve a probar en un momento.',
+  'se.password': 'No se ha podido cambiar la contraseña. Vuelve a probar en un momento.',
+  'se.samePw': 'Esa ya es tu contraseña. Elige otra.',
+  'se.signin': 'No se ha podido abrir la página para iniciar sesión. Vuelve a probar en un momento.',
+  'se.callback': 'No se ha podido terminar de iniciar sesión. Vuelve a probar en un momento.',
+  'se.photo': 'No se ha podido usar esa foto. Prueba con otra.',
+  'se.offline': 'No se ha podido conectar con Ball IQ. Revisa tu conexión y vuelve a intentarlo.',
 };

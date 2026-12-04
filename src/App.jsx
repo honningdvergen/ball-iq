@@ -24,6 +24,7 @@ import { MYSTERY_ENABLED, loadMysteryResult } from './lib/mysteryPlayer.js';
 import { CircleAlert, WifiOff, Timer, Flame, Zap, ScrollText, Brain, Sparkles, Trophy, Share, Home, CalendarDays, User, Globe, Users, KeyRound, Gamepad2, Settings, Bell, Lightbulb, Star, Mail, ArrowUpRight, Check, X, ClipboardList, Route, ListOrdered, UserRoundSearch, CircleX, CircleHelp, Pencil, Moon, BrickWall, Flag, Handshake, Smartphone } from 'lucide-react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { mpCreateRoom, mpJoinRoom, mpLeaveRoom, mpLookupRoom, useMpRetryStatus } from './multiplayerRpc.js';
+import { serverErrorKey, logServerError } from './lib/serverErrors.js';
 import { useModalA11y, closeTopModal, anyModalOpen } from './useModalA11y.js';
 import VersionBanner from './VersionBanner.jsx';
 import { useInstallPrompt, useInstallBanner } from './installPrompt.js';
@@ -2108,8 +2109,8 @@ function ResetPasswordOverlay() {
     setBusy(true); setErr("");
     const { error } = await updatePassword(pw);
     setBusy(false);
-    // The server's own message in English, as before; the app's words otherwise.
-    if (error) { setErr((getLang() === "en" && error.message) || tl("ap.pwFail")); return; }
+    // The app's words in either language (lib/serverErrors.js); the server's own text goes to the console.
+    if (error) { logServerError("password", error); setErr(tl(serverErrorKey("password", error))); return; }
     setDone(true);
     setTimeout(() => clearPasswordRecovery(), 1800);
   };
@@ -7363,12 +7364,12 @@ function AppInner() {
       p_avatar: (currentAvatarId(authProfile, profile)),
     });
     if (result.error) {
-      // The server's own text in English, as before; the app's words otherwise.
-      const msg = result.code === "53300" ? tl("mp.full")
-        : result.code === "P0002" ? tl("mp.noRoom")
-        : result.code === "42P01" ? tl("mp.notAccepting")
-        : ((getLang() === "en" && result.error) || tl("ap.joinFail"));
-      return { ok: false, error: msg };
+      // A known code gets its own line, a dropped connection the connection
+      // line, anything else "Couldn't join the room. Try again in a moment.",
+      // in either language (lib/serverErrors.js). The server's text: console only.
+      const err = { message: result.error, code: result.code };
+      logServerError("join", err);
+      return { ok: false, error: tl(serverErrorKey("join", err)) };
     }
     setStage1RoomCode(result.code || trimmed);
     setScreen("online-stage1-lobby");
