@@ -439,7 +439,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
           {!done && (
             <div role="img" aria-label={t("game.left", { count: left })} style={{ flexShrink: 0, textAlign: "right" }}>
               <div style={{ display: "flex", gap: 5, justifyContent: "flex-end" }}><LeftDots left={left} /></div>
-              <div style={{ marginTop: 4, fontSize: 11.5, fontWeight: 700, color: left <= 1 ? "var(--red)" : "var(--t2)", fontVariantNumeric: "tabular-nums" }}>
+              <div style={{ marginTop: 4, fontSize: 12, lineHeight: 1.16, fontWeight: 700, color: left <= 1 ? "var(--red)" : "var(--t2)", fontVariantNumeric: "tabular-nums" }}>
                 {t("game.left", { count: left })}
               </div>
             </div>
@@ -496,7 +496,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
                   background: `linear-gradient(${prevCol ? lift(prevCol) : "var(--border2)"}, ${col ? lift(col) : "var(--border2)"})`,
                 }} />
               )}
-              <span style={{ fontSize: 11, fontWeight: 700, color: "var(--t3)", width: 12, flexShrink: 0 }}>{i + 1}</span>
+              <span style={{ fontSize: 12, fontWeight: 700, color: "var(--t3)", width: 12, flexShrink: 0 }}>{i + 1}</span>
               <span aria-hidden="true" style={{
                 width: 30, height: 30, flexShrink: 0, borderRadius: 9,
                 display: "flex", alignItems: "center", justifyContent: "center",
@@ -514,10 +514,10 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
                   was never the problem, the silence was. One word turns
                   "looks broken" into "learned something". */}
               {career.slice(0, i).includes(club) && (
-                <span style={{ fontSize: 11, color: "var(--t3)", fontWeight: 700, flexShrink: 0 }}>{t("trail.return")}</span>
+                <span style={{ fontSize: 12, color: "var(--t3)", fontWeight: 700, flexShrink: 0 }}>{t("trail.return")}</span>
               )}
               {player.loans?.[i] && (
-                <span style={{ fontSize: 11, color: "var(--gold)", fontWeight: 700, flexShrink: 0 }}>{t("trail.loan")}</span>
+                <span style={{ fontSize: 12, color: "var(--gold)", fontWeight: 700, flexShrink: 0 }}>{t("trail.loan")}</span>
               )}
             </div>
           );
@@ -614,7 +614,7 @@ export default function TransferTrail({ player: bundledPlayer, date = new Date()
                              borderBottom: "1px solid var(--border)", color: "var(--t1)", cursor: "pointer",
                              fontFamily: "inherit", textAlign: "left" }}>
                     <span style={{ fontSize: 14.5, fontWeight: 700 }}>{p.name}</span>
-                    <span style={{ fontSize: 11.5, color: "var(--t3)", fontWeight: 600, maxWidth: "100%",
+                    <span style={{ fontSize: 12, lineHeight: 1.16, color: "var(--t3)", fontWeight: 600, maxWidth: "100%",
                                    whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                       {suggestionSubtitle(p, { club: false })}
                     </span>
