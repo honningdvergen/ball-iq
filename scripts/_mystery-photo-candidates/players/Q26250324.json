@@ -416,5 +416,109 @@
   },
   "added": 0,
   "at": "2026-12-04T07:35:25.042Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 43,
+  "removed": {
+   "already in his lists": 12,
+   "also in another person's category": 21,
+   "the same photograph twice": 1,
+   "under 400 px, or very wide": 2,
+   "face: profile: not facing the camera": 3,
+   "face: more than one face": 2,
+   "face: cannot reach 3x at the list size": 1
+  },
+  "measured": 7,
+  "kept": 1,
+  "list": [
+   {
+    "order": 3,
+    "file": "Chelsea players training before 2019 UEFA Europa League final 06 (cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chelsea_players_training_before_2019_UEFA_Europa_League_final_06_(cropped).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Chelsea_players_training_before_2019_UEFA_Europa_League_final_06_%28cropped%29.jpg/500px-Chelsea_players_training_before_2019_UEFA_Europa_League_final_06_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 446,
+     "original": false
+    },
+    "original": {
+     "w": 784,
+     "h": 700,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Chelsea_players_training_before_2019_UEFA_Europa_League_final_06_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "Amir Hosseini",
+    "date": "2019-05-28",
+    "object": "Chelsea players training before 2019 UEFA Europa League final 06 (cropped)",
+    "desc": "تمرین تیم فوتبال چلسی پیش از فینال لیگ قهرمانان اروپا ۲۰۱۹",
+    "cats": [
+     "2019-05-28 Chelsea F.C. training",
+     "Dreadlocks",
+     "Ethan Ampadu in 2019"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Ethan Ampadu",
+      "Ethan Ampadu by year",
+      "Ethan Ampadu in 2019"
+     ]
+    ],
+    "photoKey": "chelseaplayerstrainingbefore2019uefaeuropaleaguefinal06",
+    "photoNumber": null,
+    "passed": [
+     "in his own year folder \"Ethan Ampadu in 2019\", its date agreeing; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2019, after he was 15",
+     "784 x 700: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -14,
+      "roll": -16,
+      "eyes": 2,
+      "noseOffset": 0.128,
+      "sharp": 2643,
+      "quality": null,
+      "lum": 98,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 148
+     },
+     "face": {
+      "x": 0.22801479697227478,
+      "y": 0.25372806191444397,
+      "w": 0.29547855257987976,
+      "h": 0.33122459053993225,
+      "conf": 0.8715701103210449
+     },
+     "crop": {
+      "x": 0.0608,
+      "y": 0,
+      "s": 0.7035,
+      "side": 552,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 54,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T08:46:17.898Z",
+  "sharpFloor": 600
  }
 }
