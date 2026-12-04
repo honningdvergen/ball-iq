@@ -125,7 +125,45 @@
     "2554 x 2991: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 3,
+     "roll": -3,
+     "eyes": 2,
+     "noseOffset": 0.018,
+     "sharp": 1160,
+     "quality": null,
+     "lum": 135,
+     "faceShare": 0.42,
+     "pitch": -2,
+     "faces": 1,
+     "facePx": 169
+    },
+    "face": {
+     "x": 0.31340134143829346,
+     "y": 0.28545910120010376,
+     "w": 0.3382602334022522,
+     "h": 0.28861719369888306,
+     "conf": 0.913725733757019
+    },
+    "crop": {
+     "x": 0.0724,
+     "y": 0.0498,
+     "s": 0.8054,
+     "side": 2057,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 92,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -168,9 +206,46 @@
     "532 x 800: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "soft or blurred face",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -19,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.123,
+     "sharp": 48,
+     "quality": null,
+     "lum": 99,
+     "pitch": 19,
+     "faces": 1,
+     "facePx": 79
+    },
+    "face": {
+     "x": 0.4707920253276825,
+     "y": 0.05325834080576897,
+     "w": 0.15860715508460999,
+     "h": 0.10547086596488953,
+     "conf": 0.8217685222625732
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 2,
- "at": "2026-12-04T16:10:44.017Z"
+ "at": "2026-12-04T16:10:44.017Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T17:59:35.921Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Mathieu Debuchy, 2015-05-31.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
