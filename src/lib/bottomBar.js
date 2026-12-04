@@ -16,7 +16,7 @@ export const BELOW_MIN = 60;
 
 // The bottom safe-area inset in px, read once from a probe (env() is not readable from script).
 let safeProbe = null;
-function safeBottom() {
+export function safeBottom() {
   if (typeof document === 'undefined') return 0;
   if (!safeProbe) {
     safeProbe = document.createElement('div');
