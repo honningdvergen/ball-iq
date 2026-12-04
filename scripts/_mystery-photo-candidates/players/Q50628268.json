@@ -227,5 +227,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:41:59.932Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q50628268 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T23:08:27.237Z"
  }
 }

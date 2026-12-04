@@ -369,5 +369,23 @@
   "list": [],
   "at": "2026-12-04T11:50:44.479Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "2023.07.19 Yokohama F. Marinos - Celtic Glasgow (6-4) - 53063133069.jpg",
+   "depicts: also in a category of another player (\"Yuki Kobayashi\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q28690600 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:06:42.101Z"
  }
 }

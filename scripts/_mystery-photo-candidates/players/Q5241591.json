@@ -229,5 +229,24 @@
   "list": [],
   "at": "2026-12-04T11:52:07.816Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Chelsea 4 Cardiff 1 (44781383861).jpg",
+   "depicts: also in a category of another player (\"Eden Hazard in 2018\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q5241591 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "it depicts another player too": 2,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:07:28.095Z"
  }
 }

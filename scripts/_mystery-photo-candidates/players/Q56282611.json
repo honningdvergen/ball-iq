@@ -39,6 +39,21 @@
    "Youssouf Fofana (footballer, born 1999).jpg",
    "description: another player's last name",
    "march"
+  ],
+  [
+   "Francia-usa-9.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-23.jpg",
+   "depicts: description: another player's last name",
+   "march"
+  ],
+  [
+   "Francia-usa-44.jpg",
+   "depicts: also in a category of another player (\"Chris Richards (soccer player)\")",
+   ""
   ]
  ],
  "candidates": [
@@ -201,5 +216,18 @@
   "list": [],
   "at": "2026-12-04T11:52:17.861Z",
   "sharpFloor": 600
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q56282611 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "it depicts another player too": 1,
+   "description: another player's last name": 2,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:07:38.175Z"
  }
 }

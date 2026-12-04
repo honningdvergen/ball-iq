@@ -80,5 +80,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:41:58.533Z"
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q342342 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "a scene, by its text": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T23:07:54.097Z"
  }
 }

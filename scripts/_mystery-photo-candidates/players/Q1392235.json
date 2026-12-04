@@ -595,5 +595,40 @@
   "list": [],
   "at": "2026-12-04T11:52:00.204Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0099.jpg",
+   "depicts: its text names another player",
+   "timo werner"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0303.jpg",
+   "depicts: its text names another player",
+   "timo werner"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0098.jpg",
+   "depicts: its text names another player",
+   "timo werner"
+  ],
+  [
+   "20191002 Fußball, Männer, UEFA Champions League, RB Leipzig - Olympique Lyonnais by Stepro StP 0123.jpg",
+   "depicts: also in a category of another player (\"Joachim Andersen (footballer)\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1392235 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 11,
+   "its text names another player": 3,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:07:18.120Z"
  }
 }

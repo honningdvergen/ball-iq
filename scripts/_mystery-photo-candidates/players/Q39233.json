@@ -269,6 +269,11 @@
    "Zen-SM 17 (2).jpg",
    "its text names another player",
    "\"salvatore bocchetti\""
+  ],
+  [
+   "EM-Qualifikationsspiel Österreich-Russland 2014-11-15 076 Alexander Kokorin.jpg",
+   "depicts: its text names another player",
+   "ernst happel"
   ]
  ],
  "candidates": [
@@ -2134,18 +2139,414 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 28,
+   "file": "Kokorin, 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kokorin,_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kokorin%2C_2018.jpg/500px-Kokorin%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 612,
+    "original": false
+   },
+   "original": {
+    "w": 858,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kokorin%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2018-06-17",
+   "object": "Kokorin, 2018",
+   "desc": "Кокорин Александр. «Газпром» — тренировочные сборы в Австрии: 17 июня, вечерняя тренировка",
+   "cats": [
+    "Aleksandr Kokorin in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "kokorin2018",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "858 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 29,
+   "file": "Cel-Zen (17).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cel-Zen_(17).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Cel-Zen_%2817%29.jpg/500px-Cel-Zen_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 540,
+    "original": false
+   },
+   "original": {
+    "w": 882,
+    "h": 952,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cel-Zen_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2018-02-16 00:13:14",
+   "object": "Cel-Zen (17)",
+   "desc": "16.02.2018. Великобритания, Глазго, «Селтик Парк». Лига Европы УЕФА 2017/18, «Селтик» — «Зенит».",
+   "cats": [
+    "Aleksandr Kokorin in 2018",
+    "Celtic vs. Zenit, 15 February 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "celzen17",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "882 x 952: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 30,
+   "file": "Zenit tren 2017 (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zenit_tren_2017_(8).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Zenit_tren_2017_%288%29.jpg/500px-Zenit_tren_2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 707,
+    "original": false
+   },
+   "original": {
+    "w": 743,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Zenit_tren_2017_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2017-07-11 14:55:26",
+   "object": "Zenit tren 2017 (8)",
+   "desc": "11.07.2017. Россия, Санкт-Петербург, Удельный парк. Первая тренировка основного состава ФК «Зенит» в новом сезоне.",
+   "cats": [
+    "Aleksandr Kokorin in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zenittren20178",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "743 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 31,
+   "file": "Zen-Slovan (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Slovan_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Zen-Slovan_%283%29.jpg/500px-Zen-Slovan_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 738,
+    "original": false
+   },
+   "original": {
+    "w": 711,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Zen-Slovan_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2018-02-04 17:02:28",
+   "object": "Zen-Slovan (3)",
+   "desc": "04.02.18. Турция, Анталья, стадион «Мардан». Вторые зимние «Газпром» — тренировочные сборы: товарищеский матч «Зенит» — «Слован».",
+   "cats": [
+    "Aleksandr Kokorin in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zenslovan3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "711 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 32,
+   "file": "Zen-Maribor (5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zen-Maribor_(5).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Zen-Maribor_%285%29.jpg/500px-Zen-Maribor_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 588,
+    "original": false
+   },
+   "original": {
+    "w": 753,
+    "h": 885,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Zen-Maribor_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2018-02-10 12:07:54",
+   "object": "Zen-Maribor (5)",
+   "desc": "10.02.2018. Турция, Анталия, стадион «Мардан». Вторые зимние «Газпром» — тренировочные сборы: товарищеский матч «Зенит» — «Марибор».",
+   "cats": [
+    "Aleksandr Kokorin in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zenmaribor5",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "753 x 885: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 33,
+   "file": "Cel-Zen (6).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cel-Zen_(6).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Cel-Zen_%286%29.jpg/500px-Cel-Zen_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 324,
+    "original": false
+   },
+   "original": {
+    "w": 1600,
+    "h": 1037,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Cel-Zen_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Вячеслав Евдокимов",
+   "date": "2018-02-16 00:33:07",
+   "object": "Cel-Zen (6)",
+   "desc": "16.02.2018. Великобритания, Глазго, «Селтик Парк». Лига Европы УЕФА 2017/18, «Селтик» — «Зенит».",
+   "cats": [
+    "Aleksandr Kokorin in 2018",
+    "Celtic vs. Zenit, 15 February 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "celzen6",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1600 x 1037: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 34,
+   "file": "Alexandr Kokorin in training 2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alexandr_Kokorin_in_training_2013.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Alexandr_Kokorin_in_training_2013.jpg/500px-Alexandr_Kokorin_in_training_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 624,
+    "original": false
+   },
+   "original": {
+    "w": 645,
+    "h": 805,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Alexandr_Kokorin_in_training_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Matjaz Kek",
+   "date": "2014-03-18 16:27:59",
+   "object": "Alexandr Kokorin in training 2013",
+   "desc": "Александр Кокорин на тренировке 2013",
+   "cats": [
+    "Aleksandr Kokorin in 2013"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "alexandrkokorinintraining2013",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "645 x 805: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 35,
+   "file": "Kokorin, September 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kokorin,_September_2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kokorin%2C_September_2018.jpg/500px-Kokorin%2C_September_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 318,
+    "original": false
+   },
+   "original": {
+    "w": 820,
+    "h": 522,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kokorin%2C_September_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Vyacheslav Evdokimov",
+   "date": "2018-09-23",
+   "object": "Kokorin, September 2018",
+   "desc": "Kokorin during Zenit-Lokomotiv match",
+   "cats": [
+    "Aleksandr Kokorin in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "kokorinseptember2018",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "820 x 522: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 36,
+   "file": "New jersey Zen (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_jersey_Zen_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/New_jersey_Zen_%283%29.jpg/500px-New_jersey_Zen_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 1584,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/New_jersey_Zen_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Майер, Евгений Асмолов",
+   "date": "2017-07-12 14:56:38",
+   "object": "New jersey Zen (3)",
+   "desc": "12.07.2017. Россия, Санкт-Петербург, стадион «Санкт-Петербург». Презентация новой игровой формы «Зенита» сезона-2017/18. На снимке: Александр Кокорин, нападающий ФК «Зенит».",
+   "cats": [
+    "Aleksandr Kokorin in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "newjerseyzen3",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1584 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 37,
+   "file": "New jersey Zen (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_jersey_Zen_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/New_jersey_Zen_%287%29.jpg/500px-New_jersey_Zen_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1575,
+    "h": 1050,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/New_jersey_Zen_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Майер, Евгений Асмолов",
+   "date": "2017-07-12 15:02:37",
+   "object": "New jersey Zen (7)",
+   "desc": "12.07.2017. Россия, Санкт-Петербург, стадион «Санкт-Петербург». Презентация новой игровой формы «Зенита» сезона-2017/18. На снимке: Александр Кокорин, нападающий ФК «Зенит».",
+   "cats": [
+    "Aleksandr Kokorin in 2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "newjerseyzen7",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1575 x 1050: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 27,
  "at": "2026-12-04T17:07:12.044Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T20:06:38.075Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 23,
-  "pass": 5,
-  "clean": 1,
-  "best": "Zenit-Slavia Pr (4).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q39233 filetype:bitmap filew:>499",
+  "found": 59,
+  "removed": {
+   "already in his list, or already set aside there": 41,
+   "it depicts another player too": 4,
+   "under 400 px, or very wide": 2,
+   "no date, or a date outside his playing years": 1,
+   "its text names another player": 1
+  },
+  "added": 10,
+  "at": "2026-12-04T23:05:10.149Z"
  }
 }

@@ -29,19 +29,50 @@
  ],
  "capped": false,
  "listed": 19,
- "candidates": [],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01)a 02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Linzer_ASK_(2022-10-01)a_02.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/FC_Red_Bull_Salzburg_gegen_Linzer_ASK_%282022-10-01%29a_02.jpg/500px-FC_Red_Bull_Salzburg_gegen_Linzer_ASK_%282022-10-01%29a_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 563,
+    "original": false
+   },
+   "original": {
+    "w": 2405,
+    "h": 2710,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/FC_Red_Bull_Salzburg_gegen_Linzer_ASK_%282022-10-01%29a_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2022-10-01 18:30:08",
+   "object": "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01)a 02",
+   "desc": "Bundesliga Österreich 2022/23 10. Runde",
+   "cats": [
+    "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01)",
+    "Keito Nakamura"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcredbullsalzburggegenlinzerask20221001a02",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2405 x 2710: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
  "measuredOnMac": 0,
  "at": "2026-12-03T18:14:39.973Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:13:22.026Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 0,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -100,5 +131,28 @@
   "list": [],
   "at": "2026-12-04T11:48:08.028Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "FC RB Salzburg gegen LASK (2023-04-16) 41.jpg",
+   "depicts: also in a category of another player (\"Benjamin Šeško in 2023\")",
+   ""
+  ],
+  [
+   "FC RB Salzburg gegen LASK (2023-04-16) 37.jpg",
+   "depicts: also in a category of another player (\"Matthias Jaissle in 2023\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q45819496 filetype:bitmap filew:>499",
+  "found": 7,
+  "removed": {
+   "it depicts another player too": 4,
+   "also in another person's category": 2
+  },
+  "added": 1,
+  "at": "2026-12-04T23:05:34.161Z"
  }
 }

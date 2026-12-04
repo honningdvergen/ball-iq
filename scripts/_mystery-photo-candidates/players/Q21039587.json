@@ -284,20 +284,501 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "ZAMBO ANGUISSA.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ZAMBO_ANGUISSA.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/ZAMBO_ANGUISSA.jpg/500px-ZAMBO_ANGUISSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/ZAMBO_ANGUISSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 20:56:22",
+   "object": "ZAMBO ANGUISSA",
+   "desc": "Zambo Anguissa, milieu de terrain du Cameroun",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Frank Anguissa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "zamboanguissa",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "André Franck Zambo Anguissa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Franck_Zambo_Anguissa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Andr%C3%A9_Franck_Zambo_Anguissa.jpg/500px-Andr%C3%A9_Franck_Zambo_Anguissa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2139,
+    "h": 3209,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Andr%C3%A9_Franck_Zambo_Anguissa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-01-24",
+   "object": "André Franck Zambo Anguissa",
+   "desc": "16-11-1985 Naples (Ita)",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Frank Anguissa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "andrefranckzamboanguissa",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2139 x 3209: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "N* 8, ZAMBO ANGUISSA.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:N*_8,_ZAMBO_ANGUISSA.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/N%2A_8%2C_ZAMBO_ANGUISSA.jpg/500px-N%2A_8%2C_ZAMBO_ANGUISSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3000,
+    "h": 4500,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/N%2A_8%2C_ZAMBO_ANGUISSA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 21:03:17",
+   "object": "N* 8, ZAMBO ANGUISSA",
+   "desc": "le joueur N* du Cameroun, Zambo Anguissa",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Fouad Bachirou",
+    "Frank Anguissa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "n8zamboanguissa",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3000 x 4500: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "ANGUISSA ZAMBO.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ANGUISSA_ZAMBO.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/ANGUISSA_ZAMBO.jpg/500px-ANGUISSA_ZAMBO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/ANGUISSA_ZAMBO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 20:29:18",
+   "object": "ANGUISSA ZAMBO",
+   "desc": "Zambo Anguissa, milieu de terrain du Cameroun",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Frank Anguissa",
+    "Simon Omossola"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "anguissazambo",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Anguissa 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anguissa_2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Anguissa_2.jpg/500px-Anguissa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3099,
+    "h": 2066,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Anguissa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Franco237",
+   "date": "2022-01-24",
+   "object": "Anguissa 2",
+   "desc": "Anguissa driblant Fouad achirou des Comores 2",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Fouad Bachirou",
+    "Frank Anguissa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "anguissa2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3099 x 2066: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "ANGUISSA ZAMBO, N* 8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:ANGUISSA_ZAMBO,_N*_8.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/ANGUISSA_ZAMBO%2C_N%2A_8.jpg/500px-ANGUISSA_ZAMBO%2C_N%2A_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4500,
+    "h": 3000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/ANGUISSA_ZAMBO%2C_N%2A_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 20:28:05",
+   "object": "ANGUISSA ZAMBO, N* 8",
+   "desc": "ANGUISSA ZAMBO, milieu camerounais",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Frank Anguissa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "anguissazambon8",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "4500 x 3000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "EPASSSY, gardien de but (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EPASSSY,_gardien_de_but_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/EPASSSY%2C_gardien_de_but_%28cropped%29.jpg/500px-EPASSSY%2C_gardien_de_but_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 890,
+    "original": false
+   },
+   "original": {
+    "w": 1663,
+    "h": 2959,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/EPASSSY%2C_gardien_de_but_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Happiraphael",
+   "date": "2022-01-24 20:26:05",
+   "object": "EPASSSY, gardien de but (cropped)",
+   "desc": "EPASSY, 2 eme gardien du Cameroun",
+   "cats": [
+    "Cameroon vs. Comoros, 24 January 2022",
+    "Devis Epassy",
+    "Frank Anguissa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "epasssygardiendebut",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1663 x 2959: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Cameroon-Australia (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cameroon-Australia_(10).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Cameroon-Australia_%2810%29.jpg/500px-Cameroon-Australia_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 650,
+    "original": false
+   },
+   "original": {
+    "w": 756,
+    "h": 983,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Cameroon-Australia_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-22",
+   "object": "Cameroon-Australia (10)",
+   "desc": "Cameroon vs Australia (1-1). FIFA Confederations Cup 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 7, Cameroon v Australia",
+    "Frank Anguissa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "cameroonaustralia10",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "756 x 983: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "2017 Confederation Cup - CMRCHI - Zambo Anguissa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg/500px-2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 340,
+    "original": false
+   },
+   "original": {
+    "w": 2436,
+    "h": 1656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2017_Confederation_Cup_-_CMRCHI_-_Zambo_Anguissa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-06-18 22:54:21",
+   "object": "2017 Confederation Cup - CMRCHI - Zambo Anguissa",
+   "desc": "Андре-Франк Замбо во время матча против сборной Чили",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 3, Cameroon v Chile",
+    "Frank Anguissa"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2017confederationcupcmrchizamboanguissa",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "2436 x 1656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Les temps forts du match d'ouverture (19).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_temps_forts_du_match_d%27ouverture_(19).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Les_temps_forts_du_match_d%27ouverture_%2819%29.jpg/500px-Les_temps_forts_du_match_d%27ouverture_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3088,
+    "h": 2056,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Les_temps_forts_du_match_d%27ouverture_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Effathéophile105",
+   "date": "2022-01-06",
+   "object": "Les temps forts du match d'ouverture (19)",
+   "desc": "repositionement de Zambo",
+   "cats": [
+    "Cameroon vs. Burkina Faso, 9 January 2022",
+    "Frank Anguissa",
+    "Mustapha Ghorbal"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lestempsfortsdumatchdouverture19",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3088 x 2056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Les temps forts du match d'ouverture (37).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_temps_forts_du_match_d%27ouverture_(37).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Les_temps_forts_du_match_d%27ouverture_%2837%29.jpg/500px-Les_temps_forts_du_match_d%27ouverture_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3088,
+    "h": 2056,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Les_temps_forts_du_match_d%27ouverture_%2837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Effathéophile105",
+   "date": "2022-01-06",
+   "object": "Les temps forts du match d'ouverture (37)",
+   "desc": "zambo anguissa sur ses oeuvres",
+   "cats": [
+    "Cameroon vs. Burkina Faso, 9 January 2022",
+    "Frank Anguissa",
+    "Gustavo Sangaré"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lestempsfortsdumatchdouverture37",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3088 x 2056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Les temps forts du match d'ouverture (52).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_temps_forts_du_match_d%27ouverture_(52).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Les_temps_forts_du_match_d%27ouverture_%2852%29.jpg/500px-Les_temps_forts_du_match_d%27ouverture_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3088,
+    "h": 2056,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Les_temps_forts_du_match_d%27ouverture_%2852%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Effathéophile105",
+   "date": "2022-01-06",
+   "object": "Les temps forts du match d'ouverture (52)",
+   "desc": "une action de oum Gwet",
+   "cats": [
+    "Cameroon vs. Burkina Faso, 9 January 2022",
+    "Frank Anguissa",
+    "Gustavo Sangaré",
+    "Hervé Koffi",
+    "Issoufou Dayo",
+    "Jérôme Onguéné in 2022",
+    "Mustapha Ghorbal"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lestempsfortsdumatchdouverture52",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "3088 x 2056: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-03T18:16:16.141Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T05:14:27.978Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "wider": {
   "version": 1,
   "queries": [
@@ -362,5 +843,54 @@
   "list": [],
   "at": "2026-12-04T11:49:43.901Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Les temps forts du match d'ouverture (43).jpg",
+   "depicts: also in a category of another player (\"Vincent Aboubakar\")",
+   ""
+  ],
+  [
+   "Carton jaune 1.jpg",
+   "depicts: also in a category of another player (\"Eric Maxim Choupo-Moting\")",
+   ""
+  ],
+  [
+   "Anguissa.jpg",
+   "depicts: also in a category of another player (\"André Onana\")",
+   ""
+  ],
+  [
+   "230115F Acnf CamGui Gb (53466815135).jpg",
+   "depicts: also in a category of another player (\"Ilaix Moriba in 2024\")",
+   ""
+  ],
+  [
+   "0K8A8982 (53467364281).jpg",
+   "depicts: also in a category of another player (\"François Kamano in 2024\")",
+   ""
+  ],
+  [
+   "Entrée des joueurs camerounais pour l'échauffement.jpg",
+   "depicts: also in a category of another player (\"André Onana\")",
+   ""
+  ],
+  [
+   "Les temps forts du match d'ouverture (8).jpg",
+   "depicts: also in a category of another player (\"Eric Maxim Choupo-Moting\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q21039587 filetype:bitmap filew:>499",
+  "found": 103,
+  "removed": {
+   "it depicts another player too": 45,
+   "already in his list, or already set aside there": 39,
+   "also in another person's category": 7
+  },
+  "added": 12,
+  "at": "2026-12-04T23:06:10.133Z"
  }
 }

@@ -264,5 +264,25 @@
   "list": [],
   "at": "2026-12-04T11:52:41.843Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Algérie - Arménie - 20140531 - 39.jpg",
+   "depicts: also in a category of another player (\"Rafik Halliche\")",
+   ""
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q15410320 filetype:bitmap filew:>499",
+  "found": 61,
+  "removed": {
+   "it depicts another player too": 41,
+   "already in his list, or already set aside there": 6,
+   "a scene, by its name": 13,
+   "also in another person's category": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:08:20.122Z"
  }
 }

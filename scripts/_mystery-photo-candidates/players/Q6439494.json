@@ -105,5 +105,22 @@
   "list": [],
   "at": "2026-12-04T11:52:37.829Z",
   "sharpFloor": 600
+ },
+ "doubts": [
+  [
+   "Argentina x Honduras - Futebol masculino - Olimpíadas Rio 2016 (28896600145).jpg",
+   "depicts: description: another player's last name",
+   "mane"
+  ]
+ ],
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q6439494 filetype:bitmap filew:>499",
+  "found": 1,
+  "removed": {
+   "description: another player's last name": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T23:08:06.100Z"
  }
 }
