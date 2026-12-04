@@ -834,18 +834,150 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 13,
+   "file": "Giovinco pinzolo 306.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovinco_pinzolo_306.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Giovinco_pinzolo_306.JPG/500px-Giovinco_pinzolo_306.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1200,
+    "h": 1600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Giovinco_pinzolo_306.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "aurelien",
+   "date": "Taken on 16 July 2010, 12:09 (according ",
+   "object": "Giovinco pinzolo 306",
+   "desc": "photo de Giovinco signant un maillot",
+   "cats": [
+    "Sebastian Giovinco"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "giovincopinzolo306",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "1200 x 1600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Giovinco 20140816.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giovinco_20140816.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Giovinco_20140816.jpg/500px-Giovinco_20140816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 4896,
+    "h": 3264,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Giovinco_20140816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Muhammad Ashiq from Singapore, Singapore",
+   "date": "2014-08-16 19:15",
+   "object": "Giovinco 20140816",
+   "desc": "Giovinco playing in a pre-season friendly against Singapore in August 2014.",
+   "cats": [
+    "Juventus FC team jerseys (Nike)",
+    "Sebastian Giovinco",
+    "Singapore Selection vs Juventus FC, 16 August 2014, Exhibition Game"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "giovinco20140816",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "4896 x 3264: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Wojtyla Cup Giovinco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wojtyla_Cup_Giovinco.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Wojtyla_Cup_Giovinco.jpg/500px-Wojtyla_Cup_Giovinco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 363,
+    "original": false
+   },
+   "original": {
+    "w": 875,
+    "h": 636,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Wojtyla_Cup_Giovinco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Emanuele.corr",
+   "date": "2005-10-07",
+   "object": "Wojtyla Cup Giovinco",
+   "desc": "Giovinco durante la prima edizione del Wojtyla Cup",
+   "cats": [
+    "Juventus FC Youth Sector",
+    "Juventus FC team jerseys (Nike)",
+    "Karol Wojtyła Cup",
+    "Sebastian Giovinco"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "wojtylacupgiovinco",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2005, after he was 15",
+    "875 x 636: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 12,
  "at": "2026-12-04T16:46:24.884Z",
- "faces": {
+ "doubts": [
+  [
+   "Giovinco holds off Tommy Redding.png",
+   "depicts: also in a category of another player (\"Cyle Larin\")",
+   ""
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:44:58.784Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 10,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q213111 filetype:bitmap filew:>499",
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "a scene, by its name": 1,
+   "it depicts another player too": 1,
+   "also in another person's category": 1
+  },
+  "added": 3,
+  "at": "2026-12-04T22:43:58.039Z"
  }
 }

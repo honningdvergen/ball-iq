@@ -1173,5 +1173,19 @@
   "clean": 0,
   "best": "Jozy Altidore RedBullNY.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q208619 filetype:bitmap filew:>499",
+  "found": 57,
+  "removed": {
+   "already in his list, or already set aside there": 53,
+   "it depicts another player too": 1,
+   "art, by its name": 1,
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:43:36.036Z"
  }
 }

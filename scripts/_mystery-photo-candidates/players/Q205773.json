@@ -182,18 +182,341 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 3,
+   "file": "Hammarby-Djurgården-19.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hammarby-Djurg%C3%A5rden-19.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hammarby-Djurg%C3%A5rden-19.jpg/500px-Hammarby-Djurg%C3%A5rden-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 452,
+    "original": false
+   },
+   "original": {
+    "w": 4102,
+    "h": 3712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Hammarby-Djurg%C3%A5rden-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2018-09-02 15:35:08",
+   "object": "Hammarby-Djurgården-19",
+   "desc": "Hammarby IF - Djurgården IF 2018-09-03",
+   "cats": [
+    "2018 in association football in Europe",
+    "Andreas Isaksson",
+    "Jiloan Hamad",
+    "Jonathan Augustinsson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hammarbydjurgarden19",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4102 x 3712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Hammarby-Djurgården-20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hammarby-Djurg%C3%A5rden-20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Hammarby-Djurg%C3%A5rden-20.jpg/500px-Hammarby-Djurg%C3%A5rden-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 497,
+    "original": false
+   },
+   "original": {
+    "w": 3467,
+    "h": 3448,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Hammarby-Djurg%C3%A5rden-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2018-09-02 15:35:26",
+   "object": "Hammarby-Djurgården-20",
+   "desc": "Hammarby IF - Djurgården IF 2018-09-03",
+   "cats": [
+    "2018 in association football in Europe",
+    "Andreas Isaksson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hammarbydjurgarden20",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3467 x 3448: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Issaks kh.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Issaks_kh.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Issaks_kh.jpg/500px-Issaks_kh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 515,
+    "original": false
+   },
+   "original": {
+    "w": 995,
+    "h": 1024,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Issaks_kh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Aleksandr Osipov",
+   "date": "2010-09-30 21:53:00",
+   "object": "Issaks kh",
+   "desc": "Андреас Иссаксон",
+   "cats": [
+    "2010-09-30 Metalist Kharkiv vs PSV",
+    "Andreas Isaksson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "issakskh",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "995 x 1024: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Issaks kh detail.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Issaks_kh_detail.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Issaks_kh_detail.jpg/500px-Issaks_kh_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 373,
+    "original": false
+   },
+   "original": {
+    "w": 581,
+    "h": 434,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Issaks_kh_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Aleksandr Osipov (original photo), KaterBegemot (derivative work)",
+   "date": "2010-09-30 21:53:00",
+   "object": "Issaks kh detail",
+   "desc": "Андреас Иссаксон",
+   "cats": [
+    "2010-09-30 Metalist Kharkiv vs PSV",
+    "Andreas Isaksson"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "issakskhdetail",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "581 x 434: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Hammarby-Djurgården-25.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hammarby-Djurg%C3%A5rden-25.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hammarby-Djurg%C3%A5rden-25.jpg/500px-Hammarby-Djurg%C3%A5rden-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 515,
+    "original": false
+   },
+   "original": {
+    "w": 3287,
+    "h": 3388,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hammarby-Djurg%C3%A5rden-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2018-09-02 15:42:57",
+   "object": "Hammarby-Djurgården-25",
+   "desc": "Hammarby IF - Djurgården IF 2018-09-03",
+   "cats": [
+    "Andreas Isaksson",
+    "Hammarby IF - Djurgården IF, September 2, 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hammarbydjurgarden25",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3287 x 3388: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "Hammarby-Djurgården.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hammarby-Djurg%C3%A5rden.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Hammarby-Djurg%C3%A5rden.jpg/500px-Hammarby-Djurg%C3%A5rden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 3477,
+    "h": 3478,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Hammarby-Djurg%C3%A5rden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2018-09-02 15:28:08",
+   "object": "Hammarby-Djurgården",
+   "desc": "Hammarby-Djurgården 2018-09-03",
+   "cats": [
+    "Andreas Isaksson",
+    "Hammarby IF - Djurgården IF, September 2, 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hammarbydjurgarden",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3477 x 3478: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Hammarby-Djurgården-101.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hammarby-Djurg%C3%A5rden-101.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Hammarby-Djurg%C3%A5rden-101.jpg/500px-Hammarby-Djurg%C3%A5rden-101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 381,
+    "original": false
+   },
+   "original": {
+    "w": 3078,
+    "h": 2346,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Hammarby-Djurg%C3%A5rden-101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2018-09-02 17:23:27",
+   "object": "Hammarby-Djurgården-101",
+   "desc": "Hammarby-Djurgården 2018-09-03",
+   "cats": [
+    "Andreas Isaksson",
+    "Hammarby IF - Djurgården IF, September 2, 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hammarbydjurgarden101",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "3078 x 2346: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Hammarby-Djurgården-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hammarby-Djurg%C3%A5rden-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Hammarby-Djurg%C3%A5rden-2.jpg/500px-Hammarby-Djurg%C3%A5rden-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 5568,
+    "h": 3712,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Hammarby-Djurg%C3%A5rden-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rolandhino1",
+   "date": "2018-09-02 15:29:44",
+   "object": "Hammarby-Djurgården-2",
+   "desc": "Hammarby IF - Djurgården IF 2018-09-03",
+   "cats": [
+    "Andreas Isaksson",
+    "Hammarby IF - Djurgården IF, September 2, 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "hammarbydjurgarden2",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "5568 x 3712: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 2,
  "at": "2026-12-04T16:45:54.919Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:43:52.106Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 2,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q205773 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 4
+  },
+  "added": 8,
+  "at": "2026-12-04T22:43:18.106Z"
  }
 }
