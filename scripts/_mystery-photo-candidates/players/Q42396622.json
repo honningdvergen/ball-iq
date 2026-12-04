@@ -412,5 +412,27 @@
   },
   "added": 0,
   "at": "2026-12-04T07:34:45.690Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 63,
+  "removed": {
+   "already in his lists": 12,
+   "under 400 px, or very wide": 4,
+   "also in another person's category": 31,
+   "a scene, by its text": 1,
+   "the same photograph twice": 1,
+   "face: profile: not facing the camera": 6,
+   "face: no face": 1,
+   "face: lookingDown": 1,
+   "face: more than one face": 4,
+   "face: soft or blurred face": 2
+  },
+  "measured": 14,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:30:09.978Z",
+  "sharpFloor": 600
  }
 }
