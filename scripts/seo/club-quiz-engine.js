@@ -648,7 +648,10 @@ res.innerHTML=(badge?'<div class="bq-crest">'+esc(badge)+'</div>':'')+'<div clas
    measurement); share is the authority lever and gets full width and the club's
    colour, but it does not outrank staying. */
 +'<button class="'+(hero?'bq-app bq-link':'bq-share')+'" data-share="1">'+esc(fmt(T('share','Share your {name} IQ'),{name:name}))+'</button>'
-+(!hasMore?'<p class="bq-note">'+esc(fmt(T('allDone','That is every {name} question we have here \u2014 a fresh order tomorrow.'),{name:name}))+'</p>':'')
+/* "That is every X question we have here" is only true where the widget holds
+   the whole pool: a club, player, nation or category page. A hub or list
+   taster is a sample (5 or 10 of thousands), so it says nothing (4 Dec 2026). */
++(!hasMore&&/^(club|player|nation|category)$/.test(root.getAttribute('data-kind')||'')?'<p class="bq-note">'+esc(fmt(T('allDone','That is every {name} question we have here \u2014 a fresh order tomorrow.'),{name:name}))+'</p>':'')
 +openToday(hero?oskip.concat([hero[0]]):oskip,hero?1:2)
 +remindLine()+appLine;wireOpen();
 /* Remember today's result so a reload does not erase it. The critique's
@@ -805,8 +808,14 @@ if(nx){at++;show();
    else combined. Not a broken handler — a handler that worked invisibly.
    Scrolling unconditionally costs a little motion when the card is already
    framed, and removes an interaction that reads as a dead button. */
-var c=root.querySelector('.bq-card');
-if(c&&c.scrollIntoView){try{c.scrollIntoView({block:'start',behavior:'smooth'})}catch(e){c.scrollIntoView(true)}}}});
+/* Scroll what is SHOWN (4 Dec 2026). The first .bq-card is the question card,
+   and after the last question finish() hides it and shows the result card, so
+   the scroll went to a hidden element and did nothing: the result card's top,
+   the score, was left 166-225px above the screen. Its scroll-margin-top in
+   BQ_CSS keeps the card clear of the sticky site header. */
+var c=res&&!res.hidden?res:root.querySelector('.bq-head .bq-card');
+if(c&&c.scrollIntoView){var rmn=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+try{c.scrollIntoView({block:'start',behavior:rmn?'instant':'smooth'})}catch(e){c.scrollIntoView(true)}}}});
 var lens=root.querySelectorAll('.bq-len button');
 for(var i=0;i<lens.length;i++)lens[i].addEventListener('click',function(e){
 var v=+e.currentTarget.getAttribute('data-n');

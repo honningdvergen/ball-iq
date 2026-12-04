@@ -12,7 +12,7 @@
 // .fd root). When one changes, change the other.
 import { CLUB_INDEX } from '../../src/marketing/clubIndex.js';
 import { LISTS_INDEX } from '../../src/marketing/listsIndex.js';
-import { GAMES_NAV, DISCOVER, MORE } from '../../src/marketing/siteNav.js';
+import { GAMES_NAV, DISCOVER, MORE, FOOT_QUIZ_LINKS } from '../../src/marketing/siteNav.js';
 
 import { shellStrings } from './shell-i18n.mjs';
 
@@ -48,7 +48,15 @@ const jsq = (s) => esc(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
 // holds the two together). The full sentence stays in the markup and stays the
 // field's accessible name. A language with no such string in the app keeps its
 // full prompt: no copy was written for this.
-export const FIND_SHORT = { en: 'Find your club', es: 'Busca tu club' };
+// The other seven (4 Dec 2026): five of them were cut at 375 (fr, it, pt, nl,
+// tr), and de and id within 1-7px of it. Their short prompt is their own full
+// prompt with "or league" taken out, word for word, so still no new copy. A
+// test holds each one to its full prompt.
+export const FIND_SHORT = {
+  en: 'Find your club', es: 'Busca tu club',
+  de: 'Verein suchen', fr: 'Trouve ton club', it: 'Cerca squadra', pt: 'Encontre o seu clube',
+  nl: 'Zoek je club', tr: 'Kulübünü bul', id: 'Cari klub',
+};
 
 const finderScript = (base, t, short = '') => {
   const data = JSON.stringify([
@@ -100,7 +108,14 @@ b.addEventListener('click',function(){setM(!n.classList.contains('is-open'));});
 n.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setM(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')setM(false);});
 window.addEventListener('hashchange',function(){setM(false);});
-document.addEventListener('click',function(e){if(n.classList.contains('is-open')&&!n.contains(e.target)&&!b.contains(e.target)){e.preventDefault();e.stopPropagation();setM(false);}},true);}
+/* A tap outside the open menu closes it and does nothing else. iOS sends no
+   click for a tap on plain text or empty space, so in WebKit a tap on a
+   paragraph left the menu open (4 Dec 2026). pointerup arrives for every tap
+   (a scroll ends in pointercancel instead), so it closes the menu there; the
+   click that may follow within the next moment is swallowed, as before. */
+var mSw=0;function outM(t){return !n.contains(t)&&!b.contains(t);}
+document.addEventListener('pointerup',function(e){if(n.classList.contains('is-open')&&outM(e.target)){mSw=Date.now()+700;setM(false);}},true);
+document.addEventListener('click',function(e){if((n.classList.contains('is-open')||Date.now()<mSw)&&outM(e.target)){e.preventDefault();e.stopPropagation();mSw=0;setM(false);}},true);}
 })();</script>`;
 };
 
@@ -228,10 +243,13 @@ export function shellFooter(site, lang = 'en') {
   const badge = (store) => `<a class="fd-foot-badge" href="${store === 'ios' ? site.appStore : site.playStore}" rel="noopener" target="_blank" data-store="${store}">${store === 'ios'
     ? '<img src="/badges/app-store.svg" alt="Download on the App Store" width="120" height="40" loading="lazy">'
     : '<img src="/badges/google-play.png" alt="Get it on Google Play" width="134" height="40" loading="lazy">'}</a>`;
+  // The Quizzes column carries "Football quiz" and "Clubs by league", and
+  // "All lists" closes Discover, so Discover leaves those three out. Both
+  // labels used to appear twice on every page (4 Dec 2026).
   return `<footer class="fd-foot"><div class="fd-w fd-foot-in">
 ${col(t.colGames, GAMES.map(([n, h]) => [n, b + h]))}
 ${col(t.navQuizzes, [...LEAGUES.map(([slug, name]) => [name, `${b}/quiz/${slug}/`]), ['Clubs by league', `${b}/quiz/clubs/`], ['Football quiz', `${b}/football-quiz/`]])}
-${col(t.colDiscover, [...DISCOVER.filter(([, h]) => h !== '/lists/').map(([n, h]) => [n, b + h]), ...LISTS_INDEX.slice(0, 4).map((l) => [l.h.replace(/^Every /, ''), `${b}/lists/${l.s}/`]), ['All lists', `${b}/lists/`]])}
+${col(t.colDiscover, [...DISCOVER.filter(([, h]) => !FOOT_QUIZ_LINKS.has(h)).map(([n, h]) => [n, b + h]), ...LISTS_INDEX.slice(0, 4).map((l) => [l.h.replace(/^Every /, ''), `${b}/lists/${l.s}/`]), ['All lists', `${b}/lists/`]])}
 <div class="fd-foot-col"><h3>Ball IQ</h3><a href="${b}/about/">${esc(t.about)}</a><a href="${b}/contact/">${esc(t.contact)}</a>${MORE.map(([n, h]) => `<a href="${b + h}">${esc(n)}</a>`).join('')}<a href="${b}/privacy.html">${esc(t.privacy)}</a><a href="${b}/terms/">${esc(t.terms)}</a><span class="fd-foot-app">${badge('ios')}${badge('android')}</span></div>
 </div>
 <div class="fd-w fd-foot-line">${esc(t.disclaimer)}</div>
