@@ -19,7 +19,7 @@
 // shrinks on the way so it lands on its final letters, the row lights, the
 // disc and the figure slide in; the field has cross-faded to the next player's
 // prompt before the name lands. A wrong name: one small shake, struck through
-// in red with the strike mark, the "Not on the list" chips slide aside, the
+// in red with the strike mark, the "Not in the ten" chips slide aside, the
 // name drops into the gap, the red fades. About 1.0 s from send to typable;
 // a tap skips to the end; with reduced motion nothing travels.
 // Built as the preview's notes ask: ONE render when the name is sent (the
@@ -158,7 +158,7 @@ function TurnsBoard({ list, data, players, start, onExit, onAnother, onSwap }) {
   const [note, setNote] = useState(null);
   const [fresh, setFresh] = useState(-1);     // the row just lit
   const [bump, setBump] = useState(null);     // the chip whose count just went up
-  const [redKey, setRedKey] = useState(null); // the "Not on the list" chip just dropped in
+  const [redKey, setRedKey] = useState(null); // the "Not in the ten" chip just dropped in
   const [ended, setEnded] = useState(false);
   const [entry, setEntry] = useState("");
   const [said, setSaid] = useState("");       // for screen readers
