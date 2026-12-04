@@ -635,6 +635,10 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // the Play buttons' 'font-size:11.5px;' before 'font-weight:800;color:<c>;letter-spacing:0.1px;cursor:pointer;'
 // becomes 12px, and the date 'style="font-size:11px;color:var(--t3)"' becomes 12px. The old golden
 // rewritten by those three rules equals the new render byte for byte; 92 entries are byte-identical.
+// INTENDED CHANGE, 4 Dec 2026 (round 12: no long dash in what a screen reader says). A History
+// row's spoken name was "Sun Oct 18 — Footle solved..." and is now "Sun Oct 18. Footle solved...".
+// The rule, exact: in the six history entries, an aria-label that opens with a day name and a
+// date has its " — " after the date replaced by ". ". 36 labels; nothing else moved.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.

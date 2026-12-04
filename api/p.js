@@ -37,7 +37,7 @@ export default function handler(req) {
   if (league) descParts.push(league);
   descParts.push(`${Number(xp).toLocaleString()} XP`);
   descParts.push(`${games} games · ${streak}-day streak · ${accuracy}`);
-  const description = `${descParts.join(' · ')} — can you beat me? ⚽`;
+  const description = `${descParts.join(' · ')}. Can you beat me? ⚽`;
   // /play, not the marketing homepage: a shared player-card recipient should
   // land in the app one tap from playing. (opportunity-scan #1)
   const appUrl = `${origin}/play`;

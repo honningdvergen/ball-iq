@@ -390,7 +390,7 @@ export function rowCells(m) {
 const REPLAY_SCREEN = { footle: "wordle", trail: "trail", mystery: "mystery", top10: "top10" };
 
 function rowAria(m) {
-  return `${m.dateLabel} ${m.dateSub} — ${rowCells(m).map(c => c.aria).filter(Boolean).join(", ")}`;
+  return `${m.dateLabel} ${m.dateSub}. ${rowCells(m).map(c => c.aria).filter(Boolean).join(", ")}`;
 }
 
 // TODAY'S ROW, the first row of the phone's list (26 Nov 2026). Alex approved a
