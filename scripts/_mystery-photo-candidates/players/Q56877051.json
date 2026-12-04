@@ -131,7 +131,34 @@
     "1632 x 2218: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "low face confidence",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": 28,
+     "roll": 1,
+     "eyes": 2,
+     "noseOffset": 0.21,
+     "sharp": 1668,
+     "quality": null,
+     "lum": 87,
+     "pitch": 35,
+     "faces": 1,
+     "facePx": 118
+    },
+    "face": {
+     "x": 0.3055979311466217,
+     "y": 0.22591835260391235,
+     "w": 0.23530873656272888,
+     "h": 0.17298492789268494,
+     "conf": 0.640370786190033
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 2,
@@ -178,7 +205,45 @@
     "772 x 1031: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.03,
+     "sharp": 2304,
+     "quality": null,
+     "lum": 134,
+     "faceShare": 0.42,
+     "pitch": 14,
+     "faces": 1,
+     "facePx": 204
+    },
+    "face": {
+     "x": 0.31635066866874695,
+     "y": 0.2450670748949051,
+     "w": 0.407941609621048,
+     "h": 0.30540162324905396,
+     "conf": 0.7897576093673706
+    },
+    "crop": {
+     "x": 0.0275,
+     "y": 0,
+     "s": 0.9713,
+     "side": 750,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
   },
   {
    "order": 3,
@@ -225,9 +290,57 @@
     "1433 x 3435: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": 2,
+     "roll": 5,
+     "eyes": 2,
+     "noseOffset": 0.027,
+     "sharp": 1649,
+     "quality": null,
+     "lum": 107,
+     "faceShare": 0.42,
+     "pitch": 15,
+     "faces": 1,
+     "facePx": 105
+    },
+    "face": {
+     "x": 0.40975648164749146,
+     "y": 0.10803298652172089,
+     "w": 0.20939183235168457,
+     "h": 0.08736076951026917,
+     "conf": 0.9207955598831177
+    },
+    "crop": {
+     "x": 0.2619,
+     "y": 0.0368,
+     "s": 0.4986,
+     "side": 714,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 68,
+    "rank": 2
+   }
   }
  ],
  "measuredOnMac": 3,
- "at": "2026-12-03T18:17:19.978Z"
+ "at": "2026-12-03T18:17:19.978Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T03:19:27.565Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 2,
+  "best": "Mohammed Kudus of West Ham United (cropped).jpeg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
