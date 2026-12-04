@@ -1,0 +1,130 @@
+{
+ "id": "Q115859",
+ "name": "Zdravko Kuzmanović",
+ "era": "playing now",
+ "rank": 3666,
+ "category": "Zdravko Kuzmanović",
+ "categoriesOnRecord": [
+  "Zdravko Kuzmanović"
+ ],
+ "p18": [
+  "Zdravko kuzmanovic2012.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zdravko Kuzmanović"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "doubts": [
+  [
+   "Serbian team.jpg",
+   "its text names another player",
+   "\"danko lazovic\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Zdravko kuzmanovic2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zdravko_kuzmanovic2012.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Zdravko_kuzmanovic2012.jpg/500px-Zdravko_kuzmanovic2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 774,
+    "original": false
+   },
+   "original": {
+    "w": 517,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zdravko_kuzmanovic2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Zdravko kuzmanovic2012",
+   "desc": "Zdravko Kuzmanovic beim Saison Opening 2012. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Zdravko Kuzmanović"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Zdravko Kuzmanović"
+    ]
+   ],
+   "photoKey": "zdravkokuzmanovic2012",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "517 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Zdravko Kuzmanovic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zdravko_Kuzmanovic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Zdravko_Kuzmanovic.jpg/500px-Zdravko_Kuzmanovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 600,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Zdravko_Kuzmanovic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Roberto Vicario",
+   "date": "2007-09-16",
+   "object": "Zdravko Kuzmanovic",
+   "desc": "Zdravko Kuzmanović",
+   "cats": [
+    "Players of ACF Fiorentina",
+    "Zdravko Kuzmanović"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Zdravko Kuzmanović"
+    ]
+   ],
+   "photoKey": "zdravkokuzmanovic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Zdravko Kuzmanović\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2007, after he was 15",
+    "900 x 600: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:27:16.425Z"
+}

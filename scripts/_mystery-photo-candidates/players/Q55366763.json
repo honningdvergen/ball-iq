@@ -1,0 +1,47 @@
+{
+ "id": "Q55366763",
+ "name": "Davide Frattesi",
+ "era": "playing now",
+ "rank": 3778,
+ "category": "Davide Frattesi",
+ "categoriesOnRecord": [
+  "Davide Frattesi"
+ ],
+ "p18": [
+  "FC Salzburg gegen Inter Mailand (UEFA Championsleague 2023-11-08) 14 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 2,
+  "his whole name is not in its name or description": 10
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Davide Frattesi"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Davide Frattesi Match Football Spezia Calcio x US Sassuolo Calcio Stade Alberto Picco - La Spezia (IT42) - 2022-08-27 - 4 (cropped).jpg",
+   "another player's last name",
+   "alberto"
+  ],
+  [
+   "Match Football Spezia Calcio x US Sassuolo Calcio Stade Alberto Picco - La Spezia (IT42) - 2022-08-27 - 4.jpg",
+   "another player's last name",
+   "alberto"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:27:46.487Z"
+}

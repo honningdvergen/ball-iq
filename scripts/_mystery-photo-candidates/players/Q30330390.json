@@ -1,0 +1,230 @@
+{
+ "id": "Q30330390",
+ "name": "Leo Østigård",
+ "era": "playing now",
+ "rank": 3769,
+ "category": "Leo Skiri Østigård",
+ "categoriesOnRecord": [
+  "Leo Skiri Østigård"
+ ],
+ "p18": [
+  "Leo Ostigard Morocco v Norway 7 June 2026-42.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 3,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Leo Skiri Østigård"
+   ],
+   "files": 13,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 13,
+ "someoneElse": [
+  [
+   "Fredrik Andre Bjorkan Leo Ostigard France v Norway 26 June 26-062.jpg",
+   "another player's whole name",
+   "fredrik andre bjorkan"
+  ],
+  [
+   "Leo Ostigard Kylian Mbappe France v Norway 26 June 26-074.jpg",
+   "another player's whole name",
+   "kylian mbappe"
+  ],
+  [
+   "Patrick Berg France v Norway 26 June 26-088.jpg",
+   "another player's whole name",
+   "patrick berg"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Leo Ostigard Morocco v Norway 7 June 2026-42.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Ostigard_Morocco_v_Norway_7_June_2026-42.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Leo_Ostigard_Morocco_v_Norway_7_June_2026-42.jpg/500px-Leo_Ostigard_Morocco_v_Norway_7_June_2026-42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Leo_Ostigard_Morocco_v_Norway_7_June_2026-42.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 14:59:07",
+   "object": "Leo Ostigard Morocco v Norway 7 June 2026-42",
+   "desc": "Leo Ostigard during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Leo Skiri Østigård",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Leo Skiri Østigård"
+    ]
+   ],
+   "photoKey": "leoostigardmoroccovnorway7june202642",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Leo Ostigard France v Norway 26 June 26-057.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Ostigard_France_v_Norway_26_June_26-057.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Leo_Ostigard_France_v_Norway_26_June_26-057.jpg/500px-Leo_Ostigard_France_v_Norway_26_June_26-057.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Leo_Ostigard_France_v_Norway_26_June_26-057.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-26 15:03:32",
+   "object": "Leo Ostigard France v Norway 26 June 26-057",
+   "desc": "Leo Ostigard during France v Norway on 26 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 61, Norway v France",
+    "Leo Skiri Østigård",
+    "WikiPortraits at 2026 FIFA World Cup (France v Norway, 26 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leo Skiri Østigård"
+    ]
+   ],
+   "photoKey": "leoostigardfrancevnorway26june26057",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leo Skiri Østigård\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Leo Ostigard Morocco v Norway 7 June 2026-20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Ostigard_Morocco_v_Norway_7_June_2026-20.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Leo_Ostigard_Morocco_v_Norway_7_June_2026-20.jpg/500px-Leo_Ostigard_Morocco_v_Norway_7_June_2026-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Leo_Ostigard_Morocco_v_Norway_7_June_2026-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 14:52:57",
+   "object": "Leo Ostigard Morocco v Norway 7 June 2026-20",
+   "desc": "Leo Ostigard during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Leo Skiri Østigård",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leo Skiri Østigård"
+    ]
+   ],
+   "photoKey": "leoostigardmoroccovnorway7june202620",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leo Skiri Østigård\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Leo Ostigard Morocco v Norway 7 June 2026-204.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Ostigard_Morocco_v_Norway_7_June_2026-204.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Leo_Ostigard_Morocco_v_Norway_7_June_2026-204.jpg/500px-Leo_Ostigard_Morocco_v_Norway_7_June_2026-204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Leo_Ostigard_Morocco_v_Norway_7_June_2026-204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-07 16:57:07",
+   "object": "Leo Ostigard Morocco v Norway 7 June 2026-204",
+   "desc": "Leo Ostigard during Morocco v Norway 7 June 2026",
+   "cats": [
+    "Leo Skiri Østigård",
+    "Norway v Morocco, 7 June 2026"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Leo Skiri Østigård"
+    ]
+   ],
+   "photoKey": "leoostigardmoroccovnorway7june2026204",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Leo Skiri Østigård\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 4,
+ "at": "2026-12-04T02:27:42.438Z"
+}

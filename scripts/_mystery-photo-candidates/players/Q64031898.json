@@ -1,0 +1,89 @@
+{
+ "id": "Q64031898",
+ "name": "Nicola Zalewski",
+ "era": "playing now",
+ "rank": 3783,
+ "category": "Nicola Zalewski",
+ "categoriesOnRecord": [
+  "Nicola Zalewski"
+ ],
+ "p18": [
+  "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 14 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 9,
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Nicola Zalewski"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 14 (cropped).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 14.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 28.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 38.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44 (edited).jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 44.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 54.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 56.jpg",
+   "another player's last name",
+   "roma"
+  ],
+  [
+   "FC Salzburg gegen AS Roma (UEFA Euroleague play-off, 2023-02-16) 62.jpg",
+   "another player's last name",
+   "roma"
+  ]
+ ],
+ "doubts": [
+  [
+   "Nicola Zalewski 2023.jpg",
+   "description: another player's last name",
+   "roma"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:27:54.403Z"
+}

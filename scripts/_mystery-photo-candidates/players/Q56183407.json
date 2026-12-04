@@ -1,0 +1,311 @@
+{
+ "id": "Q56183407",
+ "name": "Loïs Openda",
+ "era": "playing now",
+ "rank": 3779,
+ "category": "Loïs Openda",
+ "categoriesOnRecord": [
+  "Loïs Openda"
+ ],
+ "p18": [
+  "Loïs Openda USMNT v Belgium Mar 28 2026-19 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's whole name": 2,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 2,
+  "also in another person's category": 2,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Loïs Openda"
+   ],
+   "files": 16,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 16,
+ "someoneElse": [
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 24.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "FC Salzburg vs. Club Brügge (Euroleague Sechzehntelfinale) 27.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Joe Scally USMNT v Belgium Mar 28 2026-192.jpg",
+   "another player's whole name",
+   "joe scally"
+  ],
+  [
+   "Lens - Reims (12-05-2023) 32 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Reims (12-05-2023) 32.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Sam Adekugbe WC2022.jpg",
+   "another player's whole name",
+   "sam adekugbe"
+  ]
+ ],
+ "doubts": [
+  [
+   "Loïs Openda USMNT v Belgium Mar 28 2026-19 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Loïs Openda USMNT v Belgium Mar 28 2026-19.jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "Loïs Openda USMNT v Belgium Mar 28 2026-204.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Mark McKenzie\")"
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2701.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"David Raum\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Loïs Openda (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lo%C3%AFs_Openda_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Lo%C3%AFs_Openda_%28cropped%29.jpg/500px-Lo%C3%AFs_Openda_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 829,
+    "original": false
+   },
+   "original": {
+    "w": 790,
+    "h": 1310,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Lo%C3%AFs_Openda_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Boompjes123",
+   "date": "2022-05-28",
+   "object": "Loïs Openda (cropped)",
+   "desc": "Loïs Openda",
+   "cats": [
+    "Loïs Openda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïs Openda"
+    ]
+   ],
+   "photoKey": "loisopenda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïs Openda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "790 x 1310: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Openda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Openda.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Openda.jpg/500px-Openda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1536,
+    "h": 2048,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Openda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Boompjes123",
+   "date": "2022-05-28",
+   "object": "Openda",
+   "desc": "Loïs Openda",
+   "cats": [
+    "Loïs Openda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïs Openda"
+    ]
+   ],
+   "photoKey": "openda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïs Openda\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "1536 x 2048: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Loïs Openda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lo%C3%AFs_Openda.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lo%C3%AFs_Openda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 403,
+    "h": 640,
+    "original": true
+   },
+   "original": {
+    "w": 403,
+    "h": 640,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lo%C3%AFs_Openda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Sanem1891",
+   "date": "2019-05-12",
+   "object": "Loïs Openda",
+   "desc": "Photo de Lois Openda",
+   "cats": [
+    "Loïs Openda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïs Openda"
+    ]
+   ],
+   "photoKey": "loisopenda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïs Openda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "403 x 640: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2703 (Loïs Openda).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2703_(Lo%C3%AFs_Openda).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2703_%28Lo%C3%AFs_Openda%29.jpg/500px-2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2703_%28Lo%C3%AFs_Openda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 604,
+    "original": false
+   },
+   "original": {
+    "w": 873,
+    "h": 1055,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2703_%28Lo%C3%AFs_Openda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-10-04",
+   "object": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2703 (Loïs Openda)",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Lois Openda (RB Leipzig, 17); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2023-10-04 CL RB Leipzig - Manchester City",
+    "Loïs Openda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïs Openda"
+    ]
+   ],
+   "photoKey": "20231004fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2703loisopenda",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïs Openda\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "873 x 1055: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2703.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2703.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2703.jpg/500px-2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2703.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2703.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-10-04",
+   "object": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2703",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Lois Openda (RB Leipzig, 17); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2023-10-04 CL RB Leipzig - Manchester City",
+    "Loïs Openda"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Loïs Openda"
+    ]
+   ],
+   "photoKey": "20231004fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2703",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Loïs Openda\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-04T02:27:50.439Z"
+}

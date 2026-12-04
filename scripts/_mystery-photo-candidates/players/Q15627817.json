@@ -1,0 +1,94 @@
+{
+ "id": "Q15627817",
+ "name": "Brice Samba",
+ "era": "playing now",
+ "rank": 3718,
+ "category": "Brice Samba",
+ "categoriesOnRecord": [
+  "Brice Samba"
+ ],
+ "p18": [
+  "Brice Samba France v Senegal 16 June 2026-280 (cropped).jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 21,
+  "file name: another player's last name": 5,
+  "file name: a joining word": 6,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Brice Samba"
+   ],
+   "files": 37,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 37,
+ "someoneElse": [
+  [
+   "Lens - Stade Rennais (20-08-2023) 6.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 6 (cropped).jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 6.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "Lens - Torino FC (02-08-2023) 7.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (116) (cropped).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "U-19 EC-Qualifikation Austria vs. France 2013-06-10 (116).jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Herrera à la lutte avec André Ayew sous les yeux de Danilo et Maicon 1.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Herrera à la lutte avec André Ayew sous les yeux de Danilo et Maicon.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Jackson.jpg",
+   "another player's last name",
+   "jackson"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Maicon et Jordan Ayew 1.jpg",
+   "a joining word",
+   "et"
+  ],
+  [
+   "Valais Cup 2013 - OM-FC Porto 13-07-2013 - Rassemblement autour de Fucile et Jérémy Morel avant l'expulsion du deuxième.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-04T02:27:28.496Z"
+}

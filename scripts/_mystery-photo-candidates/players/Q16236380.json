@@ -1,0 +1,198 @@
+{
+ "id": "Q16236380",
+ "name": "Yvon Mvogo",
+ "era": "playing now",
+ "rank": 3723,
+ "category": "Yvon Mvogo",
+ "categoriesOnRecord": [
+  "Yvon Mvogo"
+ ],
+ "p18": [
+  "YB vs. FCL - Mvogo 2b.jpg",
+  "Yvon Mvogo.jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 6,
+  "file name: a joining word": 6,
+  "his whole name is not in its name or description": 5,
+  "its text names another player": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yvon Mvogo"
+   ],
+   "files": 21,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 21,
+ "someoneElse": [
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 24.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 27.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg gegen Young Boys Bern (1.Juli 2016) 47.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 05.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 31.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "FC Red Bull Salzburg versus Young Boys Bern (1.Juli 2016) 42.jpg",
+   "another player's last name",
+   "young"
+  ],
+  [
+   "YB vs. FCL - Mvogo 1.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Mvogo 2a.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Mvogo 2b.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Mvogo 2c.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Mvogo 3.jpg",
+   "a joining word",
+   "vs."
+  ],
+  [
+   "YB vs. FCL - Rochat 2.jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "doubts": [
+  [
+   "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 7994.jpg",
+   "its text names another player",
+   "\"munas dabbur\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yvon Mvogo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yvon_Mvogo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Yvon_Mvogo.jpg/500px-Yvon_Mvogo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1200,
+    "original": false
+   },
+   "original": {
+    "w": 1123,
+    "h": 2696,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Yvon_Mvogo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2019-07-12",
+   "object": "Yvon Mvogo",
+   "desc": "trial and friendly soccer match RB Leipzig vs. FC Zürich 2019-07-12; Yvon Landry Mvogo Nganoma (RB Leipzig, 28, Torwart, goalkeeper)",
+   "cats": [
+    "2019-07-12 trial and friendly soccer match RB Leipzig - FC Zürich",
+    "Yvon Mvogo"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yvon Mvogo"
+    ]
+   ],
+   "photoKey": "yvonmvogo",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1123 x 2696: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8056.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20180920_Fussball,_UEFA_Europa_League,_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_8056.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_8056.jpg/500px-20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_8056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2236,
+    "h": 3354,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/20180920_Fussball%2C_UEFA_Europa_League%2C_RB_Leipzig_-_FC_Salzburg_by_Stepro_StP_8056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2018-09-20",
+   "object": "20180920 Fussball, UEFA Europa League, RB Leipzig - FC Salzburg by Stepro StP 8056",
+   "desc": "Yvon Mvogo (RB Leipzig, 28, Torwart, goalkeeper); Portrait, Porträt; Einzelbild",
+   "cats": [
+    "2018 UEFA Europa League Match RB Leipzig - FC Salzburg",
+    "Number 28 on association football kits",
+    "Yvon Mvogo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yvon Mvogo"
+    ]
+   ],
+   "photoKey": "20180920fussballuefaeuropaleaguerbleipzigfcsalzburgbysteprostp8056",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Yvon Mvogo\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2236 x 3354: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:27:32.452Z"
+}

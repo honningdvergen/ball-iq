@@ -1,0 +1,122 @@
+{
+ "id": "Q20719582",
+ "name": "Mario Hermoso Canseco",
+ "era": "playing now",
+ "rank": 3759,
+ "category": "Mario Hermoso",
+ "categoriesOnRecord": [
+  "Mario Hermoso"
+ ],
+ "p18": [
+  "Mario Hermoso.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "168c876aa7c9",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mario Hermoso"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Mario Hermoso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Hermoso.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mario_Hermoso.jpg/500px-Mario_Hermoso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 594,
+    "original": false
+   },
+   "original": {
+    "w": 587,
+    "h": 697,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Mario_Hermoso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2016-08-27 19:08",
+   "object": "Mario Hermoso",
+   "desc": "DSC00583",
+   "cats": [
+    "Mario Hermoso"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Mario Hermoso"
+    ]
+   ],
+   "photoKey": "mariohermoso",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "587 x 697: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Mario Hermoso 2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mario_Hermoso_2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mario_Hermoso_2019.jpg/500px-Mario_Hermoso_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 602,
+    "original": false
+   },
+   "original": {
+    "w": 908,
+    "h": 1093,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Mario_Hermoso_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Джалалян",
+   "date": "2019-10-01",
+   "object": "Mario Hermoso 2019",
+   "desc": "Spanish footballer Mario Hermoso on 1 October 2019, before the the UEFA Champions League match between Atlético Madrid and Lokomotiv in Moscow.",
+   "cats": [
+    "Lokomotiv Moscow v Atlético de Madrid, 1 October 2019",
+    "Mario Hermoso"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mario Hermoso"
+    ]
+   ],
+   "photoKey": "mariohermoso2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mario Hermoso\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "908 x 1093: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T02:27:36.411Z"
+}

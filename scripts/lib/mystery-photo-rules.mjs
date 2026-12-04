@@ -166,8 +166,18 @@ export function photoPass({ userAgent: UA, S, save, work: WORK, portrait: PORTRA
   // Metadata AND Commons categories for up to 40 files.
   async function metaFor(files) {
     const need = [...new Set(files.map(title))].filter((f) => !(f in S.meta));
-    for (let i = 0; i < need.length; i += 40) {
-      const batch = need.slice(i, i + 40);
+    // Up to 40 titles, and an address of at most MAX_TITLES_CHARS: forty long
+    // Cyrillic titles (4 Dec 2026, Dynamo Kyiv files) made a 17,000-character
+    // address, which Commons answered with 503, not 414, so the polite back-off
+    // waited on it for hours.
+    const MAX_TITLES_CHARS = 6000;
+    const batches = [];
+    for (let k = 0; k < need.length;) {
+      const b = [need[k]]; let len = encodeURIComponent('File:' + need[k]).length; k++;
+      while (k < need.length && b.length < 40 && len + 3 + encodeURIComponent('File:' + need[k]).length <= MAX_TITLES_CHARS) { len += 3 + encodeURIComponent('File:' + need[k]).length; b.push(need[k]); k++; }
+      batches.push([k - b.length, b]);
+    }
+    for (const [i, batch] of batches) {
       const j = await get(`${API}?action=query&format=json&redirects=1&prop=imageinfo|categories&clshow=!hidden&cllimit=max&iiprop=url|size|extmetadata|mime&iiurlwidth=${thumbWidth}&titles=`
         + encodeURIComponent(batch.map((f) => 'File:' + f).join('|')), `meta ${i}`);
       if (!j) continue;
