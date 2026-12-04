@@ -330,5 +330,31 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:42:12.318Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 334,
+  "removed": {
+   "already in his lists": 42,
+   "also in another person's category": 95,
+   "under 400 px, or very wide": 81,
+   "its date and its subcategory's year disagree": 1,
+   "face: no face": 21,
+   "face: more than one face": 27,
+   "face: profile: not facing the camera": 37,
+   "face: soft or blurred face": 10,
+   "face: lookingDown": 5,
+   "face: low face confidence": 9,
+   "not sharp enough (under 600)": 2,
+   "face: offCentre": 1,
+   "face: a scene, not a portrait (\"Supporters\")": 2,
+   "face: wide": 1
+  },
+  "measured": 115,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T11:59:39.781Z",
+  "sharpFloor": 600
  }
 }

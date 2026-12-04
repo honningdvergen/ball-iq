@@ -257,5 +257,104 @@
   },
   "added": 0,
   "at": "2026-12-04T07:42:15.792Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 27,
+  "removed": {
+   "already in his lists": 5,
+   "also in another person's category": 19,
+   "face: more than one face": 1,
+   "face: profile: not facing the camera": 1
+  },
+  "measured": 3,
+  "kept": 1,
+  "list": [
+   {
+    "order": 3,
+    "file": "1E3A0093parade des éléphants champions d'Afrique 2023 - 22.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1E3A0093parade_des_%C3%A9l%C3%A9phants_champions_d%27Afrique_2023_-_22.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/1E3A0093parade_des_%C3%A9l%C3%A9phants_champions_d%27Afrique_2023_-_22.jpg/500px-1E3A0093parade_des_%C3%A9l%C3%A9phants_champions_d%27Afrique_2023_-_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 746,
+     "original": false
+    },
+    "original": {
+     "w": 1789,
+     "h": 2668,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/1E3A0093parade_des_%C3%A9l%C3%A9phants_champions_d%27Afrique_2023_-_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC0",
+    "author": "BorisAhonon",
+    "date": "2024-02-12 15:40:39",
+    "object": "1E3A0093parade des éléphants champions d'Afrique 2023 - 22",
+    "desc": "La Côte d’Ivoire Championne d’Afrique de la CAN 2023 - Parade dans la ville d’Abidjan.",
+    "cats": [
+     "Odilon Kossounou",
+     "Projet Klémikpa",
+     "Victory parade of the Ivory association football national team (2023)"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Odilon Kossounou"
+     ]
+    ],
+    "photoKey": "1e3a0093paradedeselephantschampionsdafrique202322",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Odilon Kossounou\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 2024, after he was 15",
+     "1789 x 2668: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": 21,
+      "roll": 0,
+      "eyes": 2,
+      "noseOffset": 0.178,
+      "sharp": 619,
+      "quality": null,
+      "lum": 151,
+      "faceShare": 0.42,
+      "pitch": 12,
+      "faces": 1,
+      "facePx": 105
+     },
+     "face": {
+      "x": 0.3746172785758972,
+      "y": 0.18610239028930664,
+      "w": 0.20970773696899414,
+      "h": 0.1405576467514038,
+      "conf": 0.8575882911682129
+     },
+     "crop": {
+      "x": 0.1924,
+      "y": 0.0714,
+      "s": 0.4993,
+      "side": 893,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 41,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-04T12:00:41.874Z",
+  "sharpFloor": 600
  }
 }
