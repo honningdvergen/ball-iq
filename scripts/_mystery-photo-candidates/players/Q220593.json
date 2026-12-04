@@ -787,18 +787,101 @@
     "score": 56,
     "rank": 3
    }
+  },
+  {
+   "order": 10,
+   "file": "\"SHOOOTTT!!\" (34829032035).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22SHOOOTTT!!%22_(34829032035).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%22SHOOOTTT%21%21%22_%2834829032035%29.jpg/500px-%22SHOOOTTT%21%21%22_%2834829032035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 1998,
+    "h": 1332,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%22SHOOOTTT%21%21%22_%2834829032035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Ruaraidh Gillies",
+   "date": "2017-05-21 15:41",
+   "object": "\"SHOOOTTT!!\" (34829032035)",
+   "desc": "\"SHOOOTTT!!\"",
+   "cats": [
+    "Liverpool v Middlesbrough, 21 May 2017",
+    "Lucas Leiva"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "shooottt34829032035",
+   "photoNumber": "34829032035",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1998 x 1332: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16390783925) (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_lLiverpool_0_(2-1_agg)_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley!_(16390783925)_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816390783925%29_%28cropped%29.jpg/500px-Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816390783925%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1402,
+    "original": false
+   },
+   "original": {
+    "w": 803,
+    "h": 2252,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Chelsea_1_lLiverpool_0_%282-1_agg%29_Capital_One_Cup_semi_final_2nd_leg_On_our_way_to_Wembley%21_%2816390783925%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "CFCUnofficial (Chelsea Debs)",
+   "date": "2015-01-27 21:04",
+   "object": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley! (16390783925) (cropped)",
+   "desc": "Chelsea 1 lLiverpool 0 (2-1 agg) Capital One Cup semi final 2nd leg On our way to Wembley!",
+   "cats": [
+    "Association football players in 2015",
+    "Chelsea v Liverpool, 27 January 2015",
+    "Lucas Leiva"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1lliverpool021aggcapitalonecupsemifinal2ndlegonourwaytowembley16390783925",
+   "photoNumber": "16390783925",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "803 x 2252: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 9,
  "at": "2026-12-04T16:32:32.744Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:34:46.414Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 8,
-  "pass": 3,
-  "clean": 2,
-  "best": "Lucas Leiva US Tour 2012 (cropped).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q220593 filetype:bitmap filew:>499",
+  "found": 27,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "it depicts another player too": 4,
+   "a scene, by its text": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:26:39.950Z"
  }
 }

@@ -459,5 +459,16 @@
   "clean": 1,
   "best": "FBBP01 - FCN - 20151028 - Coupe de la Ligue - Lorik Cana.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q311155 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "shown for another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:28:11.095Z"
  }
 }

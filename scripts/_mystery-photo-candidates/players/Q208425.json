@@ -897,5 +897,15 @@
   "clean": 5,
   "best": "Michael Bradley Red Bulls Revolution-13.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q208425 filetype:bitmap filew:>499",
+  "found": 39,
+  "removed": {
+   "already in his list, or already set aside there": 39
+  },
+  "added": 0,
+  "at": "2026-12-04T22:25:49.410Z"
  }
 }

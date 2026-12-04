@@ -640,18 +640,60 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 10,
+   "file": "Bellami 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bellami_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bellami_2011.jpg/500px-Bellami_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 1438,
+    "h": 2157,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bellami_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Biser Todorov",
+   "date": "2011-10-11",
+   "object": "Bellami 2011",
+   "desc": "Крейг Белами по време на мача България-Уелс 0-1",
+   "cats": [
+    "Craig Bellamy"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "bellami2011",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1438 x 2157: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 9,
  "at": "2026-12-04T16:31:16.702Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:33:20.348Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 8,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q190515 filetype:bitmap filew:>499",
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "a scene, by its name": 1,
+   "under 400 px, or very wide": 2,
+   "a scene, by its text": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:25:11.937Z"
  }
 }

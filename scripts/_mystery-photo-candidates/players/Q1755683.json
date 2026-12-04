@@ -186,6 +186,31 @@
    "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2717 by Stepro.jpg",
    "its text names another player",
    "\"ilkay gundogan\""
+  ],
+  [
+   "Netherlands v Tunisia 2026 World Cup - 55374632348.jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
+  ],
+  [
+   "Chelsea 4 Spurs 2 (34085089801).jpg",
+   "depicts: also in a category of another player (\"César Azpilicueta\")",
+   ""
+  ],
+  [
+   "Netherlands v Tunisia 2026 World Cup - 55374687329.jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
+  ],
+  [
+   "Netherlands v Tunisia 2026 World Cup - 55374501166.jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
+  ],
+  [
+   "Netherlands v Tunisia 2026 World Cup - 55374906960.jpg",
+   "depicts: also in a category of another player (\"Brian Brobbey\")",
+   ""
   ]
  ],
  "candidates": [
@@ -1275,5 +1300,17 @@
   "clean": 1,
   "best": "Nathan Aké 15 Fenerbahçe 20260805 (8) (cropped).JPG",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q1755683 filetype:bitmap filew:>499",
+  "found": 56,
+  "removed": {
+   "already in his list, or already set aside there": 39,
+   "it depicts another player too": 12,
+   "also in another person's category": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T22:20:43.943Z"
  }
 }

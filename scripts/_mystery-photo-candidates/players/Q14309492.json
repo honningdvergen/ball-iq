@@ -342,18 +342,152 @@
     "score": 79,
     "rank": 3
    }
+  },
+  {
+   "order": 5,
+   "file": "B18t2818 (croppe).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:B18t2818_(croppe).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/B18t2818_%28croppe%29.jpg/500px-B18t2818_%28croppe%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 722,
+    "original": false
+   },
+   "original": {
+    "w": 638,
+    "h": 921,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/B18t2818_%28croppe%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-22",
+   "object": "B18t2818 (croppe)",
+   "desc": "Cameroon vs Australia (1-1). FIFA Confederations Cup 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 7, Cameroon v Australia",
+    "Miloš Degenek"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "b18t2818croppe",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "638 x 921: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Cameroon-Australia (20).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cameroon-Australia_(20).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cameroon-Australia_%2820%29.jpg/500px-Cameroon-Australia_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 351,
+    "original": false
+   },
+   "original": {
+    "w": 1041,
+    "h": 730,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Cameroon-Australia_%2820%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Кирилл Венедиктов",
+   "date": "2017-06-22",
+   "object": "Cameroon-Australia (20)",
+   "desc": "Cameroon vs Australia (1-1). FIFA Confederations Cup 2017",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 7, Cameroon v Australia",
+    "Miloš Degenek"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "cameroonaustralia20",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1041 x 730: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "FC Salzburg ver FK Roter Stern Belgrad 01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_ver_FK_Roter_Stern_Belgrad_01.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/FC_Salzburg_ver_FK_Roter_Stern_Belgrad_01.jpg/500px-FC_Salzburg_ver_FK_Roter_Stern_Belgrad_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 442,
+    "original": false
+   },
+   "original": {
+    "w": 2351,
+    "h": 2080,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/FC_Salzburg_ver_FK_Roter_Stern_Belgrad_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Werner100359",
+   "date": "2018-08-29 21:27:04",
+   "object": "FC Salzburg ver FK Roter Stern Belgrad 01",
+   "desc": "CL PLay off 29. August 2018 2nd leg",
+   "cats": [
+    "FC Salzburg gegen FK Roter Stern Belgrad (CL PLay off 29. August 2018)",
+    "Miloš Degenek",
+    "Moanes Dabour in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "fcsalzburgverfkrotersternbelgrad01",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2351 x 2080: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 4,
  "at": "2026-12-04T16:30:02.588Z",
- "faces": {
+ "doubts": [
+  [
+   "FC Salzburg ver FK Roter Stern Belgrad 06.jpg",
+   "depicts: also in a category of another player (\"Amadou Haidara in 2018\")",
+   ""
+  ],
+  [
+   "FC Salzburg ve FK Roter Stern Belgrad 22.jpg",
+   "depicts: also in a category of another player (\"Andreas Ulmer in 2018\")",
+   ""
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:31:26.158Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 3,
-  "clean": 1,
-  "best": "Milos Degenek Australia v USA 19 June 2026-96.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q14309492 filetype:bitmap filew:>499",
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "also in another person's category": 2
+  },
+  "added": 3,
+  "at": "2026-12-04T22:24:02.005Z"
  }
 }

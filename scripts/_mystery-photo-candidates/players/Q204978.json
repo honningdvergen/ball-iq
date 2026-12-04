@@ -524,5 +524,16 @@
   "clean": 1,
   "best": "Antonin-panenka.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q204978 filetype:bitmap filew:>499",
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T22:25:45.996Z"
  }
 }

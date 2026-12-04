@@ -533,18 +533,195 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 8,
+   "file": "Krychowiak in 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krychowiak_in_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Krychowiak_in_2020.jpg/500px-Krychowiak_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 706,
+    "original": false
+   },
+   "original": {
+    "w": 680,
+    "h": 960,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Krychowiak_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2020-11-03 21:02:06",
+   "object": "Krychowiak in 2020",
+   "desc": "Возмущение Суареса, пенальти Миранчука и Евсеев с бокалом. «Локомотив» сыграл вничью с «Атлетико»",
+   "cats": [
+    "FC Lokomotiv Moscow vs. Atletico Madrid, 4 November 2020",
+    "Grzegorz Krychowiak"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "krychowiakin2020",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "680 x 960: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "Loco-Shal04 (7).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Shal04_(7).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Loco-Shal04_%287%29.jpg/500px-Loco-Shal04_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 546,
+    "original": false
+   },
+   "original": {
+    "w": 916,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Loco-Shal04_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-04 20:28:16",
+   "object": "Loco-Shal04 (7)",
+   "desc": "FC Lokomotiv Moscow vs. FC Schalke 04, 3 October 2018",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Schalke 04, 3 October 2018",
+    "Grzegorz Krychowiak",
+    "Mark Uth"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "locoshal047",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "916 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "2015 UEFA Super Cup 87.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_UEFA_Super_Cup_87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2015_UEFA_Super_Cup_87.jpg/500px-2015_UEFA_Super_Cup_87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 599,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/2015_UEFA_Super_Cup_87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Олег Дубина",
+   "date": "2015-08-11",
+   "object": "2015 UEFA Super Cup 87",
+   "desc": "Матч за Суперкубок УЄФА 2015 року у Тбілісі. Грузія",
+   "cats": [
+    "2015 UEFA Super Cup",
+    "Coke (footballer)",
+    "Grzegorz Krychowiak"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "2015uefasupercup87",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "900 x 599: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Barça 6 - PSG 1; Dimecres 8 de març de 2017 - 33185092932.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bar%C3%A7a_6_-_PSG_1;_Dimecres_8_de_mar%C3%A7_de_2017_-_33185092932.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bar%C3%A7a_6_-_PSG_1%3B_Dimecres_8_de_mar%C3%A7_de_2017_-_33185092932.jpg/500px-Bar%C3%A7a_6_-_PSG_1%3B_Dimecres_8_de_mar%C3%A7_de_2017_-_33185092932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 396,
+    "original": false
+   },
+   "original": {
+    "w": 1588,
+    "h": 1257,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bar%C3%A7a_6_-_PSG_1%3B_Dimecres_8_de_mar%C3%A7_de_2017_-_33185092932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hugo Pérez Marsol",
+   "date": "2017-03-09 22:43:14",
+   "object": "Barça 6 - PSG 1; Dimecres 8 de març de 2017 - 33185092932",
+   "desc": "Partido de vuelta de los octavos de final de la Champions League 2016-2017.",
+   "cats": [
+    "FC Barcelona vs Paris Saint-Germain Football Club, 8 Mar 2017",
+    "Grzegorz Krychowiak",
+    "Players of FC Barcelona 2016/2017"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "barca6psg1dimecres8demarcde201733185092932",
+   "photoNumber": "33185092932",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1588 x 1257: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 7,
  "at": "2026-12-04T16:28:16.732Z",
- "faces": {
+ "doubts": [
+  [
+   "Barça 6 - PSG 1; Dimecres 8 de març de 2017 - 33340357895.jpg",
+   "depicts: also in a category of another player (\"Blaise Matuidi\")",
+   ""
+  ],
+  [
+   "2015 UEFA Super Cup 69.jpg",
+   "depicts: also in a category of another player (\"Kevin Gameiro\")",
+   ""
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:29:04.343Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 5,
-  "pass": 3,
-  "clean": 1,
-  "best": "Loco-Spar18 (5).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q1354322 filetype:bitmap filew:>499",
+  "found": 15,
+  "removed": {
+   "it depicts another player too": 2,
+   "already in his list, or already set aside there": 7,
+   "also in another person's category": 2
+  },
+  "added": 4,
+  "at": "2026-12-04T22:22:31.939Z"
  }
 }

@@ -744,18 +744,268 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 9,
+   "file": "LucasPaqueta2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LucasPaqueta2018.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/LucasPaqueta2018.jpg/500px-LucasPaqueta2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 714,
+    "original": false
+   },
+   "original": {
+    "w": 700,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/LucasPaqueta2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nadine Oliverr",
+   "date": "2018-09-15 20:24",
+   "object": "LucasPaqueta2018",
+   "desc": "2018 Campeonato Brasileiro Série A – Flamengo v Vasco, 15 September 2018",
+   "cats": [
+    "Flamengo v Vasco, 15 September 2018",
+    "Lucas Paquetá in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "lucaspaqueta2018",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "700 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "Flamengo v Vasco September 2018 IMG 4391 (29777380577).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flamengo_v_Vasco_September_2018_IMG_4391_(29777380577).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Flamengo_v_Vasco_September_2018_IMG_4391_%2829777380577%29.jpg/500px-Flamengo_v_Vasco_September_2018_IMG_4391_%2829777380577%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 1540,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Flamengo_v_Vasco_September_2018_IMG_4391_%2829777380577%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nadine Oliverr",
+   "date": "2018-09-15 20:24",
+   "object": "Flamengo v Vasco September 2018 IMG 4391 (29777380577)",
+   "desc": "2018 Campeonato Brasileiro Série A – Flamengo v Vasco, 15 September 2018",
+   "cats": [
+    "Flamengo v Vasco, 15 September 2018",
+    "Lucas Paquetá in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "flamengovvascoseptember2018img439129777380577",
+   "photoNumber": "29777380577",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1540 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "Flamengo v Vasco September 2018 IMG 4405 (44664822822).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flamengo_v_Vasco_September_2018_IMG_4405_(44664822822).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Flamengo_v_Vasco_September_2018_IMG_4405_%2844664822822%29.jpg/500px-Flamengo_v_Vasco_September_2018_IMG_4405_%2844664822822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 4000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Flamengo_v_Vasco_September_2018_IMG_4405_%2844664822822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nadine Oliverr",
+   "date": "2018-09-15 20:27",
+   "object": "Flamengo v Vasco September 2018 IMG 4405 (44664822822)",
+   "desc": "2018 Campeonato Brasileiro Série A – Flamengo v Vasco, 15 September 2018",
+   "cats": [
+    "Flamengo v Vasco, 15 September 2018",
+    "Lucas Paquetá in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "flamengovvascoseptember2018img440544664822822",
+   "photoNumber": "44664822822",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "4000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "Flamengo v Vasco September 2018 IMG 4472 (43805116085).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flamengo_v_Vasco_September_2018_IMG_4472_(43805116085).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Flamengo_v_Vasco_September_2018_IMG_4472_%2843805116085%29.jpg/500px-Flamengo_v_Vasco_September_2018_IMG_4472_%2843805116085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 2146,
+    "h": 3815,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Flamengo_v_Vasco_September_2018_IMG_4472_%2843805116085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nadine Oliverr",
+   "date": "2018-09-15 20:50",
+   "object": "Flamengo v Vasco September 2018 IMG 4472 (43805116085)",
+   "desc": "2018 Campeonato Brasileiro Série A – Flamengo v Vasco, 15 September 2018",
+   "cats": [
+    "Flamengo v Vasco, 15 September 2018",
+    "Lucas Paquetá in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "flamengovvascoseptember2018img447243805116085",
+   "photoNumber": "43805116085",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2146 x 3815: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 13,
+   "file": "Flamengo v Vasco September 2018 IMG 4508 (30843478328).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flamengo_v_Vasco_September_2018_IMG_4508_(30843478328).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flamengo_v_Vasco_September_2018_IMG_4508_%2830843478328%29.jpg/500px-Flamengo_v_Vasco_September_2018_IMG_4508_%2830843478328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2951,
+    "h": 2951,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Flamengo_v_Vasco_September_2018_IMG_4508_%2830843478328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nadine Oliverr",
+   "date": "2018-09-15 20:54",
+   "object": "Flamengo v Vasco September 2018 IMG 4508 (30843478328)",
+   "desc": "2018 Campeonato Brasileiro Série A – Flamengo v Vasco, 15 September 2018",
+   "cats": [
+    "Flamengo v Vasco, 15 September 2018",
+    "Lucas Paquetá in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "flamengovvascoseptember2018img450830843478328",
+   "photoNumber": "30843478328",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2951 x 2951: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 14,
+   "file": "Flamengo v Vasco September 2018 IMG 4533 (44715160841).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flamengo_v_Vasco_September_2018_IMG_4533_(44715160841).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Flamengo_v_Vasco_September_2018_IMG_4533_%2844715160841%29.jpg/500px-Flamengo_v_Vasco_September_2018_IMG_4533_%2844715160841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 889,
+    "original": false
+   },
+   "original": {
+    "w": 2634,
+    "h": 4683,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Flamengo_v_Vasco_September_2018_IMG_4533_%2844715160841%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nadine Oliverr",
+   "date": "2018-09-15 20:57",
+   "object": "Flamengo v Vasco September 2018 IMG 4533 (44715160841)",
+   "desc": "2018 Campeonato Brasileiro Série A – Flamengo v Vasco, 15 September 2018",
+   "cats": [
+    "Flamengo v Vasco, 15 September 2018",
+    "Lucas Paquetá in 2018"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "flamengovvascoseptember2018img453344715160841",
+   "photoNumber": "44715160841",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "2634 x 4683: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 8,
  "at": "2026-12-04T16:30:48.704Z",
- "faces": {
+ "doubts": [
+  [
+   "2019 Final da Copa América 2019 - 48226595891.jpg",
+   "depicts: its text names another player",
+   "alejandro dominguez"
+  ]
+ ],
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:32:18.274Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q30089624 filetype:bitmap filew:>499",
+  "found": 23,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 14,
+   "its text names another player": 1,
+   "a scene, by its text": 1
+  },
+  "added": 6,
+  "at": "2026-12-04T22:24:37.980Z"
  }
 }

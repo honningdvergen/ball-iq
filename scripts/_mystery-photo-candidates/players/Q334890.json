@@ -74,6 +74,11 @@
    "Algérie-Roumanie - 20140604 - 07.jpg",
    "its text names another player",
    "\"razvan rat\""
+  ],
+  [
+   "Algérie-Sierraleone (13).jpg",
+   "depicts: also in a category of another player (\"Riyad Mahrez\")",
+   ""
   ]
  ],
  "candidates": [
@@ -309,18 +314,61 @@
     "score": 45,
     "rank": 1
    }
+  },
+  {
+   "order": 4,
+   "file": "Algérie-Roumanie - 20140604 - 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alg%C3%A9rie-Roumanie_-_20140604_-_04.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Alg%C3%A9rie-Roumanie_-_20140604_-_04.jpg/500px-Alg%C3%A9rie-Roumanie_-_20140604_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 331,
+    "original": false
+   },
+   "original": {
+    "w": 3198,
+    "h": 2118,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Alg%C3%A9rie-Roumanie_-_20140604_-_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Clément Bucco-Lechat",
+   "date": "2014-06-04 19:46:42",
+   "object": "Algérie-Roumanie - 20140604 - 04",
+   "desc": "Algérie-Roumanie - 20140604 -",
+   "cats": [
+    "Algeria - Romania, 4 June 2014",
+    "Cristian Tănase",
+    "Sofiane Feghouli"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "algerieroumanie2014060404",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "3198 x 2118: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 3,
  "at": "2026-12-04T16:33:08.712Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:35:26.304Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 3,
-  "pass": 2,
-  "clean": 2,
-  "best": "Sofiane Feghouli, 2018.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q334890 filetype:bitmap filew:>499",
+  "found": 22,
+  "removed": {
+   "it depicts another player too": 12,
+   "already in his list, or already set aside there": 8,
+   "also in another person's category": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:27:29.951Z"
  }
 }

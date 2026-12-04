@@ -849,18 +849,100 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 14,
+   "file": "Expectation (3494651369).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Expectation_(3494651369).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Expectation_%283494651369%29.jpg/500px-Expectation_%283494651369%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 578,
+    "original": false
+   },
+   "original": {
+    "w": 854,
+    "h": 988,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Expectation_%283494651369%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Jan S0L0",
+   "date": "2009-05-02 20:48",
+   "object": "Expectation (3494651369)",
+   "desc": "Real Madrid - Barça",
+   "cats": [
+    "Gabriel Heinze",
+    "Real Madrid CF v FC Barcelona, 2 May 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "expectation3494651369",
+   "photoNumber": "3494651369",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "854 x 988: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 15,
+   "file": "Ocasion de Heinze.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ocasion_de_Heinze.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ocasion_de_Heinze.jpg/500px-Ocasion_de_Heinze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 334,
+    "original": false
+   },
+   "original": {
+    "w": 900,
+    "h": 602,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ocasion_de_Heinze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Alejandro Ramos",
+   "date": "2009-09-30 21:26:56",
+   "object": "Ocasion de Heinze",
+   "desc": "Champions League Real Madrid 3 - O.Marsella 0 30/09/09",
+   "cats": [
+    "Gabriel Heinze",
+    "Real Madrid v Olympique de Marseille, 30 September 2009"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "ocasiondeheinze",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2009, after he was 15",
+    "900 x 602: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 13,
  "at": "2026-12-04T16:31:04.766Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T18:32:46.814Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 6,
-  "pass": 3,
-  "clean": 1,
-  "best": "Gabriel Heinze en Newell's Old Boys (2022).jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q63659 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "it depicts another player too": 1,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:24:55.954Z"
  }
 }
