@@ -2854,5 +2854,20 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"peter gulacsi\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 47,
+   "a scene, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 119,
+   "under 400 px, or very wide": 32
+  },
+  "added": 0,
+  "at": "2026-12-04T05:46:14.157Z"
  }
 }

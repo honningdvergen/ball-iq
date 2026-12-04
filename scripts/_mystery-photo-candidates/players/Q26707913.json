@@ -98,5 +98,21 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"carlos soler\" filetype:bitmap filew:>499",
+   "\"carlos soler barragan\" filetype:bitmap filew:>499"
+  ],
+  "found": 40,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: another player's last name": 4,
+   "file name: a joining word": 5,
+   "outside his category: his whole name not in its file name or title": 22
+  },
+  "added": 0,
+  "at": "2026-12-04T05:43:30.202Z"
  }
 }

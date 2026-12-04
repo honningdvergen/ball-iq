@@ -750,5 +750,20 @@
   "clean": 0,
   "best": "20160519 ADM RBS 6811.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"naby keita\" filetype:bitmap filew:>499"
+  ],
+  "found": 195,
+  "removed": {
+   "already in his list, or already set aside there": 31,
+   "outside his category: his whole name not in its file name or title": 120,
+   "under 400 px, or very wide": 41,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T05:43:20.153Z"
  }
 }

@@ -47,5 +47,66 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "doubts": [
+  [
+   "Ben Davies Swansea City.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben Davies (footballer, born 1993)\")"
+  ],
+  [
+   "Ben Davies 2016.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben Davies (footballer, born 1993)\")"
+  ],
+  [
+   "Ben Davies 03-08-13 1.png",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben Davies (association football player born 1995)\")"
+  ],
+  [
+   "Ben Davies footballer (cropped).jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben Davies (association football player born 1995)\")"
+  ],
+  [
+   "Ben Davies footballer.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben Davies (association football player born 1995)\")"
+  ],
+  [
+   "Ben Davies 1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben Davies (association football player born 1995)\")"
+  ],
+  [
+   "Ben Davies 03-08-2013 1.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben Davies (association football player born 1995)\")"
+  ],
+  [
+   "Ben Davies Oldham.jpg",
+   "also in another person's category",
+   "also in a namesake's category (\"Ben Davies (rugby league)\")"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ben davies\" filetype:bitmap filew:>499"
+  ],
+  "found": 68,
+  "removed": {
+   "file name: a joining word": 10,
+   "file name: another player's last name": 12,
+   "already in his list, or already set aside there": 1,
+   "also in another person's category": 8,
+   "outside his category: his whole name not in its file name or title": 24,
+   "art, by its text or categories": 4,
+   "outside his category: no date, or a date outside his playing years": 5,
+   "licence or author": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T05:44:24.037Z"
  }
 }

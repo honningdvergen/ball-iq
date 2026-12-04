@@ -48,6 +48,86 @@
    "Chris Wood, Nottingham Forest, 2025.jpg",
    "also in another person's category",
    "also in a category of another player (\"Denis Zakaria\")"
+  ],
+  [
+   "Chris Wood Ordination (27719961200).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27386697344).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27897819492).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (28000136185).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27922173091).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27965226406).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27965123726).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27719889410).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27719698850).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27719725460).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27897758132).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27964960606).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27719654910).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27386550344).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27922131681).jpg",
+   "description: another player's last name",
+   "church"
+  ],
+  [
+   "Chris Wood Ordination (27385829073).jpg",
+   "description: another player's last name",
+   "church"
   ]
  ],
  "candidates": [
@@ -470,5 +550,27 @@
   "clean": 0,
   "best": "Chris Wood (cropped).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"chris wood\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: a joining word": 21,
+   "file name: another player's last name": 36,
+   "art, by its name": 6,
+   "art, by its text or categories": 19,
+   "outside his category: no football word in its categories or text": 11,
+   "under 400 px, or very wide": 28,
+   "outside his category: his whole name not in its file name or title": 52,
+   "outside his category: no date, or a date outside his playing years": 1,
+   "description: another player's last name": 16,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:42:06.387Z"
  }
 }

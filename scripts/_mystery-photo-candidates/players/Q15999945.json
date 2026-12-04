@@ -924,5 +924,23 @@
   "clean": 1,
   "best": "Nick Pope 07112026 (4).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nick pope\" filetype:bitmap filew:>499"
+  ],
+  "found": 38,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "a scene, by its name": 1,
+   "file name: a joining word": 3,
+   "file name: another player's last name": 3,
+   "outside his category: his whole name not in its file name or title": 9,
+   "outside his category: no football word in its categories or text": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T05:46:33.914Z"
  }
 }

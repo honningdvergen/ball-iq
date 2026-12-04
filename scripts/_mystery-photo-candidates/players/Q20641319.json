@@ -259,5 +259,18 @@
   "clean": 0,
   "best": "Yokohama F. Marinos - Manchester City (3-5) - 53075276949 (Kalvin Phillips).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kalvin phillips\" filetype:bitmap filew:>499"
+  ],
+  "found": 18,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 14
+  },
+  "added": 0,
+  "at": "2026-12-04T05:46:39.982Z"
  }
 }
