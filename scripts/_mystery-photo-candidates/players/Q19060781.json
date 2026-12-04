@@ -72,7 +72,45 @@
     "527 x 552: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -14,
+     "roll": -10,
+     "eyes": 2,
+     "noseOffset": 0.11,
+     "sharp": 281,
+     "quality": null,
+     "lum": 141,
+     "faceShare": 0.42,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 132
+    },
+    "face": {
+     "x": 0.26575183868408203,
+     "y": 0.193179652094841,
+     "w": 0.26405709981918335,
+     "h": 0.25198131799697876,
+     "conf": 0.9602211117744446
+    },
+    "crop": {
+     "x": 0.1147,
+     "y": 0,
+     "s": 0.6287,
+     "side": 331,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 35,
+    "rank": 1
+   }
   },
   {
    "order": 2,
@@ -116,7 +154,34 @@
     "600 x 728: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -32,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.267,
+     "sharp": 305,
+     "quality": null,
+     "lum": 147,
+     "pitch": 8,
+     "faces": 1,
+     "facePx": 64
+    },
+    "face": {
+     "x": 0.5071423649787903,
+     "y": 0.07638543844223022,
+     "w": 0.12762880325317383,
+     "h": 0.10513225197792053,
+     "conf": 0.9156579375267029
+    },
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 3,
@@ -160,7 +225,11 @@
     "459 x 600: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   },
   {
    "order": 4,
@@ -204,9 +273,23 @@
     "490 x 529: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "no standard-width thumbnail (only the original file)"
+   }
   }
  ],
  "measuredOnMac": 4,
- "at": "2026-12-04T02:28:30.523Z"
+ "at": "2026-12-04T02:28:30.523Z",
+ "faces": {
+  "version": 1,
+  "at": "2026-12-04T05:24:49.350Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 2,
+  "pass": 1,
+  "clean": 1,
+  "best": "Viktor Kovalenko 132316.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ }
 }
