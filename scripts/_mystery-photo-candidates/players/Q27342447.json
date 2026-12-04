@@ -217,5 +217,24 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T07:29:23.188Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 13,
+  "removed": {
+   "already in his lists": 4,
+   "not a picture": 1,
+   "also in another person's category": 2,
+   "face: dark, offCentre": 1,
+   "face: no face": 2,
+   "face: dark, wide, offCentre": 1,
+   "face: profile: not facing the camera": 2
+  },
+  "measured": 6,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-04T08:17:08.862Z",
+  "sharpFloor": 600
  }
 }
