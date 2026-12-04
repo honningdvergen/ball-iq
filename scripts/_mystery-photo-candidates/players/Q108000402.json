@@ -1,0 +1,398 @@
+{
+ "id": "Q108000402",
+ "name": "Dango Ouattara",
+ "era": "playing now",
+ "rank": 5836,
+ "category": "Dango Ouattara",
+ "categoriesOnRecord": [
+  "Dango Ouattara"
+ ],
+ "p18": [
+  "Dango Ouattara 2023.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 5,
+  "under 400 px, or very wide": 5,
+  "also in another person's category": 4,
+  "his whole name is not in its name or description": 19
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Dango Ouattara"
+   ],
+   "files": 40,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 40,
+ "someoneElse": [
+  [
+   "Dango Ouattara and James Hill 29122024 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dango Ouattara and James Hill 29122024 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Dango Ouattara and Thomas Bramall 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Nilson Angulo and Dango Ouattara 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Thomas Meunier, Dango Ouattara and Caoimhín Kelleher 05092026 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Dango Ouattara's goal 29112025 (1).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Axel Tuanzebe in 2025\")"
+  ],
+  [
+   "Dango Ouattara's goal 29112025 (2).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Axel Tuanzebe in 2025\")"
+  ],
+  [
+   "Dango Ouattara's goal 29112025 (3).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jordan Henderson in 2025\")"
+  ],
+  [
+   "Dango Ouattara's goal 29112025 (4).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Jordan Henderson in 2025\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Dango Ouattara 29112025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29112025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Dango_Ouattara_29112025_%281%29.jpg/500px-Dango_Ouattara_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 686,
+    "original": false
+   },
+   "original": {
+    "w": 1140,
+    "h": 1563,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Dango_Ouattara_29112025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 13:30:44",
+   "object": "Dango Ouattara 29112025 (1)",
+   "desc": "Dango Ouattara arriving at Brentford Community Stadium prior to the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Dango Ouattara"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dango Ouattara"
+    ]
+   ],
+   "photoKey": "dangoouattara291120251",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dango Ouattara\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1140 x 1563: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Dango Ouattara 29112025 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29112025_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Dango_Ouattara_29112025_%282%29.jpg/500px-Dango_Ouattara_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Dango_Ouattara_29112025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 16:49:35",
+   "object": "Dango Ouattara 29112025 (2)",
+   "desc": "Dango Ouattara celebrating a goal during the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Dango Ouattara"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dango Ouattara"
+    ]
+   ],
+   "photoKey": "dangoouattara291120252",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dango Ouattara\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Dango Ouattara 29112025 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29112025_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Dango_Ouattara_29112025_%283%29.jpg/500px-Dango_Ouattara_29112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 624,
+    "original": false
+   },
+   "original": {
+    "w": 2525,
+    "h": 3150,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Dango_Ouattara_29112025_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-11-29 16:49:36",
+   "object": "Dango Ouattara 29112025 (3)",
+   "desc": "Dango Ouattara celebrating a goal during the match between Brentford and Burnley.",
+   "cats": [
+    "Brentford v Burnley, 29 November 2025",
+    "Dango Ouattara"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dango Ouattara"
+    ]
+   ],
+   "photoKey": "dangoouattara291120253",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dango Ouattara\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "2525 x 3150: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Dango Ouattara 29122024 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29122024_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Dango_Ouattara_29122024_%281%29.jpg/500px-Dango_Ouattara_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dango_Ouattara_29122024_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:39:13",
+   "object": "Dango Ouattara 29122024 (1)",
+   "desc": "Dango Ouattara arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Dango Ouattara",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dango Ouattara"
+    ]
+   ],
+   "photoKey": "dangoouattara291220241",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dango Ouattara\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Dango Ouattara 29122024 (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29122024_(2).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Dango_Ouattara_29122024_%282%29.jpg/500px-Dango_Ouattara_29122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Dango_Ouattara_29122024_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:39:14",
+   "object": "Dango Ouattara 29122024 (2)",
+   "desc": "Dango Ouattara arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Dango Ouattara",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dango Ouattara"
+    ]
+   ],
+   "photoKey": "dangoouattara291220242",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dango Ouattara\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "Dango Ouattara 29122024 (3).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_29122024_(3).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dango_Ouattara_29122024_%283%29.jpg/500px-Dango_Ouattara_29122024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 3024,
+    "h": 4032,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Dango_Ouattara_29122024_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2024-12-29 13:39:15",
+   "object": "Dango Ouattara 29122024 (3)",
+   "desc": "Dango Ouattara arrives at the stadium prior to the Premier League match between Fulham FC and AFC Bournemouth at Craven Cottage.",
+   "cats": [
+    "Dango Ouattara",
+    "Fulham v AFC Bournemouth, 29 December 2024",
+    "Photographs by Timmy96 in December 2024"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dango Ouattara"
+    ]
+   ],
+   "photoKey": "dangoouattara291220243",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dango Ouattara\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2024, after he was 15",
+    "3024 x 4032: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "Dango Ouattara 05092026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dango_Ouattara_05092026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Dango_Ouattara_05092026_%281%29.jpg/500px-Dango_Ouattara_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 379,
+    "original": false
+   },
+   "original": {
+    "w": 3887,
+    "h": 2943,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dango_Ouattara_05092026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-09-05 13:23:12",
+   "object": "Dango Ouattara 05092026 (1)",
+   "desc": "Dango Ouattara arriving at Brentford Community Stadium prior to the match between Brentford and Sunderland.",
+   "cats": [
+    "Brentford vs Sunderland, 5 September 2026",
+    "Dango Ouattara"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Dango Ouattara"
+    ]
+   ],
+   "photoKey": "dangoouattara050920261",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Dango Ouattara\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3887 x 2943: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 7,
+ "at": "2026-12-03T23:58:38.921Z"
+}

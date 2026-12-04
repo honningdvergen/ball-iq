@@ -1,0 +1,167 @@
+{
+ "id": "Q16211837",
+ "name": "Srđan Babić",
+ "era": "playing now",
+ "rank": 5998,
+ "category": "Srđan Babić",
+ "categoriesOnRecord": [
+  "Srđan Babić"
+ ],
+ "p18": [
+  "Srđan Babić in 2025.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Srđan Babić"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Srđan Babić in 2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sr%C4%91an_Babi%C4%87_in_2025.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Sr%C4%91an_Babi%C4%87_in_2025.jpg/500px-Sr%C4%91an_Babi%C4%87_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 683,
+    "original": false
+   },
+   "original": {
+    "w": 707,
+    "h": 966,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Sr%C4%91an_Babi%C4%87_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Мейер",
+   "date": "2025-03-16",
+   "object": "Srđan Babić in 2025",
+   "desc": "16.03.2025. Россия, Москва, Стадион «Лукойл Арена». Мир Российская Премьер-Лига 2024/25, 21-й тур, «Спартак» — «Зенит».",
+   "cats": [
+    "Srđan Babić"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Srđan Babić"
+    ]
+   ],
+   "photoKey": "srdanbabicin2025",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "707 x 966: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Krasnodar-CZ (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Krasnodar-CZ_(2).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Krasnodar-CZ_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 481,
+    "h": 968,
+    "original": true
+   },
+   "original": {
+    "w": 481,
+    "h": 968,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Krasnodar-CZ_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2017-08-19 12:12:14",
+   "object": "Krasnodar-CZ (2)",
+   "desc": "Srđan Babić",
+   "cats": [
+    "Krasnodar vs Crvena Zvezda, 19 August 2017",
+    "Srđan Babić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Srđan Babić"
+    ]
+   ],
+   "photoKey": "krasnodarcz2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Srđan Babić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "481 x 968: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Srđan Babić o5a2450.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sr%C4%91an_Babi%C4%87_o5a2450.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Sr%C4%91an_Babi%C4%87_o5a2450.jpg/500px-Sr%C4%91an_Babi%C4%87_o5a2450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 740,
+    "h": 493,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Sr%C4%91an_Babi%C4%87_o5a2450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Пукалик",
+   "date": "2017-08-17",
+   "object": "Srđan Babić o5a2450",
+   "desc": "Уклизавање штопера Црвене звезде, Срђана Бабића и Вујадина Савића на Михаила Ристића, везног играча Краснодара.",
+   "cats": [
+    "Mihailo Ristić",
+    "Srđan Babić",
+    "Vujadin Savić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Srđan Babić"
+    ]
+   ],
+   "photoKey": "srdanbabico5a2450",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Srđan Babić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "740 x 493: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:59:12.808Z"
+}

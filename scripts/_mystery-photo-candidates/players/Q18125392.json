@@ -1,0 +1,76 @@
+{
+ "id": "Q18125392",
+ "name": "Oliver Burke",
+ "era": "playing now",
+ "rank": 5557,
+ "category": "Oliver Burke",
+ "categoriesOnRecord": [
+  "Oliver Burke"
+ ],
+ "p18": [
+  "Oliver Burke.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Oliver Burke"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Oliver Burke.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliver_Burke.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Oliver_Burke.jpg/500px-Oliver_Burke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 719,
+    "original": false
+   },
+   "original": {
+    "w": 2196,
+    "h": 3156,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Oliver_Burke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nottingham Forest F.C.",
+   "date": "2016-08-08 17:54:21",
+   "object": "Oliver Burke",
+   "desc": "Oliver Burke in Nottingham Forest kit, 2016",
+   "cats": [
+    "Oliver Burke"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Oliver Burke"
+    ]
+   ],
+   "photoKey": "oliverburke",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2196 x 3156: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:56:48.731Z"
+}

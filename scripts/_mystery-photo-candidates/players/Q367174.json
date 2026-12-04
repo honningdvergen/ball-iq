@@ -1,0 +1,167 @@
+{
+ "id": "Q367174",
+ "name": "Luc Castaignos",
+ "era": "playing now",
+ "rank": 5517,
+ "category": "Luc Castaignos",
+ "categoriesOnRecord": [
+  "Luc Castaignos"
+ ],
+ "p18": [
+  "Luc Castaignos 2011 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Luc Castaignos"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Luc Castaignos 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luc_Castaignos_2011.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Luc_Castaignos_2011.jpg/500px-Luc_Castaignos_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 730,
+    "original": false
+   },
+   "original": {
+    "w": 694,
+    "h": 1013,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Luc_Castaignos_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Vincent Teeuwen",
+   "date": "2011-04-10 14:47:53",
+   "object": "Luc Castaignos 2011",
+   "desc": "Luc Castaignos",
+   "cats": [
+    "FC Utrecht v Feyenoord, 10 April 2011",
+    "Luc Castaignos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luc Castaignos"
+    ]
+   ],
+   "photoKey": "luccastaignos2011",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luc Castaignos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "694 x 1013: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Luc Castaignos.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Luc_Castaignos.JPG",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Luc_Castaignos.JPG/500px-Luc_Castaignos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 375,
+    "original": false
+   },
+   "original": {
+    "w": 3072,
+    "h": 2304,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Luc_Castaignos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kiekyp",
+   "date": "2010-06-27",
+   "object": "Luc Castaignos",
+   "desc": "Luc Castaignos tijdens de eerste training van Feyenoord.",
+   "cats": [
+    "2010-06-27 Feyenoord open training",
+    "Luc Castaignos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luc Castaignos"
+    ]
+   ],
+   "photoKey": "luccastaignos",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luc Castaignos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "3072 x 2304: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Luc Castaignos crop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Luc_Castaignos_crop.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Luc_Castaignos_crop.jpg/500px-Luc_Castaignos_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 925,
+    "original": false
+   },
+   "original": {
+    "w": 934,
+    "h": 1727,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Luc_Castaignos_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Kiekyp",
+   "date": "2010-06-27",
+   "object": "Luc Castaignos crop",
+   "desc": "Luc Castaignos tijdens de eerste training van Feyenoord.",
+   "cats": [
+    "2010-06-27 Feyenoord open training",
+    "Luc Castaignos"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Luc Castaignos"
+    ]
+   ],
+   "photoKey": "luccastaignos",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Luc Castaignos\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2010, after he was 15",
+    "934 x 1727: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:56:40.881Z"
+}

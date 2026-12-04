@@ -1,0 +1,35 @@
+{
+ "id": "Q14375620",
+ "name": "Zakaria Bakkali",
+ "era": "playing now",
+ "rank": 5841,
+ "category": "Zakaria Bakkali",
+ "categoriesOnRecord": [
+  "Zakaria Bakkali"
+ ],
+ "p18": [
+  "Zakaria Bakkali.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Zakaria Bakkali"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:58:48.797Z"
+}

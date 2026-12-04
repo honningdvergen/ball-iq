@@ -1,0 +1,109 @@
+{
+ "id": "Q2271695",
+ "name": "Néstor Araujo",
+ "era": "playing now",
+ "rank": 5756,
+ "category": "Néstor Araujo",
+ "categoriesOnRecord": [
+  "Néstor Araujo"
+ ],
+ "p18": [
+  "Mex-por-19 (cropped1).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: its name is about a club or a place, not him": 1,
+  "under 400 px, or very wide": 3,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Néstor Araujo"
+   ],
+   "files": 10,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 10,
+ "someoneElse": [
+  [
+   "Arg vs mex messi vs araujo.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Escuadra Cruz Azul Clausura 2012.jpg",
+   "its name is about a club or a place, not him",
+   ""
+  ],
+  [
+   "Xolos vs cruz azul vivo-93.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 36.jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "XXIII Memorial Quinocho (RC Celta vs Mainz 05) - 43 (cropped).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2017 Confederation Cup - MEXNZL - Néstor Araujo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_Confederation_Cup_-_MEXNZL_-_N%C3%A9stor_Araujo.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2017_Confederation_Cup_-_MEXNZL_-_N%C3%A9stor_Araujo.jpg/500px-2017_Confederation_Cup_-_MEXNZL_-_N%C3%A9stor_Araujo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 910,
+    "original": false
+   },
+   "original": {
+    "w": 864,
+    "h": 1572,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/2017_Confederation_Cup_-_MEXNZL_-_N%C3%A9stor_Araujo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Voltmetro",
+   "date": "2017-06-21 21:41:59",
+   "object": "2017 Confederation Cup - MEXNZL - Néstor Araujo",
+   "desc": "Нестор Араухо в матче против сборной Новой Зеландии",
+   "cats": [
+    "2017 FIFA Confederations Cup Match 6, Mexico v New Zealand",
+    "Néstor Araujo"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Néstor Araujo"
+    ]
+   ],
+   "photoKey": "2017confederationcupmexnzlnestoraraujo",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Néstor Araujo\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "864 x 1572: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:58:10.804Z"
+}

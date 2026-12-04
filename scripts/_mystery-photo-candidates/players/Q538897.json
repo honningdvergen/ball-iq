@@ -1,0 +1,77 @@
+{
+ "id": "Q538897",
+ "name": "Ignasi Miquel",
+ "era": "playing now",
+ "rank": 5574,
+ "category": "Ignasi Miquel",
+ "categoriesOnRecord": [
+  "Ignasi Miquel"
+ ],
+ "p18": [
+  "Ignasi Miquel 2011.jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ignasi Miquel"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ignasi Miquel 2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ignasi_Miquel_2011.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ignasi_Miquel_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 439,
+    "h": 1067,
+    "original": true
+   },
+   "original": {
+    "w": 439,
+    "h": 1067,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ignasi_Miquel_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Wonker",
+   "date": "2011-08-20 13:24:30",
+   "object": "Ignasi Miquel 2011",
+   "desc": "Spanish football player Ignasi Miquel while playing for Arsenal FC against Liverpool FC",
+   "cats": [
+    "Fly Emirates",
+    "Ignasi Miquel"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ignasi Miquel"
+    ]
+   ],
+   "photoKey": "ignasimiquel2011",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "439 x 1067: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:57:00.739Z"
+}

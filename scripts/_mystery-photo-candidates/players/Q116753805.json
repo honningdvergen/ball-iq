@@ -1,0 +1,143 @@
+{
+ "id": "Q116753805",
+ "name": "Ousmane Diomande",
+ "era": "playing now",
+ "rank": 5852,
+ "category": "Ousmane Diomande",
+ "categoriesOnRecord": [
+  "Ousmane Diomande"
+ ],
+ "p18": [
+  "Ousmane Diomandé Cote D'Ivoire v Ecuador 14 June 2026-58.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "a scene, by its name": 1,
+  "under 400 px, or very wide": 1,
+  "also in another person's category": 1,
+  "his whole name is not in its name or description": 14
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Ousmane Diomande"
+   ],
+   "files": 20,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 20,
+ "someoneElse": [
+  [
+   "Joueur ivoirien et guinéen 32.jpg",
+   "a joining word",
+   "et"
+  ]
+ ],
+ "doubts": [
+  [
+   "Équipe football ivoirien 03 (Ousmane Diomande).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Willy Boly\")"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Ousmane Diomandé Cote D'Ivoire v Ecuador 14 June 2026-58.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ousmane_Diomand%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-58.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ousmane_Diomand%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-58.jpg/500px-Ousmane_Diomand%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ousmane_Diomand%C3%A9_Cote_D%27Ivoire_v_Ecuador_14_June_2026-58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:39:59",
+   "object": "Ousmane Diomandé Cote D'Ivoire v Ecuador 14 June 2026-58",
+   "desc": "Ousmane Diomande during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Ousmane Diomande",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Ousmane Diomande"
+    ]
+   ],
+   "photoKey": "ousmanediomandecotedivoirevecuador14june202658",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Ousmane Diomande Cote D'Ivoire v Ecuador 14 June 2026-55.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ousmane_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-55.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ousmane_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-55.jpg/500px-Ousmane_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Ousmane_Diomande_Cote_D%27Ivoire_v_Ecuador_14_June_2026-55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-14 18:39:47",
+   "object": "Ousmane Diomande Cote D'Ivoire v Ecuador 14 June 2026-55",
+   "desc": "Ousmane Diomande during Côte d'Ivoire v Ecuador on 14 June 2026 at the 2026 FIFA World Cup",
+   "cats": [
+    "2026 FIFA World Cup Match 9, Ivory Coast v Ecuador",
+    "Ousmane Diomande",
+    "WikiPortraits at 2026 FIFA World Cup (Côte d'Ivoire v Ecuador, 14 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Ousmane Diomande"
+    ]
+   ],
+   "photoKey": "ousmanediomandecotedivoirevecuador14june202655",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Ousmane Diomande\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:59:00.864Z"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "Q18580880",
+ "name": "Maximilian Eggestein",
+ "era": "playing now",
+ "rank": 5561,
+ "category": "Maximilian Eggestein",
+ "categoriesOnRecord": [
+  "Maximilian Eggestein"
+ ],
+ "p18": [
+  "Eggestein, Maximilian Werder 17-18 WP.jpg"
+ ],
+ "removed": {
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Maximilian Eggestein"
+   ],
+   "files": 2,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 2,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "MaximilianEggestein.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MaximilianEggestein.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/MaximilianEggestein.jpg/500px-MaximilianEggestein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 793,
+    "original": false
+   },
+   "original": {
+    "w": 1167,
+    "h": 1851,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/MaximilianEggestein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Silesia711",
+   "date": "2018-04-21 14:38:37",
+   "object": "MaximilianEggestein",
+   "desc": "Der Fussballprofi Maximilian Eggestein im Trikot vom SV Werder Bremen beim Auswärtsspiel gegen den VfB Stuttgart am 21.04.2018.",
+   "cats": [
+    "Maximilian Eggestein"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Maximilian Eggestein"
+    ]
+   ],
+   "photoKey": "maximilianeggestein",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Maximilian Eggestein\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "1167 x 1851: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:56:52.726Z"
+}

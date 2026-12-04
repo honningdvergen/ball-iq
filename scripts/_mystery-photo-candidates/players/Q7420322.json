@@ -1,0 +1,61 @@
+{
+ "id": "Q7420322",
+ "name": "Santi Mina",
+ "era": "playing now",
+ "rank": 5849,
+ "category": "Santi Mina",
+ "categoriesOnRecord": [
+  "Santi Mina"
+ ],
+ "p18": [
+  "Santi Mina.JPG"
+ ],
+ "removed": {
+  "file name: another player's last name": 3,
+  "description: another player's last name": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 6
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Santi Mina"
+   ],
+   "files": 12,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 12,
+ "someoneElse": [
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (13).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (34).jpg",
+   "another player's last name",
+   "valencia"
+  ],
+  [
+   "Real Valladolid-Valencia CF, 2019-05-18 (9).jpg",
+   "another player's last name",
+   "valencia"
+  ]
+ ],
+ "doubts": [
+  [
+   "Santi Mina 2019.jpg",
+   "description: another player's last name",
+   "valencia"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:58:56.842Z"
+}

@@ -1,0 +1,64 @@
+{
+ "id": "Q66738004",
+ "name": "Fábio Silva",
+ "era": "playing now",
+ "rank": 5741,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Fabio Silva (cropped).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Fabio Silva (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fabio_Silva_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Fabio_Silva_%28cropped%29.jpg/500px-Fabio_Silva_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1002,
+    "original": false
+   },
+   "original": {
+    "w": 1285,
+    "h": 2576,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Fabio_Silva_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Bex Walton",
+   "date": "2021-08-07 12:34:40",
+   "object": "Fabio Silva (cropped)",
+   "desc": "Wolves vs Celta Vigo, preseason friendly, 7/8/21",
+   "cats": [
+    "Men of Portugal",
+    "Players of Wolverhampton Wanderers F.C.",
+    "Wolverhampton Wanderers v Celta Vigo, 7 August 2021"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "fabiosilva",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "1285 x 2576: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:58:02.768Z"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "Q563881",
+ "name": "Pajtim Kasami",
+ "era": "stopped in 2015 or later",
+ "rank": 5580,
+ "category": "Pajtim Kasami",
+ "categoriesOnRecord": [
+  "Pajtim Kasami"
+ ],
+ "p18": [
+  "Pajtim Kasami.jpg",
+  "Pajtim Kasami 2016.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Pajtim Kasami"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "AUT vs. SUI 2015-11-17 (221).jpg",
+   "a joining word",
+   "vs."
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Pajtim Kasami 2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pajtim_Kasami_2016.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Pajtim_Kasami_2016.jpg/500px-Pajtim_Kasami_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 685,
+    "original": false
+   },
+   "original": {
+    "w": 2268,
+    "h": 3108,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Pajtim_Kasami_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Nottingham Forest F.C.",
+   "date": "2016-08-08 17:55:18",
+   "object": "Pajtim Kasami 2016",
+   "desc": "Pajtim Kasami in Nottingham Forest kit, 2016",
+   "cats": [
+    "Pajtim Kasami"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Pajtim Kasami"
+    ]
+   ],
+   "photoKey": "pajtimkasami2016",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2016, after he was 15",
+    "2268 x 3108: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:57:04.773Z"
+}

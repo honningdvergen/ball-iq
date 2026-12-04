@@ -1,0 +1,174 @@
+{
+ "id": "Q27174724",
+ "name": "Hamza Mendyl",
+ "era": "playing now",
+ "rank": 5663,
+ "category": "Hamza Mendyl",
+ "categoriesOnRecord": [
+  "Hamza Mendyl"
+ ],
+ "p18": [
+  "Hamza Mendyl.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Hamza Mendyl"
+   ],
+   "files": 5,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 5,
+ "someoneElse": [
+  [
+   "Anders Dreyer spelend voor Anderlecht in 2024.jpg",
+   "another player's whole name",
+   "anders dreyer"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hamza Mendyl (LOSC).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamza_Mendyl_(LOSC).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hamza_Mendyl_%28LOSC%29.jpg/500px-Hamza_Mendyl_%28LOSC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 856,
+    "original": false
+   },
+   "original": {
+    "w": 735,
+    "h": 1259,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hamza_Mendyl_%28LOSC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Liondartois",
+   "date": "2018-02-03 17:39:07",
+   "object": "Hamza Mendyl (LOSC)",
+   "desc": "Hamza Mendyl (LOSC)",
+   "cats": [
+    "Hamza Mendyl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamza Mendyl"
+    ]
+   ],
+   "photoKey": "hamzamendyllosc",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamza Mendyl\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "735 x 1259: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Loco-Shal04 (4).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Shal04_(4).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Loco-Shal04_%284%29.jpg/500px-Loco-Shal04_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 572,
+    "original": false
+   },
+   "original": {
+    "w": 659,
+    "h": 754,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Loco-Shal04_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-04 20:32:51",
+   "object": "Loco-Shal04 (4)",
+   "desc": "Hamza Mendyl",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Schalke 04, 3 October 2018",
+    "Hamza Mendyl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamza Mendyl"
+    ]
+   ],
+   "photoKey": "locoshal044",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamza Mendyl\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "659 x 754: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Loco-Shal04 (10).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Loco-Shal04_(10).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Loco-Shal04_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 481,
+    "h": 934,
+    "original": true
+   },
+   "original": {
+    "w": 481,
+    "h": 934,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Loco-Shal04_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Антон Зайцев",
+   "date": "2018-10-04 20:30:58",
+   "object": "Loco-Shal04 (10)",
+   "desc": "Hamza Mendyl",
+   "cats": [
+    "FC Lokomotiv Moscow vs. FC Schalke 04, 3 October 2018",
+    "Hamza Mendyl"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Hamza Mendyl"
+    ]
+   ],
+   "photoKey": "locoshal0410",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Hamza Mendyl\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "481 x 934: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:57:30.767Z"
+}

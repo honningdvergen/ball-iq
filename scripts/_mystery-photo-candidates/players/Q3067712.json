@@ -1,0 +1,144 @@
+{
+ "id": "Q3067712",
+ "name": "Fayçal Fajr",
+ "era": "playing now",
+ "rank": 5800,
+ "category": "Fayçal Fajr",
+ "categoriesOnRecord": [
+  "Fayçal Fajr"
+ ],
+ "p18": [
+  "Spain vs Morocco (26) (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fayçal Fajr"
+   ],
+   "files": 6,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 6,
+ "someoneElse": [
+  [
+   "Spain vs Morocco (24).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spain vs Morocco (26) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spain vs Morocco (26).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Spain vs Morocco (37).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Faycal-fajr.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Faycal-fajr.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Faycal-fajr.jpg/500px-Faycal-fajr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 627,
+    "original": false
+   },
+   "original": {
+    "w": 1420,
+    "h": 1780,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Faycal-fajr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Benoit-caen",
+   "date": "2011-07-19",
+   "object": "Faycal-fajr",
+   "desc": "Faycal-fajr lors de la présentation de l'équipe 2011-2012 du Stade Malherbe Caen",
+   "cats": [
+    "Fayçal Fajr"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fayçal Fajr"
+    ]
+   ],
+   "photoKey": "faycalfajr",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fayçal Fajr\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1420 x 1780: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Fayçal Fajr.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fay%C3%A7al_Fajr.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Fay%C3%A7al_Fajr.jpg/500px-Fay%C3%A7al_Fajr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 403,
+    "original": false
+   },
+   "original": {
+    "w": 1244,
+    "h": 1003,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Fay%C3%A7al_Fajr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Mjazick",
+   "date": "2015-12-08 14:58:19",
+   "object": "Fayçal Fajr",
+   "desc": "Fayçal Fajr",
+   "cats": [
+    "Fayçal Fajr",
+    "Number 19 on association football kits"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Fayçal Fajr"
+    ]
+   ],
+   "photoKey": "faycalfajr",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Fayçal Fajr\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "1244 x 1003: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:58:18.789Z"
+}

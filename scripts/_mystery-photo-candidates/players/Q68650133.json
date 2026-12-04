@@ -1,0 +1,111 @@
+{
+ "id": "Q68650133",
+ "name": "Evan Ferguson",
+ "era": "stopped in 2015 or later",
+ "rank": 5742,
+ "category": "Evan Ferguson",
+ "categoriesOnRecord": [
+  "Evan Ferguson"
+ ],
+ "p18": [
+  "Evan Ferguson YantsImages - Asatur Yesayants 626 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 2,
+  "file name: another player's last name": 2,
+  "description: another player's last name": 10,
+  "his whole name is not in its name or description": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Evan Ferguson"
+   ],
+   "files": 15,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 15,
+ "someoneElse": [
+  [
+   "Evan Ferguson (cropped) WWFC vs Brighton & Hove Albion 4.3.2022 (1).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Lallana, Tosin, Hooper, Lukic 02032024.jpg",
+   "another player's last name",
+   "lallana"
+  ],
+  [
+   "Ugochukwu Iwu, Evan Ferguson YantsImages - Asatur Yesayants 656.jpg",
+   "another player's last name",
+   "ugochukwu"
+  ],
+  [
+   "WWFC vs Brighton & Hove Albion 4.3.2022 (1).jpg",
+   "a joining word",
+   "vs"
+  ]
+ ],
+ "doubts": [
+  [
+   "Erik Piloyan, Evan Ferguson YantsImages - Asatur Yesayants 675.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Erik Piloyan, Evan Ferguson YantsImages - Asatur Yesayants 676.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson YantsImages - Asatur Yesayants 626 (cropped).jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson, Henri Avagyan YantsImages - Asatur Yesayants 678.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson, Henri Avagyan YantsImages - Asatur Yesayants 679.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson, Henri Avagyan YantsImages - Asatur Yesayants 680.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Evan Ferguson, Henri Avagyan YantsImages - Asatur Yesayants 681.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Henri Avagyan, Sergei Muradian, Evan Ferguson YantsImages - Asatur Yesayants 658.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Tigran Barseghyan, Evan Ferguson YantsImages - Asatur Yesayants 626.jpg",
+   "description: another player's last name",
+   "dublin"
+  ],
+  [
+   "Tigran Barseghyan, Evan Ferguson YantsImages - Asatur Yesayants 627.jpg",
+   "description: another player's last name",
+   "dublin"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:58:06.839Z"
+}

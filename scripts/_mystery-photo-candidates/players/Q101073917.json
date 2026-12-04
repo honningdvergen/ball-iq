@@ -1,0 +1,165 @@
+{
+ "id": "Q101073917",
+ "name": "Arsen Zakharyan",
+ "era": "everyone else",
+ "rank": 5831,
+ "category": "Arsen Zakharyan",
+ "categoriesOnRecord": [
+  "Arsen Zakharyan"
+ ],
+ "p18": [
+  "Arsen Zakharyan 2020.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Arsen Zakharyan"
+   ],
+   "files": 17,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 17,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Arsen Zakharyan 2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsen_Zakharyan_2020.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arsen_Zakharyan_2020.jpg/500px-Arsen_Zakharyan_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 526,
+    "original": false
+   },
+   "original": {
+    "w": 1213,
+    "h": 1275,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Arsen_Zakharyan_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ФК \"Динамо\" Москва",
+   "date": "2020-09-13",
+   "object": "Arsen Zakharyan 2020",
+   "desc": "Arsen Zakharyan with FC Dynamo Moscow before the game against FC Rubin Kazan.",
+   "cats": [
+    "Arsen Zakharyan"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Arsen Zakharyan"
+    ]
+   ],
+   "photoKey": "arsenzakharyan2020",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2020, after he was 15",
+    "1213 x 1275: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Arsen Zakharyan 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsen_Zakharyan_2021.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Arsen_Zakharyan_2021.jpg/500px-Arsen_Zakharyan_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 663,
+    "h": 995,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Arsen_Zakharyan_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "ФК \"Динамо\" Москва",
+   "date": "2021-05-16 00:03:33",
+   "object": "Arsen Zakharyan 2021",
+   "desc": "Арсен Захарян",
+   "cats": [
+    "Arsen Zakharyan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Arsen Zakharyan"
+    ]
+   ],
+   "photoKey": "arsenzakharyan2021",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Arsen Zakharyan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "663 x 995: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Arsen Zakharyan 2021 v Zenit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arsen_Zakharyan_2021_v_Zenit.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Arsen_Zakharyan_2021_v_Zenit.jpg/500px-Arsen_Zakharyan_2021_v_Zenit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 671,
+    "original": false
+   },
+   "original": {
+    "w": 601,
+    "h": 807,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Arsen_Zakharyan_2021_v_Zenit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Анна Нэсси",
+   "date": "2021-12-12",
+   "object": "Arsen Zakharyan 2021 v Zenit",
+   "desc": "Arsen Zakharyan with FC Dynamo Moscow in a game against FC Zenit Saint Petersburg.",
+   "cats": [
+    "Arsen Zakharyan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Arsen Zakharyan"
+    ]
+   ],
+   "photoKey": "arsenzakharyan2021vzenit",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Arsen Zakharyan\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "601 x 807: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:58:22.878Z"
+}

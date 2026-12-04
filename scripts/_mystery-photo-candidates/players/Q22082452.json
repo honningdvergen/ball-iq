@@ -1,0 +1,56 @@
+{
+ "id": "Q22082452",
+ "name": "Carles Pérez",
+ "era": "playing now",
+ "rank": 5654,
+ "category": "Carles Pérez",
+ "categoriesOnRecord": [
+  "Carles Pérez"
+ ],
+ "p18": [
+  "Barça Napoli 10 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: another player's last name": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Carles Pérez"
+   ],
+   "files": 4,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 4,
+ "someoneElse": [
+  [
+   "Barça Napoli 10 (cropped).jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça Napoli 10.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça Napoli 11.jpg",
+   "another player's last name",
+   "napoli"
+  ],
+  [
+   "Barça Napoli 13.jpg",
+   "another player's last name",
+   "napoli"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:57:07.836Z"
+}

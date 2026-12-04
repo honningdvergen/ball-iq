@@ -1,0 +1,131 @@
+{
+ "id": "Q91531",
+ "name": "Odysseas Vlachodimos",
+ "era": "playing now",
+ "rank": 5940,
+ "category": "Odisseas Vlachodimos",
+ "categoriesOnRecord": [
+  "Odisseas Vlachodimos"
+ ],
+ "p18": [
+  "Odisseas vlachodimos.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "under 400 px, or very wide": 1,
+  "his whole name is not in its name or description": 3
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Odisseas Vlachodimos"
+   ],
+   "files": 7,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 7,
+ "someoneElse": [
+  [
+   "Vlachodimos and Rathgeb 2013-07-26.JPG",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Odisseas vlachodimos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Odisseas_vlachodimos.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Odisseas_vlachodimos.jpg/500px-Odisseas_vlachodimos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 605,
+    "original": false
+   },
+   "original": {
+    "w": 1731,
+    "h": 2096,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Odisseas_vlachodimos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "jeollo von http://www.vfb-exklusiv.de",
+   "date": null,
+   "object": "Odisseas vlachodimos",
+   "desc": "Odisseas Vlachodimos beim Training der VfB- Profis. Aufgenommen von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Odisseas Vlachodimos"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Odisseas Vlachodimos"
+    ]
+   ],
+   "photoKey": "odisseasvlachodimos",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "undated",
+    "1731 x 2096: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Vlachodimos 2013-07-26.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vlachodimos_2013-07-26.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Vlachodimos_2013-07-26.jpg/500px-Vlachodimos_2013-07-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 667,
+    "original": false
+   },
+   "original": {
+    "w": 1092,
+    "h": 1456,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Vlachodimos_2013-07-26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Hobby-Fotograf2013",
+   "date": "26 July 2013 (according to Exif data)",
+   "object": "Vlachodimos 2013-07-26",
+   "desc": "Odisseas Vlachodimos during match of VfB Stuttgart II against SV Darmstadt 98",
+   "cats": [
+    "Odisseas Vlachodimos",
+    "VfB Stuttgart II - SV Darmstadt 98, 2013 July 26"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Odisseas Vlachodimos"
+    ]
+   ],
+   "photoKey": "vlachodimos20130726",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Odisseas Vlachodimos\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2013, after he was 15",
+    "1092 x 1456: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:59:08.827Z"
+}

@@ -1,0 +1,252 @@
+{
+ "id": "Q2319654",
+ "name": "Toni Šunjić",
+ "era": "playing now",
+ "rank": 5758,
+ "category": "Toni Šunjić",
+ "categoriesOnRecord": [
+  "Toni Šunjić"
+ ],
+ "p18": [
+  "Toni Šunjić 2017 (cropped).jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 5,
+  "his whole name is not in its name or description": 4
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Toni Šunjić"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Toni sunjic.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toni_sunjic.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Toni_sunjic.jpg/500px-Toni_sunjic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 597,
+    "original": false
+   },
+   "original": {
+    "w": 670,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Toni_sunjic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Jeollo von http://www.vfb-exklusiv.de",
+   "date": "2015-08-30",
+   "object": "Toni sunjic",
+   "desc": "Toni Sunjic bei seinem ersten öffentlichen VfB-Training. Bild von http://www.vfb-exklusiv.de",
+   "cats": [
+    "Toni Šunjić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Toni Šunjić"
+    ]
+   ],
+   "photoKey": "tonisunjic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Toni Šunjić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "670 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Toni Šunjić.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toni_%C5%A0unji%C4%87.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Toni_%C5%A0unji%C4%87.jpg/500px-Toni_%C5%A0unji%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 749,
+    "original": false
+   },
+   "original": {
+    "w": 510,
+    "h": 764,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Toni_%C5%A0unji%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Екатерина Лаут",
+   "date": "2017-12-09 00:27:05",
+   "object": "Toni Šunjić",
+   "desc": "«Динамо» покинуло зону вылета",
+   "cats": [
+    "Toni Šunjić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Toni Šunjić"
+    ]
+   ],
+   "photoKey": "tonisunjic",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Toni Šunjić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "510 x 764: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Toni Šunjić 2014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toni_%C5%A0unji%C4%87_2014.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Toni_%C5%A0unji%C4%87_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 417,
+    "h": 476,
+    "original": true
+   },
+   "original": {
+    "w": 417,
+    "h": 476,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Toni_%C5%A0unji%C4%87_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Голубович Дмитрий",
+   "date": "2014-10-18",
+   "object": "Toni Šunjić 2014",
+   "desc": "Toni Šunjić playing for FC Kuban Krasnodar against CSKA Moscow on 18 October 2014.",
+   "cats": [
+    "Toni Šunjić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Toni Šunjić"
+    ]
+   ],
+   "photoKey": "tonisunjic2014",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Toni Šunjić\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "417 x 476: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "Rostov-DM18 (15).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rostov-DM18_(15).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rostov-DM18_%2815%29.jpg/500px-Rostov-DM18_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 645,
+    "original": false
+   },
+   "original": {
+    "w": 754,
+    "h": 973,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Rostov-DM18_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Артем Гусев",
+   "date": "2018-11-11 11:14:10",
+   "object": "Rostov-DM18 (15)",
+   "desc": "Toni Šunjić",
+   "cats": [
+    "FC Rostov vs. FC Dynamo Moscow, 10 November 2018",
+    "Toni Šunjić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Toni Šunjić"
+    ]
+   ],
+   "photoKey": "rostovdm1815",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Toni Šunjić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "754 x 973: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "Spartak-Kuban (8).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-Kuban_(8).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Spartak-Kuban_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 402,
+    "h": 656,
+    "original": true
+   },
+   "original": {
+    "w": 402,
+    "h": 656,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Spartak-Kuban_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Владислав Федченко",
+   "date": "2014-11-04 22:22:03",
+   "object": "Spartak-Kuban (8)",
+   "desc": "Toni Šunjić",
+   "cats": [
+    "Toni Šunjić"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Toni Šunjić"
+    ]
+   ],
+   "photoKey": "spartakkuban8",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Toni Šunjić\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2014, after he was 15",
+    "402 x 656: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 5,
+ "at": "2026-12-03T23:58:15.039Z"
+}

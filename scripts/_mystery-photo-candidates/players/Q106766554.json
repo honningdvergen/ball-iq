@@ -1,0 +1,44 @@
+{
+ "id": "Q106766554",
+ "name": "Castello Lukeba",
+ "era": "playing now",
+ "rank": 5833,
+ "category": "Castello Lukeba",
+ "categoriesOnRecord": [
+  "Castello Lukeba"
+ ],
+ "p18": [
+  "Castello Lukeba in 2022.png"
+ ],
+ "removed": {
+  "not a picture": 1,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 5,
+  "its text names another player": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Castello Lukeba"
+   ],
+   "files": 9,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 9,
+ "doubts": [
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC IMG 6155.jpg",
+   "its text names another player",
+   "\"erling haaland\""
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:58:32.786Z"
+}

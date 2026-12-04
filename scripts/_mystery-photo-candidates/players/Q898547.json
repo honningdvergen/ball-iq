@@ -1,0 +1,121 @@
+{
+ "id": "Q898547",
+ "name": "Branimir Hrgota",
+ "era": "playing now",
+ "rank": 6177,
+ "category": "Branimir Hrgota",
+ "categoriesOnRecord": [
+  "Branimir Hrgota"
+ ],
+ "p18": [
+  "Hrgotabmg.JPG"
+ ],
+ "removed": {
+  "licence or author": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Branimir Hrgota"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Hrgota1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hrgota1.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Hrgota1.jpg/500px-Hrgota1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 512,
+    "original": false
+   },
+   "original": {
+    "w": 3355,
+    "h": 3434,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Hrgota1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Heynckesjupp",
+   "date": "2015-05-09 15:04:05",
+   "object": "Hrgota1",
+   "desc": "Branimir Hrgota",
+   "cats": [
+    "Branimir Hrgota"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Branimir Hrgota"
+    ]
+   ],
+   "photoKey": "hrgota1",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Branimir Hrgota\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "3355 x 3434: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Hrgota 2015.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Hrgota_2015.png",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Hrgota_2015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 443,
+    "h": 499,
+    "original": true
+   },
+   "original": {
+    "w": 443,
+    "h": 499,
+    "mime": "image/png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Hrgota_2015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Heynckesjupp",
+   "date": "2015-05-09",
+   "object": "Hrgota 2015",
+   "desc": "Branimir Hrgota 2015",
+   "cats": [
+    "Branimir Hrgota"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Branimir Hrgota"
+    ]
+   ],
+   "photoKey": "hrgota2015",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Branimir Hrgota\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "443 x 499: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-04T00:00:06.809Z"
+}

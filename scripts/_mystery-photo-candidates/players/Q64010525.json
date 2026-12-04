@@ -1,0 +1,63 @@
+{
+ "id": "Q64010525",
+ "name": "Aaron Hickey",
+ "era": "playing now",
+ "rank": 5735,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "Aaron Hickey (2026).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Aaron Hickey (2026).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aaron_Hickey_(2026).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Aaron_Hickey_%282026%29.jpg/500px-Aaron_Hickey_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 666,
+    "original": false
+   },
+   "original": {
+    "w": 715,
+    "h": 953,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Aaron_Hickey_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-06 16:38:53",
+   "object": "Aaron Hickey (2026)",
+   "desc": "Aaron Hickey during Scotland v Bolivia on June 6, 2026",
+   "cats": [
+    "Aaron Hickey",
+    "Scotland v Bolivia, 6 June 2026"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "aaronhickey2026",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "715 x 953: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:57:54.853Z"
+}

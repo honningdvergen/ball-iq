@@ -1,0 +1,41 @@
+{
+ "id": "Q26475869",
+ "name": "Fran Beltrán",
+ "era": "everyone else",
+ "rank": 6142,
+ "category": "Fran Beltrán",
+ "categoriesOnRecord": [
+  "Fran Beltrán"
+ ],
+ "p18": [
+  "“Siempre hay que soñar y vuestras gestas nos hacen ir soñando, soñando, soñando…” 01 (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Fran Beltrán"
+   ],
+   "files": 1,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 1,
+ "someoneElse": [
+  [
+   "“Siempre hay que soñar y vuestras gestas nos hacen ir soñando, soñando, soñando…” 01 (cropped).jpg",
+   "a joining word",
+   "y"
+  ]
+ ],
+ "candidates": [],
+ "measuredOnMac": 0,
+ "at": "2026-12-03T23:59:45.845Z"
+}

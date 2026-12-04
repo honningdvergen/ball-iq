@@ -1,0 +1,725 @@
+{
+ "id": "Q60147292",
+ "name": "Mohamed Simakan",
+ "era": "playing now",
+ "rank": 5731,
+ "category": "Mohamed Simakan",
+ "categoriesOnRecord": [
+  "Mohamed Simakan"
+ ],
+ "p18": [
+  "2022 Mohamed Simakan.jpg"
+ ],
+ "removed": {
+  "a scene, by its name": 4,
+  "not a picture": 1,
+  "file name: another player's last name": 17,
+  "under 400 px, or very wide": 1,
+  "a scene, by its text": 20,
+  "description: another player's last name": 1,
+  "its text names another player": 11,
+  "his whole name is not in its name or description": 1,
+  "also in another person's category": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Mohamed Simakan"
+   ],
+   "files": 69,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 69,
+ "someoneElse": [
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 0.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 10.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 12.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025 20.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 10.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 11.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 13.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 14.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 15.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 2.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 28.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 3.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 39.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 4.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 40.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 51.jpg",
+   "another player's last name",
+   "march"
+  ],
+  [
+   "Esteghlal F.C. v Al Nassr FC, 3 March 2025 Mehr 6.jpg",
+   "another player's last name",
+   "march"
+  ]
+ ],
+ "doubts": [
+  [
+   "Mohamed Simakan Al-Nassr 2025 2 (cropped).jpg",
+   "description: another player's last name",
+   "march"
+  ],
+  [
+   "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1739 by Stepro.jpg",
+   "its text names another player",
+   "\"dominik szoboszlai\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2828 by Stepro.jpg",
+   "its text names another player",
+   "\"ruben dias\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2841 by Stepro.jpg",
+   "its text names another player",
+   "\"dominik szoboszlai\""
+  ],
+  [
+   "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2845 by Stepro.jpg",
+   "its text names another player",
+   "\"dominik szoboszlai\""
+  ],
+  [
+   "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3288 by Stepro.jpg",
+   "its text names another player",
+   "\"alphonso davies\""
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2667.jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Joško Gvardiol in 2023\")"
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2680.jpg",
+   "its text names another player",
+   "\"jack grealish\""
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2724.jpg",
+   "its text names another player",
+   "\"phil foden\""
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2732.jpg",
+   "its text names another player",
+   "\"jack grealish\""
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2733.jpg",
+   "its text names another player",
+   "\"jack grealish\""
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC IMG 6150.jpg",
+   "its text names another player",
+   "\"emil forsberg\""
+  ],
+  [
+   "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC IMG 6169.jpg",
+   "its text names another player",
+   "\"jeremy doku\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1725 by Stepro-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro-2.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro-2.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1725 by Stepro-2",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Mohamed Simakan (RB Leipzig, 2); Porträt, Einzelbild",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1725bystepro2",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1725 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1725_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1725 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Mohamed Simakan (RB Leipzig, 2); Porträt, Einzelbild",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1725bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2741 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2741_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2741_by_Stepro.jpg/500px-2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2741_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 500,
+    "original": false
+   },
+   "original": {
+    "w": 2738,
+    "h": 2738,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2741_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2741 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Mohamed Simakan (RB Leipzig, 2)",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20211207fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2741bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "2738 x 2738: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 4,
+   "file": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3254 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022-07-30_Fu%C3%9Fball,_M%C3%A4nner,_DFL-Supercup,_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3254_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3254_by_Stepro.jpg/500px-2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3254_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 2160,
+    "h": 3240,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/2022-07-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_DFL-Supercup%2C_RB_Leipzig_-_FC_Bayern_M%C3%BCnchen_1DX_3254_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2022-07-30",
+   "object": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3254 by Stepro",
+   "desc": "Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München: Mohamed Simakan (RB Leipzig, 2); Freisteller, Einzelbild, Aktion, action",
+   "cats": [
+    "2022-07-30 DFL-Supercup RB Leipzig - FC Bayern München",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20220730fussballmannerdflsupercuprbleipzigfcbayernmunchen1dx3254bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2022, after he was 15",
+    "2160 x 3240: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 5,
+   "file": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2740 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2740_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2740_by_Stepro.jpg/500px-2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2740_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2740_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2740 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Mohamed Simakan (RB Leipzig, 2)",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20211207fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2740bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 6,
+   "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2712.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2712.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2712.jpg/500px-2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-10-04",
+   "object": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2712",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Mohamed Simakan (RB Leipzig, 2)",
+   "cats": [
+    "2023-10-04 CL RB Leipzig - Manchester City",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20231004fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2712",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 7,
+   "file": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2713.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-10-04_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2713.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2713.jpg/500px-2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2713.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3240,
+    "h": 2160,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/2023-10-04_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2713.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2023-10-04",
+   "object": "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2713",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Mohamed Simakan (RB Leipzig, 2)",
+   "cats": [
+    "2023-10-04 CL RB Leipzig - Manchester City",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20231004fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2713",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2023, after he was 15",
+    "3240 x 2160: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 8,
+   "file": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1581 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-11-06_Fu%C3%9Fball,_M%C3%A4nner,_1._Bundesliga,_RB_Leipzig_-_Borussia_Dortmund_1DX_1581_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1581_by_Stepro.jpg/500px-2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1581_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2021-11-06_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Borussia_Dortmund_1DX_1581_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-11-06",
+   "object": "2021-11-06 Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund 1DX 1581 by Stepro",
+   "desc": "Fußball, Männer, 1. Bundesliga, RB Leipzig - Borussia Dortmund: Mohamed Simakan (RB Leipzig, 2)",
+   "cats": [
+    "2021-22 Bundesliga Match RB Leipzig - Borussia Dortmund",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20211106fussballmanner1bundesligarbleipzigborussiadortmund1dx1581bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 9,
+   "file": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2747 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2747_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2747_by_Stepro.jpg/500px-2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2747_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2747_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2747 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Mohamed Simakan (RB Leipzig, 2)",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20211207fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2747bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 10,
+   "file": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2817 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2817_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2817_by_Stepro.jpg/500px-2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2817_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2817_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2817 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Mohamed Simakan (RB Leipzig, 2) am Boden",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20211207fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2817bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 11,
+   "file": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2819 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2819_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2819_by_Stepro.jpg/500px-2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2819_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2819_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2819 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Mohamed Simakan (RB Leipzig, 2) am Boden",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20211207fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2819bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 12,
+   "file": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2821 by Stepro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-12-07_Fu%C3%9Fball,_M%C3%A4nner,_UEFA_Champions_League,_RB_Leipzig_-_Manchester_City_FC_1DX_2821_by_Stepro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2821_by_Stepro.jpg/500px-2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2821_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 3354,
+    "h": 2236,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/2021-12-07_Fu%C3%9Fball%2C_M%C3%A4nner%2C_UEFA_Champions_League%2C_RB_Leipzig_-_Manchester_City_FC_1DX_2821_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Steffen Prößdorf",
+   "date": "2021-12-07",
+   "object": "2021-12-07 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2821 by Stepro",
+   "desc": "Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC: Mohamed Simakan (RB Leipzig, 2) am Boden",
+   "cats": [
+    "2021-22 CL Match RB Leipzig - Manchester City FC",
+    "Mohamed Simakan"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Mohamed Simakan"
+    ]
+   ],
+   "photoKey": "20211207fussballmanneruefachampionsleaguerbleipzigmanchestercityfc1dx2821bystepro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Mohamed Simakan\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2021, after he was 15",
+    "3354 x 2236: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 12,
+ "at": "2026-12-03T23:57:50.868Z"
+}

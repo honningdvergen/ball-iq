@@ -1,0 +1,63 @@
+{
+ "id": "Q20492429",
+ "name": "Yeray Álvarez",
+ "era": "playing now",
+ "rank": 5622,
+ "category": null,
+ "categoriesOnRecord": [],
+ "p18": [
+  "SM-AB 2018 (15).jpg"
+ ],
+ "removed": {},
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [],
+ "capped": false,
+ "listed": 1,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "SM-AB 2018 (15).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SM-AB_2018_(15).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/SM-AB_2018_%2815%29.jpg/500px-SM-AB_2018_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 808,
+    "original": false
+   },
+   "original": {
+    "w": 619,
+    "h": 1000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/SM-AB_2018_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2018-02-22 22:29:36",
+   "object": "SM-AB 2018 (15)",
+   "desc": "Yeray Álvarez",
+   "cats": [
+    "Spartak Moscow VS. Athletic 15 February 2018",
+    "Yeray Álvarez"
+   ],
+   "how": "P18",
+   "paths": [],
+   "photoKey": "smab201815",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "619 x 1000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:57:06.732Z"
+}

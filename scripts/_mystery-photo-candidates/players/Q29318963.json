@@ -1,0 +1,202 @@
+{
+ "id": "Q29318963",
+ "name": "Gabriel Gudmundsson",
+ "era": "playing now",
+ "rank": 6153,
+ "category": "Gabriel Gudmundsson",
+ "categoriesOnRecord": [
+  "Gabriel Gudmundsson"
+ ],
+ "p18": [
+  "Gabriel Gudmundsson (Sweden vs Moldova, 12 October 2023) (cropped).jpg",
+  "Gabriel Gudmundsson France v Sweden 6.30.26-046.jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's last name": 2,
+  "under 400 px, or very wide": 2,
+  "his whole name is not in its name or description": 12
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Gabriel Gudmundsson"
+   ],
+   "files": 23,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 23,
+ "someoneElse": [
+  [
+   "Gabriel Gudmundsson (Sweden vs Moldova, 12 October 2023) (cropped).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gabriel Gudmundsson (Sweden vs Moldova, 12 October 2023).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gabriel Gudmundsson and Lukas Nmecha 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "Gabriel Gudmundsson and Lukas Nmecha 13092025 (2).jpg",
+   "a joining word",
+   "and"
+  ],
+  [
+   "RC Lens - Lille OSC (08-10-2023) 4.jpg",
+   "another player's last name",
+   "lens"
+  ],
+  [
+   "RC Lens - Lille OSC (17-09-2021) 11.jpg",
+   "another player's last name",
+   "lens"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Gabriel Gudmundsson France v Sweden 6.30.26-046.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Gudmundsson_France_v_Sweden_6.30.26-046.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Gabriel_Gudmundsson_France_v_Sweden_6.30.26-046.jpg/500px-Gabriel_Gudmundsson_France_v_Sweden_6.30.26-046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Gabriel_Gudmundsson_France_v_Sweden_6.30.26-046.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-30 16:34:09",
+   "object": "Gabriel Gudmundsson France v Sweden 6.30.26-046",
+   "desc": "Gabriel Gudmundsson during France v Sweden at the 2026 FIFA World Cup",
+   "cats": [
+    "Gabriel Gudmundsson",
+    "WikiPortraits at 2026 FIFA World Cup (France v Sweden, 30 June 2026)"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Gabriel Gudmundsson"
+    ]
+   ],
+   "photoKey": "gabrielgudmundssonfrancevsweden63026046",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Gabriel Gudmundsson France v Sweden 6.30.26-045.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Gudmundsson_France_v_Sweden_6.30.26-045.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Gabriel_Gudmundsson_France_v_Sweden_6.30.26-045.jpg/500px-Gabriel_Gudmundsson_France_v_Sweden_6.30.26-045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 750,
+    "original": false
+   },
+   "original": {
+    "w": 3333,
+    "h": 5000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Gabriel_Gudmundsson_France_v_Sweden_6.30.26-045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Bryan Berlin",
+   "date": "2026-06-30 16:34:09",
+   "object": "Gabriel Gudmundsson France v Sweden 6.30.26-045",
+   "desc": "Gabriel Gudmundsson during France v Sweden at the 2026 FIFA World Cup",
+   "cats": [
+    "Gabriel Gudmundsson",
+    "WikiPortraits at 2026 FIFA World Cup (France v Sweden, 30 June 2026)"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Gudmundsson"
+    ]
+   ],
+   "photoKey": "gabrielgudmundssonfrancevsweden63026045",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Gudmundsson\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "3333 x 5000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "GabrielGudmundsson2019.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GabrielGudmundsson2019.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/GabrielGudmundsson2019.jpg/500px-GabrielGudmundsson2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 443,
+    "original": false
+   },
+   "original": {
+    "w": 1845,
+    "h": 1634,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/GabrielGudmundsson2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Rickazio",
+   "date": "2019-07-28 16:00:01",
+   "object": "GabrielGudmundsson2019",
+   "desc": "Gabriel Gudmundsson at FC Groningen",
+   "cats": [
+    "Gabriel Gudmundsson"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Gabriel Gudmundsson"
+    ]
+   ],
+   "photoKey": "gabrielgudmundsson2019",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Gabriel Gudmundsson\"",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1845 x 1634: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-04T00:00:02.964Z"
+}

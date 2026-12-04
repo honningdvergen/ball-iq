@@ -1,0 +1,305 @@
+{
+ "id": "Q20994432",
+ "name": "Yangel Herrera",
+ "era": "playing now",
+ "rank": 6127,
+ "category": "Yangel Herrera",
+ "categoriesOnRecord": [
+  "Yangel Herrera"
+ ],
+ "p18": [
+  "Yangel Herrera (cropped).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 4,
+  "file name: another player's whole name": 7,
+  "file name: another player's last name": 13,
+  "also in another person's category": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 13
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Yangel Herrera"
+   ],
+   "files": 42,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 42,
+ "someoneElse": [
+  [
+   "ECUADOR vs VENEZUELA SUDAMERICANO SUB 20 (31865362963).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR vs VENEZUELA SUDAMERICANO SUB 20 (32298515380).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "ECUADOR vs VENEZUELA SUDAMERICANO SUB 20 (32636950806).jpg",
+   "a joining word",
+   "vs"
+  ],
+  [
+   "Gyasi Zardes & Yangel Herrera.jpg",
+   "a joining word",
+   "&"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Jefferson Savarino, Tomás Rincón (51170570858).jpg",
+   "another player's whole name",
+   "tomas rincon"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Jefferson Savarino, Tomás Rincón (51171126914).jpg",
+   "another player's whole name",
+   "tomas rincon"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Jefferson Savarino, Yangel Herrera, Jhon Chancellor (51171088489).jpg",
+   "another player's last name",
+   "jefferson"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Jefferson Savarino, Yangel Herrera, Jhon Chancellor (51171395650).jpg",
+   "another player's last name",
+   "jefferson"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Nick Lima (51169617737).jpg",
+   "another player's last name",
+   "lima"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Nick Lima (51171381785).jpg",
+   "another player's last name",
+   "lima"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Paul Arriola, Ronald Hernández (51170240861).jpg",
+   "another player's last name",
+   "paul"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Paul Arriola, Ronald Hernández (51170469848).jpg",
+   "another player's last name",
+   "paul"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Paul Arriola, Ronald Hernández (51171026559).jpg",
+   "another player's last name",
+   "paul"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Salomón Rondón, Roberto Rosales, Junior Moreno, Jefferson Savarino, Yangel Herrera (51169633652).jpg",
+   "another player's whole name",
+   "salomon rondon"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Salomón Rondón, Roberto Rosales, Junior Moreno, Jefferson Savarino, Yangel Herrera (51171397490).jpg",
+   "another player's whole name",
+   "salomon rondon"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Tyler Boyd, Nick Lima (51170504168).jpg",
+   "another player's last name",
+   "boyd"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Tyler Boyd, Nick Lima, Cristian Roldan (51170275881).jpg",
+   "another player's whole name",
+   "cristian roldan"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Yangel Herrera, Jefferson Savarino (51171126459).jpg",
+   "another player's last name",
+   "jefferson"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Yangel Herrera, Jefferson Savarino (51171434935).jpg",
+   "another player's last name",
+   "jefferson"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Yangel Herrera, Jhon Chancellor, Jhon Murillo (51170533518).jpg",
+   "another player's last name",
+   "murillo"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Yangel Herrera, Jhon Chancellor, Jhon Murillo (51171398005).jpg",
+   "another player's last name",
+   "murillo"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Yangel Herrera, Jozy Altidore, Jhon Chancellor (51169580147).jpg",
+   "another player's whole name",
+   "jozy altidore"
+  ],
+  [
+   "USAvVEN 2019-06-09 - Yangel Herrera, Jozy Altidore, Jhon Chancellor (51170480083).jpg",
+   "another player's whole name",
+   "jozy altidore"
+  ],
+  [
+   "Yangel Clemente Herrera Ravelo.jpg",
+   "another player's last name",
+   "clemente"
+  ]
+ ],
+ "doubts": [
+  [
+   "USAvVEN 2019-06-09 - Yangel Herrera (51171378475).jpg",
+   "also in another person's category",
+   "also in a category of another player (\"Matt Miazga in 2019\")"
+  ],
+  [
+   "Yangel Herrera 2017.jpg",
+   "description: another player's last name",
+   "ayala"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Yangel Herrera (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yangel_Herrera_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Yangel_Herrera_%28cropped%29.jpg/500px-Yangel_Herrera_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 576,
+    "original": false
+   },
+   "original": {
+    "w": 1893,
+    "h": 2179,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Yangel_Herrera_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Jamie Smed",
+   "date": "2019-06-09 14:45:34",
+   "object": "Yangel Herrera (cropped)",
+   "desc": "Gyasi Zardes Yangel Herrera playing for their respective national teams (the United States and Venezuela) on June 6, 2019.",
+   "cats": [
+    "Yangel Herrera"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Yangel Herrera"
+    ]
+   ],
+   "photoKey": "yangelherrera",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "1893 x 2179: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "USAvVEN 2019-06-09 - Yangel Herrera (51170454133).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:USAvVEN_2019-06-09_-_Yangel_Herrera_(51170454133).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/USAvVEN_2019-06-09_-_Yangel_Herrera_%2851170454133%29.jpg/500px-USAvVEN_2019-06-09_-_Yangel_Herrera_%2851170454133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/USAvVEN_2019-06-09_-_Yangel_Herrera_%2851170454133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hayden Schiff from Cincinnati, USA",
+   "date": "2019-06-09 15:25",
+   "object": "USAvVEN 2019-06-09 - Yangel Herrera (51170454133)",
+   "desc": "Taken at an international friendly men's soccer match between the United States and Venezuela at Nippert Stadium in Cincinnati, USA on June 9, 2019",
+   "cats": [
+    "United States vs. Venezuela, 2019-06-09",
+    "Yangel Herrera"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yangel Herrera"
+    ]
+   ],
+   "photoKey": "usavven20190609yangelherrera51170454133",
+   "photoNumber": "51170454133",
+   "passed": [
+    "in his own category \"Yangel Herrera\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "6000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "USAvVEN 2019-06-09 - Yangel Herrera (51171354100).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:USAvVEN_2019-06-09_-_Yangel_Herrera_(51171354100).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/USAvVEN_2019-06-09_-_Yangel_Herrera_%2851171354100%29.jpg/500px-USAvVEN_2019-06-09_-_Yangel_Herrera_%2851171354100%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 6000,
+    "h": 4000,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/USAvVEN_2019-06-09_-_Yangel_Herrera_%2851171354100%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Hayden Schiff from Cincinnati, USA",
+   "date": "2019-06-09 15:25",
+   "object": "USAvVEN 2019-06-09 - Yangel Herrera (51171354100)",
+   "desc": "Taken at an international friendly men's soccer match between the United States and Venezuela at Nippert Stadium in Cincinnati, USA on June 9, 2019",
+   "cats": [
+    "United States vs. Venezuela, 2019-06-09",
+    "Yangel Herrera"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Yangel Herrera"
+    ]
+   ],
+   "photoKey": "usavven20190609yangelherrera51171354100",
+   "photoNumber": "51171354100",
+   "passed": [
+    "in his own category \"Yangel Herrera\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2019, after he was 15",
+    "6000 x 4000: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 3,
+ "at": "2026-12-03T23:59:16.924Z"
+}

@@ -1,0 +1,97 @@
+{
+ "id": "Q28542599",
+ "name": "Sean Longstaff",
+ "era": "playing now",
+ "rank": 6150,
+ "category": "Sean Longstaff",
+ "categoriesOnRecord": [
+  "Sean Longstaff"
+ ],
+ "p18": [
+  "Sean Longstaff 2021-08-07 1.jpg",
+  "Sean Longstaff 13092025 (1).jpg"
+ ],
+ "removed": {
+  "file name: a joining word": 1,
+  "description: another player's last name": 1,
+  "his whole name is not in its name or description": 9,
+  "under 400 px, or very wide": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Sean Longstaff"
+   ],
+   "files": 14,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 14,
+ "someoneElse": [
+  [
+   "Anton Stach, Sean Longstaff and Ilia Gruev 13092025 (1).jpg",
+   "a joining word",
+   "and"
+  ]
+ ],
+ "doubts": [
+  [
+   "Sean Longstaff 2021-08-07 1.jpg",
+   "description: another player's last name",
+   "james"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Sean Longstaff 13092025 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sean_Longstaff_13092025_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Sean_Longstaff_13092025_%281%29.jpg/500px-Sean_Longstaff_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 895,
+    "original": false
+   },
+   "original": {
+    "w": 1014,
+    "h": 1816,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Sean_Longstaff_13092025_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2025-09-13 13:51:00",
+   "object": "Sean Longstaff 13092025 (1)",
+   "desc": "Sean Longstaff arriving at Craven Cottage prior to the match between Fulham and Leeds United.",
+   "cats": [
+    "Fulham v Leeds United, 13 September 2025",
+    "Sean Longstaff"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Sean Longstaff"
+    ]
+   ],
+   "photoKey": "seanlongstaff130920251",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1014 x 1816: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:59:58.826Z"
+}

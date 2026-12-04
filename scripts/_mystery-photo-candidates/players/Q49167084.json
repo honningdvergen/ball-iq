@@ -1,0 +1,121 @@
+{
+ "id": "Q49167084",
+ "name": "Miro Muheim",
+ "era": "playing now",
+ "rank": 5723,
+ "category": "Miro Muheim",
+ "categoriesOnRecord": [
+  "Miro Muheim"
+ ],
+ "p18": [
+  "2025-05-16 Hamburger SV Miro Muheim.jpg"
+ ],
+ "removed": {
+  "under 400 px, or very wide": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Miro Muheim"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "candidates": [
+  {
+   "order": 1,
+   "file": "2025-05-16 Hamburger SV Miro Muheim.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-05-16_Hamburger_SV_Miro_Muheim.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/2025-05-16_Hamburger_SV_Miro_Muheim.jpg/500px-2025-05-16_Hamburger_SV_Miro_Muheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 341,
+    "original": false
+   },
+   "original": {
+    "w": 4864,
+    "h": 3322,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/2025-05-16_Hamburger_SV_Miro_Muheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Lanthan2003",
+   "date": "2025-05-16 15:16:57",
+   "object": "2025-05-16 Hamburger SV Miro Muheim",
+   "desc": "Association football player Miro Muheim",
+   "cats": [
+    "Miro Muheim"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Miro Muheim"
+    ]
+   ],
+   "photoKey": "20250516hamburgersvmiromuheim",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "4864 x 3322: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "2025-05-16 Hamburger SV Miro Muheim (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-05-16_Hamburger_SV_Miro_Muheim_(cropped).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2025-05-16_Hamburger_SV_Miro_Muheim_%28cropped%29.jpg/500px-2025-05-16_Hamburger_SV_Miro_Muheim_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 778,
+    "original": false
+   },
+   "original": {
+    "w": 1595,
+    "h": 2482,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/2025-05-16_Hamburger_SV_Miro_Muheim_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 4.0",
+   "author": "Lanthan2003",
+   "date": "2025-05-16 15:16:57",
+   "object": "2025-05-16 Hamburger SV Miro Muheim (cropped)",
+   "desc": "Association football player Miro Muheim",
+   "cats": [
+    "Miro Muheim"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Miro Muheim"
+    ]
+   ],
+   "photoKey": "20250516hamburgersvmiromuheim",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Miro Muheim\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2025, after he was 15",
+    "1595 x 2482: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:57:40.756Z"
+}

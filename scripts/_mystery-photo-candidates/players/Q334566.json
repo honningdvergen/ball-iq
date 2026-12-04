@@ -1,0 +1,129 @@
+{
+ "id": "Q334566",
+ "name": "Guido Pizarro",
+ "era": "stopped in 2015 or later",
+ "rank": 5883,
+ "category": "Guido Pizarro",
+ "categoriesOnRecord": [
+  "Guido Pizarro"
+ ],
+ "p18": [
+  "Spartak-Sevilla (22).jpg"
+ ],
+ "removed": {
+  "description: another player's last name": 1
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Guido Pizarro"
+   ],
+   "files": 3,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 3,
+ "doubts": [
+  [
+   "UANL Tigres 2015.jpg",
+   "description: another player's last name",
+   "cesar"
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Spartak-Sevilla (22).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spartak-Sevilla_(22).jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Spartak-Sevilla_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 458,
+    "h": 779,
+    "original": true
+   },
+   "original": {
+    "w": 458,
+    "h": 779,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Spartak-Sevilla_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-10-18 20:45:18",
+   "object": "Spartak-Sevilla (22)",
+   "desc": "Guido Pizarro",
+   "cats": [
+    "Guido Pizarro",
+    "Spartak Moscow VS. Sevilla 17 October 2017"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Guido Pizarro"
+    ]
+   ],
+   "photoKey": "spartaksevilla22",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its description",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "458 x 779: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 2,
+   "file": "Guido Pizarro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guido_Pizarro.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Guido_Pizarro.jpg/500px-Guido_Pizarro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 1002,
+    "original": false
+   },
+   "original": {
+    "w": 657,
+    "h": 1317,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Guido_Pizarro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Agencia de Noticias ANDES",
+   "date": "2015-05-19 21:23:00",
+   "object": "Guido Pizarro",
+   "desc": "Argentine player Guido Pizarro",
+   "cats": [
+    "Guido Pizarro"
+   ],
+   "how": "category",
+   "paths": [
+    [
+     "Guido Pizarro"
+    ]
+   ],
+   "photoKey": "guidopizarro",
+   "photoNumber": null,
+   "passed": [
+    "in his own category \"Guido Pizarro\"",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2015, after he was 15",
+    "657 x 1317: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 2,
+ "at": "2026-12-03T23:59:04.825Z"
+}

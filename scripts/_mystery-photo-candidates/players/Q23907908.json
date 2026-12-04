@@ -1,0 +1,100 @@
+{
+ "id": "Q23907908",
+ "name": "Igor Zubeldia",
+ "era": "playing now",
+ "rank": 5656,
+ "category": "Igor Zubeldia",
+ "categoriesOnRecord": [
+  "Igor Zubeldia"
+ ],
+ "p18": [
+  "Igor Zubeldia 2018.jpg"
+ ],
+ "removed": {
+  "file name: another player's whole name": 1,
+  "his whole name is not in its name or description": 42,
+  "its text names another player": 2
+ },
+ "done": true,
+ "rules": 2,
+ "rulesHash": "23ef1b54bdd5",
+ "thumbWidth": 500,
+ "categoriesRead": [
+  {
+   "path": [
+    "Igor Zubeldia"
+   ],
+   "files": 46,
+   "skipped": []
+  }
+ ],
+ "capped": false,
+ "listed": 46,
+ "someoneElse": [
+  [
+   "Aritz Elustondo 2018.jpg",
+   "another player's whole name",
+   "aritz elustondo"
+  ]
+ ],
+ "doubts": [
+  [
+   "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03) 48.jpg",
+   "its text names another player",
+   "\"martin zubimendi\""
+  ],
+  [
+   "FC Salzburg gegen Real Sociedad (Championsleague Gruppe D 2023-10-03) 57.jpg",
+   "its text names another player",
+   "\"martin zubimendi\""
+  ]
+ ],
+ "candidates": [
+  {
+   "order": 1,
+   "file": "Igor Zubeldia 2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Igor_Zubeldia_2018.jpg",
+   "thumb": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Igor_Zubeldia_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 412,
+    "h": 519,
+    "original": true
+   },
+   "original": {
+    "w": 412,
+    "h": 519,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Igor_Zubeldia_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "Giovanni Batista Rodriguez from San Sebastian-Donostia, España",
+   "date": "2018-12-31 12:57",
+   "object": "Igor Zubeldia 2018",
+   "desc": "Entrenamiento Real Sociedad 31/12/18",
+   "cats": [
+    "Entrenamiento Real Sociedad 31/12/18",
+    "Igor Zubeldia"
+   ],
+   "how": "P18",
+   "paths": [
+    [
+     "Igor Zubeldia"
+    ]
+   ],
+   "photoKey": "igorzubeldia2018",
+   "photoNumber": null,
+   "passed": [
+    "his own Wikidata image (P18)",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2018, after he was 15",
+    "412 x 519: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  }
+ ],
+ "measuredOnMac": 1,
+ "at": "2026-12-03T23:57:14.882Z"
+}
