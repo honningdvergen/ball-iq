@@ -543,5 +543,18 @@
   "clean": 3,
   "best": "Andreas Köpke, Germany national football team (03).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q154856 filetype:bitmap filew:>499",
+  "found": 17,
+  "removed": {
+   "it depicts another player too": 1,
+   "already in his list, or already set aside there": 13,
+   "licence or author": 2,
+   "no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T22:48:42.390Z"
  }
 }

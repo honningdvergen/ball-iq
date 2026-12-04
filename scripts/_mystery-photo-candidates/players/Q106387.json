@@ -389,18 +389,59 @@
     "ok": false,
     "strike": "no standard-width thumbnail (only the original file)"
    }
+  },
+  {
+   "order": 6,
+   "file": "SK Rapid - Bayer Leverkusen, 25 October 2012 - 13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SK_Rapid_-_Bayer_Leverkusen,_25_October_2012_-_13.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/SK_Rapid_-_Bayer_Leverkusen%2C_25_October_2012_-_13.jpg/500px-SK_Rapid_-_Bayer_Leverkusen%2C_25_October_2012_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 333,
+    "original": false
+   },
+   "original": {
+    "w": 800,
+    "h": 533,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/SK_Rapid_-_Bayer_Leverkusen%2C_25_October_2012_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY 2.0",
+   "author": "Schwarz Johann",
+   "date": "2012-10-25 20:24:21",
+   "object": "SK Rapid - Bayer Leverkusen, 25 October 2012 - 13",
+   "desc": "SK Rapid - Bayer Leverkusen, 25 October 2012, Europa League, Group phase; 0-4",
+   "cats": [
+    "Mario Sonnleitner in 2012",
+    "SK Rapid - Bayer Leverkusen, 25 October 2012",
+    "Stefan Kießling"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "skrapidbayerleverkusen25october201213",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2012, after he was 15",
+    "800 x 533: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 5,
  "at": "2026-12-04T16:49:28.934Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:48:18.084Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 4,
-  "pass": 2,
-  "clean": 0,
-  "best": "Stefan-Kiessling.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q106387 filetype:bitmap filew:>499",
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T22:48:12.113Z"
  }
 }

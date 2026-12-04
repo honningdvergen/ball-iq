@@ -528,5 +528,15 @@
   "clean": 0,
   "best": "Ian Wright Eng Women 0 Czech Rep 0 11 10 2022-23 (52426854534).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "depicts": {
+  "version": 1,
+  "query": "haswbstatement:P180=Q312595 filetype:bitmap filew:>499",
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 6
+  },
+  "added": 0,
+  "at": "2026-12-04T22:47:19.254Z"
  }
 }

@@ -122,18 +122,106 @@
     "score": 53,
     "rank": 1
    }
+  },
+  {
+   "order": 2,
+   "file": "Spieler von Red Bull Juniors8.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spieler_von_Red_Bull_Juniors8.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Spieler_von_Red_Bull_Juniors8.jpg/500px-Spieler_von_Red_Bull_Juniors8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 531,
+    "original": false
+   },
+   "original": {
+    "w": 1688,
+    "h": 1792,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Spieler_von_Red_Bull_Juniors8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Werner100359",
+   "date": "2011-07-02",
+   "object": "Spieler von Red Bull Juniors8",
+   "desc": "Spieler von Red Bull Juniors",
+   "cats": [
+    "Domenik Schierl in 2011",
+    "FC Red Bull Salzburg Tag der offenen Tür 2011",
+    "Felix Adjei in 2011",
+    "Pascal Scheucher",
+    "Red Bull Juniors",
+    "Simon Handle",
+    "Stefan Savic in 2011"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "spielervonredbulljuniors8",
+   "photoNumber": null,
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2011, after he was 15",
+    "1688 x 1792: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
+  },
+  {
+   "order": 3,
+   "file": "Chelsea 1 Atletico Madrid 1 (37983492575).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chelsea_1_Atletico_Madrid_1_(37983492575).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chelsea_1_Atletico_Madrid_1_%2837983492575%29.jpg/500px-Chelsea_1_Atletico_Madrid_1_%2837983492575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 400,
+    "original": false
+   },
+   "original": {
+    "w": 1000,
+    "h": 800,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Chelsea_1_Atletico_Madrid_1_%2837983492575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 2.0",
+   "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+   "date": "Taken on 5 December 2017, 21:42",
+   "object": "Chelsea 1 Atletico Madrid 1 (37983492575)",
+   "desc": "5.12.17",
+   "cats": [
+    "Chelsea v Atletico Madrid, 5 December 2017",
+    "Number 4 on association football kits",
+    "Number 9 on association football kits",
+    "Photographs by Chelsea Debs in December 2017",
+    "Stefan Savić"
+   ],
+   "how": "commons depicts",
+   "paths": [],
+   "photoKey": "chelsea1atleticomadrid137983492575",
+   "photoNumber": "37983492575",
+   "passed": [
+    "tagged on Commons as depicting him (structured data, P180 = his Wikidata id), and no other player of the pool tagged; found outside his own category and the name searches",
+    "identity from the tag, not from a name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "1000 x 800: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T16:47:08.858Z",
- "faces": {
+ "depicts": {
   "version": 1,
-  "at": "2026-12-04T19:46:03.858Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 1,
-  "clean": 0,
-  "best": "Ros-che 25.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "query": "haswbstatement:P180=Q219884 filetype:bitmap filew:>499",
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 2,
+  "at": "2026-12-04T22:44:52.053Z"
  }
 }
