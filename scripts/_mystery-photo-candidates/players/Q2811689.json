@@ -297,5 +297,22 @@
   "clean": 0,
   "best": "Marcos Lopes (LOSC Lille).JPG",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marcos lopes\" filetype:bitmap filew:>499"
+  ],
+  "found": 38,
+  "removed": {
+   "already in his list, or already set aside there": 9,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "a scene, by its text": 1,
+   "art, by its text or categories": 12,
+   "outside his category: his whole name not in its file name or title": 14
+  },
+  "added": 0,
+  "at": "2026-12-04T07:04:12.702Z"
  }
 }

@@ -226,5 +226,23 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andrea conti\" filetype:bitmap filew:>499"
+  ],
+  "found": 38,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 14,
+   "licence or author": 2,
+   "outside his category: his whole name not in its file name or title": 3,
+   "art, by its text or categories": 13,
+   "outside his category: no date, or a date outside his playing years": 3,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T07:02:25.070Z"
  }
 }

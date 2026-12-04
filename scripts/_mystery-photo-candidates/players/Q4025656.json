@@ -75,6 +75,26 @@
    "Mecz towarzyski, Polska - KPS.jpg",
    "its text names another player",
    "\"arkadiusz milik\""
+  ],
+  [
+   "Лукаш Теодорчик - Lukasz Teodorczyk (16682968368).jpg",
+   "its text names another player",
+   "\"miguel veloso\""
+  ],
+  [
+   "Лукаш Теодорчик - Lukasz Teodorczyk (16663280537).jpg",
+   "its text names another player",
+   "\"miguel veloso\""
+  ],
+  [
+   "Лукаш Теодорчик - Lukasz Teodorczyk (16250617963).jpg",
+   "its text names another player",
+   "\"miguel veloso\""
+  ],
+  [
+   "Лукаш Теодорчик - Lukasz Teodorczyk (16870590195).jpg",
+   "its text names another player",
+   "\"miguel veloso\""
   ]
  ],
  "candidates": [
@@ -624,5 +644,21 @@
   "clean": 0,
   "best": "Łukasz Teodorczyk.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lukasz teodorczyk\" filetype:bitmap filew:>499"
+  ],
+  "found": 62,
+  "removed": {
+   "already in his list, or already set aside there": 15,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 34,
+   "under 400 px, or very wide": 8,
+   "its text names another player": 4
+  },
+  "added": 0,
+  "at": "2026-12-04T07:00:48.529Z"
  }
 }

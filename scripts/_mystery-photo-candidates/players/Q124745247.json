@@ -459,5 +459,17 @@
   "clean": 0,
   "best": "Robin Risser France v Morocco 9 July 2026-058.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"robin risser\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 7
+  },
+  "added": 0,
+  "at": "2026-12-04T07:04:25.883Z"
  }
 }

@@ -136,5 +136,22 @@
   "clean": 1,
   "best": "GAE - Ajax - 52788474930 (Kenneth Taylor).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kenneth taylor\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "art, by its name": 2,
+   "file name: another player's last name": 4,
+   "file name: a joining word": 2,
+   "outside his category: his whole name not in its file name or title": 4,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:03:50.664Z"
  }
 }

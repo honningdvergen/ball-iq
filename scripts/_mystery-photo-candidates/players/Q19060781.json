@@ -291,5 +291,22 @@
   "clean": 1,
   "best": "Viktor Kovalenko 132316.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"viktor kovalenko\" filetype:bitmap filew:>499"
+  ],
+  "found": 118,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "file name: another player's last name": 3,
+   "outside his category: no date, or a date outside his playing years": 11,
+   "outside his category: his whole name not in its file name or title": 93,
+   "under 400 px, or very wide": 6,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-04T07:00:00.735Z"
  }
 }

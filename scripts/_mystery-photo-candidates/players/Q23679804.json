@@ -196,5 +196,21 @@
   "clean": 1,
   "best": "Mathías Olivera 2017.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mathias olivera\" filetype:bitmap filew:>499"
+  ],
+  "found": 56,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "file name: another player's whole name": 1,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 34,
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-04T07:00:12.462Z"
  }
 }
