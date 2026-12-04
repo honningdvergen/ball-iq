@@ -491,5 +491,39 @@
   },
   "added": 0,
   "at": "2026-12-04T06:24:11.334Z"
+ },
+ "photographers": {
+  "version": 1,
+  "uploaders": [
+   "Berlination",
+   "Serg Stallone",
+   "FMSky",
+   "Mr.Drax",
+   "Rufus46",
+   "Steindy",
+   "MajorPrince",
+   "Jacoplane",
+   "Adeletron 3030",
+   "Eurofan88",
+   "Ailura",
+   "Geregen2",
+   "Dudek1337",
+   "Samtheman9934",
+   "Haraldbischoff",
+   "Mojackjutaily",
+   "Hanooz",
+   "Londonpixels",
+   "Materialscientist"
+  ],
+  "found": 19,
+  "removed": {
+   "file name: another player's whole name": 8,
+   "already in his list, or already set aside there": 1,
+   "not a picture": 2,
+   "under 400 px, or very wide": 5,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 3
+  },
+  "added": 0,
+  "at": "2026-12-04T07:37:14.273Z"
  }
 }
