@@ -575,6 +575,11 @@ const { catLabel, CAT_LABELS, LEAGUE_QUIZ_SECTIONS } = await import('../../src/A
 // <game>" while it shows "Today's <game>, <line>, Play", axe label-content-name-mismatch). The
 // rule, exact: ' aria-label="Play today&#x27;s Daily 7"' and ' aria-label="Play today&#x27;s Footle"'
 // are removed. Two guest Profile entries. The old golden rewritten by it equals the new render.
+// INTENDED CHANGE, 4 Dec 2026 (Settings' Rate button shows in the app only, through
+// canRateInStore, as Profile's already did: on the web it sent players to a store page for an app
+// they do not have). The rule, exact: the whole About-card <button ...aria-label="Rate Ball IQ on
+// ..."> with its star icon and "Rate" label is removed. Nine Settings entries; the tests render
+// as the web, so every one loses it.
 const GOLDEN = JSON.parse(readFileSync(fileURLToPath(new URL('./i18n-screens.golden.json', import.meta.url)), 'utf8'));
 const read = (p) => readFileSync(fileURLToPath(new URL(`../../src/${p}`, import.meta.url)), 'utf8');
 // The first byte where two renders part, with context.
