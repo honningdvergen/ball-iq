@@ -1143,5 +1143,20 @@
   "clean": 1,
   "best": "Ryan Christie Scotland v Bolivia 6 June 2026-112.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ryan christie\" filetype:bitmap filew:>499"
+  ],
+  "found": 43,
+  "removed": {
+   "already in his list, or already set aside there": 27,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 14,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:16:13.058Z"
  }
 }

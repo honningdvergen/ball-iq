@@ -840,5 +840,20 @@
   "clean": 0,
   "best": "2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2119 by Stepro.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"amadou haidara\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 38,
+   "outside his category: his whole name not in its file name or title": 151,
+   "under 400 px, or very wide": 10,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-04T06:17:05.352Z"
  }
 }

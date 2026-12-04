@@ -1900,18 +1900,65 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 24,
+   "file": "Antonee Robinson 24052026 (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonee_Robinson_24052026_(1).jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Antonee_Robinson_24052026_%281%29.jpg/500px-Antonee_Robinson_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 604,
+    "original": false
+   },
+   "original": {
+    "w": 2524,
+    "h": 3049,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Antonee_Robinson_24052026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC0",
+   "author": "Timmy96",
+   "date": "2026-05-24 14:34:12",
+   "object": "Antonee Robinson 24052026 (1)",
+   "desc": "Antonee Robinson arriving at Craven Cottage prior to a match between Fulham and Newcastle United.",
+   "cats": [
+    "Fulham v Newcastle United, 24 May 2026"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "antoneerobinson240520261",
+   "photoNumber": null,
+   "query": "antonee robinson",
+   "passed": [
+    "found by a search of all of Commons for \"antonee robinson\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2026, after he was 15",
+    "2524 x 3049: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 23,
  "at": "2026-12-03T23:48:21.332Z",
- "faces": {
+ "wider": {
   "version": 1,
-  "at": "2026-12-04T04:26:07.517Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 22,
-  "pass": 1,
-  "clean": 1,
-  "best": "Antonee Robinson Australia v USA 19 June 2026-180.jpg",
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+  "queries": [
+   "\"antonee robinson\" filetype:bitmap filew:>499"
+  ],
+  "found": 125,
+  "removed": {
+   "already in his list, or already set aside there": 82,
+   "file name: a joining word": 2,
+   "file name: another player's whole name": 1,
+   "a scene, by its text": 3,
+   "outside his category: his whole name not in its file name or title": 35,
+   "under 400 px, or very wide": 1
+  },
+  "added": 1,
+  "at": "2026-12-04T06:17:37.023Z"
  }
 }
