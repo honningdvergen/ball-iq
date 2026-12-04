@@ -3,15 +3,9 @@
  "on": "2026-12-04",
  "page": "https://claude.ai/artifact/BVsSGQJNaJMK3VHzUVAW5z (version 1)",
  "note": "Alex tapped Approve or Reject on each top-level frame; read back from the page database. review-set.json holds the exact file, crop and face box of each circle he saw (rebuilt and checked byte-identical to the page). decisions/ is in the shape scripts/apply-mystery-photo-approvals.mjs reads. Not yet in src/data.",
- "approved": 216,
+ "approved": 217,
  "rejected": 28,
- "undecided": [
-  {
-   "id": "Q129700",
-   "name": "Mario Balotelli",
-   "file": "Mario-Balotelli-Al-Ittifaq-2026 (cropped).jpg"
-  }
- ],
+ "undecided": [],
  "rejectedList": [
   {
    "id": "Q13014035",
@@ -180,6 +174,14 @@
    "name": "Danny Rose",
    "file": "Danny Rose 15-11-2014 2.jpg",
    "why": "not him"
+  }
+ ],
+ "later": [
+  {
+   "said": "yes add him",
+   "by": "Alex",
+   "on": "2026-12-04",
+   "about": "Mario Balotelli (Q129700), the frame on the review page"
   }
  ]
 }
