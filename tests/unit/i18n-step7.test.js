@@ -311,7 +311,7 @@ describe('the strings kept outside the tables match them', () => {
       expect(src).toContain(`'${k}'`);
       expect(es[k]).toBeTruthy();
     }
-    expect(en['rem.streak'].replace('{n}', '4')).toBe('Your 4-day daily streak ends at midnight — today\'s puzzles are still open 🔥');
+    expect(en['rem.streak'].replace('{n}', '4')).toBe('Your 4-day daily streak ends at midnight. Today\'s puzzles are still open 🔥');
     expect(read('src/hooks/useLocalNotifications.js')).toContain('}, [notifEnabled, dailyDone, loginStreak, lang]);');
   });
   it('every ScreenLoading label has a key printing that label', () => {

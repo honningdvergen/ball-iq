@@ -1141,7 +1141,7 @@ export function shareLine(card, delta = null, appName = "Ball IQ", t = null) {
   const moved = delta && delta.ratedAfter && delta.faces && delta.faces.find(f => f.after > f.before);
   const head = best ? `${appName} ${card.overall} · ${best.abbr} ${best.rating}` : `${appName} ${card.overall}`;
   if (t) return moved ? t("share.cardMoved", { head, abbr: moved.abbr, before: moved.before, after: moved.after }) : t("share.card", { head });
-  const move = moved ? ` — ${moved.abbr} ${moved.before} → ${moved.after} today` : "";
+  const move = moved ? `. ${moved.abbr} ${moved.before} → ${moved.after} today` : "";
   return `${head}${move}. Can you beat me? ⚽`;
 }
 

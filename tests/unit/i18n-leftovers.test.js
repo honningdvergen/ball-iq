@@ -8,6 +8,9 @@
 //     copied below as the reference; every new key is pinned to the literal
 //     it replaced (i18n-leftovers.keys.js).
 //   • A Spanish player shares in Spanish, with the product names kept.
+//
+// INTENDED CHANGE, 4 Dec 2026 (round 11: no long dash in English copy): the reference's
+// Trail miss line reads "Didn't get it. X/6" and the app line "Ball IQ, the football quiz".
 import { describe, it, expect, beforeAll, afterAll, beforeEach, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -41,7 +44,7 @@ const OLD = {
     const head = `⚽ Ball IQ · Transfer Trail${number > 0 ? ` #${number}` : ''}`;
     const line = won
       ? `Got it on ${clubsUsed} club${clubsUsed === 1 ? '' : 's'} ${'⚽'.repeat(Math.min(clubsUsed, 6))}`
-      : `Didn't get it — X/${TRAIL_MAX_ATTEMPTS}`;
+      : `Didn't get it. X/${TRAIL_MAX_ATTEMPTS}`;
     const streakLine = won && streak > 0 ? `\n🔥 ${streak}-day Trail streak` : '';
     return `${head}\n${line}${streakLine}\n\nhttps://balliq.app/trail`;
   },
@@ -54,7 +57,7 @@ const OLD = {
     return `${head}\n${title}\n${squares} ${score}/${found.length}\n${hearts}${streakLine}\n\nhttps://balliq.app/top10`;
   },
   challenge: (what, edition, game, s) => `${what} No. ${edition}: ${scoreLabel(game, s)}. Can you beat it?`,
-  app: '⚽ Ball IQ — the football quiz for real fans. https://balliq.app/get',
+  app: '⚽ Ball IQ, the football quiz for real fans. https://balliq.app/get',
 };
 
 let store;
