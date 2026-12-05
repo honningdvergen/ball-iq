@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:26:29.608Z",
+ "generated": "2026-12-05T02:27:54.399Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -4871,8 +4871,8 @@
   }
  ],
  "requests": {
-  "lines": 46112,
-  "ok": 45796,
+  "lines": 46141,
+  "ok": 45825,
   "s429": 11,
   "s503": 37,
   "noAnswer": 1
@@ -4905,9 +4905,9 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 2449,
-  "withCleanFrame": 663,
-  "withPassingFrame": 1030,
+  "measuredPlayers": 2462,
+  "withCleanFrame": 667,
+  "withPassingFrame": 1039,
   "noPassingFrame": [
    {
     "id": "Q133903",
@@ -8095,6 +8095,11 @@
     "candidates": 1
    },
    {
+    "id": "Q510165",
+    "name": "Pablo Sarabia",
+    "candidates": 2
+   },
+   {
     "id": "Q558825",
     "name": "Masashi Motoyama",
     "candidates": 0
@@ -9755,6 +9760,11 @@
     "candidates": 3
    },
    {
+    "id": "Q210944",
+    "name": "Tiago Mendes",
+    "candidates": 4
+   },
+   {
     "id": "Q215460",
     "name": "Vladimir Stojković",
     "candidates": 3
@@ -10425,6 +10435,11 @@
     "candidates": 0
    },
    {
+    "id": "Q7500274",
+    "name": "Shōma Doi",
+    "candidates": 1
+   },
+   {
     "id": "Q16236859",
     "name": "Clément Lenglet",
     "candidates": 1
@@ -11048,6 +11063,11 @@
     "id": "Q510504",
     "name": "Ramón Medina Bello",
     "candidates": 0
+   },
+   {
+    "id": "Q516417",
+    "name": "Pedro Rocha",
+    "candidates": 2
    },
    {
     "id": "Q524870",
@@ -24256,7 +24276,9 @@
    "category": "Robert Enke",
    "listed": 15,
    "candidates": 21,
-   "measuredOnMac": 8
+   "measuredOnMac": 8,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q116743",
@@ -25094,7 +25116,9 @@
    "category": "Rafael da Silva",
    "listed": 16,
    "candidates": 7,
-   "measuredOnMac": 5
+   "measuredOnMac": 5,
+   "cloudPass": 2,
+   "cloudClean": 0
   },
   {
    "id": "Q189535",
@@ -26868,7 +26892,9 @@
    "category": "Pablo Sarabia",
    "listed": 78,
    "candidates": 2,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q558825",
@@ -28510,7 +28536,9 @@
    "category": "Hugo Sánchez",
    "listed": 11,
    "candidates": 5,
-   "measuredOnMac": 4
+   "measuredOnMac": 4,
+   "cloudPass": 3,
+   "cloudClean": 0
   },
   {
    "id": "Q493081",
@@ -29084,7 +29112,9 @@
    "category": "Artur Boruc",
    "listed": 18,
    "candidates": 10,
-   "measuredOnMac": 9
+   "measuredOnMac": 9,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q210616",
@@ -29310,7 +29340,9 @@
    "category": "Sebastian Larsson",
    "listed": 89,
    "candidates": 15,
-   "measuredOnMac": 9
+   "measuredOnMac": 9,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q84272",
@@ -29476,7 +29508,9 @@
    "category": "Goran Pandev",
    "listed": 10,
    "candidates": 4,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 1,
+   "cloudClean": 0
   },
   {
    "id": "Q270367",
@@ -32750,7 +32784,9 @@
    "category": "Tiago Mendes",
    "listed": 11,
    "candidates": 4,
-   "measuredOnMac": 2
+   "measuredOnMac": 2,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q215297",
@@ -33936,7 +33972,9 @@
    "category": "Shoya Nakajima",
    "listed": 3,
    "candidates": 4,
-   "measuredOnMac": 3
+   "measuredOnMac": 3,
+   "cloudPass": 3,
+   "cloudClean": 2
   },
   {
    "id": "Q7665927",
@@ -35206,7 +35244,9 @@
    "category": null,
    "listed": 1,
    "candidates": 1,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q10855654",
@@ -35240,7 +35280,9 @@
    "category": "Yosuke Ideguchi",
    "listed": 15,
    "candidates": 5,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 1,
+   "cloudClean": 1
   },
   {
    "id": "Q17159642",
@@ -35766,7 +35808,9 @@
    "category": "Stefan Savić",
    "listed": 7,
    "candidates": 5,
-   "measuredOnMac": 1
+   "measuredOnMac": 1,
+   "cloudPass": 3,
+   "cloudClean": 1
   },
   {
    "id": "Q321567",
@@ -37876,7 +37920,9 @@
    "category": "Pedro Rocha",
    "listed": 15,
    "candidates": 2,
-   "measuredOnMac": 0
+   "measuredOnMac": 0,
+   "cloudPass": 0,
+   "cloudClean": 0
   },
   {
    "id": "Q524870",
