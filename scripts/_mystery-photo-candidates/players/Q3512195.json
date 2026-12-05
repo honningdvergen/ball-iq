@@ -61,5 +61,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T23:04:09.203Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"besart abdurahimi\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:25:29.077Z"
  }
 }
