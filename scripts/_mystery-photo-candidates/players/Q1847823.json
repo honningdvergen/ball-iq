@@ -46,5 +46,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:12:22.976Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yoshinobu minowa\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:27:12.546Z"
  }
 }

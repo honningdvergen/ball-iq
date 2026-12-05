@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:13:02.988Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"satoshi tezuka\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "not a picture": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:28:02.545Z"
  }
 }

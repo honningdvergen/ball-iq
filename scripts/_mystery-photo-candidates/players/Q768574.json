@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:12:06.978Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takeshi watanabe\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "shown for another player": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:26:52.761Z"
  }
 }

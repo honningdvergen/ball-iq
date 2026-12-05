@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:14:02.974Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"shigeharu ueki\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:29:12.725Z"
  }
 }

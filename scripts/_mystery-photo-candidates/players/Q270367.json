@@ -91,5 +91,29 @@
   },
   "added": 0,
   "at": "2026-12-04T22:11:11.873Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luis suarez\" filetype:bitmap filew:>499",
+   "\"luis suarez miramontes\" filetype:bitmap filew:>499"
+  ],
+  "found": 205,
+  "removed": {
+   "file name: a joining word": 26,
+   "file name: another player's whole name": 9,
+   "shown for another player": 2,
+   "file name: another player's last name": 28,
+   "a scene, by its name": 5,
+   "already in his list, or already set aside there": 4,
+   "not a picture": 1,
+   "outside his category: no date, or a date outside his playing years": 41,
+   "outside his category: his whole name not in its file name or title": 68,
+   "under 400 px, or very wide": 11,
+   "art, by its text or categories": 4,
+   "licence or author": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T01:26:31.566Z"
  }
 }

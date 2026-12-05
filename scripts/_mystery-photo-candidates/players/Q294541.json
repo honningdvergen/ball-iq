@@ -191,5 +191,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:11:32.995Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"stevan jovetic\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 12
+  },
+  "added": 0,
+  "at": "2026-12-05T01:26:36.527Z"
  }
 }

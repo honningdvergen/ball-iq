@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:13:28.985Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takeo takahashi\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "outside his category: no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:28:41.335Z"
  }
 }
