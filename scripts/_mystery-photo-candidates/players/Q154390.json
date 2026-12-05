@@ -84,5 +84,25 @@
   },
   "added": 0,
   "at": "2026-12-04T23:00:03.222Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ricardo costa\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's last name": 85,
+   "file name: a joining word": 13,
+   "file name: another player's whole name": 2,
+   "outside his category: no football word in its categories or text": 3,
+   "outside his category: his whole name not in its file name or title": 54,
+   "art, by its text or categories": 4,
+   "outside his category: no date, or a date outside his playing years": 18,
+   "under 400 px, or very wide": 15
+  },
+  "added": 0,
+  "at": "2026-12-05T02:18:50.951Z"
  }
 }

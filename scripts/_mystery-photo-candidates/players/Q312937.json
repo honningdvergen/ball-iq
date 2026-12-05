@@ -440,5 +440,21 @@
   },
   "added": 0,
   "at": "2026-12-04T22:59:07.375Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"angelo ogbonna\" filetype:bitmap filew:>499"
+  ],
+  "found": 43,
+  "removed": {
+   "already in his list, or already set aside there": 36,
+   "file name: its name is about a club or a place, not him": 3,
+   "file name: a joining word": 2,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:17:34.689Z"
  }
 }

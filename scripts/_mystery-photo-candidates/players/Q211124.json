@@ -380,5 +380,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:56:53.198Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kostas katsouranis\" filetype:bitmap filew:>499",
+   "\"konstantinos katsouranis\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:14:40.686Z"
  }
 }

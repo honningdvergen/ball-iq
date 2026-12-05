@@ -337,5 +337,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:59:47.197Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joris mathijsen\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 3,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:18:10.754Z"
  }
 }

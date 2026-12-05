@@ -136,5 +136,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:58:40.091Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"william carvalho\" filetype:bitmap filew:>499",
+   "\"william silva de carvalho\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "outside his category: his whole name not in its file name or title": 12
+  },
+  "added": 0,
+  "at": "2026-12-05T02:16:54.706Z"
  }
 }

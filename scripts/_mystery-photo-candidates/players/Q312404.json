@@ -199,5 +199,26 @@
   },
   "added": 0,
   "at": "2026-12-04T22:58:52.149Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"john charles\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 14,
+   "file name: another player's last name": 62,
+   "file name: a joining word": 26,
+   "art, by its name": 10,
+   "licence or author": 22,
+   "outside his category: his whole name not in its file name or title": 40,
+   "art, by its text or categories": 14,
+   "outside his category: no date, or a date outside his playing years": 8,
+   "under 400 px, or very wide": 3,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:17:24.841Z"
  }
 }

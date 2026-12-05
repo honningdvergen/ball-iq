@@ -176,5 +176,17 @@
   },
   "added": 0,
   "at": "2026-12-04T23:01:01.173Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"walter zenga\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:21:21.009Z"
  }
 }

@@ -34,5 +34,20 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:59:49.181Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"saul martinez\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "file name: a joining word": 5,
+   "file name: another player's last name": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:18:14.705Z"
  }
 }

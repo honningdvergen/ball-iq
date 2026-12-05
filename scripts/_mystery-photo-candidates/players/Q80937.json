@@ -34,5 +34,20 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:59:27.160Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hamilton ricard\" filetype:bitmap filew:>499"
+  ],
+  "found": 35,
+  "removed": {
+   "file name: another player's last name": 3,
+   "file name: a joining word": 3,
+   "outside his category: his whole name not in its file name or title": 27,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:18:04.739Z"
  }
 }

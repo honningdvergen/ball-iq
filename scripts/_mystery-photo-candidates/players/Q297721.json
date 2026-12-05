@@ -48,5 +48,22 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:57:47.170Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aldair\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "file name: another player's last name": 56,
+   "file name: a joining word": 5,
+   "art, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 127,
+   "under 400 px, or very wide": 6,
+   "art, by its text or categories": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T02:16:38.952Z"
  }
 }

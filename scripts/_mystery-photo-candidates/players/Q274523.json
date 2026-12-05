@@ -267,5 +267,18 @@
   },
   "added": 0,
   "at": "2026-12-04T23:00:54.069Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"oriol romeu\" filetype:bitmap filew:>499"
+  ],
+  "found": 20,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 16
+  },
+  "added": 0,
+  "at": "2026-12-05T02:19:22.762Z"
  }
 }

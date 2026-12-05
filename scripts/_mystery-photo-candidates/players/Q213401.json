@@ -112,5 +112,31 @@
   },
   "added": 0,
   "at": "2026-12-04T22:57:05.223Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fabio\" filetype:bitmap filew:>499",
+   "\"fabio pereira da silva\" filetype:bitmap filew:>499"
+  ],
+  "found": 211,
+  "removed": {
+   "file name: a joining word": 8,
+   "shown for another player": 2,
+   "file name: another player's whole name": 6,
+   "file name: another player's last name": 58,
+   "art, by its name": 2,
+   "not a picture": 1,
+   "a scene, by its name": 2,
+   "file name: its name is about a club or a place, not him": 1,
+   "already in his list, or already set aside there": 11,
+   "outside his category: his whole name not in its file name or title": 73,
+   "art, by its text or categories": 6,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 26,
+   "under 400 px, or very wide": 13,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:15:25.394Z"
  }
 }

@@ -382,5 +382,19 @@
   },
   "added": 0,
   "at": "2026-12-04T23:00:25.189Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"filip kostic\" filetype:bitmap filew:>499"
+  ],
+  "found": 53,
+  "removed": {
+   "already in his list, or already set aside there": 49,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:18:54.721Z"
  }
 }
