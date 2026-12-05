@@ -535,5 +535,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:09:12.983Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vincenzo montella\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "under 400 px, or very wide": 2,
+   "outside his category: no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:23:19.317Z"
  }
 }

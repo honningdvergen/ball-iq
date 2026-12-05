@@ -82,5 +82,24 @@
   },
   "added": 0,
   "at": "2026-12-04T22:09:19.845Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"silvio piola\" filetype:bitmap filew:>499"
+  ],
+  "found": 36,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "art, by its name": 4,
+   "file name: a joining word": 2,
+   "licence or author": 6,
+   "under 400 px, or very wide": 10,
+   "outside his category: his whole name not in its file name or title": 6,
+   "art, by its text or categories": 2,
+   "outside his category: no date, or a date outside his playing years": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:23:29.333Z"
  }
 }
