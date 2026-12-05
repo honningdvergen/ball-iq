@@ -34,5 +34,27 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:52:41.237Z"
+ },
+ "doubts": [
+  [
+   "2023.07.19 Yokohama F. Marinos - Celtic Glasgow (6-4) - 53063133069 (Yuki Kobayashi).jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
+  ]
+ ],
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yuki kobayashi\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 15,
+   "outside his category: no football word in its categories or text": 4,
+   "a namesake": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:12:00.709Z"
  }
 }

@@ -160,5 +160,22 @@
   },
   "added": 0,
   "at": "2026-12-04T22:52:31.341Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"cristhian stuani\" filetype:bitmap filew:>499",
+   "\"christian stuani\" filetype:bitmap filew:>499"
+  ],
+  "found": 49,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "file name: another player's whole name": 2,
+   "file name: another player's last name": 2,
+   "outside his category: his whole name not in its file name or title": 26,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:11:38.718Z"
  }
 }

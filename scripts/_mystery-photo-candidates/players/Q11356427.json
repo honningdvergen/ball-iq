@@ -34,5 +34,19 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:53:09.242Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"genta miura\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 3,
+   "under 400 px, or very wide": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:12:20.735Z"
  }
 }

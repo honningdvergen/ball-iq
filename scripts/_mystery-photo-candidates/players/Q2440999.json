@@ -347,5 +347,18 @@
   "clean": 0,
   "best": "Braithwaite 2020.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"martin braithwaite\" filetype:bitmap filew:>499"
+  ],
+  "found": 46,
+  "removed": {
+   "already in his list, or already set aside there": 31,
+   "outside his category: his whole name not in its file name or title": 15
+  },
+  "added": 0,
+  "at": "2026-12-05T02:11:26.702Z"
  }
 }

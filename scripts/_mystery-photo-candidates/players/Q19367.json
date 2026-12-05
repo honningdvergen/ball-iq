@@ -1505,5 +1505,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:54:17.241Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"juan bernat\" filetype:bitmap filew:>499"
+  ],
+  "found": 103,
+  "removed": {
+   "already in his list, or already set aside there": 103
+  },
+  "added": 0,
+  "at": "2026-12-05T02:13:25.834Z"
  }
 }
