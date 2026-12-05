@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:27:54.399Z",
+ "generated": "2026-12-05T02:36:09.086Z",
  "data": {
   "ref": "9eb5df029425a488232153b623079f5f13af35c3",
   "commit": "9eb5df029425a488232153b623079f5f13af35c3"
@@ -12,7 +12,7 @@
  "done": 2462,
  "notDone": [],
  "candidates": {
-  "total": 13629,
+  "total": 13630,
   "min": 0,
   "median": 2,
   "max": 352
@@ -4871,8 +4871,8 @@
   }
  ],
  "requests": {
-  "lines": 46141,
-  "ok": 45825,
+  "lines": 46320,
+  "ok": 46004,
   "s429": 11,
   "s503": 37,
   "noAnswer": 1
@@ -4905,7 +4905,7 @@
  },
  "cloudFaces": {
   "note": "MediaPipe stand-in, not Apple Vision: an order for the Mac, not a verdict",
-  "measuredPlayers": 2462,
+  "measuredPlayers": 2461,
   "withCleanFrame": 667,
   "withPassingFrame": 1039,
   "noPassingFrame": [
@@ -10335,11 +10335,6 @@
     "candidates": 1
    },
    {
-    "id": "Q376394",
-    "name": "Rodrigo",
-    "candidates": 2
-   },
-   {
     "id": "Q444378",
     "name": "Vlada Avramov",
     "candidates": 0
@@ -12033,9 +12028,9 @@
   "kept": 85
  },
  "photographers": {
-  "looked": 1305,
-  "withNew": 23,
-  "added": 48,
+  "looked": 2462,
+  "withNew": 24,
+  "added": 49,
   "uploaders": [
    "Berlination",
    "Serg Stallone",
@@ -34883,10 +34878,8 @@
    "rank": 1696,
    "category": "Rodrigo Moreno Machado",
    "listed": 27,
-   "candidates": 2,
-   "measuredOnMac": 2,
-   "cloudPass": 0,
-   "cloudClean": 0
+   "candidates": 3,
+   "measuredOnMac": 2
   },
   {
    "id": "Q444378",
