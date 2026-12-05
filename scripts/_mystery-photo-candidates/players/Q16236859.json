@@ -174,5 +174,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:41:13.114Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"clement lenglet\" filetype:bitmap filew:>499"
+  ],
+  "found": 32,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 19,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:59:56.635Z"
  }
 }

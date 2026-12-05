@@ -48,5 +48,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:39:29.124Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"carlos mozer\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:58:37.809Z"
  }
 }

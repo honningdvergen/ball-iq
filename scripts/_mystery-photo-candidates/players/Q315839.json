@@ -90,5 +90,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:40:10.052Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"claudio gentile\" filetype:bitmap filew:>499"
+  ],
+  "found": 19,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "licence or author": 13
+  },
+  "added": 0,
+  "at": "2026-12-05T01:59:06.612Z"
  }
 }

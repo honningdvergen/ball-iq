@@ -178,5 +178,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:39:49.123Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kenyu sugimoto\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:58:45.836Z"
  }
 }

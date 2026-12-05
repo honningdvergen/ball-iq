@@ -48,5 +48,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:40:55.121Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"simone zaza\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:59:27.843Z"
  }
 }

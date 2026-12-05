@@ -55,5 +55,23 @@
   },
   "added": 0,
   "at": "2026-12-04T22:39:53.122Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alberto acosta\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "a scene, by its name": 2,
+   "file name: another player's last name": 3,
+   "file name: a joining word": 1,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "outside his category: his whole name not in its file name or title": 3,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:58:50.611Z"
  }
 }

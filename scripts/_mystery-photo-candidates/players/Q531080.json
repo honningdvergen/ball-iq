@@ -183,5 +183,29 @@
   },
   "added": 0,
   "at": "2026-12-04T22:39:19.117Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tinga\" filetype:bitmap filew:>499"
+  ],
+  "found": 199,
+  "removed": {
+   "file name: another player's last name": 26,
+   "a scene, by its name": 1,
+   "file name: a joining word": 7,
+   "already in his list, or already set aside there": 1,
+   "file name: another player's whole name": 2,
+   "art, by its name": 1,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 6,
+   "art, by its text or categories": 42,
+   "outside his category: his whole name not in its file name or title": 63,
+   "outside his category: no football word in its categories or text": 44,
+   "under 400 px, or very wide": 4,
+   "licence or author": 1,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:58:30.841Z"
  }
 }
