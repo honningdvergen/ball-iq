@@ -266,5 +266,30 @@
   },
   "added": 0,
   "at": "2026-12-04T22:33:24.023Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"david james\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "art, by its name": 6,
+   "already in his list, or already set aside there": 2,
+   "file name: another player's whole name": 6,
+   "file name: another player's last name": 32,
+   "a scene, by its name": 7,
+   "file name: a joining word": 11,
+   "not a picture": 1,
+   "licence or author": 33,
+   "under 400 px, or very wide": 9,
+   "art, by its text or categories": 14,
+   "outside his category: his whole name not in its file name or title": 69,
+   "a scene, by its text": 6,
+   "outside his category: no football word in its categories or text": 1,
+   "outside his category: no date, or a date outside his playing years": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:49:07.783Z"
  }
 }

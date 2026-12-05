@@ -158,5 +158,25 @@
   },
   "added": 0,
   "at": "2026-12-04T22:35:03.976Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"brian clough\" filetype:bitmap filew:>499"
+  ],
+  "found": 110,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "art, by its name": 18,
+   "file name: a joining word": 6,
+   "file name: another player's last name": 10,
+   "under 400 px, or very wide": 12,
+   "outside his category: no date, or a date outside his playing years": 32,
+   "art, by its text or categories": 7,
+   "outside his category: his whole name not in its file name or title": 15,
+   "a scene, by its text": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:50:39.563Z"
  }
 }

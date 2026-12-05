@@ -461,5 +461,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:35:59.983Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"cesare prandelli\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:34.544Z"
  }
 }

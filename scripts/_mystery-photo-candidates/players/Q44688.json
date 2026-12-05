@@ -205,5 +205,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:33:39.965Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"wolfgang overath\" filetype:bitmap filew:>499"
+  ],
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "a scene, by its name": 1,
+   "art, by its name": 1,
+   "art, by its text or categories": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:49:17.449Z"
  }
 }

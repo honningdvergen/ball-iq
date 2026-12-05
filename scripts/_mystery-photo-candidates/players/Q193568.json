@@ -222,5 +222,23 @@
   },
   "added": 0,
   "at": "2026-12-04T22:34:44.007Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nuno gomes\" filetype:bitmap filew:>499"
+  ],
+  "found": 50,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's last name": 9,
+   "file name: a joining word": 7,
+   "a scene, by its name": 8,
+   "outside his category: his whole name not in its file name or title": 15,
+   "outside his category: no date, or a date outside his playing years": 2,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:50:01.672Z"
  }
 }

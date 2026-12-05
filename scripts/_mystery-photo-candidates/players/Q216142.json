@@ -295,5 +295,19 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:35:31.108Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alex rodrigo dias da costa\" filetype:bitmap filew:>499"
+  ],
+  "found": 43,
+  "removed": {
+   "already in his list, or already set aside there": 33,
+   "outside his category: his whole name not in its file name or title": 7,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:14.539Z"
  }
 }

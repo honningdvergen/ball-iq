@@ -51,5 +51,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:35:41.977Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jon dahl tomasson\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:51:22.525Z"
  }
 }

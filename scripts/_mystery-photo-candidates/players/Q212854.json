@@ -63,5 +63,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:35:11.080Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"brian laudrup\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "shown for another player": 3,
+   "file name: another player's whole name": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:50:42.671Z"
  }
 }

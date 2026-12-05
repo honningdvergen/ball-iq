@@ -419,5 +419,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:35:23.981Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kim kallstrom\" filetype:bitmap filew:>499"
+  ],
+  "found": 16,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's whole name": 3,
+   "outside his category: his whole name not in its file name or title": 5,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:50:53.472Z"
  }
 }

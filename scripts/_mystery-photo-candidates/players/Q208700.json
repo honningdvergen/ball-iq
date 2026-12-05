@@ -290,5 +290,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:35:07.124Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"aiden mcgeady\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T01:50:40.699Z"
  }
 }
