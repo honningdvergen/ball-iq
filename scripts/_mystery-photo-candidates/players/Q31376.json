@@ -51,5 +51,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:15:05.949Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ivan hasek\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 8
+  },
+  "added": 0,
+  "at": "2026-12-05T01:29:51.366Z"
  }
 }

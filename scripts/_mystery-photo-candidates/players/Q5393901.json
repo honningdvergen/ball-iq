@@ -192,5 +192,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:14:34.990Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mitchell duke\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 3,
+   "outside his category: his whole name not in its file name or title": 7,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:29:39.352Z"
  }
 }

@@ -446,5 +446,23 @@
   "clean": 1,
   "best": "JulianBrandtBVB2021.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"julian brandt\" filetype:bitmap filew:>499"
+  ],
+  "found": 37,
+  "removed": {
+   "a scene, by its name": 8,
+   "already in his list, or already set aside there": 15,
+   "file name: another player's whole name": 9,
+   "file name: a joining word": 1,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 2,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:29:31.404Z"
  }
 }
