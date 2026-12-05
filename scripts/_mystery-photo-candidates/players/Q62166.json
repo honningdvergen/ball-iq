@@ -543,5 +543,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:06:17.814Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"christian abbiati\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "file name: another player's last name": 1,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:45.096Z"
  }
 }

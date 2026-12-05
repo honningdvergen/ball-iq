@@ -159,5 +159,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:05:45.834Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daniel gonzalez guiza\" filetype:bitmap filew:>499",
+   "\"dani guiza\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "outside his category: his whole name not in its file name or title": 4,
+   "under 400 px, or very wide": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:11.123Z"
  }
 }

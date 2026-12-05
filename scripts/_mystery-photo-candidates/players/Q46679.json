@@ -190,5 +190,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:06:01.011Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"idrissa gueye\" filetype:bitmap filew:>499"
+  ],
+  "found": 67,
+  "removed": {
+   "already in his list, or already set aside there": 13,
+   "a scene, by its name": 2,
+   "outside his category: his whole name not in its file name or title": 49,
+   "under 400 px, or very wide": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:33.178Z"
  }
 }

@@ -300,5 +300,18 @@
   },
   "added": 0,
   "at": "2026-12-04T22:06:10.897Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose callejon\" filetype:bitmap filew:>499"
+  ],
+  "found": 21,
+  "removed": {
+   "already in his list, or already set aside there": 19,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:20:41.193Z"
  }
 }
