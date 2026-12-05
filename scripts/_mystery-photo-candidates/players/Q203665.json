@@ -213,5 +213,23 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:33:14.674Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 11,
+  "removed": {
+   "already in his lists": 4,
+   "also in another person's category": 1,
+   "under 400 px, or very wide": 2,
+   "its text names another player": 1,
+   "face: cannot reach 3x at the list size": 1,
+   "face: no face": 2
+  },
+  "measured": 3,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:08:32.162Z",
+  "sharpFloor": 300
  }
 }

@@ -687,5 +687,21 @@
   },
   "added": 0,
   "at": "2026-12-05T02:33:42.408Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 19,
+  "removed": {
+   "already in his lists": 16,
+   "a scene, by its name": 1,
+   "shown for another player": 1,
+   "a scene, by its text": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:11:37.963Z",
+  "sharpFloor": 300
  }
 }

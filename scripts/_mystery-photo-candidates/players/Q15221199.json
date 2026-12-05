@@ -1401,5 +1401,19 @@
   },
   "added": 0,
   "at": "2026-12-05T02:33:40.900Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 31,
+  "removed": {
+   "already in his lists": 29,
+   "also in another person's category": 2
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:11:23.951Z",
+  "sharpFloor": 300
  }
 }
