@@ -1306,5 +1306,20 @@
   "clean": 0,
   "best": "Jefferson Farfán 2018.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jefferson farfan\" filetype:bitmap filew:>499"
+  ],
+  "found": 24,
+  "removed": {
+   "already in his list, or already set aside there": 20,
+   "file name: another player's last name": 1,
+   "file name: another player's whole name": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:22:03.824Z"
  }
 }
