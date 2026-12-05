@@ -81,5 +81,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:44:54.793Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"akihiro ienaga\" filetype:bitmap filew:>499"
+  ],
+  "found": 116,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 116
+  },
+  "added": 0,
+  "at": "2026-12-05T01:01:11.174Z"
  }
 }

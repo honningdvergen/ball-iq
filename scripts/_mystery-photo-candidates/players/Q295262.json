@@ -443,5 +443,21 @@
   "clean": 0,
   "best": "Carlos alberto 1981.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"carlos alberto torres\" filetype:bitmap filew:>499"
+  ],
+  "found": 28,
+  "removed": {
+   "already in his list, or already set aside there": 17,
+   "file name: a joining word": 1,
+   "file name: another player's last name": 1,
+   "licence or author": 7,
+   "art, by its text or categories": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:00:28.981Z"
  }
 }

@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:45:26.796Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takuya honda\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:01:30.354Z"
  }
 }

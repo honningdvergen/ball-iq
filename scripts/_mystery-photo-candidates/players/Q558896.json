@@ -34,5 +34,18 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:45:24.786Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"keita suzuki\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:01:28.979Z"
  }
 }

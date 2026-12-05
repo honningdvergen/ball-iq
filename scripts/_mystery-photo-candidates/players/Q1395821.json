@@ -260,5 +260,17 @@
   },
   "added": 0,
   "at": "2026-12-04T21:46:04.796Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hideto takahashi\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:01:50.402Z"
  }
 }

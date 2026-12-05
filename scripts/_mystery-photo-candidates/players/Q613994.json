@@ -50,5 +50,17 @@
   },
   "added": 0,
   "at": "2026-12-04T21:45:37.679Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ken naganuma\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:01:34.980Z"
  }
 }
