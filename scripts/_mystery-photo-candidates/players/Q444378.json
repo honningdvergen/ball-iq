@@ -48,5 +48,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:38:49.099Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vlada avramov\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:57:05.788Z"
  }
 }

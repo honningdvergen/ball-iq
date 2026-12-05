@@ -122,5 +122,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:38:41.116Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lassad nouioui\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:56:25.812Z"
  }
 }
