@@ -446,5 +446,102 @@
   },
   "added": 0,
   "at": "2026-12-05T02:33:13.410Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 44,
+  "removed": {
+   "already in his lists": 33,
+   "dated outside his playing years ±1": 6,
+   "the same photograph twice": 1,
+   "under 400 px, or very wide": 3
+  },
+  "measured": 1,
+  "kept": 1,
+  "list": [
+   {
+    "order": 1,
+    "file": "Chivu in national team (11.08.2010) (cropped).JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chivu_in_national_team_(11.08.2010)_(cropped).JPG",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chivu_in_national_team_%2811.08.2010%29_%28cropped%29.JPG/500px-Chivu_in_national_team_%2811.08.2010%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 1063,
+     "original": false
+    },
+    "original": {
+     "w": 805,
+     "h": 1712,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Chivu_in_national_team_%2811.08.2010%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY-SA 3.0",
+    "author": "Umut Işık",
+    "date": null,
+    "object": "Chivu in national team (11.08.2010) (cropped)",
+    "desc": "Chivu in national jersey at match vs Turkey in 11st Aug 2010, Wednesday at Fenerbahce Stadium, Istanbul",
+    "cats": [
+     "Cristian Chivu"
+    ],
+    "how": "second look",
+    "paths": [
+     [
+      "Cristian Chivu"
+     ]
+    ],
+    "photoKey": "chivuinnationalteam11082010",
+    "photoNumber": null,
+    "passed": [
+     "directly in his own category \"Cristian Chivu\"; his whole name is NOT in its file name or description (a second look, for the owner's eye)",
+     "his whole name in its description",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "undated",
+     "805 x 1712: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -6,
+      "roll": -3,
+      "eyes": 2,
+      "noseOffset": 0.04,
+      "sharp": 825,
+      "quality": null,
+      "lum": 154,
+      "faceShare": 0.42,
+      "pitch": 10,
+      "faces": 1,
+      "facePx": 117
+     },
+     "face": {
+      "x": 0.332835853099823,
+      "y": 0.1016651913523674,
+      "w": 0.23344957828521729,
+      "h": 0.109794981777668,
+      "conf": 0.9371373653411865
+     },
+     "crop": {
+      "x": 0.1829,
+      "y": 0.0122,
+      "s": 0.5558,
+      "side": 447,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 55,
+     "rank": 1
+    }
+   }
+  ],
+  "at": "2026-12-05T03:08:12.222Z",
+  "sharpFloor": 300
  }
 }
