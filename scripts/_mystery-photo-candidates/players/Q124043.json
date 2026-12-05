@@ -48,5 +48,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:00:50.875Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"wynton rufer\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:16:02.257Z"
  }
 }

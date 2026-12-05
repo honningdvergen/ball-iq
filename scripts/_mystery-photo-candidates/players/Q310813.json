@@ -406,5 +406,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:00:17.754Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luciano spalletti\" filetype:bitmap filew:>499"
+  ],
+  "found": 15,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: a joining word": 9,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:37.073Z"
  }
 }

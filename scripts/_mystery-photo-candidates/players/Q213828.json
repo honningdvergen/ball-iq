@@ -147,5 +147,18 @@
   },
   "added": 0,
   "at": "2026-12-04T21:59:32.898Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"alessandro costacurta\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:05.072Z"
  }
 }

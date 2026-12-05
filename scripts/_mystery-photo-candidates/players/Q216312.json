@@ -98,5 +98,18 @@
   },
   "added": 0,
   "at": "2026-12-04T21:59:39.743Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jose luis chilavert\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "licence or author": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:09.072Z"
  }
 }

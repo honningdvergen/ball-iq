@@ -1069,5 +1069,26 @@
   "clean": 3,
   "best": "20141118 AUTBRA 5085.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luiz gustavo\" filetype:bitmap filew:>499"
+  ],
+  "found": 129,
+  "removed": {
+   "already in his list, or already set aside there": 38,
+   "file name: a joining word": 10,
+   "file name: another player's last name": 22,
+   "not a picture": 1,
+   "file name: another player's whole name": 2,
+   "outside his category: his whole name not in its file name or title": 41,
+   "under 400 px, or very wide": 10,
+   "outside his category: no football word in its categories or text": 3,
+   "licence or author": 1,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:29.212Z"
  }
 }

@@ -221,5 +221,21 @@
   },
   "added": 0,
   "at": "2026-12-04T22:00:26.890Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"joshua kennedy\" filetype:bitmap filew:>499"
+  ],
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "file name: another player's last name": 1,
+   "licence or author": 6,
+   "outside his category: his whole name not in its file name or title": 6,
+   "outside his category: no date, or a date outside his playing years": 6
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:47.103Z"
  }
 }

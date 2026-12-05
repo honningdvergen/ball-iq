@@ -57,5 +57,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:59:58.872Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"marc overmars\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:10.352Z"
  }
 }
