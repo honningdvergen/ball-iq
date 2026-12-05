@@ -1789,7 +1789,34 @@
     "1298 x 983: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -45,
+     "roll": 0,
+     "eyes": 2,
+     "noseOffset": 0.441,
+     "sharp": 36,
+     "quality": null,
+     "lum": 106,
+     "pitch": 9,
+     "faces": 1,
+     "facePx": 40
+    },
+    "face": {
+     "x": 0.4140542149543762,
+     "y": 0.08667640388011932,
+     "w": 0.08002975583076477,
+     "h": 0.10559514164924622,
+     "conf": 0.8683823347091675
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 27,
@@ -1804,5 +1831,15 @@
   },
   "added": 1,
   "at": "2026-12-04T21:48:31.680Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:10:44.375Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 17,
+  "pass": 6,
+  "clean": 3,
+  "best": "Mathieu Valbuena - France v Armenia.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

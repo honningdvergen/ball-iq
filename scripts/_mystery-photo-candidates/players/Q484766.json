@@ -640,7 +640,34 @@
     "509 x 1456: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "profile: not facing the camera",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "yaw": -42,
+     "roll": -7,
+     "eyes": 2,
+     "noseOffset": 0.28,
+     "sharp": 49,
+     "quality": null,
+     "lum": 90,
+     "pitch": 20,
+     "faces": 1,
+     "facePx": 109
+    },
+    "face": {
+     "x": 0.32983696460723877,
+     "y": 0.1722356677055359,
+     "w": 0.21755945682525635,
+     "h": 0.07609286904335022,
+     "conf": 0.7972479462623596
+    },
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 8,
@@ -655,5 +682,15 @@
   },
   "added": 1,
   "at": "2026-12-04T21:47:03.725Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:09:22.027Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 9,
+  "pass": 2,
+  "clean": 1,
+  "best": "Tomasz Kuszczak 2011.jpg",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }

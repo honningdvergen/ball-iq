@@ -235,7 +235,7 @@
      }
     },
     "score": 34,
-    "rank": 1
+    "rank": 2
    }
   },
   {
@@ -275,7 +275,45 @@
     "623 x 849: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": true,
+    "strike": null,
+    "flags": [],
+    "clean": true,
+    "measures": {
+     "yaw": -6,
+     "roll": -5,
+     "eyes": 2,
+     "noseOffset": 0.051,
+     "sharp": 1259,
+     "quality": null,
+     "lum": 113,
+     "faceShare": 0.521,
+     "pitch": 10,
+     "faces": 1,
+     "facePx": 260
+    },
+    "face": {
+     "x": 0.12988482415676117,
+     "y": 0.20748622715473175,
+     "w": 0.5209792256355286,
+     "h": 0.3826672434806824,
+     "conf": 0.9164801836013794
+    },
+    "crop": {
+     "x": 0,
+     "y": 0,
+     "s": 1,
+     "side": 623,
+     "serves": {
+      "hero": true,
+      "list": true
+     }
+    },
+    "score": 69,
+    "rank": 1
+   }
   }
  ],
  "measuredOnMac": 3,
@@ -290,5 +328,15 @@
   },
   "added": 1,
   "at": "2026-12-04T21:48:41.686Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:10:47.023Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 3,
+  "pass": 2,
+  "clean": 1,
+  "best": "Toulalan.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
