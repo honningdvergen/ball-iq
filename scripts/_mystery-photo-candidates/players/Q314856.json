@@ -480,5 +480,25 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:34:48.202Z"
+ },
+ "secondLook": {
+  "version": 1,
+  "rule": "own category only, his name from the category; one face, clean, sharp",
+  "listed": 42,
+  "removed": {
+   "already in his lists": 23,
+   "not a picture": 1,
+   "art, by its name": 1,
+   "a scene, by its name": 1,
+   "licence or author": 13,
+   "also in another person's category": 1,
+   "description: another player's last name": 1,
+   "art, by its text or categories": 1
+  },
+  "measured": 0,
+  "kept": 0,
+  "list": [],
+  "at": "2026-12-05T03:18:24.049Z",
+  "sharpFloor": 300
  }
 }
