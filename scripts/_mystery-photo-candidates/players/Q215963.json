@@ -191,5 +191,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:26:19.082Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andoni zubizarreta\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 11
+  },
+  "added": 0,
+  "at": "2026-12-05T01:42:06.646Z"
  }
 }

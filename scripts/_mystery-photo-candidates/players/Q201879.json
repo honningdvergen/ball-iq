@@ -296,5 +296,20 @@
   "clean": 0,
   "best": "Dimitris Salpingidis.jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"dimitris salpingidis\" filetype:bitmap filew:>499",
+   "\"dimitrios salpingidis\" filetype:bitmap filew:>499"
+  ],
+  "found": 8,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "licence or author": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:42:31.496Z"
  }
 }

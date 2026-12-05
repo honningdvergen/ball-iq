@@ -279,5 +279,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:26:15.945Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vladimir stojkovic\" filetype:bitmap filew:>499"
+  ],
+  "found": 14,
+  "removed": {
+   "already in his list, or already set aside there": 10,
+   "a scene, by its name": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:42:05.395Z"
  }
 }

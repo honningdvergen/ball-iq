@@ -45,5 +45,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:26:27.074Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"lubomir moravcik\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:42:12.625Z"
  }
 }
