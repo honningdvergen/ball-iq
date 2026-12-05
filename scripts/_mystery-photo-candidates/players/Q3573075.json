@@ -148,5 +148,18 @@
   },
   "added": 0,
   "at": "2026-12-04T21:37:53.489Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yu kobayashi\" filetype:bitmap filew:>499"
+  ],
+  "found": 49,
+  "removed": {
+   "a scene, by its text": 1,
+   "outside his category: his whole name not in its file name or title": 48
+  },
+  "added": 0,
+  "at": "2026-12-05T00:55:31.017Z"
  }
 }

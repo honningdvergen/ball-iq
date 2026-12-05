@@ -202,5 +202,18 @@
   },
   "added": 0,
   "at": "2026-12-04T21:36:59.496Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"masakiyo maezono\" filetype:bitmap filew:>499"
+  ],
+  "found": 7,
+  "removed": {
+   "already in his list, or already set aside there": 3,
+   "outside his category: his whole name not in its file name or title": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T00:54:44.997Z"
  }
 }

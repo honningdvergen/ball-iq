@@ -608,5 +608,19 @@
   },
   "added": 0,
   "at": "2026-12-04T21:37:02.644Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"andrej kramaric\" filetype:bitmap filew:>499"
+  ],
+  "found": 11,
+  "removed": {
+   "already in his list, or already set aside there": 8,
+   "art, by its name": 1,
+   "under 400 px, or very wide": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T00:54:48.983Z"
  }
 }

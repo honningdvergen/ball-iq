@@ -121,5 +121,19 @@
   },
   "added": 0,
   "at": "2026-12-04T21:37:28.614Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kenta hasegawa\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "outside his category: his whole name not in its file name or title": 3,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T00:55:08.983Z"
  }
 }

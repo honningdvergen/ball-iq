@@ -50,5 +50,17 @@
   },
   "added": 0,
   "at": "2026-12-04T21:37:37.490Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"naoto otake\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T00:55:14.949Z"
  }
 }
