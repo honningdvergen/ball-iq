@@ -489,5 +489,22 @@
   },
   "added": 0,
   "at": "2026-12-04T22:18:37.251Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"paolo guerrero\" filetype:bitmap filew:>499"
+  ],
+  "found": 40,
+  "removed": {
+   "already in his list, or already set aside there": 23,
+   "file name: another player's last name": 3,
+   "under 400 px, or very wide": 4,
+   "outside his category: his whole name not in its file name or title": 7,
+   "art, by its text or categories": 2,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:33:23.427Z"
  }
 }

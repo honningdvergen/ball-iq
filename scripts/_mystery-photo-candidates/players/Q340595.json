@@ -143,5 +143,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:17:26.994Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"akhrik tsveiba\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:32:22.579Z"
  }
 }

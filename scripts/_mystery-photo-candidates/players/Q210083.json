@@ -263,5 +263,20 @@
   },
   "added": 0,
   "at": "2026-12-04T22:16:35.903Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"enzo francescoli\" filetype:bitmap filew:>499"
+  ],
+  "found": 23,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "a scene, by its name": 1,
+   "file name: a joining word": 2,
+   "licence or author": 13
+  },
+  "added": 0,
+  "at": "2026-12-05T01:31:57.402Z"
  }
 }

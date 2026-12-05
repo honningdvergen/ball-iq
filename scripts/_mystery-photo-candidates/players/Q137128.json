@@ -525,5 +525,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:18:23.078Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"wissam ben yedder\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:33:08.717Z"
  }
 }

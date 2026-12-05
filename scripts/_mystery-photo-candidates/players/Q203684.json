@@ -263,5 +263,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:16:55.026Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"simone pepe\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:32:12.591Z"
  }
 }

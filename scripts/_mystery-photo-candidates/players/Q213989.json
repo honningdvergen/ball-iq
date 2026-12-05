@@ -634,5 +634,25 @@
   },
   "added": 0,
   "at": "2026-12-04T22:16:39.027Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"scott parker\" filetype:bitmap filew:>499"
+  ],
+  "found": 71,
+  "removed": {
+   "already in his list, or already set aside there": 18,
+   "file name: a joining word": 3,
+   "file name: another player's last name": 11,
+   "under 400 px, or very wide": 13,
+   "outside his category: his whole name not in its file name or title": 19,
+   "art, by its text or categories": 2,
+   "licence or author": 2,
+   "outside his category: no football word in its categories or text": 2,
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:32:09.489Z"
  }
 }

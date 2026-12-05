@@ -265,5 +265,17 @@
   },
   "added": 0,
   "at": "2026-12-04T22:16:43.054Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"eren derdiyok\" filetype:bitmap filew:>499"
+  ],
+  "found": 9,
+  "removed": {
+   "already in his list, or already set aside there": 9
+  },
+  "added": 0,
+  "at": "2026-12-05T01:32:10.706Z"
  }
 }

@@ -123,5 +123,21 @@
   },
   "added": 0,
   "at": "2026-12-04T22:18:27.001Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"allan simonsen\" filetype:bitmap filew:>499"
+  ],
+  "found": 53,
+  "removed": {
+   "already in his list, or already set aside there": 1,
+   "file name: a joining word": 46,
+   "file name: another player's last name": 2,
+   "under 400 px, or very wide": 2,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:33:13.483Z"
  }
 }
