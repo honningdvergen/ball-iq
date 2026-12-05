@@ -38,5 +38,22 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:01:06.901Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"luizao\" filetype:bitmap filew:>499"
+  ],
+  "found": 25,
+  "removed": {
+   "file name: another player's last name": 1,
+   "file name: a joining word": 2,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 6,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 2,
+   "art, by its text or categories": 13
+  },
+  "added": 0,
+  "at": "2026-12-05T01:16:19.178Z"
  }
 }

@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:01:02.877Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yuto sato\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:16:09.113Z"
  }
 }
