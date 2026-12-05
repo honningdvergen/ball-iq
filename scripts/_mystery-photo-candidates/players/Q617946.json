@@ -34,5 +34,19 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:54:02.827Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"hiroshi katayama\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 1,
+   "outside his category: his whole name not in its file name or title": 4,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:11:09.081Z"
  }
 }

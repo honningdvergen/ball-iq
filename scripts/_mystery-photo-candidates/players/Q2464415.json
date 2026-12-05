@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:55:44.830Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yoshiteru yamashita\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:12:38.246Z"
  }
 }

@@ -129,5 +129,20 @@
   },
   "added": 0,
   "at": "2026-12-04T21:54:20.855Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"mitsuru nagata\" filetype:bitmap filew:>499"
+  ],
+  "found": 6,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "shown for another player": 1,
+   "file name: another player's whole name": 2,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:11:25.051Z"
  }
 }

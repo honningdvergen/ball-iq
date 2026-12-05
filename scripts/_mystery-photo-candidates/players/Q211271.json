@@ -646,5 +646,22 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kurt zouma\" filetype:bitmap filew:>499"
+  ],
+  "found": 76,
+  "removed": {
+   "already in his list, or already set aside there": 29,
+   "file name: another player's last name": 4,
+   "file name: its name is about a club or a place, not him": 1,
+   "file name: a joining word": 1,
+   "under 400 px, or very wide": 9,
+   "outside his category: his whole name not in its file name or title": 32
+  },
+  "added": 0,
+  "at": "2026-12-05T01:15:01.156Z"
  }
 }

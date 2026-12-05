@@ -342,5 +342,21 @@
   },
   "added": 0,
   "at": "2026-12-04T21:55:28.879Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"paco alcacer\" filetype:bitmap filew:>499"
+  ],
+  "found": 36,
+  "removed": {
+   "already in his list, or already set aside there": 6,
+   "file name: another player's last name": 1,
+   "file name: another player's whole name": 2,
+   "outside his category: his whole name not in its file name or title": 4,
+   "outside his category: no football word in its categories or text": 23
+  },
+  "added": 0,
+  "at": "2026-12-05T01:12:27.132Z"
  }
 }

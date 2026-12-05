@@ -877,5 +877,22 @@
   "clean": 0,
   "best": "Jonas Hector 1. FC Köln (48569245266).jpg",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"jonas hector\" filetype:bitmap filew:>499"
+  ],
+  "found": 81,
+  "removed": {
+   "already in his list, or already set aside there": 16,
+   "a scene, by its name": 51,
+   "file name: another player's whole name": 9,
+   "file name: a joining word": 2,
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:12:31.048Z"
  }
 }

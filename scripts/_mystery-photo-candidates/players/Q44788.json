@@ -445,5 +445,19 @@
   },
   "added": 0,
   "at": "2026-12-04T21:58:12.867Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"matteo darmian\" filetype:bitmap filew:>499"
+  ],
+  "found": 41,
+  "removed": {
+   "already in his list, or already set aside there": 5,
+   "outside his category: his whole name not in its file name or title": 32,
+   "under 400 px, or very wide": 4
+  },
+  "added": 0,
+  "at": "2026-12-05T01:14:21.161Z"
  }
 }

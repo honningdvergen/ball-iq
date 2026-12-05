@@ -34,5 +34,18 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:55:10.832Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takahiro yamada\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "file name: a joining word": 1,
+   "outside his category: no date, or a date outside his playing years": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:12:05.045Z"
  }
 }

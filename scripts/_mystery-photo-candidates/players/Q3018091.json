@@ -155,5 +155,19 @@
   },
   "added": 0,
   "at": "2026-12-04T21:56:04.841Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vozinha\" filetype:bitmap filew:>499",
+   "\"josimar jose evora dias\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "already in his list, or already set aside there": 4,
+   "art, by its text or categories": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:13:01.054Z"
  }
 }

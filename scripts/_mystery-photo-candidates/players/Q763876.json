@@ -142,5 +142,18 @@
   },
   "added": 0,
   "at": "2026-12-04T21:54:14.825Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takahagi yojiro\" filetype:bitmap filew:>499",
+   "\"yojiro takahagi\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "already in his list, or already set aside there": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:11:18.290Z"
  }
 }

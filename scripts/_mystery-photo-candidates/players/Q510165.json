@@ -493,20 +493,51 @@
     "crop": null,
     "score": null
    }
+  },
+  {
+   "order": 2,
+   "file": "Pablo Sarabia 2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pablo_Sarabia_2017.jpg",
+   "thumb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pablo_Sarabia_2017.jpg/500px-Pablo_Sarabia_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 500,
+    "h": 751,
+    "original": false
+   },
+   "original": {
+    "w": 544,
+    "h": 817,
+    "mime": "image/jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Pablo_Sarabia_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   "licence": "CC BY-SA 3.0",
+   "author": "Дмитрий Садовников",
+   "date": "2017-10-17 02:02:03",
+   "object": "Pablo Sarabia 2017",
+   "desc": "«Спартак» - «Севилья»",
+   "cats": [
+    "Players of Sevilla FC",
+    "Spartak Moscow VS. Sevilla 17 October 2017"
+   ],
+   "how": "commons search",
+   "paths": [],
+   "photoKey": "pablosarabia2017",
+   "photoNumber": null,
+   "query": "pablo sarabia",
+   "passed": [
+    "found by a search of all of Commons for \"pablo sarabia\", outside his own category; his whole name in its file name or title, its date inside his playing years, a football word in its categories or text",
+    "his whole name in its file name",
+    "free licence and a named author",
+    "no art or scene word in its name, text or categories",
+    "dated 2017, after he was 15",
+    "544 x 817: at least 400 px, not very wide",
+    "no other player, relative or namesake in its name, text or categories",
+    "not a file the owner rejected, nor one shown for another player, under any name"
+   ]
   }
  ],
  "measuredOnMac": 1,
  "at": "2026-12-04T16:08:41.942Z",
- "faces": {
-  "version": 1,
-  "at": "2026-12-04T17:55:09.718Z",
-  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
-  "measured": 1,
-  "pass": 0,
-  "clean": 0,
-  "best": null,
-  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
- },
  "depicts": {
   "version": 1,
   "query": "haswbstatement:P180=Q510165 filetype:bitmap filew:>499",
@@ -516,5 +547,17 @@
   },
   "added": 0,
   "at": "2026-12-04T21:53:35.031Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"pablo sarabia\" filetype:bitmap filew:>499"
+  ],
+  "found": 78,
+  "removed": {
+   "already in his list, or already set aside there": 77
+  },
+  "added": 1,
+  "at": "2026-12-05T01:10:49.031Z"
  }
 }

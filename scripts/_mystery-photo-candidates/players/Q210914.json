@@ -470,5 +470,20 @@
   },
   "added": 0,
   "at": "2026-12-04T21:59:20.923Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"juanfran torres\" filetype:bitmap filew:>499"
+  ],
+  "found": 12,
+  "removed": {
+   "already in his list, or already set aside there": 7,
+   "file name: another player's last name": 2,
+   "file name: a joining word": 1,
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:14:47.116Z"
  }
 }

@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:55:04.849Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"toshihiro yamaguchi\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:11:56.541Z"
  }
 }

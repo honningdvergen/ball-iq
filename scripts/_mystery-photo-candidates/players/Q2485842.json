@@ -48,5 +48,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:55:46.868Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"george yonashiro\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:12:40.243Z"
  }
 }

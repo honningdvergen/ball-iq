@@ -94,5 +94,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:54:16.839Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"daiki niwa\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:11:20.336Z"
  }
 }

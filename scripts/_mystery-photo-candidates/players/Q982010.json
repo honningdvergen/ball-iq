@@ -36,5 +36,17 @@
   },
   "added": 0,
   "at": "2026-12-04T21:54:29.727Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ryuzo hiraki\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:11:31.040Z"
  }
 }

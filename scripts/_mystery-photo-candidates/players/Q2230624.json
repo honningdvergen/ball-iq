@@ -34,5 +34,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:55:00.835Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"nobuhisa yamada\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "a scene, by its text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:11:53.059Z"
  }
 }
