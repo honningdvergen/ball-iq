@@ -473,6 +473,11 @@
    "Manchester United v Crystal Palace, 5 December 2021 (12).jpg",
    "depicts: description: another player's last name",
    "trafford"
+  ],
+  [
+   "Fred Brazil.jpg",
+   "a namesake",
+   "a namesake is in the game and the date fits both"
   ]
  ],
  "depicts": {
@@ -499,5 +504,32 @@
   "clean": 1,
   "best": "Fred (footballer, born 1993) 7 Fenerbahçe 20260805 (3) (cropped).JPG",
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"fred\" filetype:bitmap filew:>499",
+   "\"frederico rodrigues santos\" filetype:bitmap filew:>499"
+  ],
+  "found": 317,
+  "removed": {
+   "file name: another player's last name": 21,
+   "art, by its name": 12,
+   "file name: a joining word": 71,
+   "a scene, by its name": 8,
+   "already in his list, or already set aside there": 26,
+   "file name: its name is about a club or a place, not him": 16,
+   "file name: another player's whole name": 1,
+   "outside his category: his whole name not in its file name or title": 82,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 47,
+   "licence or author": 11,
+   "art, by its text or categories": 7,
+   "under 400 px, or very wide": 7,
+   "a scene, by its text": 5,
+   "a namesake": 1,
+   "outside his category: no football word in its categories or text": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T02:24:24.119Z"
  }
 }

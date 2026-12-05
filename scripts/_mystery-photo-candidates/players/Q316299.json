@@ -142,5 +142,17 @@
   },
   "added": 0,
   "at": "2026-12-04T23:03:23.201Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"piermario morosini\" filetype:bitmap filew:>499"
+  ],
+  "found": 1,
+  "removed": {
+   "already in his list, or already set aside there": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:24:41.100Z"
  }
 }

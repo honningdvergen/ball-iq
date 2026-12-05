@@ -81,5 +81,25 @@
   },
   "added": 0,
   "at": "2026-12-04T23:03:42.082Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"vittorio pozzo\" filetype:bitmap filew:>499"
+  ],
+  "found": 82,
+  "removed": {
+   "already in his list, or already set aside there": 2,
+   "file name: another player's last name": 39,
+   "a scene, by its name": 1,
+   "file name: a joining word": 5,
+   "licence or author": 9,
+   "under 400 px, or very wide": 8,
+   "outside his category: his whole name not in its file name or title": 16,
+   "a scene, by its text": 1,
+   "outside his category: no date, or a date outside his playing years": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T02:25:13.995Z"
  }
 }

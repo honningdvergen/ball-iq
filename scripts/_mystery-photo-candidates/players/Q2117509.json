@@ -133,5 +133,17 @@
   },
   "added": 0,
   "at": "2026-12-04T23:03:19.190Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"victor ibarbo\" filetype:bitmap filew:>499"
+  ],
+  "found": 3,
+  "removed": {
+   "already in his list, or already set aside there": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T02:24:39.088Z"
  }
 }
