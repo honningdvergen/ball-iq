@@ -48,5 +48,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:38:29.107Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"johnny leoni\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:56:15.803Z"
  }
 }
