@@ -38,5 +38,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:46:52.790Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"kim yong sik\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "outside his category: his whole name not in its file name or title": 2
+  },
+  "added": 0,
+  "at": "2026-12-05T01:02:37.004Z"
  }
 }

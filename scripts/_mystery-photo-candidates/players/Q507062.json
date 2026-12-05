@@ -46,5 +46,17 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T21:46:56.795Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"yuichiro nagai\" filetype:bitmap filew:>499"
+  ],
+  "found": 5,
+  "removed": {
+   "under 400 px, or very wide": 5
+  },
+  "added": 0,
+  "at": "2026-12-05T01:02:43.007Z"
  }
 }
