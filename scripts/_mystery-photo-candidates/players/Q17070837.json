@@ -1342,7 +1342,19 @@
     "1050 x 700: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 16,
@@ -1382,7 +1394,19 @@
     "1280 x 852: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 17,
@@ -1422,7 +1446,19 @@
     "942 x 853: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 18,
@@ -1462,7 +1498,19 @@
     "873 x 854: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 19,
@@ -1502,7 +1550,19 @@
     "533 x 753: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 20,
@@ -1542,7 +1602,19 @@
     "1050 x 700: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 21,
@@ -1583,7 +1655,19 @@
     "1000 x 667: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 22,
@@ -1623,7 +1707,19 @@
     "1000 x 667: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 23,
@@ -1663,7 +1759,19 @@
     "1000 x 667: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 24,
@@ -1703,7 +1811,19 @@
     "1280 x 853: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 25,
@@ -1743,7 +1863,19 @@
     "1126 x 750: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 26,
@@ -1784,7 +1916,19 @@
     "1050 x 700: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 27,
@@ -1828,7 +1972,19 @@
     "1050 x 700: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 28,
@@ -1868,7 +2024,19 @@
     "1000 x 667: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 29,
@@ -1908,7 +2076,19 @@
     "742 x 528: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 30,
@@ -1949,7 +2129,19 @@
     "800 x 557: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 2
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 31,
@@ -1990,7 +2182,19 @@
     "800 x 533: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 32,
@@ -2030,7 +2234,19 @@
     "800 x 533: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 33,
@@ -2070,7 +2286,19 @@
     "1095 x 853: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 0
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 34,
@@ -2111,7 +2339,19 @@
     "1050 x 700: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 35,
@@ -2152,7 +2392,19 @@
     "800 x 533: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 1
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   },
   {
    "order": 36,
@@ -2195,7 +2447,19 @@
     "1050 x 700: at least 400 px, not very wide",
     "no other player, relative or namesake in its name, text or categories",
     "not a file the owner rejected, nor one shown for another player, under any name"
-   ]
+   ],
+   "cloud": {
+    "ok": false,
+    "strike": "the file does not name the player",
+    "flags": [],
+    "clean": false,
+    "measures": {
+     "faces": 3
+    },
+    "face": null,
+    "crop": null,
+    "score": null
+   }
   }
  ],
  "measuredOnMac": 14,
@@ -2215,5 +2479,15 @@
   },
   "added": 22,
   "at": "2026-12-04T22:53:38.191Z"
+ },
+ "faces": {
+  "version": 1,
+  "at": "2026-12-05T00:41:00.280Z",
+  "by": "MediaPipe 0.10.21 stand-in for Apple Vision (scripts/facebox/portrait_mp.py), pass 3 judge() and headCrop",
+  "measured": 32,
+  "pass": 4,
+  "clean": 0,
+  "best": "Mehdi Taremi - 2015.JPG",
+  "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
  }
 }
