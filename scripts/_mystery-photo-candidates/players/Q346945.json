@@ -114,5 +114,206 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-05T02:34:30.857Z"
+ },
+ "thirdLook": {
+  "version": 2,
+  "rule": "set aside by a name check; his whole name in the file name; one clean face at the top level",
+  "top": {
+   "yaw": 22,
+   "pitch": 12,
+   "sharp": 500,
+   "faceOrigPx": 150,
+   "recentFrom": 2022
+  },
+  "looked": 3,
+  "removed": {
+   "his whole name is not in its file name": 1
+  },
+  "measured": 2,
+  "kept": 2,
+  "list": [
+   {
+    "order": 1,
+    "file": "Alessandro Altobelli (1982).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alessandro_Altobelli_(1982).jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Alessandro_Altobelli_%281982%29.jpg/500px-Alessandro_Altobelli_%281982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 654,
+     "original": false
+    },
+    "original": {
+     "w": 650,
+     "h": 850,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Alessandro_Altobelli_%281982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "Original: Marcel Antonisse for Anefo / Derivative work: Danyele",
+    "date": "Taken on 19 October 1982",
+    "object": "Alessandro Altobelli (1982)",
+    "desc": "Heilo, Noord-Holland. Inter Milaan in Motel Heilo. Alessandro Altobelli.",
+    "cats": [
+     "1982 black and white portrait photographs of men",
+     "20th-century black and white portrait photographs of standing men at bust length",
+     "26-year-old human males",
+     "Alessandro Altobelli",
+     "Association football players in 1982",
+     "Black and white photographs of men looking at viewer",
+     "Black and white photographs of the Netherlands in the 1980s",
+     "Black and white portrait photographs of association football players",
+     "Men facing left and looking at viewer",
+     "Sportspeople from Italy in 1982"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "alessandroaltobelli1982",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (holland); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 1982, after he was 15",
+     "650 x 850: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -10,
+      "roll": -5,
+      "eyes": 2,
+      "noseOffset": 0.08,
+      "sharp": 1894,
+      "quality": null,
+      "lum": 112,
+      "faceShare": 0.489,
+      "pitch": 8,
+      "faces": 1,
+      "facePx": 244
+     },
+     "face": {
+      "x": 0.206589937210083,
+      "y": 0.27543383836746216,
+      "w": 0.4885261058807373,
+      "h": 0.3733445405960083,
+      "conf": 0.8430947661399841
+     },
+     "crop": {
+      "x": 0,
+      "y": 0.0331,
+      "s": 1,
+      "side": 650,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 67,
+     "rank": 1
+    },
+    "setAside": "description: another player's last name (holland)"
+   },
+   {
+    "order": 2,
+    "file": "Alessandro Altobelli - 1982 - Inter Milan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alessandro_Altobelli_-_1982_-_Inter_Milan.jpg",
+    "thumb": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Alessandro_Altobelli_-_1982_-_Inter_Milan.jpg/500px-Alessandro_Altobelli_-_1982_-_Inter_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "w": 500,
+     "h": 654,
+     "original": false
+    },
+    "original": {
+     "w": 975,
+     "h": 1275,
+     "mime": "image/jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Alessandro_Altobelli_-_1982_-_Inter_Milan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    "licence": "CC BY 4.0",
+    "author": "Original: Marcel Antonisse for Anefo / Derivative work: Danyele",
+    "date": "Taken on 19 October 1982",
+    "object": "Alessandro Altobelli - 1982 - Inter Milan",
+    "desc": "Heilo, Noord-Holland. Inter Milaan in Motel Heilo. Alessandro Altobelli.",
+    "cats": [
+     "1982 black and white portrait photographs of men",
+     "20th-century black and white portrait photographs of standing men at bust length",
+     "26-year-old human males",
+     "Alessandro Altobelli",
+     "Association football players in 1982",
+     "Black and white photographs of men looking at viewer",
+     "Black and white photographs of the Netherlands in the 1980s",
+     "Black and white portrait photographs of association football players",
+     "Football photography by Marcel Antonisse",
+     "Men facing left and looking at viewer",
+     "Sportspeople from Italy in 1982"
+    ],
+    "how": "third look",
+    "paths": [
+     [
+      "set aside by a name check"
+     ]
+    ],
+    "photoKey": "alessandroaltobelli1982intermilan",
+    "photoNumber": null,
+    "passed": [
+     "set aside by pass 3's name check: description: another player's last name (holland); his whole name IS in its file name (a third look, for the owner's eye: check it is him)",
+     "his whole name in its file name",
+     "free licence and a named author",
+     "no art or scene word in its name, text or categories",
+     "dated 1982, after he was 15",
+     "975 x 1275: at least 400 px, not very wide",
+     "no other player, relative or namesake in its name, text or categories",
+     "not a file the owner rejected, nor one shown for another player, under any name"
+    ],
+    "cloud": {
+     "ok": true,
+     "clean": true,
+     "flags": [],
+     "measures": {
+      "yaw": -10,
+      "roll": -4,
+      "eyes": 2,
+      "noseOffset": 0.077,
+      "sharp": 2689,
+      "quality": null,
+      "lum": 124,
+      "faceShare": 0.42,
+      "pitch": 10,
+      "faces": 1,
+      "facePx": 171
+     },
+     "face": {
+      "x": 0.28195858001708984,
+      "y": 0.183484748005867,
+      "w": 0.3428971767425537,
+      "h": 0.26225411891937256,
+      "conf": 0.8764554858207703
+     },
+     "crop": {
+      "x": 0.0748,
+      "y": 0,
+      "s": 0.8164,
+      "side": 796,
+      "serves": {
+       "hero": true,
+       "list": true
+      }
+     },
+     "score": 66,
+     "rank": 2
+    },
+    "setAside": "description: another player's last name (holland)"
+   }
+  ],
+  "at": "2026-12-05T03:39:33.188Z"
  }
 }
