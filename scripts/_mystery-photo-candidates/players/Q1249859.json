@@ -113,5 +113,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:32:11.950Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"rogerio ceni\" filetype:bitmap filew:>499"
+  ],
+  "found": 13,
+  "removed": {
+   "already in his list, or already set aside there": 11,
+   "under 400 px, or very wide": 1,
+   "outside his category: no football word in its categories or text": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:47:39.457Z"
  }
 }

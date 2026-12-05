@@ -34,5 +34,15 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:32:37.064Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"tsuyoshi kunieda\" filetype:bitmap filew:>499"
+  ],
+  "found": 0,
+  "removed": {},
+  "added": 0,
+  "at": "2026-12-05T01:48:04.640Z"
  }
 }

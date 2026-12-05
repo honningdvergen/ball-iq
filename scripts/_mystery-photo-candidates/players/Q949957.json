@@ -34,5 +34,18 @@
   "removed": {},
   "added": 0,
   "at": "2026-12-04T22:31:23.065Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"takeshi inoue\" filetype:bitmap filew:>499"
+  ],
+  "found": 2,
+  "removed": {
+   "shown for another player": 1,
+   "outside his category: his whole name not in its file name or title": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:46:51.431Z"
  }
 }
