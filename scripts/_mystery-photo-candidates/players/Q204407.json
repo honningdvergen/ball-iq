@@ -145,6 +145,11 @@
    "Chelsea 2 Spurs 0 Capital One Cup winners 2015 (16507631498).jpg",
    "depicts: also in a category of another player (\"Nemanja Matić in 2015\")",
    ""
+  ],
+  [
+   "Ramires - Рамирес (22165369849).jpg",
+   "its text names another player",
+   "\"diego costa\""
   ]
  ],
  "candidates": [
@@ -334,5 +339,28 @@
   "clean": 0,
   "best": null,
   "note": "Cloud numbers only order the frames; the Mac measures again with Vision and the owner reviews every picture."
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"ramires\" filetype:bitmap filew:>499"
+  ],
+  "found": 200,
+  "removed": {
+   "already in his list, or already set aside there": 25,
+   "file name: another player's last name": 27,
+   "file name: a joining word": 31,
+   "art, by its name": 3,
+   "file name: another player's whole name": 20,
+   "a scene, by its name": 6,
+   "outside his category: his whole name not in its file name or title": 51,
+   "under 400 px, or very wide": 7,
+   "outside his category: a one-word name with another name beside it (e.g. \"Oscar Verhoeven\")": 6,
+   "art, by its text or categories": 22,
+   "its text names another player": 1,
+   "licence or author": 1
+  },
+  "added": 0,
+  "at": "2026-12-05T01:21:27.536Z"
  }
 }

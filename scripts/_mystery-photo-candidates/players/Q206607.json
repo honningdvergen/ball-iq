@@ -936,5 +936,19 @@
   },
   "added": 0,
   "at": "2026-12-04T22:06:51.808Z"
+ },
+ "wider": {
+  "version": 1,
+  "queries": [
+   "\"roman shirokov\" filetype:bitmap filew:>499"
+  ],
+  "found": 29,
+  "removed": {
+   "already in his list, or already set aside there": 25,
+   "under 400 px, or very wide": 1,
+   "outside his category: his whole name not in its file name or title": 3
+  },
+  "added": 0,
+  "at": "2026-12-05T01:21:31.101Z"
  }
 }
